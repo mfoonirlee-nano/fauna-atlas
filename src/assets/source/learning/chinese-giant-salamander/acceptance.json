@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/chinese-giant-salamander/adult-head-and-skin-folds.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0bbb89995449ae17e3693e7c7d2abfc6d904ea3071aef58fec2757c2fe7db752",
+    "bytes": 172032
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e07d18db-6f08-498c-8655-58fc42887a55.png",
+    "sha256": "984ff3d96e76e346255c45237326f6bd77e6a75535dc530b022ac32e78c0ecb0",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "A conservation action plan for Chinese giant salamanders — general biology and taxonomic limits",
+      "url": "https://cms.zsl.org/sites/default/files/2024-09/A%20conservation%20action%20plan%20for%20Chinese%20giant%20salamanders.pdf"
+    },
+    {
+      "id": "S2",
+      "title": "Chinese Giant Salamander — San Diego Zoo Wildlife Alliance",
+      "url": "https://animals.sandiegozoo.org/animals/chinese-giant-salamander"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料中支持教学观察的形态，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "本次助手资料对照与目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "宽扁的头、相对很小的眼睛、近侧前后肢和尾部清楚完整，成年头后无羽毛状外鳃。",
+      "近侧皮褶沿头后和躯干侧面延伸，在前后肢之间尤其清楚。",
+      "深褐斑斑的粗糙外表、宽头和侧褶参照大鲵属共有形态。"
+    ],
+    "limitations": [
+      "皮褶在斜侧视角下便于辨认。图示不按比例，物种间的可靠鉴定需要更多形态或遗传证据。",
+      "独立专业复核及亲子试读待开展。"
+    ]
+  },
+  "prompt": "One landscape 3:2 museum natural history teaching plate for readers ages 6–12, textured warm ivory drawing paper, fine precise ink and restrained muted watercolor, no typography or marks. Draw ONLY one full ADULT Chinese giant salamander Andrias davidianus, in a carefully chosen low dorsal three-quarter view from above its left side so the broad flat head with very small eyes and the row of longitudinal loose skin folds along the near flank are both evident. Place head on left, long quiet tail tapering right, natural salamander crouching low, generous margins all sides. Adult morphology: a broad low flattened rounded head with small widely spaced dark beadlike eyes and broad closed mouth; mottled gray-brown coarse bumpy skin; a distinct natural loose wavy long skin fold along the flank between front and back limbs, not frayed gills; four short sturdy limbs beneath low body. Natural occlusion of far limb or toes allowed, near forefoot four toes and near hind foot five when visible, no claws. Tail muscular at base then flattened side to side and long paddle taper; subtle tail edges, no tall dramatic fin along back. Adult giant salamander has absolutely NO external gills, no feathers, no pink gills or axolotl-like protrusions, no frills on head, no fish scales. Proportions accurate compared with real wide flat cryptobranchid relatives, not an otter, mudpuppy, fish, or fantasy creature. No environment except possibly a very faint pale neutral oval ground shadow, single specimen early naturalist illustration, no arrows, logo, labels, digits, text, inset or photo realism."
+}

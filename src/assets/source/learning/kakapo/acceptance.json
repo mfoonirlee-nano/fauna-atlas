@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/kakapo/facial-disc-and-hooked-bill.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0e75cf80917ab30ae336fcbd9447b0093463c9f9b8da9c20e99da2e3ef4c9fb8",
+    "bytes": 212308
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-208db5c2-efae-4d56-bcbb-a13c902f7dbf.png",
+    "sha256": "2e4b15fc7a8ed2ae5f75ac1c2274417d3746501ef1f8f9d4442869699112ac29",
+    "retention": "临时转换副本验收后删除。工具原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "K1",
+      "title": "New Zealand Birds Online: Kākāpō",
+      "url": "https://www.nzbirdsonline.org.nz/species/kakapo"
+    },
+    {
+      "id": "K2",
+      "title": "New Zealand Department of Conservation: Kākāpō",
+      "url": "https://www.doc.govt.nz/kakapo"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视核对原始 PNG 及转换后的 WebP，检查实际尺寸与 SHA-256。",
+    "reviewer": "本次助手目视核查与资料对照。独立专业复核待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "侧面站姿可见短圆折翼和两条自然承重的腿。",
+      "全身和放大图均为苔绿色斑羽、浅色鹦鹉弯喙和环绕眼睛的细软面羽。",
+      "头部与全身的视角一致，放大部分与整体之间有足够留白。"
+    ],
+    "limitations": [
+      "示意聚焦脸盘和喙，局部不按比例。足趾部分遮挡，图中不适合判读全部趾向。",
+      "尚待独立专业复核与亲子试读。"
+    ]
+  },
+  "prompt": "Single original museum teaching plate for an animal atlas, children ages 6–12. Landscape 3:2, exact 1536×1024 pixels if possible, matte light warm ivory paper, restrained natural-history watercolor with fine pen and uncluttered whitespace, tidy realistic anatomy not kawaii or anthropomorphic, no printed words, glyphs, legend, numbers, graphic lines, borders, logos, photograph or simulated taxidermy. Do not crop any important structure. Kākāpō (Strigops habroptilus), accurate large green nocturnal flightless New Zealand parrot, single life reconstruction reference to extant species. LEFT whole adult side/three-quarter profile facing right, olive moss-green plumage with subtle ochre and dark mottling on back, rounded flat O W L-like facial feather disc around a pale ivory parrot beak and forward dark eyes, medium short clearly feathered folded wings lying tightly against plump pear-shaped body, a low sturdy stance on two thick gray-scaled feet with natural ankle angles, if fully visible parrot feet each have 2 forward 2 backward toes (no rotated detached feet, no duplicate toes) and a medium tapered tail extends left slightly down. Species silhouette is a large hefty soft mossy parrot with flat ring of fine pale facial feathers, not an owl with a pointed beak or a budgerigar with a tall upright posture. RIGHT one separate enlarged FACE DETAIL same individual and matching direction, visible delicate whisker-like feathers around the natural tucked pale hooked beak and rounded feather disc, mossy green head, dark eyes, no ears or crown tufts. Shape remains soft parrot head not anthropomorphic. Distant floor only faint moss wash beneath subject, all background otherwise ivory. The detail is enlarged, no multiple alternate poses, no label lines, no visual suggestion that the owl-like disc can function as an owl's face."
+}

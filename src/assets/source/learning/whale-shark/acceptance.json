@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/whale-shark/filter-feeding.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6558e3c22239169cb9deea8957a70533008cd38ba818c2a80238ab9b47c0fffc",
+    "bytes": 59676
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e946dd00-462b-41f1-9db2-5f60b0206994.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "295c44cc78111321172f04d22265c5121c25a10a613e2f5452c31d54efe2b959",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "WS1",
+      "title": "Florida Museum — Whale Shark",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/whale-shark/"
+    },
+    {
+      "id": "WS2",
+      "title": "Motta et al. 2010 — Feeding anatomy, filter-feeding rate, and diet of whale sharks",
+      "url": "https://doi.org/10.1016/j.zool.2009.12.001"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料并目视检查源 PNG 与转换后的 WebP，核对尺寸、字节和 SHA-256。",
+    "reviewer": "本次助手完成资料对照与目视检查，独立专业复核与亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身轮廓保留在画面内。宽嘴位于吻端，眼后能辨认五道鳃裂，背和体侧有浅色斑点。",
+      "进水箭头朝向张开的嘴，少量浮游生物符号留在嘴外。出水箭头从可见鳃裂附近短距离指向身体外侧。",
+      "图省略身体内部结构，没有把滤垫画在体表。源图和 WebP 都能辨认进水与出水的位置。"
+    ],
+    "limitations": [
+      "箭头只标示进水和出水的方位。体内水流、鳃部滤垫和粒子大小未按实际结构和比例表示。",
+      "保护评估、觅食深度、游泳速度及滤食率均不由这张图推断。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-b2050975-0312-4295-84c0-71ab69b8bb0c.png",
+      "sha256": "2cd6d317b09c17fc959afd323169dfa39eb6a1fb3683e24fb04e0f97fda5e08c",
+      "decision": "replaced",
+      "reason": "初稿的长出水箭头沿鱼身向后跨过大半段体侧，容易被读成体内水流路线。",
+      "prompt": "Create one high-resolution landscape 3:2 natural-history museum teaching illustration for children ages 6–12, on a warm ivory paper background. Restrained soft watercolor with clean taupe/gray fine pen contours and substantial clean unmarked whitespace. No text, letters, numbers, labels, legend, borders, logo, signature, photorealism, or visual clutter. Draw one anatomically recognizable whale shark (Rhincodon typus) in a natural horizontal swimming pose, head left and tail right, whole shark visible with ample margin, occupying roughly 75% of the width. Slight front-left, mostly side view that makes both its broad, low, forward-facing open mouth at the very front and the five distinct short vertical gill slits behind the eye on its visible flank clear. Flattened broad head, dorsal field of restrained cream spots and dashes, darker blue-gray back, paler underside, natural crescent tail with larger upper lobe. This is a simple water-path teaching plate: draw only one slim muted teal arrow in front of the shark with a clear single arrowhead pointing into the open mouth, and only one separate slim muted teal arrow beginning at the visible gill slits with a clear single arrowhead pointing diagonally back-right away from the shark into the surrounding water. Keep both arrows fully distinct from fins/mouth, leave ample space and never draw arrows through the body. Add a few very small muted warm ochre plankton specks outside just in front of the mouth and no specks along the outflow arrow. Depict no anatomy inside the shark and no cutaway. The directed flow, forward open mouth, and lateral gill openings are the sole teaching points. No other animals or large teeth. No decorative leader lines, no labels, no inset or second shark. The illustration should look made by a scientific illustrator using ink and gentle watercolor on dry warm paper, without fake handwriting or a color wash filling the background."
+    }
+  ],
+  "prompt": "Edit this teaching illustration while preserving its ivory art-paper background and soft watercolor scientific style. Zoom the entire composition out slightly to leave 8% horizontal margins. Preserve one recognizable whole whale shark, broad mouth at front, five vertical gill slits, dots, stripes and fins. Keep the small incoming teal arrow and nearby tiny ochre plankton out in front of the mouth. Correct the exit water annotation: delete the long, backward white/teal arrow crossing the shark's flank, leaving only the shark's normal spot pattern there. Draw instead ONE short thin muted teal exit arrow close to the gill slits: its tail starts directly next to the lower end of the visible gill slits, BEFORE the pectoral fin; it points diagonally down-left and immediately crosses the adjacent pale belly outline into the blank ivory water space below the gill openings. It must end clearly outside the body in the blank space below the front half of the shark, with one easy-to-read arrowhead. It is a short schematic indication of water leaving at the gill slits, not a line going across the side or through the torso. Keep the graphic free of text, numerals, logos, other arrows, internal anatomy, cutaways and any extra marks. Final image 3:2."
+}

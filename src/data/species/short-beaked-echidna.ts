@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/short-beaked-echidna.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -259,6 +260,7 @@ const profile = {
       '短吻针鼹生活在澳大利亚和新几内亚部分地区，用管状短吻和强壮前爪寻找蚁类、白蚁。它是会产卵的哺乳动物，背上的棘刺由毛特化而来。',
     description:
       '短吻针鼹的学名是 Tachyglossus aculeatus，与长吻针鼹属于不同的属。它能进入森林、干旱地、草地和高山环境，用吻部探查地下猎物，再以宽大的前爪开巢和防御。活动期体温常在 31 至 33°C，活动时间和休眠方式随气候改变。雌兽通常产一枚柔韧外壳卵，幼体先在临时育儿袋内孵化和生长，随后转入封堵的育幼洞穴。IUCN 在 2015 年把全种评为无危、趋势稳定；道路、生境清除、剧烈野火、外来捕食者和捕猎仍会压迫地方种群。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'terrestrial-monotreme',
@@ -412,10 +414,10 @@ const profile = {
         },
       ],
     },
-    sources: SHORT_BEAKED_ECHIDNA_SOURCES,
+    sources: [...SHORT_BEAKED_ECHIDNA_SOURCES, ...learningSources],
     featured: true,
     publishedAt: SHORT_BEAKED_ECHIDNA_CONTENT_DATE,
-    updatedAt: SHORT_BEAKED_ECHIDNA_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

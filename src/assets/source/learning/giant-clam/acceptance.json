@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/giant-clam/mantle-and-water-openings.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "330061265aca2805f986dee3f6e0e9870d4e545864857246b3cb3fdcbde26da7",
+    "bytes": 257584
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-afbe727b-6400-4a99-bc0c-22694428a42a.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3130af37ab66a519187f8460dd4a5d6e27b213cfbbdf70ee503c3e8c52c791c1",
+    "retention": "临时转换副本验收后删除。工具生成的 PNG 原文件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "G1",
+      "title": "NOAA Fisheries 2024 — Status Review Report of Giant Clams, section 4.4 and Figure 25",
+      "url": "https://www.fisheries.noaa.gov/s3/2024-07/StatusReview-GiantClams-508.pdf",
+      "use": "巨砗磲厚壳、蓝绿环斑的外套膜及进出水口形状和位置。图 25 的照片为 Scott and Jeanette Johnson / CC BY-NC 4.0，结构图原见 Calumpong 1992。",
+      "visualInput": {
+        "filename": "noaa-giant-clam-morphology.png",
+        "sha256": "7e6c26305c8f591a8813a26ed43b72c981d94b44e5bd4585ba3a097d090fa382",
+        "description": "截取该报告印刷页 137 的图 25 及说明作为形态参考。"
+      }
+    },
+    {
+      "id": "G2",
+      "title": "Soo and Todd 2014 — The behaviour of giant clams (Bivalvia: Cardiidae: Tridacninae)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4231208/",
+      "use": "进水、鳃截留微粒及出水的过程，供图注核对。"
+    }
+  ],
+  "review": {
+    "method": "对照所列形态和行为资料，分别目视检查源 PNG 和转换后的 WebP，并解码核对运行图尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "保留厚壳的放射褶皱和伸出壳缘的外套膜，光影与色彩可区分软组织和壳。",
+      "外套膜上可见一个宽扁、边缘平滑的入水口和一个较小、略隆起的管状出水口。",
+      "两个开口及壳缘留在画面以内，无文字、箭头或用来暗示内部器官的剖面。"
+    ],
+    "limitations": [
+      "结构示意不按比例。外套膜环斑不会用来指认共生藻，画面仅比较两个外部开口。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original scientific teaching plate for ages 6–12. Landscape exact 3:2, 1536 by 1024, broad breathing room, full-bleed warm ivory archival paper, subtle organic texture, precise fine brown-gray natural-history pen contours and restrained olive, warm gray and cool teal watercolor. Beautiful museum field guide, simple and very crisp; subject is biologically accurate and reads clearly from 400 pixels wide. No photorealism, no heavy borders, no photomanipulation or copied reference composition, no external decorative objects, no grid, no text, no labels, no lettering, no numerals, no signatures, logo or watermark. Subject is adult true giant clam, Tridacna gigas. Use supplied NOAA morphology figure to understand real contour, two intact shell valves and their mantle, and distinguish its two siphonal apertures; ignore the text and existing composition. Draw ONE large anatomically accurate open clam seen from a mildly elevated three-quarter perspective, so both its heavily fluted thick chalk-gray valves and its full exposed single olive-yellow brown folded mantle around the shells are legible. Two valves mirror across the opening and join on the far underside; soft mantle sits between and extends just over the deeply zig-zag shell lips. Each valve has broad deep radial folds and smooth edges, with no frilly scales. Understated tiny teal/blue-green rings and dots across the mantle with the olive brown pigment typical of this species. Ensure there are EXACTLY TWO visually DISTINCT openings IN the continuous mantle, both visible at opposite portions along its long axis: an elongated, wider low smooth-edged dark inhalant slit nearer the viewer, no tentacles or teeth, and farther back a smaller, short raised softly tubular excurrent outlet with a rounded dark opening and clearly raised rim. No third hole, no multiple siphons, no eyes or mouth drawn beyond those realistic details. Balance the spacious ivory plate with a subtle painterly sand contact patch, no separate insets, no coral or background horizon. The one uncluttered unclipped specimen is large and central, and both dark openings and shell-vs-mantle boundary readable at small sizes. No arrows, numbers, captions, cross-sections, unseen gills or drawn flow. Preserve proportions of a living T. gigas, not oyster or cartoon."
+}

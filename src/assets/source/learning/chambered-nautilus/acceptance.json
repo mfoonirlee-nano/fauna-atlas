@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/chambered-nautilus/striped-shell-and-tentacles.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b131d06c216f906d5832cc69a5a7a67cac5be2085f491034bdaaccf93989c022",
+    "bytes": 141342
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-a25ca01b-4f49-4f77-9cb0-a95118721351.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ae85dcefd80014f27d886c94c85f20cf9a6e251bbb2688d466b62b5d7fad5268",
+    "bytes": 2661603,
+    "retention": "验收后删除临时转换副本。生成 PNG 原文件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "N1",
+      "title": "NOAA Fisheries — Chambered Nautilus",
+      "url": "https://www.fisheries.noaa.gov/species/chambered-nautilus",
+      "use": "使用页首署名机构的生活形态插画核对卷壳、头罩和壳口触腕。本页美属萨摩亚照片未作本物种鉴定参考。",
+      "visualInput": {
+        "file": "nautilus-noaa-ref.png",
+        "sha256": "aa7f56fb545cb2cb5591252f33748143039dd4af0df18eb2caca25156b17ef5a"
+      }
+    },
+    {
+      "id": "N2",
+      "title": "Barord et al. 2023 — three new Nautilus species",
+      "url": "https://doi.org/10.3897/zookeys.1143.84427",
+      "use": "确认本种记录和旧分类范围，避免将其他鹦鹉螺种的产地作为本图证据。"
+    }
+  ],
+  "review": {
+    "method": "对照所列形态资料，目视检查生成 PNG 和转换后的 WebP，并核对运行图片解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "单只鹦鹉螺侧身完整，红褐辐射纹与浅色外壳可区分。",
+      "头罩和可见眼在壳口一侧，细触腕从头部伸出，没有章鱼般的圆盘状吸盘。",
+      "只展示外部结构，壳片内的壳室未画出。"
+    ],
+    "limitations": [
+      "外形观察示意。图片不按比例，不用于数触腕、鉴定产地或解释内部壳室。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "A new original museum natural-history teaching illustration for children aged 6–12. Landscape 3:2, 1536x1024. Pale warm ivory paper, fine natural-history ink and restrained transparent watercolor, quiet open space, accurate believable morphology, all important structures wholly within the image. No text, numbers, arrows, decorative frames, signatures, logos or watermark. No photorealism. Do not replicate reference compositions exactly. ONE adult living chambered nautilus Nautilus pompilius in crisp side/profile view, facing viewer's right, naturally coiled broad smooth exterior ivory shell with rust-red wavy narrow radial stripes on back and immaculate cream underside. Let the aperture face right with distinctive mottled brown rough triangular hood above one plainly visible pinhole eye below hood edge, and a natural cluster of many slender cream fingerlike suckerless tentacles extending outward and forward from the head. Each is narrow, graceful and smooth, no octopus sucker circles, broad fins or heavy suction cups. A long limb should not emerge from the shell rear or side. Body naturally connects at the shell opening without visible body chambers. Show the whole nautilus with all structures contained and a little faded muted blue watercolor under and behind as a hint of surrounding water. No cross-section, no fake internal organs, no detached shell, no rings drawn as external chamber walls, no bubble or arrows. Distinct clean shape using NOAA anatomy only, and choose a fresh gentle right-facing tilt and softer stripe pattern. Clear spiral shell versus the tentacles near the opening is the single learning goal."
+}

@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/platypus.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -220,6 +221,7 @@ const profile = {
     summary: '鸭嘴兽生活在澳大利亚东部河网，能用柔软的喙感受电信号，在河床寻找食物。它在洞穴中产卵，靠乳汁哺育幼兽，却没有乳头。',
     description:
       '鸭嘴兽是鸭嘴兽科唯一现生种，也是少数现生单孔类之一。它在水下闭合眼、耳和鼻孔，用柔软喙上的电感受器与机械感受器寻找底栖无脊椎动物，再把猎物带回水面处理。雌兽在河岸繁殖洞内产 1 至 3 枚卵，幼兽舔食从腹部皮肤渗出的乳汁；成年雄兽后踝则有繁殖季活跃的毒距。它仍横跨东澳许多水系，却受到河流调节、干旱、岸线退化、城市径流、渔具误捕和种群隔离的叠加压力。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'monotreme-identity',
@@ -380,7 +382,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: PLATYPUS_CONTENT_DATE,
-    updatedAt: PLATYPUS_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

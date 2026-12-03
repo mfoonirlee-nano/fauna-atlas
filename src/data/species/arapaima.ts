@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/arapaima.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const ARAPAIMA_SOURCE_DATE = '2026-08-27' as const;
@@ -280,6 +281,7 @@ const profile = {
       '亚马孙洪泛平原的大型纯淡水鱼，用高度血管化的鳔从空气吸氧；浮头习性让训练渔民能够计数，也让它容易遭受定向捕捞。',
     description:
       '巨骨舌鱼有宽阔骨质头、略向上的大口、巨大的重叠鳞片，以及靠近圆尾的背鳍和臀鳍，成鱼后半身常见红橙色鳞缘。它随洪水进入淹水森林，退水后回到湖泊和水道；成鱼多食鱼，亲鱼筑巢并守护幼体。高度血管化的鳔承担主要吸氧，鳃继续排出大部分二氧化碳并调节离子。IUCN 的全球数据缺乏评估始于 1996 年，早于属内现代修订；CITES 附录 II 管制国际贸易，不等同于受胁等级。部分社区依靠受训渔民的浮头计数、禁捕湖、巡护和配额恢复局地种群，这些结果不能代替全流域新评估。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'giant-with-boundaries',
@@ -447,7 +449,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: ARAPAIMA_CONTENT_DATE,
-    updatedAt: ARAPAIMA_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

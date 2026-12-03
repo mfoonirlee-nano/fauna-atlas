@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/white-rhinoceros.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -248,6 +249,7 @@ const profile = {
       '白犀是现存最大的犀牛，用宽方唇贴地吃草。南方白犀曾从十九世纪末的低谷恢复，盗猎、干旱与高昂安保成本仍影响保护。',
     description:
       '白犀是现存最大的犀牛，也是依靠扩大的结肠发酵植物纤维的巨型食草动物。它把长头垂向地面，用宽方唇割取禾草；炎热时会饮水、寻阴或泥浴。稳定的社会组合以母子和小型亚成体群为主，成年公犀多独居并维持领域。各性别和年龄阶段的个体都会访问公共粪堆，白犀可从粪便气味中辨别性别、年龄、公犀领域身份和母犀发情状态等信息。2024 年末，全球估计有 15,752 只白犀，其中南方白犀 15,750 只；北方白犀仅存两只雌性。保护机构需要维护安全且资源充足的草原，并按遗传、年龄和性别结构调配个体；执法部门负责追查跨国盗猎与贩运，当地社区应参与决策并分享合理收益。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'two-subspecies',
@@ -398,10 +400,10 @@ const profile = {
         },
       ],
     },
-    sources: WHITE_RHINOCEROS_SOURCES,
+    sources: [...WHITE_RHINOCEROS_SOURCES, ...learningSources],
     featured: true,
     publishedAt: WHITE_RHINOCEROS_CONTENT_DATE,
-    updatedAt: WHITE_RHINOCEROS_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/kakapo.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const KAKAPO_SOURCE_DATE = '2026-08-30' as const;
@@ -218,6 +219,7 @@ const profile = {
       '新西兰特有的夜行、不会飞的大型鹦鹉；雄鸟在山脊碗穴展示，雌鸟随陆均松丰年独自筑巢育幼。',
     description:
       '鸮鹦鹉是鸮鹦鹉属唯一现生种。它以苔绿斑驳羽色藏在森林地表，夜间步行和攀树取食植物；繁殖年里，雄鸟在求偶场持续轰鸣，雌鸟选偶后独自承担 1 至 4 枚卵和幼鸟。IUCN 2018 年仍将其列为极危、趋势上升，当时估计 116 只成熟个体；DOC 在 2026-04-23 报告 235 只，2026-08-30 动态页仍显示 235 只全龄在世野外个体。当前恢复依赖安全生境、逐只遥测、巢与健康管理、遗传决策和疾病防范。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'night-on-foot',
@@ -412,7 +414,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: KAKAPO_CONTENT_DATE,
-    updatedAt: KAKAPO_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

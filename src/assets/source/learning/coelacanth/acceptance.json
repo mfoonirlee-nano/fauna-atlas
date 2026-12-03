@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/coelacanth/lobed-fins-and-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f55189509850896ba4d4e7b3e6039e47c4a0538cff72c3301f2a099ac2e1b075",
+    "bytes": 155552
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-6302818c-665a-4ff6-ab96-15c0489ba539.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "777b073a482f55181d4fc071f5f657b43047b804a501820333a39b7835eb7ad0",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "CO1",
+      "title": "NOAA Fisheries — African Coelacanth",
+      "url": "https://www.fisheries.noaa.gov/species/african-coelacanth"
+    },
+    {
+      "id": "CO2",
+      "title": "FishBase — Latimeria chalumnae",
+      "url": "https://www.fishbase.se/summary/Latimeria-chalumnae.html"
+    },
+    {
+      "id": "CO3",
+      "title": "Fricke et al. 1987 — Locomotion in its natural environment",
+      "url": "https://doi.org/10.1038/329331a0"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两枚近侧偶鳍均可辨认短而厚的肉质鳍根及扇状鳍缘，画面中没有海床或承重接触。",
+      "尾鳍有上下两个宽叶，中央另有独立的小叶向后伸出。",
+      "源图与 WebP 都有完整轮廓和可见的浅色斑点，斑点为示意构图。"
+    ],
+    "limitations": [
+      "鳍基与鳍条的长度和相对比例用于示意，未画出另一侧被遮挡的各个鳍。",
+      "插画展示悬游外形，不能用于推断海底行走、鉴定来源不明的样本或测量深水体色。"
+    ]
+  },
+  "prompt": "Create one high-resolution 3:2 landscape natural-history educational illustration for children on warm ivory paper with exact fine ink contours and muted blue-gray watercolor. Show one full West Indian Ocean coelacanth Latimeria chalumnae, entirely inside comfortable margins (roughly 76% width), natural horizontal swimming posture, head left, tail right, side view with a slight three-quarter tilt to show the near pectoral lobe and near pelvic lobe clearly. A hefty elongated body on a quiet cream background, thick subtly drawn armor-like scales, dark muted steel-blue skin with scattered irregular pale cream spots typical of this species, thick rounded head and large single visible eye, non-threatening closed mouth. The paired near-side pectoral fin behind the gill cover and paired near-side pelvic fin farther back below the body are on conspicuous short FLESHY lobes, with delicate fin rays forming rounded fringed blades. Render both dorsal fins and one anal fin in sensible coelacanth positions, the first dorsal ray-supported. The tail at the far right MUST be recognizably three-lobed: broad upper and lower rounded lobes and a smaller distinct central fleshy lobe that projects from the middle past them, the key external form. Keep the fish hovering in open midwater without any floor, sediment, limbs, feet, claws, wall, cave vignette or suggestion of walking. Single specimen, no arrows, labels, numerals, text, borders, logos, insets or photo effects. Emphasize shape of fleshy fin bases and distinctive tail, without excessive texture or dramatic hues. Scholarly but approachable museum natural history design."
+}

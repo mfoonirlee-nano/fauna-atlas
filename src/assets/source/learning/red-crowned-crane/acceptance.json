@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "growth",
+  "runtime": {
+    "image": "./images/learning/red-crowned-crane/adult-and-chick-plumage.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3b68414f582a81694f99c2e95b993ff9d32c4ff0a30987f3d1e52eb11211f118",
+    "bytes": 83860
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ad88cf78-59ed-4c03-9342-cb2394c376f9.png",
+    "sha256": "71a6f8203aecde5f1040aed3db1078370e9b785ebf3330e298ff67aa8d963474",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "C1",
+      "title": "Smithsonian National Zoo — Red-crowned crane appearance and development",
+      "url": "https://nationalzoo.si.edu/animals/red-crowned-crane"
+    },
+    {
+      "id": "C2",
+      "title": "International Crane Foundation — Crane Conservation Strategy, Red-crowned Crane",
+      "url": "https://savingcranes.org/wp-content/uploads/2024/10/crane_conservation_strategy_red-crowned_crane.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成鸟头顶红色皮肤区域、黑色脸颊和颈前、白色后颈相互分明。",
+      "成鸟收翼时后方可见黑色内侧飞羽，幼鸟头顶和身体均为黄棕色绒毛。",
+      "侧视能看清成鸟细长腿和直喙。幼鸟用独立放大框展示。"
+    ],
+    "limitations": [
+      "两只鸟按各自构图绘制，画面比例不能用来推定身高或年龄。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "An original scientific natural-history illustration for a Chinese children's encyclopedia, ages 6–12. Landscape 3:2 image, 1536 by 1024 if possible. Warm pale ivory paper, exact fine pencil and ink with translucent restrained natural watercolors. Museum-quality realistic zoological artwork. Clear silhouettes, simple neutral grounds and enough whitespace, no frame, no lettering, numbers or labels, no logos or watermarks. Leave comfortable margins. No photorealism, no cartoon faces. Teaching theme: Red-crowned crane (Grus japonensis), adult feathers and early chick down. Two clearly separate field-guide depictions of different ages, without a common scale. Left two thirds contains one entire elegant long-legged adult standing naturally in a hint of pale wetland water, looking to the right, whole feet visible. Adult has an almost entirely white body, pure white nape/posterior stripe down its long neck, black cheek, throat and front and sides of the neck, long straight pointed dusky olive-grey bill, long muted dark gray feet and legs. A small smooth bright vermilion exposed oval crown patch on the top-front of the head, flush with skull and surrounded by white or black feather margins, no red feathers, crest, cap, wattle or ear patch. Its folded black inner wing feathers hang at its rear and contrast with white body and covert feathers; no all-black external wing surface. Right third contains one separately framed round wash vignette of a recently hatched red-crowned crane chick with fluffy muted golden ochre and fawn brown down covering its entire little head, dark eye, short straight dusky bill and two small gray-brown legs in a natural stance. Chick wing short, downy, not white and black adult wing. Enlarge the chick as an independent plate inset so the head texture reads clearly, same clear neutral ground no nest or eggs. No dividing text, no extra birds or arches. Keep both profiles visible, museum ornithology hand-drawn scientific illustration.",
+  "revisions": []
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/tiger/branching-stripes.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3d71bca576a4f74bd78614411be3ab51ebd4771eec68d44edf3fd4dfd8db877f",
+    "bytes": 218014
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-755d27b0-2428-4978-9f48-dc73cd0fd687.png",
+    "sha256": "02cec05febdc9f4daf86133c48cbd7772ceb7e4605a54869d824602dc55e2ce5",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "T1",
+      "title": "IUCN SSC Cat Specialist Group — Tiger physical description and individual stripe variation",
+      "url": "https://www.catsg.org/living-species-tiger"
+    },
+    {
+      "id": "T2",
+      "title": "Smithsonian National Zoo — Tiger physical description and stripe matching",
+      "url": "https://nationalzoo.si.edu/animals/tiger"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "侧面的虎具有橙赭底毛、深色纵纹、较浅的腹部和带环纹的尾巴。",
+      "体侧可见长短和宽窄不同的条纹，也能找到一处分叉。圆框展示相同类型的分叉轮廓。",
+      "头、四肢、尾端均在画面内。"
+    ],
+    "limitations": [
+      "圆框为分叉形状的示意，未按统一比例绘制，也不是对真实野生个体纹路的测绘。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history educational plate for a Chinese children's animal encyclopedia ages 6–12, warm ivory paper landscape 3:2, 1536 by 1024, precise fine pen and fine pencil with restrained transparent watercolor. No writing, logo, border, symbols, captions or arrows other than a short subtle dotted leader if needed. Realistic field guide zoological shapes, no cartoons. Draw one whole relaxed wild adult tiger, Panthera tigris, from a clear broadside view facing left, its lean muscular body, high shoulders, powerful legs, big furry rounded paws, high cheeks, round small ears, prominent natural whiskers and a long tapering ringed tail fully in frame. Pose comfortable standing or quiet walking, mouth closed. Whole animal large and absolutely complete, with generous margins. Main focus is the individual natural black stripe shapes on its russet orange coat; enough pale contrast and sharp edges to trace several down the flank. Stripes sharp and irregular, some branch into Y-shapes, varied lengths and widths, curved down sides of body, never regular zebra pattern or symmetrical stripes split down the midline. Head has narrow irregular black face streaks on orange and white; whitish muzzle, cheeks, throat, lower belly and inner legs, these pale areas still crossed in places by usual tiger bars. One small round inset separate from animal above the far right, magnifying the broad back and upper flank coat, showing just fur and two neighboring strands, one simple tapering black stripe and one visibly branching single black stripe, matching the main subject’s visible Y-branch. No labels or magnification scale. Bare pale wash at ground, small minimal grasses, enough white space, no environmental scene that distracts from stripes. Real tiger coat and anatomy, no leopard spots, lynx ears, lion mane, exposed claws, animal duplicate, people, collars, scratches, brick, or patterns on the background.",
+  "revisions": []
+}

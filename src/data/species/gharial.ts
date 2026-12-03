@@ -1,10 +1,9 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/gharial.js';
 import { CONTENT_DATE, animalTaxonomy, conservation, taxon } from './shared.js';
 
 const GHARIAL_SOURCE_DATE = '2026-08-18' as const;
-
-const GHARIAL_CONTENT_DATE = '2026-08-18' as const;
 
 const GHARIAL_SOURCES = [
   {
@@ -361,6 +360,7 @@ const profile = {
     },
     sources: [
       ...GHARIAL_SOURCES,
+      ...learningSources,
       {
         title: '恒河鳄：科学描述与命名资料',
         url: 'https://reptile-database.reptarium.cz/Gavialis/gangeticus',
@@ -368,9 +368,10 @@ const profile = {
         accessedAt: '2026-10-11',
       },
     ],
+    learning: learningProfile,
     featured: true,
     publishedAt: CONTENT_DATE,
-    updatedAt: GHARIAL_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

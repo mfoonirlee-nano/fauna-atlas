@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/platypus/bill-and-webbed-forefoot.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "12b8e9d2bb70b5cccd8a02f959e3545b048566f3034fc6d4a7f2942b3f7f7df4",
+    "bytes": 156510
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-6275be3a-e7aa-4cac-bd55-7402f9f7178c.png",
+    "sha256": "58117480549f2a75d07cdc15b0bd94ef73eee29ebd2c8192731f66d567b2f73a",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Australian Museum — Platypus identification and underwater foraging",
+      "url": "https://australian.museum/learn/animals/mammals/platypus/"
+    },
+    {
+      "id": "P2",
+      "title": "Scheich et al. (1986) — Electroreception and electrolocation in platypus",
+      "url": "https://doi.org/10.1038/319401a0"
+    },
+    {
+      "id": "P3",
+      "title": "Australian Platypus Conservancy — Extended swimming webbing on the forefoot",
+      "url": "https://platypus.asn.au/some-platypus-faqs/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "潜水个体的近侧眼睛闭合，灰色宽喙贴近砾石，毛皮和扁圆尾部可辨。",
+      "近侧前足有完整的扇形足蹼外缘，后脚较小，不画成同等宽度的桨形。",
+      "水彩图保留水底环境，电信号未画成光、电弧或其他可见效果。"
+    ],
+    "limitations": [
+      "足蹼外缘是展开时的外形示意。部分肢体被身体遮住，足趾、鼻孔和耳孔细节在这个角度不可辨。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original realistic natural-history educational illustration for a Chinese children's encyclopedia, ages 6–12. Landscape 3:2, 1536×1024. Warm pale ivory paper, fine pencil and ink with pale transparent watercolor washes, restrained Australian freshwater colors. Museum-quality realistic zoological shapes; empty margins, no border, no letters, no numbers or labels, no logo. Teach one clearly visible action: a diving adult platypus, Ornithorhynchus anatinus, sweeping its broad soft bill very close to a few low pebbles on the bottom of a shallow Australian freshwater creek. Profile to three-quarter lateral view, moving to the left, one complete large animal, centered with room around the silhouette. One long, low, streamlined dense dark chestnut furred body, clear broad flat paddle-like fur-covered platypus tail, single tapered root and rounded end, never a naked beaver tail or fish fin. One broad soft slate-gray flexible duck-like bill, dark gray upper and paler lower edge, slight spatula shape, not yellow and not pointed; mouth completely closed. As it is completely submerged, the single visible eye is a thin sealed dark eyelid crease without visible eyeball or gleam, ear groove sealed, nostrils closed with no open black holes. No outer ear. One of the nearer short front legs extends slightly downward to show a broad even membrane between its five slender clawed toes, minimally splayed, a swimming paddle, not a duck leg or flipper. The far forefoot can be partially obscured by the body. One nearer short hind foot trails naturally beside the tail root, barely webbed, farther legs partly hidden by profile. Anatomically believable scale. Show shallow water only as restrained pale blue-gray and olive wash fading into warm ivory paper, with a little group of low smooth stream stones beneath the bill and bill held roughly a finger-width above them, with no impact. Natural underwater pose, asleep-looking eyelid only because it is diving. No surface exit, prey animals, visible electricity, halos, emission, rays, ripples around the bill, charts, diagrams of internal anatomy, cuts, labels, arrows, insets or embellishments. Focus on the different shapes of the broad bill, webbed forefoot, furred tail and how the submerged bill is held close to the river bed.",
+  "revisions": [
+    {
+      "inputFilename": "exec-42633ffa-7f0c-4199-b256-7be9ed37b54c.png",
+      "inputSha256": "c5fdb874f486bccd684fb89176c8e41bbd8e1a8fa978efda7963e196a2018184",
+      "reason": "初图将趾爪画成伸出足蹼的钩状尖端。游动时张开的鸭嘴兽前足蹼应当伸到趾尖以外。",
+      "prompt": "Edit this existing warm ivory paper zoological watercolor of a real platypus underwater. Preserve the accurate diving adult Ornithorhynchus anatinus, closed eyelid, broad gray closed bill brushing only above the creek-bed pebbles, dark brown fur, single broad flat rounded fur-covered tail, submerged water wash, direction and pose. Change only the nearest fully extended front foot and the composition margins. The current front foot has five incorrectly exposed hooks along a scalloped membrane silhouette. A diving platypus swimming with its front webbing fully extended has one continuous webbed paddle like an oar: muted gray-brown membrane spreads visibly past the tips of all five toes and their short claws, so its outer edge is unbroken and smoothly rounded like a fan rather than a bat wing. Paint a biologically accurate slightly smaller naturally broad single forefoot, from the exact same short furry forelimb, with this broad smooth margin ending about twenty percent farther out than the toes. Toenails must remain within the silhouette and should be hidden beneath the membranous tip in this view, no protruding tip, hooks, spikes, interruptions or toes extending beyond the thin rounded edge. Do not expose vessels or internal structure. Contrast it with the much less-webbed small trailing hind foot, whose visible anatomy should otherwise stay as in the source. Gently reduce the framing of the full scene by approximately 5 percent, retaining the horizontal 1536x1024 landscape 3:2 art, so there is comfortable ivory-paper negative space beyond the right tail tip. Keep every body part, pebbles, water wash and original refined fine ink and watercolor painting style. No lighting effects, stripes, eyes opening, no other animals, bubbles, text, labels, arrows, circles, arrows, caption, border or watermark.",
+      "result": "采用：足蹼外缘改为连续的扇形，尾端留出纸面边距。"
+    }
+  ]
+}

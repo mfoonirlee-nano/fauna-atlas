@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/domestic-silkworm.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -301,6 +302,7 @@ const profile = {
       '在中国形成主要驯化谱系、完全依赖人工饲养的蚕蛾；幼虫食桑并在五龄末吐丝结茧，成虫有翅却不能持续飞行，也不再取食。',
     description:
       '家蚕 Bombyx mori 的主要驯化谱系形成于中国，近缘野生祖先属于野桑蚕谱系。如今它依靠人类供叶、环境管理和繁殖，世界多地的蚕业、育种、科研和教育机构都保存着人工品系。幼虫经过四次蜕皮和五个龄期，五龄末由丝腺制造丝素与丝胶，吐丝结茧。成虫口器退化，不再取食，虽保留两对有鳞翅，却不能持续飞行。家蚕没有自我维持的野生种群，IUCN 野生灭绝风险框架不适用于这种纯驯化谱系，CITES 当前也未列入。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'china-domestication-and-human-care',
@@ -472,7 +474,7 @@ const profile = {
     sources: DOMESTIC_SILKWORM_SOURCES,
     featured: true,
     publishedAt: DOMESTIC_SILKWORM_CONTENT_DATE,
-    updatedAt: DOMESTIC_SILKWORM_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

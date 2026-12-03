@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/white-rhinoceros/square-lip-and-horns.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e078345a682f61e16a2ab37ac28b1ccae4864a180e3b8f7644bbbf5994daba17",
+    "bytes": 203920
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-43b3c7f1-d4e9-4e41-8b84-d2bee143e0b7.png",
+    "sha256": "05386795d5501db598a270162324abfd48708656404782de196081ec7905c839",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "San Diego Zoo Wildlife Alliance — White Rhinoceros, square lip and anterior/posterior horns",
+      "url": "https://animals.sandiegozoo.org/animals/white-rhinoceros"
+    },
+    {
+      "id": "R2",
+      "title": "International Rhino Foundation — White Rhino description and grazing",
+      "url": "https://rhinos.org/about-rhinos/rhino-species/white-rhino/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "灰色躯体、宽肩、长头和下垂的取食姿势可辨。",
+      "两枚犀角处于鼻梁中线上，靠前一枚明显较长。",
+      "草靠近宽大的唇缘，嘴部未呈抓捏枝叶的钩状。"
+    ],
+    "limitations": [
+      "用来观察方唇取食与两角前后排列。视角和个体差异影响角长比例，图不区分白犀亚种。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "An original zoological natural history plate for children ages 6–12, warm pale ivory paper 3:2 landscape 1536×1024, fine ink and graphite detail with moderate watercolor, realistic scientific natural-history illustration. No words, numbers, letters, logo, border, arrows, cutaways. Exactly one mature white rhinoceros, Ceratotherium simum, standing with enormous ash-gray muscular heavy body, hulking pronounced shoulder hump, long low head and wide broad square lower muzzle. Natural low three-quarter front-side view facing toward the left, the whole animal, eyes and all three-toed legs, tail within comfortable margins. Lowered head is clearly grazing in a very small patch of sparse African savanna short grass; broad straight edge of soft dark gray upper lip visible from an oblique angle as it sets close to grass. The square grass-cropping muzzle should read as a broad blunt open-ended U in frontal width, not a duck bill, pig snout, horse muzzle or pointed prehensile hook. Exactly TWO tapered gray-brown keratin horns on the dorsal midline of the nose, larger longer anterior above the nose and then a clearly separate distinctly smaller shorter posterior horn behind, never a pair side by side. Tiny eyes behind the horns and two larger pointed ears, strong neck skin folds, no armor plates or deep folds on entire body, not an Indian rhino, black rhino or a hippopotamus. Body is gray, not white. Use only one main full figure and isolated grasses at hoof level, no secondary inset or head. Pale near-empty background, no trees, savanna skyline, people or extra animals. Calm side view emphasizing how a low-hanging head and very broad straight lips bring mouth close to grass. Both horns and lip in distinct profile and unobstructed.",
+  "revisions": []
+}

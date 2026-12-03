@@ -1,23 +1,37 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
 import { JSDOM } from 'jsdom';
 import { createServer } from 'vite';
 import { act, createElement } from 'react';
 import { createRoot } from 'react-dom/client';
 
 const { species } = await import('../node_modules/.tmp/taxonomy-test/data/species.js');
-const selected = ['giant-panda', 'emperor-penguin', 'monarch-butterfly', 'common-octopus', 'woolly-mammoth', 'snow-leopard'];
+const illustrated = new Set([
+  'giant-panda', 'emperor-penguin', 'monarch-butterfly', 'common-octopus', 'woolly-mammoth',
+  'chinese-pangolin', 'red-crowned-crane', 'green-sea-turtle', 'axolotl', 'whale-shark',
+  'moon-jelly', 'chinese-horseshoe-crab', 'giant-clam', 'dodo', 'tyrannosaurus-rex',
+  'platypus', 'short-beaked-echidna', 'chinese-giant-salamander', 'leatherback-turtle', 'arapaima',
+  'blue-whale', 'common-starfish', 'japanese-rhinoceros-beetle', 'crested-ibis', 'great-auk',
+  'tiger', 'asian-elephant', 'white-rhinoceros', 'brown-throated-sloth', 'komodo-dragon',
+  'gharial', 'marine-iguana', 'goliath-frog', 'dugong', 'sea-otter', 'atlantic-bluefin-tuna', 'coelacanth',
+  'seven-spotted-ladybird', 'domestic-silkworm', 'chambered-nautilus', 'coconut-crab',
+  'snowy-owl', 'kakapo', 'passenger-pigeon', 'triceratops-horridus',
+]);
+const selected = [...illustrated, 'snow-leopard'];
 const keys = ['identity', 'body', 'habitat', 'foraging', 'dailyLife', 'growth', 'ecology', 'survival'];
 const get = (slug) => species.find((item) => item.slug === slug);
 
 test('selected animals have sourced learning chapters, inline images and hash-bound teaching diagrams', async () => {
   assert.deepEqual(species.filter((s) => s.learning).map((s) => s.slug).sort(), [...selected].sort());
+  const diagramHashes = new Set();
   for (const slug of selected) {
     const item = get(slug), learning = item.learning;
     assert.deepEqual(learning.sections.map((s) => s.key), keys, slug);
-    assert.ok(learning.introduction.trim());
+    assert.ok(learning.introduction.trim(), slug);
     const urls = new Set(item.sources.map((source) => source.url));
     assert.equal(urls.size, item.sources.length, `${slug}: duplicate source`);
     for (const section of learning.sections) {
@@ -26,20 +40,34 @@ test('selected animals have sourced learning chapters, inline images and hash-bo
       for (const url of section.sources) assert.ok(urls.has(url), `${slug}: missing source ${url}`);
     }
     const publishedImages = new Set([item.media.image, ...item.media.gallery.map((m) => m.image)]);
-    const approvedImages = new Set([...publishedImages, ...(learning.illustrations ?? []).map((image) => image.image)]);
-    if (slug !== 'snow-leopard') assert.equal(learning.illustrations?.length, 1, `${slug}: one accepted teaching diagram`);
+    const diagrams = learning.illustrations ?? [];
+    const approvedImages = new Set([...publishedImages, ...diagrams.map((image) => image.image)]);
+    assert.equal(diagrams.length, illustrated.has(slug) ? 1 : 0, `${slug}: accepted teaching diagram count`);
     assert.ok(learning.sections.filter((section) => section.images?.length).length >= 3, `${slug}: illustrations belong in the prose`);
-    for (const section of learning.sections) for (const image of section.images ?? []) assert.ok(approvedImages.has(image), image);
-    for (const diagram of learning.illustrations ?? []) {
-      assert.match(diagram.credit, /AI/);
-      assert.ok(diagram.caption && diagram.alt);
-      assert.ok(learning.sections.some((section) => section.images?.includes(diagram.image)));
-      const file = await readFile(new URL(`../public/${diagram.image.slice(2)}`, import.meta.url));
-      const record = JSON.parse(await readFile(new URL(`../src/assets/source/learning/${slug}/acceptance.json`, import.meta.url), 'utf8'));
-      assert.equal(createHash('sha256').update(file).digest('hex'), record.runtime.sha256);
-      assert.deepEqual([record.runtime.width, record.runtime.height], [1536, 1024]);
+    for (const section of learning.sections) {
+      for (const image of section.images ?? []) assert.ok(approvedImages.has(image), `${slug}/${section.key}: ${image}`);
     }
-    assert.ok(learning.observation.questions.length);
+    for (const diagram of diagrams) {
+      assert.match(diagram.image, new RegExp(`^\\./images/learning/${slug}/[a-z0-9-]+\\.webp$`));
+      assert.ok(!publishedImages.has(diagram.image), `${slug}: separate diagram and species gallery`);
+      assert.match(diagram.credit, /AI/, `${slug}: diagram credit`);
+      assert.ok(diagram.title.trim() && diagram.caption.trim() && diagram.alt.trim(), `${slug}: diagram text`);
+      const placements = learning.sections.flatMap((section) => section.images ?? []).filter((image) => image === diagram.image);
+      assert.equal(placements.length, 1, `${slug}: diagram appears in one chapter`);
+      const path = new URL(`../public/${diagram.image.slice(2)}`, import.meta.url);
+      const file = await readFile(path);
+      const record = JSON.parse(await readFile(new URL(`../src/assets/source/learning/${slug}/acceptance.json`, import.meta.url), 'utf8'));
+      assert.equal(record.runtime.image, diagram.image, `${slug}: acceptance image path`);
+      assert.equal(record.runtime.bytes, file.byteLength, `${slug}: accepted WebP byte count`);
+      const sha256 = createHash('sha256').update(file).digest('hex');
+      assert.equal(record.runtime.sha256, sha256, `${slug}: accepted WebP hash`);
+      assert.ok(!diagramHashes.has(sha256), `${slug}: diagram duplicates another animal's image`);
+      diagramHashes.add(sha256);
+      const [format, width, height] = execFileSync('magick', ['identify', '-format', '%m %w %h', fileURLToPath(path)], { encoding: 'utf8' }).trim().split(' ');
+      assert.deepEqual([format, Number(width), Number(height)], ['WEBP', record.runtime.width, record.runtime.height], `${slug}: decoded WebP dimensions`);
+    }
+    assert.ok(learning.observation.prompt.trim() && learning.observation.note.trim(), `${slug}: observation prompt and image note`);
+    assert.ok(learning.observation.questions.length && learning.observation.images.length, `${slug}: observation activity`);
     for (const image of learning.observation.images) {
       assert.ok(publishedImages.has(image), image);
       await readFile(new URL(`../public/${image.slice(2)}`, import.meta.url));
@@ -65,6 +93,10 @@ test('learning preserves assessment scope, extinction evidence, uncertainty and 
   assert.equal(get('snow-leopard').conservation.assessedYear, 2016);
   assert.match(text('snow-leopard', 'survival'), /易危.*2016.*2017/);
   assert.match(text('snow-leopard', 'growth'), /十八至二十二/);
+  assert.equal(get('dodo').conservation.assessedYear, 2016);
+  const dodoSurvival = get('dodo').learning.sections.find((section) => section.key === 'survival');
+  assert.ok(dodoSurvival.paragraphs.some((paragraph) => paragraph.includes('1662') && paragraph.includes('目击')));
+  assert.ok(dodoSurvival.paragraphs.some((paragraph) => paragraph.includes('2016') && paragraph.includes('全球评估')));
 });
 
 async function mount(context, initialSlug) {
@@ -123,8 +155,13 @@ test('children can navigate chapters, reveal answers and follow scoped source li
   assert.equal(document.querySelectorAll('.learning-reader__chapter').length, 9);
   assert.equal(document.querySelectorAll('.learning-reader__parts dt').length, 4);
   assert.match(document.getElementById('learning-snow-leopard-body').closest('section').querySelector('img.atlas-image__photo').getAttribute('src'), /02-rocky-ridge-traverse.webp$/);
-  assert.match(document.querySelector('.detail-hero__status').textContent, /VU|易危/);
+  assert.equal(document.querySelector('.detail-hero__status .status-badge'), null);
+  assert.match(document.getElementById('learning-snow-leopard-survival').closest('section').textContent, /易危/);
   assert.match(document.querySelector('.learning-reader__image-note').textContent, /AI 生成/);
+  await render('dodo');
+  assert.equal(document.querySelectorAll('.learning-reader__chapter').length, 9);
+  assert.match(document.querySelector('.detail-hero__status').textContent, /灭绝/);
+  assert.match(document.querySelector('.learning-reader__image-note').textContent, /复原/);
 });
 
 test('observation zoom uses the existing viewer and Escape restores focus before closing the profile', async (context) => {

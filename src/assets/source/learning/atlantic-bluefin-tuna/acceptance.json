@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/atlantic-bluefin-tuna/finlets-and-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "96ed0c1a3e90680cccb91d949be1d7ea5250e0a5631f104ceb8434be98828e3c",
+    "bytes": 66754
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-b42f36f8-dec9-4fdc-8abf-95a9ae3dafc7.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "de4501ed810d35566777f6723a9051760da2a98e424d302e7a78166b237db5ab",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "AT1",
+      "title": "FAO — Scombridae, Atlantic bluefin tuna identification account",
+      "url": "https://www.fao.org/4/y4162e/y4162e53.pdf"
+    },
+    {
+      "id": "AT2",
+      "title": "NOAA Fisheries — Western Atlantic Bluefin Tuna",
+      "url": "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "侧视主体完整，流线体形、蓝黑背、浅腹、较短胸鳍和新月形尾鳍可辨。",
+      "尾前上方辨认出 10 枚小鳍，下方 7 枚，落在 FAO 所列 8–10 枚背侧和 7–9 枚腹侧的小鳍范围内。两排小鳍与背鳍、臀鳍有清楚区隔。",
+      "源图及 WebP 保留完整鱼身和两排小鳍轮廓，适用于区分尾前小鳍和尾鳍。"
+    ],
+    "limitations": [
+      "主要讲解轮廓和小鳍位置，不用于从图上测量体重、体长、游速、尾柄隆脊或识别渔业管理区。",
+      "小鳍数目有个体差异，画面表达一种可见的数量组合。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-70a7d279-afc0-4508-b93f-0c63ed4b0dca.png",
+      "sha256": "331e6a85ad71128ea42a2e9a644c88638169c6aa45c6657fe34acc0252ecc03c",
+      "decision": "replaced",
+      "reason": "初稿鱼嘴及尾叶靠近外边缘，上下小鳍偏少。",
+      "prompt": "One high-resolution landscape 3:2 natural-history museum teaching-plate illustration in fine ink plus restrained soft watercolor over pale warm ivory paper for children. One complete anatomically correct Atlantic bluefin tuna Thunnus thynnus, in a clear strict left-facing side view with plenty of blank margin all around. Powerfully streamlined fusiform body, metallic deep navy-gray back, silver sides and soft pale belly, conical but not sharp exaggerated snout, moderate short pectoral fin, first tall triangular dorsal fin followed by the smaller second dorsal fin, slightly sickle shaped anal fin, and strong narrow caudal peduncle with a lateral keel, ending in a tall vertical crescent forked tail with both lobes completely visible. Crucial teaching feature: a sequence of small detached triangular yellow-tinted finlets, one tidy row on the upper silhouette between SECOND dorsal fin and tail stalk and another corresponding tidy row on the lower silhouette between anal fin and tail stalk. Finlets should remain modest, visibly separate small triangular islands at base without any external labels, and get smaller toward the tail. No additional lateral spines, dorsal sail, barracuda teeth, massive yellowfin-tuna fins, cartoon face. Do not draw the opposite side's paired fins to avoid confusing extra fins. A quiet, beautifully simple single educational figure, subject about 72% of width with comfortable margins, no water scene, no arrows, no lettering/text/numerals, no caption, no logo, no border, no mock-photo style. Prioritize scientific silhouette and readable finlet rows."
+    },
+    {
+      "generatorFilename": "exec-50975cde-3dc0-42cc-abd9-23e4dd2dd322.png",
+      "sha256": "a98e822e24c8e7e90403e53e7feb95fa9c0461bab1f6324e2c3cc61dedf83e9c",
+      "decision": "replaced",
+      "reason": "保留留白与体形，腹侧多出一枚小鳍。",
+      "prompt": "Correct this Atlantic bluefin tuna educational plate while retaining the same fine ink and navy/silver natural-history watercolor on warm ivory. Preserve the left-facing tuna body and forked crescent tail. Zoom out the illustration enough to leave 8% blank paper on both sides. Correct the external finlets, our primary teaching point: between the smaller rear dorsal fin and tail, show nine clearly separate tiny ochre-yellow triangles with darker narrow outlines, starting closest to the base of that rear dorsal fin and decreasing in size; between the anal fin and tail, show eight clearly separate tiny triangles in the same orderly decreasing style, starting closest to the rear base of the anal fin. Neither large fin itself counts as a finlet. Make the finlets small, natural, and distinguishable. Give the fish a slight earthy reddish-brown second dorsal, keep the first dorsal muted. A very small partially folded thin pelvic fin can show on the lower body a little behind the pectoral fin, before the much farther-back anal fin. Keep the front half robust and short pectoral fin. Strictly no type, numbers or verbal labels, no lettering, logo, arrows, extra fish or decorative shapes. Keep exact landscape 3:2 size."
+    },
+    {
+      "generatorFilename": "exec-de271dbb-593d-4ad7-9284-77462cb6a705.png",
+      "sha256": "82611653d71e5c44b2c989c47e44ab0d8fe75d299f0878e97b25c7766782b835",
+      "decision": "replaced",
+      "reason": "缩减后腹侧小鳍过少，再做局部返修。",
+      "prompt": "Make ONE tiny scientifically necessary correction to this exact warm-ivory, left-facing adult Atlantic bluefin tuna plate. On the UNDERSIDE only, delete the TWO smallest yellow triangular finlets closest to the tail stalk (the little yellow bumps farthest to the RIGHT along the bottom side before the forked tail begins). Smooth the outline back to silver-gray along those tiny removed spots. Leave the remaining other bottom finlets exactly as before AND leave the top row of ten finlets completely untouched. Preserve all of the rest of the same body and fin contours, position, paper, margins, and subtle realistic scale texture. This yields at most nine visible little finlets below and ten above, both scientifically credible for Atlantic bluefin. No text, watermark, arrows, new finlets, extra markings, cutaways, or style changes."
+    }
+  ],
+  "prompt": "Small localized graphic edit on the existing landscape Atlantic bluefin tuna watercolor. Keep the entire image unchanged except the small lower edge of the fish between the lower existing group of yellow tiny triangles and the tail (approximately x=1090–1170, y=535–570 on this 1536-wide source). In that previously blank gap along the underside silhouette only, ADD exactly THREE additional tiny yellow triangular finlets, the same color and line quality as the five already visible underneath. Position the three at x approximately 1110, 1134, and 1156, continuing their decreasing sizes toward the tail. They are attached to the underside edge of the fish; no cuts or notches inside the fish. Retain the five previously drawn lower finlets and the complete ten upper finlets, so the two rows taper naturally until near the tail. Keep the same adult tuna, pale margins, forefins, natural colors and simple warm-ivory palette, and no labels or text. The edit should be almost impossible to notice except for the three newly visible tiny triangles."
+}

@@ -630,7 +630,7 @@ test('registers the Green Turtle as a complete Chelonia mydas profile', () => {
   assert.ok(greenTurtle.sources.length > 0);
   assert.ok(greenTurtle.sources.every(({ accessedAt }) => accessedAt === '2026-08-21' || accessedAt === '2026-10-11'));
   assert.equal(greenTurtle.publishedAt, '2026-08-21');
-  assert.equal(greenTurtle.updatedAt, '2026-08-21');
+  assert.equal(greenTurtle.updatedAt, '2026-12-03');
 });
 
 test('registers the Reticulated Python as a complete Malayopython reticulatus profile', () => {
@@ -733,9 +733,9 @@ test('registers the Chinese Giant Salamander as a complete Andrias davidianus pr
     ],
   );
   assert.ok(giantSalamander.sources.length >= 18);
-  assert.ok(giantSalamander.sources.every(({ accessedAt }) => accessedAt === '2026-08-21' || accessedAt === '2026-10-11'));
+  assert.ok(giantSalamander.sources.every(({ accessedAt }) => ['2026-08-21', '2026-10-11', '2026-12-03'].includes(accessedAt)));
   assert.equal(giantSalamander.publishedAt, '2026-08-21');
-  assert.equal(giantSalamander.updatedAt, '2026-08-21');
+  assert.equal(giantSalamander.updatedAt, '2026-12-03');
 });
 
 test('registers the Monarch Butterfly as a complete Danaus plexippus profile', () => {
@@ -869,9 +869,9 @@ test('registers the Moon Jellyfish as a complete Aurelia aurita profile', () => 
     ],
   );
   assert.ok(moonJelly.sources.length >= 19);
-  assert.ok(moonJelly.sources.every(({ accessedAt }) => accessedAt === '2026-08-21' || accessedAt === '2026-10-11'));
+  assert.ok(moonJelly.sources.every(({ accessedAt }) => ['2026-08-21', '2026-10-11', '2026-12-03'].includes(accessedAt)));
   assert.equal(moonJelly.publishedAt, '2026-08-21');
-  assert.equal(moonJelly.updatedAt, '2026-08-21');
+  assert.equal(moonJelly.updatedAt, '2026-12-03');
 });
 
 test('registers the Bowed Fiddler Crab as a complete Tubuca arcuata profile', () => {
@@ -1009,10 +1009,10 @@ test('registers the Chinese Pangolin as a complete Manis pentadactyla profile', 
   );
   assert.ok(pangolin.sources.length >= 21);
   assert.equal(new Set(pangolin.sources.map(({ url }) => url)).size, pangolin.sources.length);
-  assert.ok(pangolin.sources.every(({ accessedAt }) => accessedAt === '2026-08-22' || accessedAt === '2026-10-11'));
+  assert.ok(pangolin.sources.every(({ accessedAt }) => ['2026-08-22', '2026-10-11', '2026-12-03'].includes(accessedAt)));
   assert.equal(pangolin.featured, true);
   assert.equal(pangolin.publishedAt, '2026-08-22');
-  assert.equal(pangolin.updatedAt, '2026-08-22');
+  assert.equal(pangolin.updatedAt, '2026-12-03');
 });
 
 test('registers the Dugong as a complete Dugong dugon profile', () => {
@@ -1086,7 +1086,7 @@ test('registers the Dugong as a complete Dugong dugon profile', () => {
   assert.ok(dugong.sources.every(({ accessedAt }) => accessedAt === '2026-08-22' || accessedAt === '2026-10-11'));
   assert.equal(dugong.featured, true);
   assert.equal(dugong.publishedAt, '2026-08-22');
-  assert.equal(dugong.updatedAt, '2026-08-22');
+  assert.equal(dugong.updatedAt, '2026-12-03');
 });
 
 test('registers the White Rhinoceros as a complete Ceratotherium simum profile', () => {
@@ -1168,11 +1168,11 @@ test('registers the White Rhinoceros as a complete Ceratotherium simum profile',
   assert.ok(whiteRhinoceros.sources.length >= 22);
   assert.equal(new Set(whiteRhinoceros.sources.map(({ url }) => url)).size, whiteRhinoceros.sources.length);
   assert.ok(
-    whiteRhinoceros.sources.every(({ accessedAt }) => accessedAt === '2026-08-23' || accessedAt === '2026-10-11'),
+    whiteRhinoceros.sources.every(({ accessedAt }) => ['2026-08-23', '2026-10-11', '2026-12-03'].includes(accessedAt)),
   );
   assert.equal(whiteRhinoceros.featured, true);
   assert.equal(whiteRhinoceros.publishedAt, '2026-08-23');
-  assert.equal(whiteRhinoceros.updatedAt, '2026-08-23');
+  assert.equal(whiteRhinoceros.updatedAt, '2026-12-03');
 });
 
 test('registers the Brown-throated Sloth as a complete Bradypus variegatus profile', () => {
@@ -1259,7 +1259,7 @@ test('registers the Brown-throated Sloth as a complete Bradypus variegatus profi
   );
   assert.equal(brownThroatedSloth.featured, true);
   assert.equal(brownThroatedSloth.publishedAt, '2026-08-23');
-  assert.equal(brownThroatedSloth.updatedAt, '2026-08-23');
+  assert.equal(brownThroatedSloth.updatedAt, '2026-12-03');
 });
 
 test('registers the Eurasian Beaver as a complete Castor fiber profile', () => {
@@ -1713,7 +1713,7 @@ test('registers the West Indian Ocean Coelacanth as a complete Latimeria chalumn
 
   assert.equal(coelacanth.featured, true);
   assert.equal(coelacanth.publishedAt, '2026-08-25');
-  assert.equal(coelacanth.updatedAt, '2026-08-25');
+  assert.equal(coelacanth.updatedAt, '2026-12-03');
 });
 
 test('registers the Tiger as a complete Panthera tigris profile', () => {
@@ -1816,7 +1816,7 @@ test('registers the Tiger as a complete Panthera tigris profile', () => {
   assert.ok(tiger.sources.length >= 20);
   assert.equal(new Set(tiger.sources.map(({ url }) => url)).size, tiger.sources.length);
   assert.ok(tiger.sources.every(({ url }) => URL.canParse(url)));
-  assert.ok(tiger.sources.every(({ accessedAt }) => accessedAt === '2026-08-25' || accessedAt === '2026-10-11'));
+  assert.ok(tiger.sources.every(({ accessedAt }) => ['2026-08-25', '2026-10-11', '2026-12-03'].includes(accessedAt)));
   assert.ok(
     tiger.names.aliases.every(
       (alias) =>
@@ -1828,7 +1828,7 @@ test('registers the Tiger as a complete Panthera tigris profile', () => {
 
   assert.equal(tiger.featured, true);
   assert.equal(tiger.publishedAt, '2026-08-25');
-  assert.equal(tiger.updatedAt, '2026-08-25');
+  assert.equal(tiger.updatedAt, '2026-12-03');
 });
 
 test('registers the Sea Otter as a complete Enhydra lutris profile', () => {
@@ -1935,7 +1935,7 @@ test('registers the Sea Otter as a complete Enhydra lutris profile', () => {
 
   assert.equal(seaOtter.featured, true);
   assert.equal(seaOtter.publishedAt, '2026-08-25');
-  assert.equal(seaOtter.updatedAt, '2026-08-25');
+  assert.equal(seaOtter.updatedAt, '2026-12-03');
 });
 
 test('registers the Golden Snub-nosed Monkey as a complete Rhinopithecus roxellana profile', () => {
@@ -2409,7 +2409,7 @@ test('registers the Asian Elephant as a complete Elephas maximus profile', () =>
   assert.ok(asianElephant.sources.every(({ url }) => URL.canParse(url)));
   assert.ok(asianElephant.sources.every(({ url }) => url.startsWith('https://')));
   assert.ok(
-    asianElephant.sources.every(({ accessedAt }) => accessedAt === '2026-08-25' || accessedAt === '2026-10-11'),
+    asianElephant.sources.every(({ accessedAt }) => ['2026-08-25', '2026-10-11', '2026-12-03'].includes(accessedAt)),
   );
   assert.deepEqual(
     new Set(asianElephant.sources.map(({ kind }) => kind)),
@@ -2434,7 +2434,7 @@ test('registers the Asian Elephant as a complete Elephas maximus profile', () =>
 
   assert.equal(asianElephant.featured, true);
   assert.equal(asianElephant.publishedAt, '2026-08-25');
-  assert.equal(asianElephant.updatedAt, '2026-08-25');
+  assert.equal(asianElephant.updatedAt, '2026-12-03');
 });
 
 test('registers the Short-beaked Echidna as a complete Tachyglossus aculeatus profile', () => {
@@ -2583,7 +2583,7 @@ test('registers the Short-beaked Echidna as a complete Tachyglossus aculeatus pr
   assert.ok(echidna.sources.every(({ url }) => URL.canParse(url)));
   assert.ok(echidna.sources.every(({ url }) => url.startsWith('https://')));
   assert.ok(
-    echidna.sources.every(({ accessedAt }) => accessedAt === '2026-08-25' || accessedAt === '2026-10-11'),
+    echidna.sources.every(({ accessedAt }) => ['2026-08-25', '2026-10-11', '2026-12-03'].includes(accessedAt)),
   );
   assert.deepEqual(
     new Set(echidna.sources.map(({ kind }) => kind)),
@@ -2635,7 +2635,7 @@ test('registers the Short-beaked Echidna as a complete Tachyglossus aculeatus pr
 
   assert.equal(echidna.featured, true);
   assert.equal(echidna.publishedAt, '2026-08-25');
-  assert.equal(echidna.updatedAt, '2026-08-25');
+  assert.equal(echidna.updatedAt, '2026-12-03');
 });
 
 test('registers the Yangtze finless porpoise as a complete Neophocaena asiaeorientalis profile', () => {
@@ -3043,6 +3043,7 @@ test('registers the Crested Ibis as a complete Nipponia nippon profile', () => {
 
   assert.ok(ibis.sources.length >= 20);
   const sourceUrls = new Set(ibis.sources.map(({ url }) => url));
+  const sadoForagingSource = 'https://doi.org/10.1017/S0959270912000457';
   assert.equal(sourceUrls.size, ibis.sources.length);
   assert.ok(
     [
@@ -3052,13 +3053,15 @@ test('registers the Crested Ibis as a complete Nipponia nippon profile', () => {
       'https://www.env.go.jp/nature/kisho/5th-rl-2026/BI0054_RDB5th.pdf',
       'https://www.kahaku.go.jp/pickup-science/nid00001005.html',
       'https://doi.org/10.3312/jyio1952.6.54',
-      'https://doi.org/10.1017/S0959270913000035',
+      sadoForagingSource,
       'https://www.sciencedirect.com/science/article/pii/S0960982218316099',
     ].every((url) => sourceUrls.has(url)),
   );
   assert.ok(ibis.sources.every(({ url }) => URL.canParse(url)));
   assert.ok(ibis.sources.every(({ url }) => url.startsWith('https://')));
-  assert.ok(ibis.sources.every(({ accessedAt }) => accessedAt === '2026-08-25' || accessedAt === '2026-10-11'));
+  assert.equal(ibis.sources.find(({ url }) => url === sadoForagingSource).accessedAt, '2026-12-03');
+  assert.ok(ibis.sources.filter(({ url }) => url !== sadoForagingSource)
+    .every(({ accessedAt }) => accessedAt === '2026-08-25' || accessedAt === '2026-10-11'));
   assert.deepEqual(
     new Set(ibis.sources.map(({ kind }) => kind)),
     new Set(['taxonomy', 'conservation', 'general', 'ecology', 'distribution']),
@@ -3095,7 +3098,7 @@ test('registers the Crested Ibis as a complete Nipponia nippon profile', () => {
 
   assert.equal(ibis.featured, true);
   assert.equal(ibis.publishedAt, '2026-08-25');
-  assert.equal(ibis.updatedAt, '2026-08-25');
+  assert.equal(ibis.updatedAt, '2026-12-03');
 });
 
 test('registers the Red-crowned Crane as a complete Grus japonensis profile', () => {
@@ -3379,7 +3382,7 @@ test('registers the Red-crowned Crane as a complete Grus japonensis profile', ()
 
   assert.equal(crane.featured, true);
   assert.equal(crane.publishedAt, '2026-08-25');
-  assert.equal(crane.updatedAt, '2026-08-25');
+  assert.equal(crane.updatedAt, '2026-12-03');
 });
 
 test('registers the Golden Eagle as a complete Aquila chrysaetos profile', () => {
@@ -4278,7 +4281,7 @@ test('registers the Snowy Owl as a complete Bubo scandiacus profile', async () =
 
   assert.equal(snowyOwl.featured, true);
   assert.equal(snowyOwl.publishedAt, '2026-08-26');
-  assert.equal(snowyOwl.updatedAt, '2026-08-26');
+  assert.equal(snowyOwl.updatedAt, '2026-12-03');
 });
 
 test('registers the Green Peafowl as a complete Pavo muticus profile', async () => {
@@ -6017,7 +6020,7 @@ test('registers the Leatherback Turtle as a complete Dermochelys coriacea profil
 
   assert.equal(leatherback.featured, true);
   assert.equal(leatherback.publishedAt, '2026-08-27');
-  assert.equal(leatherback.updatedAt, '2026-08-27');
+  assert.equal(leatherback.updatedAt, '2026-12-03');
 });
 
 test('registers the Marine Iguana as a complete Amblyrhynchus cristatus profile', async () => {
@@ -6264,7 +6267,7 @@ test('registers the Marine Iguana as a complete Amblyrhynchus cristatus profile'
   assert.ok(marineIguana.sources.every(({ url }) => URL.canParse(url)));
   assert.ok(marineIguana.sources.every(({ url }) => url.startsWith('https://')));
   assert.ok(
-    marineIguana.sources.every(({ accessedAt }) => accessedAt === '2026-08-27' || accessedAt === '2026-10-11'),
+    marineIguana.sources.every(({ accessedAt }) => ['2026-08-27', '2026-10-11', '2026-12-03'].includes(accessedAt)),
   );
   assert.deepEqual(
     new Set(marineIguana.sources.map(({ kind }) => kind)),
@@ -6336,7 +6339,7 @@ test('registers the Marine Iguana as a complete Amblyrhynchus cristatus profile'
 
   assert.equal(marineIguana.featured, true);
   assert.equal(marineIguana.publishedAt, '2026-08-27');
-  assert.equal(marineIguana.updatedAt, '2026-08-27');
+  assert.equal(marineIguana.updatedAt, '2026-12-03');
 });
 
 test('registers the Goliath Frog as a complete Conraua goliath profile', async () => {
@@ -6588,7 +6591,7 @@ test('registers the Goliath Frog as a complete Conraua goliath profile', async (
   assert.ok(goliathFrog.sources.every(({ url }) => URL.canParse(url)));
   assert.ok(goliathFrog.sources.every(({ url }) => url.startsWith('https://')));
   assert.ok(
-    goliathFrog.sources.every(({ accessedAt }) => accessedAt === '2026-08-27' || accessedAt === '2026-10-11'),
+    goliathFrog.sources.every(({ accessedAt }) => ['2026-08-27', '2026-10-11', '2026-12-03'].includes(accessedAt)),
   );
   assert.deepEqual(
     new Set(goliathFrog.sources.map(({ kind }) => kind)),
@@ -6659,7 +6662,7 @@ test('registers the Goliath Frog as a complete Conraua goliath profile', async (
 
   assert.equal(goliathFrog.featured, true);
   assert.equal(goliathFrog.publishedAt, '2026-08-27');
-  assert.equal(goliathFrog.updatedAt, '2026-08-27');
+  assert.equal(goliathFrog.updatedAt, '2026-12-03');
 });
 
 test("registers Belcher's Lancelet as a complete Branchiostoma belcheri profile", async () => {
@@ -7672,7 +7675,7 @@ test('registers Arapaima as a complete Arapaima gigas profile', async () => {
 
   assert.equal(arapaima.featured, true);
   assert.equal(arapaima.publishedAt, '2026-08-27');
-  assert.equal(arapaima.updatedAt, '2026-08-27');
+  assert.equal(arapaima.updatedAt, '2026-12-03');
 });
 
 test('registers Atlantic bluefin tuna as a complete Thunnus thynnus profile', async () => {
@@ -8115,7 +8118,7 @@ test('registers Atlantic bluefin tuna as a complete Thunnus thynnus profile', as
 
   assert.equal(tuna.featured, true);
   assert.equal(tuna.publishedAt, '2026-08-27');
-  assert.equal(tuna.updatedAt, '2026-08-27');
+  assert.equal(tuna.updatedAt, '2026-12-03');
 });
 
 test('registers the Great Blue-spotted Mudskipper as a complete Boleophthalmus pectinirostris profile', async () => {
@@ -8756,7 +8759,7 @@ test('registers the Chinese Horseshoe Crab as a complete Tachypleus tridentatus 
   );
   assert.ok(
     horseshoeCrab.sources.every(
-      ({ accessedAt }) => accessedAt === '2026-08-27' || accessedAt === '2026-10-11',
+      ({ accessedAt }) => ['2026-08-27', '2026-10-11', '2026-12-03'].includes(accessedAt),
     ),
   );
   assert.deepEqual(
@@ -8836,7 +8839,7 @@ test('registers the Chinese Horseshoe Crab as a complete Tachypleus tridentatus 
 
   assert.equal(horseshoeCrab.featured, true);
   assert.equal(horseshoeCrab.publishedAt, '2026-08-27');
-  assert.equal(horseshoeCrab.updatedAt, '2026-08-27');
+  assert.equal(horseshoeCrab.updatedAt, '2026-12-03');
 });
 
 test('registers the Goliath Birdeater as a complete Theraphosa blondi profile', async () => {
@@ -9963,7 +9966,7 @@ test('registers the Seven-spotted Ladybird as a complete Coccinella septempuncta
 
   assert.equal(sevenSpottedLadybird.featured, true);
   assert.equal(sevenSpottedLadybird.publishedAt, '2026-08-28');
-  assert.equal(sevenSpottedLadybird.updatedAt, '2026-08-28');
+  assert.equal(sevenSpottedLadybird.updatedAt, '2026-12-03');
 });
 
 test('registers the Emperor Dragonfly as a complete Anax imperator profile', async () => {
@@ -10817,7 +10820,7 @@ test('registers the Domestic Silkworm as a complete Bombyx mori profile', async 
 
   assert.equal(domesticSilkworm.featured, true);
   assert.equal(domesticSilkworm.publishedAt, '2026-08-28');
-  assert.equal(domesticSilkworm.updatedAt, '2026-08-28');
+  assert.equal(domesticSilkworm.updatedAt, '2026-12-03');
 });
 
 test('registers the Antarctic Krill as a complete Euphausia superba profile', async () => {
@@ -11624,7 +11627,7 @@ test('registers the Coconut Crab as a complete Birgus latro profile', async () =
 
   assert.equal(coconutCrab.featured, true);
   assert.equal(coconutCrab.publishedAt, '2026-08-28');
-  assert.equal(coconutCrab.updatedAt, '2026-08-28');
+  assert.equal(coconutCrab.updatedAt, '2026-12-03');
 });
 
 test('registers the Chambered Nautilus as a complete Nautilus pompilius profile', async () => {
@@ -11958,7 +11961,7 @@ test('registers the Chambered Nautilus as a complete Nautilus pompilius profile'
 
   assert.equal(chamberedNautilus.featured, true);
   assert.equal(chamberedNautilus.publishedAt, '2026-08-28');
-  assert.equal(chamberedNautilus.updatedAt, '2026-08-28');
+  assert.equal(chamberedNautilus.updatedAt, '2026-12-03');
 });
 
 test('registers the Common Octopus as a complete Octopus vulgaris sensu stricto profile', async () => {
@@ -12881,7 +12884,7 @@ test('registers the giant clam as a complete Tridacna gigas profile', async () =
 
   assert.equal(giantClam.featured, true);
   assert.equal(giantClam.publishedAt, '2026-08-29');
-  assert.equal(giantClam.updatedAt, '2026-08-29');
+  assert.equal(giantClam.updatedAt, '2026-12-03');
 });
 
 test('registers the Portuguese Man-of-War as a complete Physalia physalis profile', async () => {
@@ -14224,7 +14227,7 @@ test('registers the Kākāpō as a complete Strigops habroptilus profile', async
 
   assert.equal(profile.featured, true);
   assert.equal(profile.publishedAt, '2026-08-30');
-  assert.equal(profile.updatedAt, '2026-08-30');
+  assert.equal(profile.updatedAt, '2026-12-03');
 });
 
 test('registers the Hoatzin as a complete Opisthocomus hoazin profile', async () => {

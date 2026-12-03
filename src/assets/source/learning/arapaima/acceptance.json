@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/arapaima/air-breathing.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "61bb16f2203c78b61f6149578ac77934067b9bbdfd42d3fa9fc5f7753c21bebe",
+    "bytes": 160454
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e7937f49-5ea5-4250-be69-8ba40dfddfb4.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "436a7f93ac0509bf6794f08855972bdfd2eda9b310a05c159e01674aab6c36f5",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "AG1",
+      "title": "Smithsonian National Zoo — Arapaima",
+      "url": "https://nationalzoo.si.edu/animals/arapaima"
+    },
+    {
+      "id": "AG2",
+      "title": "Pelster et al. 2020 — Gills and air-breathing organ in small and large pirarucu",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32529591/"
+    },
+    {
+      "id": "AG3",
+      "title": "Magalhães et al. 2026 — Integrative taxonomy of Brazilian Amazon Arapaima",
+      "url": "https://doi.org/10.1590/1982-0224-2025-0191"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料并目视检查源 PNG 及转换后的 WebP，核对尺寸、字节和 SHA-256。",
+    "reviewer": "本次助手完成资料对照与目视检查，独立专业复核与亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "水面在嘴处清楚可辨，朝上的微张嘴露出水面，身体和圆尾仍在水下。",
+      "侧视可见宽头、重叠的大鳞及靠近尾部的背鳍和臀鳍，体侧后段保留局部红色鳞缘。",
+      "画面以外形和一次浮头为教学内容，图注说明空气进入鳔，并把鳔保留在体内。"
+    ],
+    "limitations": [
+      "水位、体型和身体各部位比例为示意，不能由画面测量换气频率、氧气量或体长。",
+      "属内多个种的外形相似，凭插画无法鉴定来源不明的野外个体。"
+    ]
+  },
+  "prompt": "Create a single 3:2 landscape natural-history educational illustration for ages 6–12, warm ivory paper, restrained soft watercolor washes and fine pen contours, plenty of clean paper at left/right and top, no text, numbers, arrows, labels, logos, borders or photography. The teaching point is an arapaima, Arapaima gigas, taking air at the surface of an Amazon freshwater channel. A clean side-view split at a continuous water surface visibly marks the boundary between air above and muted green-brown freshwater below. One complete elongated robust fish, filling no more than 76% of width, angled slightly head-up from lower right to upper left. Its flattened broad bony head with short blunt upward-facing jaws briefly breaks the thin waterline, with only its muzzle and barely opened large upturned mouth above water, as though taking one mouthful of air; the rest of the body and tail are fully submerged. Realistic olive-gray body with very large defined overlapping armor-like scales, muted rusty red edges to scales in the rear half, one dorsal fin and one anal fin far back along the body near the short broadly rounded tail, small pectoral fin immediately behind the clearly defined gill cover. No tall central dorsal fin, no pointed snout with barbels, no teeth visible, no giant leaps and no drawn lungs or internal anatomy. Keep the line clear at the muzzle; no giant splash, bubbles, bait, hook, ripples hiding the fish, tropical coral, second fish or human. Single moment at the surface, clearly readable aquatic body and head, beautiful quiet natural-history work on bare paper, teaching plate not a photograph."
+}

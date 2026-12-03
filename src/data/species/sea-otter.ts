@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/sea-otter.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const SEA_OTTER_SOURCE_DATE = '2026-08-25' as const;
@@ -197,6 +198,7 @@ const profile = {
       '海獭生活在北太平洋近岸，靠极密的被毛和高代谢保温，用灵活前爪寻找底栖食物。它捕食海胆与蟹类，能影响部分海岸生态系统。',
     description:
       '海獭的宽大后足像鳍，帮助它在近岸潜水；短而灵活的前爪和敏感触须用于寻找和处理底栖猎物。它主要依靠极密的双层被毛保温，需要频繁梳理，并以高代谢持续产热。部分个体还用石头敲开厚壳猎物。海獭曾因毛皮贸易濒临消失，保护与转移计划让它重返许多海岸。但阿留申群岛的下降、加利福尼亚的分布限制，以及油污、渔具、疾病和资源冲突仍使全球趋势下降。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'fully-marine-mustelid',
@@ -354,7 +356,7 @@ const profile = {
     sources: SEA_OTTER_SOURCES,
     featured: true,
     publishedAt: SEA_OTTER_CONTENT_DATE,
-    updatedAt: SEA_OTTER_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

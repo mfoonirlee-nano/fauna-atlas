@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/green-sea-turtle.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const GREEN_SEA_TURTLE_SOURCE_DATE = '2026-08-21' as const;
@@ -395,9 +396,10 @@ const profile = {
       ],
     },
     sources: GREEN_SEA_TURTLE_SOURCES,
+    learning: learningProfile,
     featured: true,
     publishedAt: GREEN_SEA_TURTLE_CONTENT_DATE,
-    updatedAt: GREEN_SEA_TURTLE_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

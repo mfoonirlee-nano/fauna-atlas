@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/brown-throated-sloth/three-claw-branch-grip.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3307713e921d9233bfe649cf1e61627dba0a5e3671321325f8348f8aa5f91785",
+    "bytes": 291914
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-be1e0776-aa10-499f-b3c9-c5a8ca62e8ef.png",
+    "sha256": "2fb903f018bb03b6c6a91e05aff0830d6c2a8e36758a2c7a89483b7785b0ecd5",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "IUCN SSC Anteater, Sloth and Armadillo Specialist Group — Brown-throated three-toed sloth morphology",
+      "url": "https://xenarthrans.org/species/sloths/brown-throated-three-toed-sloth/"
+    },
+    {
+      "id": "S2",
+      "title": "Hayssen (2010) — Bradypus variegatus functional digits and hooking under branches",
+      "url": "https://doi.org/10.1644/850.1"
+    },
+    {
+      "id": "S3",
+      "title": "Butcher et al. (2022) — Brown-throated three-toed sloth anatomy and suspension",
+      "url": "https://doi.org/10.1111/joa.13626"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "圆头、深色眼纹、褐色喉部、长粗毛和较长前肢可辨。",
+      "树懒身体悬在枝下，靠近视点的一只前足有三枚分明浅色弯爪，贴在枝条外侧。",
+      "其余爪有自然重叠和遮挡。"
+    ],
+    "limitations": [
+      "图用来示范近侧三爪与树枝接触的姿势，画面无法数齐其余爪尖或测量抓力。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original warm ivory paper zoological educational watercolor for a children's animal encyclopedia, landscape 3:2 1536×1024. Fine pen, pencil hatching and restrained translucent watercolor, real natural-history style, one entire wild adult Brown-throated Three-toed Sloth Bradypus variegatus, charcoal gray-brown coarse shaggy fur, cinnamon brown throat, small rounded flat head, short muzzle, dark eye mask stripes, nose small, round fine-grained face and quietly alert dark eyes, ears and tiny tail naturally hidden by fur. It is hanging below a stout horizontal branch, broadside three-quarter view looking a little towards viewer and left, body almost horizontal, long forelimbs to left visibly longer than rear legs, all four limbs anatomically coherent and connected; two foreground limbs approach the top branch with convincing weight and clear elbow bends, other two can partially overlap the branch or the forelimbs according to real perspective. On the nearest and largest forefoot, show three, exactly three, separate ivory claw tips, all hooked over the top of the branch curving strongly downward and contacting the wood like three well-separated parallel curved hooks. The wrist meets the furred hand, with the digits mostly fur-covered; no human fingers, grasping thumb, fourth digit or empty grip. Less prominent farther feet may be naturally hidden by branch or one another; no duplicated claws or dangling feet. The sloth is a sturdy living animal holding itself under a branch, not spread-eagled or roaring. Minimum branch leaves and no other landscape, gray muted bark and quiet muted leaves. Whole sloth within comfortable paper margins. No inset, no cross-section, no fourth visible claw on an isolated foot, no green alga splotches, no cartoon face, no teeth, no visible ears, no sharp white forehead markings, no other animal, no text, numbers, border or logo. The single teaching focus is how the hooked claws curl around and hold the branch.",
+  "revisions": []
+}

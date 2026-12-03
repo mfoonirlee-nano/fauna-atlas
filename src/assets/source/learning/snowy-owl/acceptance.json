@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/snowy-owl/white-and-barred-plumage.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "67edaa7daaabc3389a68b45a0874682a60a296027c0547bd00c02d928f348bd6",
+    "bytes": 99868
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-0156a9ad-af9a-4178-be43-e0aeffbc5e56.png",
+    "sha256": "5be402af4b925ff89f098bd345ad621c30bc8fccefc9dc72b6c11376184a68d3",
+    "retention": "临时转换副本验收后删除。工具原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "Cornell Lab of Ornithology: Snowy Owl identification",
+      "url": "https://www.allaboutbirds.org/guide/Snowy_Owl/id"
+    },
+    {
+      "id": "S2",
+      "title": "COSEWIC assessment and status report on the Snowy Owl, 2025",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/snowy-owl-2025.html"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视核对原始 PNG 及转换后的 WebP，检查实际尺寸与 SHA-256。",
+    "reviewer": "本次助手目视核查与资料对照。独立专业复核待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两只雪鸮均为圆头、黄色虹膜、黑色弯喙和覆羽的脚。",
+      "对照两只成鸟胸腹、翅膀和头冠的深色横纹疏密。",
+      "脚羽遮挡部分爪，图示用来识别覆羽的腿脚。"
+    ],
+    "limitations": [
+      "画面展示两种可能的羽色表现。实际性别和年龄须结合其他观察或记录。",
+      "尚待独立专业复核与亲子试读。"
+    ]
+  },
+  "prompt": "Single original museum teaching plate for an animal atlas, children ages 6–12. Landscape 3:2, exact 1536×1024 pixels if possible, matte light warm ivory paper, restrained natural-history watercolor with fine pen and uncluttered whitespace, tidy realistic anatomy not kawaii or anthropomorphic, no printed words, glyphs, legend, numbers, graphic lines, borders, logos, photograph or simulated taxidermy. Do not crop any important structure. Snowy owl (Bubo scandiacus) plumage variation. Two clearly separated COMPARABLE full-body ADULT snowy owls standing angled slightly toward each other, perched low on faint snow-dusted rock smudges, identical medium size and similar posture. LEFT an especially pale adult with a few small muted gray-black flecks on mantle and outer flank, still some gray marks, RIGHT a white adult with more visible charcoal BARRING on crown, visible closed wings, lower breast and flanks. Fine, naturally spaced interrupted horizontal barring (not bold oversized stripes); both faces remain predominantly white. Each owl HAS the same species structure: wide rounded white facial disc, no projecting ear tufts, forward-facing golden-yellow eyes, small dark hooked beak partly hidden by facial feathers, sturdy compact body, feet heavily covered by long white feathers with only the dark claw tips if visible, two feet naturally attached under the body's own bird, folded wings and short tail. No other species, no owl eyeglasses. The whiteness contrast is the only lesson, so no age or sex marks. Natural frontal posture with head slightly turned, aimed at a children's lesson showing that a single plumage look does not alone identify age or sex. Snow an understated tiny wash near feet, no polar scene."
+}

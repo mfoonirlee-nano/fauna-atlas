@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/triceratops-horridus/three-horns-and-frill.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3c39787ef6c2d14faf8072cc9b4bf5f0d5956a43be16dd18130547814e53efe9",
+    "bytes": 167906
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8b11f0ca-df59-4d0f-a797-fea32a3586b9.png",
+    "sha256": "4d682dd0dc8d11a534cb8a2d44a56e9c5c851b3bf7a3a6d44eabd78879699a4c",
+    "retention": "临时转换副本验收后删除。工具原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "T1",
+      "title": "Natural History Museum: Triceratops",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/triceratops.html"
+    },
+    {
+      "id": "T2",
+      "title": "Smithsonian: Triceratops fossil specimen",
+      "url": "https://www.si.edu/object/nmnhpaleobiology_3572783"
+    },
+    {
+      "id": "T3",
+      "title": "Horner & Goodwin: Major cranial changes during Triceratops ontogeny",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1635501/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视核对原始 PNG 及转换后的 WebP，检查实际尺寸与 SHA-256。",
+    "reviewer": "本次助手目视核查与资料对照。独立专业复核待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身两根眉角和一根短鼻角分别位于眼睛及鼻部上方。圆整的颈盾和喙的位置清楚。",
+      "右侧对应两根眉角骨芯和一根鼻角骨芯，颈盾连续，眼眶未画眼睛，保留简化的头骨上部。",
+      "全身有四条腿，修订后前足各有三枚清晰的主要趾爪，外侧为较小的足垫。"
+    ],
+    "limitations": [
+      "体色、皮肤和角质外层为复原选择。右图为头骨结构示意，不按比例。",
+      "尚待独立专业复核与亲子试读。"
+    ]
+  },
+  "prompt": "Single original museum teaching plate for an animal atlas, children ages 6–12. Landscape 3:2, exact 1536×1024 pixels if possible, matte light warm ivory paper, restrained natural-history watercolor with fine pen and uncluttered whitespace, tidy realistic anatomy not kawaii or anthropomorphic, no printed words, glyphs, legend, numbers, graphic lines, borders, logos, photograph or simulated taxidermy. Do not crop any important structure. A carefully evidence-based scientific reconstruction of a mature adult Triceratops horridus, accurate fossil-derived adult ceratopsian anatomy. LEFT whole adult on four legs in a slow standing 3/4 FRONT-left view, face looks partly at viewer so can count EXACTLY THREE HORNS: one long thick brow horn rises from above LEFT eye and curves forward, same matching brow horn above RIGHT eye curves forward, A SINGLE distinctly shorter true nasal horn above nose projecting upwards, never use the hooked beak as a horn. MAJOR teaching feature behind them is one broad rounded solid bony neck frill with a low wavy bumpy rounded rim, no spikes in a halo, no holes or extra horn projections in the frill. Heavy quadrupedal broad body, no duplicate legs, four correctly attached legs with natural ceratopsian claws unobtrusive in pose, shorter front legs, huge deep head, low short tail extending behind, not a stylized Jurassic monster, beak small and curved downward separate from nose horn. Muted ochre olive non-evidentiary color, blank warm ivory around animal, no scene. RIGHT separated enlarged pale sepia scientific INK schematic of the same species' adult skull from the three-quarter FRONT view with paired long S-curved brow horns as BONE CORES and one separate short nasal horn bone core, natural eye sockets, short beak region, broad continuous rounded frill without fenestrae or tall spikes. No realistic aged fossil (clean teaching diagram); leave the teeth and internal muscles unillustrated in the schematic. Palette warm without high saturation. This is an accurate gentle museum children's diagram intended for counting three horns and locating the frill. No title, legends or arrows.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-e2331c9c-0300-4f59-a849-fd9743914c4e.png",
+      "sha256": "799b6bdb05ab059270f1cd0b371a8dcc568fb662d1438d6d8271a98623a7ee10",
+      "decision": "初稿前足趾爪过多、骨骼图添入不必要的下颌与喙外形，未公开。修订稿更正前足并简化头骨。",
+      "prompt": "Scientific review correction of the supplied Triceratops horridus teaching plate. Keep the 3:2 ivory museum fine ink and watercolor style, one whole adult left and the separated adult skull on the right with distinct solid broad frills and exactly three horns each. Correct the FOOT ANATOMY: there are four legs, and all four must stay attached correctly. On each of the two front feet of a Triceratops, only the THREE MAIN toes have small short rounded horny claws, and the small outer toes IV and V are soft reduced pads without claws, do NOT give front feet the five matching elephant nails in the supplied art. Its known forefeet are slightly outward-facing, with the three main claws on one edge gathered together, the side-most area blends into the foot with small natural skin pads, no rows of five nails. Hind feet can have four short visible nails with conservation of existing appropriate body legs; keep feet naturally staggered with one distal hind foot partly occluded. Preserve the two long brow horns AND ONE short central nasal horn from the supplied picture, without turning their shapes into sideways bull horns; the adult brow horns should visibly angle forward toward the nose, with slight upward curvature. SHORTEN the central nasal horn moderately to convey adult Triceratops horridus. Improve the sciency right-hand diagram: a mildly tilted 3/4 view of an adult cranial bone only, pale tan outlines, label-free empty eye sockets (no eyes), horns drawn as rough bony cores, never as shiny exterior sheaths, especially no giant attached hooked soft-tissue beak; use a small blunt rostral bone point, show no teeth or lower jaw. Keep the frill one smooth continuous bone without open holes or jagged spikes. Frill outline has only small rounded edging. Make both illustrations comfortably inside page with more margin on right and left. Subtle naturalist colors, no other objects or animal, no letters, marks, arrows, frames or names. Don't introduce a fourth brow horn, limb, eye, extra claw or fake fossil lighting."
+    }
+  ]
+}

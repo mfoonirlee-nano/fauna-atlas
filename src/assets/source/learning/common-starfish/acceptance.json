@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/common-starfish/arms-and-tube-feet.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0fa70167bc43461e2615cfa3cd4d86d7ec5e93580c630061a643e010aacfe54c",
+    "bytes": 129130
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-14b466cc-389c-4610-84d4-49e5ba18f03f.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5c4d7e824727e6b036a3b4d3efac94e135dd9619aaeffe8903e06115d2e41a23",
+    "retention": "验收后删除临时转换副本。生成 PNG 原文件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "Marine Life Information Network — Common starfish (Asterias rubens)",
+      "url": "https://www.marlin.ac.uk/species/detail/1194",
+      "use": "普通海星的渐细五腕与背面小棘。Judith Oakley 的背面照片作为形态参考；Sue Scott 的口面照片用于确认腕下细管足及端盘的外形。",
+      "visualInputs": [
+        {
+          "url": "https://www.marlin.ac.uk/assets/images/marlin/species/web/o_astrub10.jpg",
+          "sha256": "fe6e9a9bd92d9210e7248fa13dfdb026a71731c648b30eb3ba5570b790944fa9"
+        },
+        {
+          "url": "https://www.marlin.ac.uk/assets/images/marlin/species/web/o_astrub2.jpg",
+          "sha256": "eb59c21c46915d4a84ddccc9a2e7cc29a995ae7c72c95bdfefbb3930cc2a9451"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "Animal Diversity Web — Asterias rubens",
+      "url": "https://animaldiversity.org/accounts/Asterias_rubens/",
+      "use": "用于核对管足和其末端的附着作用。"
+    }
+  ],
+  "review": {
+    "method": "对照形态参考及资料，分别目视检查生成 PNG 和转换后的 WebP，核对运行图解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左图五条腕均从身体中央伸出，轮廓完整。",
+      "右图只放大一条腕的下侧，可见浅色细管形足和扁圆足端。",
+      "背面和局部之间留有空白，图注分别指认五腕和管足。"
+    ],
+    "limitations": [
+      "示意图不按比例。右侧只用来说明位置和外形，并未完整显示管足的行数或分布。",
+      "未做独立专业复核或亲子试读。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 children's natural-history teaching plate at 1536×1024. Full pale warm ivory field paper, crisp fine museum pen contours and restrained matte watercolor, realistic proportions, simple clean hierarchy and open space. All subject edges well inside the canvas. This is a new composition, do not copy reference background or layout. No rendered labels, text, numbers, title, border, logo, or watermark. No photorealism. Common starfish Asterias rubens in warm golden terracotta. Two separate diagrams. LEFT largely fills 55% of canvas: dorsal view of ONE complete adult with exactly FIVE broad-to-tapered evenly radial arms and one compact central disc; clean space between each tip, slight natural bends, subtle rows of tiny pale dorsal bumps, never toy-rounded or sawtoothed, no eye stickers, no smile, no tube feet on top. True five arm silhouette, do not count a tiny basal bump as an arm. Reference photo shows species appearance but draw new orientation. RIGHT side of the paper, clearly isolated enlarged view of ONLY the underside of a SINGLE arm segment, diagonally presented to show its shallow narrow longitudinal ambulacral groove. Thin pale translucent tube feet project from the groove on either side in orderly lengthwise bands and emerge ONLY from the ventral groove, not from the edges or top. Each extended foot tapers to a tiny flattened round adhesive tip or suction disc, delicate not gigantic. Use the oral-view photo only for actual tube-foot position and form, omit its prey shell, mouth, other arms, and background. The enlarged detail is a simplified portion of one arm and its distal end, not a detached limb or a second startfish. Both figures must have generous distinct margins; no circular crop decoration, no arrows, no prey, internal stomach, external anatomy text, or dotted connector."
+}

@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/snowy-owl.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const SNOWY_OWL_SOURCE_DATE = '2026-08-26' as const;
@@ -244,6 +245,7 @@ const profile = {
       '雪鸮生活在环北极无树苔原，会随旅鼠数量变化选择繁殖地，也在白天捕猎。它四处寻找食物，有些年份会不规则地迁入其他地区，活动范围包括北极、海冰和温带开阔地。',
     description:
       '雪鸮具有圆滑无耳羽簇的头、黄色眼睛、白色底羽和不同程度的褐黑斑纹，浓密羽毛一直覆盖到腿和趾。成年雄鸟随年龄常变得更白，雌鸟通常保留较密横斑，但羽色重叠使单靠一眼难以给所有个体定性别或年龄。它在北极夏季连续日照下照样捕猎，不能简单归为夜行猛禽。旅鼠丰度决定许多年份是否定居繁殖以及窝卵和幼鸟产出；高产之后南方常见的幼鸟增加属于资源脉冲驱动的扩散，不等于一群饥饿个体沿固定路线南逃。IUCN/BirdLife 2021 全球评估为 VU、趋势下降，成熟个体估算约 14,000 至 28,000；2024 年环北极综合研究支持三代内下降超过 30% 的判断，同时强调西伯利亚等地监测仍稀疏。中国 2020 红色名录也列为 VU，国家重点保护等级为二级；CITES 和 2026 年生效的 CMS 名录均列附录 II。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'plumage-sex-and-age',
@@ -414,7 +416,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: SNOWY_OWL_CONTENT_DATE,
-    updatedAt: SNOWY_OWL_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

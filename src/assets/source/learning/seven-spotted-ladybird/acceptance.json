@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/seven-spotted-ladybird/seven-spot-pattern.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5e33b2b67fb09a264a01b5f8de85bd5783d49d957c03af0a5f3181039e5eb582",
+    "bytes": 117732
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ec4e3dcf-a644-4f0c-8636-7393ad6c06fa.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "39e7dc7dfb8f2ff5546ea788316e95702cfbbf0064187bf08183c8f56a46f7ac",
+    "bytes": 2534857,
+    "retention": "验收后删除临时转换副本。生成 PNG 原文件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "L1",
+      "title": "UK Beetle Recording — Coccinella septempunctata",
+      "url": "https://www.coleoptera.org.uk/species/coccinella-septempunctata",
+      "use": "成年七星瓢虫的红色鞘翅、黑色前胸和浅色斑，外形参照照片的作者为 Roger Key 和 William Purvis。",
+      "visualInputs": [
+        {
+          "file": "ladybird-adult-ref.jpg",
+          "sha256": "5be6fbfdcab5f612326e9d7c226214eb02ade7572822f4a52539c6c6dbf33c4a"
+        },
+        {
+          "file": "ladybird-dorsal-ref.jpg",
+          "sha256": "f6136b834507bf0ae3226d539d06573f170c372c399fca7944b8a10e27a41e36"
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "Cornell Biological Control — Coccinella septempunctata",
+      "url": "https://biocontrol.entomology.cornell.edu/predators/Coccinella.php",
+      "use": "过中缝的一斑和两侧其余六斑的诊断排列。"
+    },
+    {
+      "id": "L3",
+      "title": "USDA ARS — Elytral macular variation",
+      "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=252796",
+      "use": "常见七斑形式以外的鞘翅变化。"
+    }
+  ],
+  "review": {
+    "method": "对照所列形态资料，目视检查生成 PNG 和转换后的 WebP，并核对运行图片解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左右红色鞘翅上各有三枚独立黑斑，靠头中央有一枚对齐跨过鞘翅缝的共享斑，总共七枚。",
+      "前胸两侧的浅斑和鞘翅黑斑相隔清楚。",
+      "背面视角两侧边界与中缝完整。"
+    ],
+    "limitations": [
+      "仅用于常见鞘翅七斑排列。角度、斑点大小和个体比例不作为鉴定凭证。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "A new original museum natural-history teaching illustration for children aged 6–12. Landscape 3:2, 1536x1024. Pale warm ivory paper, fine natural-history ink and restrained transparent watercolor, quiet open space, accurate believable morphology, all important structures wholly within the image. No text, numbers, arrows, decorative frames, signatures, logos or watermark. No photorealism. Do not replicate reference compositions exactly. In the middle of the paper paint a single adult seven-spot ladybird Coccinella septempunctata from straight dorsally directly above, head oriented UP, both closed oval scarlet-red-orange wing cases visible in entirety, their fine seam exactly on center. The exact wing case spot pattern is the teaching fact and MUST read as EXACTLY SEVEN black spots TOTAL, arranged like this: 1. One dark ovoid spot immediately below the black pronotum, exactly centered on and physically continuous across the wing-case seam. Show this as a SINGLE unified black oval patch interrupted only by a very subtle seam, not as two beads. 2. At around one-third and halfway back on each red wing case, put TWO separate black spots, positioned staggered on each side like the 1-4-2 field pattern: one small near lateral edge and one a little inward. 3. Near lower rear of each red wing case put ONE additional black spot, bilateral pair. This means exactly three spots fully on left, three spots fully on right, plus one shared at top. No additional spots or tiny dark highlights; all seven spots separate from unrelated details. Black pronotum with cream corner patches, small dark head with tiny cream markings, six jointed dark legs naturally peeking from sides, no antennas that resemble legs. Keep red bezels smooth with faint highlight. One large clean whole beetle on paper with tiny understated leaf patch, no second beetle, no inset, no separate color marks, no other insects."
+}

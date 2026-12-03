@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/green-sea-turtle/life-stage-habitats.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3bb80d3ff0286d8a3f66500eb475da9bafec5378f8ffc19d1637d18e9b0fca84",
+    "bytes": 247998
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-244d0bc1-8f4d-4f9b-8ad6-7d208bcec680.png",
+    "sha256": "070f3258838854dc115cc052a61ba9676a6723d7406c22367760676eae89a51e",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "G1",
+      "title": "Green Turtle — NOAA Fisheries",
+      "url": "https://www.fisheries.noaa.gov/species/green-turtle"
+    },
+    {
+      "id": "G2",
+      "title": "綠蠵龜 — 海洋保育署",
+      "url": "https://www.oca.gov.tw/ch/home.jsp?dataserno=202103170001&id=289&mcustomize=ocamaritime_view.jsp&parentpath=0%2C5"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料中的外形或栖息地描述，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "本次助手资料对照与目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左图为沙上面向水面的初孵小龟，甲色较深，壳和鳍肢带浅色边。",
+      "中图为外海表层漂浮马尾藻下的幼龟，未绘附近海床。右图为较大的绿海龟与浅水海草床。",
+      "三幅场景由底色留白分开，龟、海面和植被的主要观察位置在 WebP 中保留。"
+    ],
+    "limitations": [
+      "场景用于比较成长阶段和栖息环境，龟的大小不按比例，各地点的距离和外海停留时间需查阅资料。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "A single sophisticated natural-history teaching plate for children 6–12, landscape 3:2. Warm ivory subtle paper grain, fine brown-black natural-history pen contour and quiet transparent watercolor, accurate realistic animal anatomy, airy museum teaching plate, ample paper margins. Exhibit the three environments used during the life of a real green sea turtle, Chelonia mydas. Three sizeable vignettes read left to right in ONE row, each a separate irregular soft-edged watercolor island surrounded by generous bare ivory gutters; completely separate horizons, no continuous coastline, no single shared location, no panoramas, no leader lines or arrows. Left island: one newly hatched green turtle on a little patch of sand heading toward an understated surf line; realistic small near-black to slate dorsal shell with pale narrow shell and flipper margins in a subtle natural hatchling color pattern. Middle island: one early juvenile green turtle swimming just below a small amber floating Sargassum clump, within dark blue open ocean, front flippers easily distinguished, pale underside, juvenile dark olive-brown dorsal shell, ocean water around and underneath, absolutely no visible seabed or shore. Right island: one larger juvenile or adult green turtle swimming low above a distinctly light-filled shallow coast seagrass meadow, near the leaves, selected individual with larger oval olive-brown hard shell, short relatively small head, flatter oval outline, front flippers long and broad, slender shorter rear flippers, continuous intact shadowed shell, no bright green shell. Show only the limbs visible naturally per pose without inventing extra flippers. The vignettes are illustrative rather than proportional, avoid misleading overlaps. Restrained sand/blue/seagrass green palettes with good contrast in contours. Look like an original naturalist pen-and-watercolor reference schematic, no logos, no numbers, no captions, no printed marks, no text in any language, no photographic styling, no anthropomorphic gestures."
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/dodo/beak-and-wing.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "46fc3fe2278e8aa85f9fcc5e747a577cccb880c06c97015719f14fb0badffb36",
+    "bytes": 166710
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-02e74938-af4c-4f62-a44a-6a05bc49ba14.png",
+    "sha256": "3cb7d6fd86acb79c4259672411a113f5b7a11c083f1868d0b8abe011e767c496",
+    "retention": "临时转换副本验收后删除。工具生成的原文件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "D1",
+      "title": "Natural History Museum: The dodo bird",
+      "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
+    },
+    {
+      "id": "D2",
+      "title": "Oxford University Museum of Natural History: The Oxford Dodo",
+      "url": "https://www.oumnh.ox.ac.uk/learn-the-oxford-dodo"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查源 PNG 与转换后的 WebP。另核对运行文件尺寸和 SHA-256。",
+    "reviewer": "本次助手参考对照与目视检查。独立专业复核待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身和头部放大图都保留宽阔、前端向下弯曲的喙。牛津的原始头部标本提供喙形线索。",
+      "侧面以较直立的姿态表现渡渡鸟。折起的短翅与尾羽分开，两条粗壮的腿承托身体。",
+      "局部绘图和全身姿态可用于观察，喙和翅膀放大图不按比例，画出的羽色与尾羽细节属于复原选择。"
+    ],
+    "limitations": [
+      "画面无法确认羽色、羽毛排列、尾羽形状或精确的身体比例。",
+      "尚未独立专业二审或亲子试读。"
+    ]
+  },
+  "prompt": "Original scientific reconstruction teaching illustration for a Chinese children's natural history atlas, age 6–12. Output exactly 1536×1024 if supported, landscape 3:2. Warm ivory matte paper, restrained naturalist watercolor and precise fine pen outlines, a calm museum field-guide layout, clean separation, generous open space, subtle colors in muted gray-brown, ochre and olive. No rendered words, no lettering, no numbers, no title, no key, no scale bar, no logo, no frame, no photoreal appearance. Left/main: a full-body adult DODO, Raphus cucullatus, in a clean true lateral view facing right, body from head to feet completely in frame with whitespace. Evidence-informed, slender upright natural pose with slightly sloping horizontal body and naturally forward arched neck, not obese or a standing human-like caricature. Powerful thick elongated legs have pale yellow-brown feet planted on the ground; three toes forward and one rear toe per visible foot, toes not fused or duplicated, slight occlusion allowed. Very large broad and deep gray-brown pigeon beak projects forward and curves down strongly at the terminal hook (not a long pelican bill or a parrot head), with a small bare face and softly feathered head/neck. Reduced short feathered wing lies folded on near flank and stops above top of legs, distinct from the modest pale curly rear tail tuft, all grounded in historical and osteological reconstruction. Faint ground wash only, no scenic background. Right: two neatly spaced clean separate enlarged natural-history drawings without callout lines, above a cropped neck-and-head PROFILE showing the terminal bill hook downward and small eye with the same anatomy as main figure, below an isolated schematic of the folded short feathered wing, feather direction shows tucked layering with rounded wing tip. Insets clearly illustrative enlarged details, not additional animals, not specimen photos, not equal scale. Avoid exaggerated plumage color, novel wing proportions or claiming exact historical appearance. Make this a quiet, factual worksheet-sized teaching plate with strongly readable shapes. No letters, labels, glyphs, numbers, leaders or graphics of any kind beyond drawings and the near-invisible ground wash."
+}

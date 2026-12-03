@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/triceratops-horridus.js';
 
 const profile = {
   "id": "triceratops-horridus",
@@ -74,6 +75,7 @@ const profile = {
   ],
   "summary": "三角龙头后有宽大的骨质颈盾，两根长眉角伸向前方，鼻子上还有一根较短的角。它用四肢支撑厚重身体，嘴前端呈喙状。",
   "description": "三角龙头后有宽大的骨质颈盾，两根长眉角伸向前方，鼻子上还有一根较短的角。它用四肢支撑厚重身体，嘴前端呈喙状。数一数两根眉角和一根鼻角，再观察颈盾轮廓。角外原有角质覆盖，骨芯不能代表角的完整外形；本种的鼻角较低。研究者用头骨、角芯、牙齿和皮肤印痕认识三角龙。不同头骨的大小和形状会随个体与生长阶段变化，不能看到一点差别就另立物种。",
+  "learning": learningProfile,
   "storySections": [
     {
       "key": "appearance",
@@ -225,11 +227,12 @@ const profile = {
       "url": "https://www.si.edu/object/nmnhpaleobiology_3572783",
       "kind": "general",
       "accessedAt": "2026-10-20"
-    }
+    },
+    ...learningSources
   ],
   "featured": true,
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

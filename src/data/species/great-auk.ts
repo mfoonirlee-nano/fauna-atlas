@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/great-auk.js';
 
 const profile = {
   "id": "great-auk",
@@ -82,6 +83,7 @@ const profile = {
   ],
   "summary": "大海雀用短翅潜水，在北大西洋的岩岛繁殖。它外形像企鹅，在分类上属于海雀科。",
   "description": "大海雀背部黑、腹部白，喙粗大并有沟纹，翅膀短小。繁殖羽的眼前白斑很醒目；图集采用这种羽色，季节不同，头部羽色也会变化。馆藏皮张、骨骼、鸟蛋与历史记录提供了外形和繁殖线索。图集的外观模型只示意复原方式，不对应某件真实馆藏，也不能据此量尺寸。",
+  "learning": learningProfile,
   "storySections": [
     {
       "key": "appearance",
@@ -240,7 +242,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

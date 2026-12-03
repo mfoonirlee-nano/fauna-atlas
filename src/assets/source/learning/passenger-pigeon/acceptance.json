@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/passenger-pigeon/adult-plumage-and-pointed-tails.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3d07aa4b94b5a1130855c8758cea3d8c102f86043aad4e2b9ea923674aed3086",
+    "bytes": 87892
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-af5657a4-8995-4ba8-a027-3a155f0d41b6.png",
+    "sha256": "94d83f43365611281f94a0fffdc21f34dcfc91fd550e398821e2f4dbbd64533c",
+    "retention": "临时转换副本验收后删除。工具原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Smithsonian Institution: The Last Passenger Pigeon",
+      "url": "https://www.si.edu/spotlight/passenger-pigeon"
+    },
+    {
+      "id": "P2",
+      "title": "Smithsonian National Museum of Natural History: Martha, the Last Passenger Pigeon",
+      "url": "https://naturalhistory.si.edu/research/vertebrate-zoology/birds/collections-overview/martha-last-passenger-pigeon"
+    },
+    {
+      "id": "P3",
+      "title": "New York State Museum: Passenger Pigeon teacher guide and collection specimens",
+      "url": "https://www.nysm.nysed.gov/sites/default/files/PassengerPigeon-Teacher_Guide_0.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视核对原始 PNG 及转换后的 WebP，检查实际尺寸与 SHA-256。",
+    "reviewer": "本次助手目视核查与资料对照。独立专业复核待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成雄头背蓝灰、胸前偏红褐，成雌头和胸部偏灰褐。",
+      "两只旅鸽均有细长而明显收尖的尾羽，翅上可见较深斑点。",
+      "枝条与脚自然接合，画面突出物种和成鸟羽色，不描绘具体馆藏个体。"
+    ],
+    "limitations": [
+      "色彩与姿势在馆藏资料基础上复原，整体尺寸和局部细节均供定性观察。",
+      "尚待独立专业复核与亲子试读。"
+    ]
+  },
+  "prompt": "Single original museum teaching plate for an animal atlas, children ages 6–12. Landscape 3:2, exact 1536×1024 pixels if possible, matte light warm ivory paper, restrained natural-history watercolor with fine pen and uncluttered whitespace, tidy realistic anatomy not kawaii or anthropomorphic, no printed words, glyphs, legend, numbers, graphic lines, borders, logos, photograph or simulated taxidermy. Do not crop any important structure. Scientific reconstruction of the extinct North American passenger pigeon (Ectopistes migratorius), two complete accurately scaled adult birds in well-separated but aligned side profiles for plumage comparison; each balanced on tiny pale branch. Left: adult male, elegant slender pigeon proportion, soft slate blue-gray head and upperparts, vivid russet/salmon-orange breast becoming pale on lower belly, restrained iridescent pink-green sheen at side of neck only, closed wing blue gray with several defined dark spots on the coverts, visible reddish eye ring, small black pigeon beak. Right: adult female, similar slim shape in slightly muted taupe or gray-brown head/upperparts and duller light buff brown breast, black wing spots, belly paler than breast, the same long strongly wedge-shaped pointed tail. Both tails LONG and very tapered, central tail feathers dark, outer tail feathers pale gray-white to show contrast. Feet pinkish red with normal bird toes gripping twig, no ankle artifacts or extra limbs. Both heads turn slightly left with no head crests and no decorative eye rings beyond natural reddish orbital color. Not a gray city rock pigeon and not a mourning dove whose typical breast lacks male passenger pigeon's soft rust. Shape aerodynamic with small roundish head tiny black beak and long pointed wings tucked along body. No flock or setting, two equal sized birds with clear space between. This paint is depiction informed by species museum skins, not a pretend photograph. Don't force sexual difference in body size; the plumage difference shows the lesson."
+}

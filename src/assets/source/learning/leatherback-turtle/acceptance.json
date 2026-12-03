@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/leatherback-turtle/seven-ridges-and-flippers.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6ebaad22c0f819b636e97830718c2646e0885093c775e2e80720d466c52b6b1d",
+    "bytes": 188794
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-acc093fb-6bef-4cd7-a472-5b4d07ee87d9.png",
+    "sha256": "de8924b0b30f6ceff061c66ad081f0f4712031473f37f979d24d9903cd3d6175",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "L1",
+      "title": "Leatherback Turtle — NOAA Fisheries",
+      "url": "https://www.fisheries.noaa.gov/species/leatherback-turtle"
+    },
+    {
+      "id": "L2",
+      "title": "Leatherback Sea Turtle — U.S. Fish & Wildlife Service",
+      "url": "https://www.fws.gov/species/leatherback-sea-turtle-dermochelys-coriacea"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料中支持教学观察的形态，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "本次助手资料对照与目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "从背甲中段辨认出中央一条、两侧各三条纵棱；甲的外缘和纵棱可区分。",
+      "背甲外部为有浅斑的连续深色皮层，表面无硬盾片边界，纵棱沿收窄的背甲向后伸展。",
+      "两只前鳍肢明显长于两只后鳍肢，四只鳍肢的完整末端均可见且无外露爪。"
+    ],
+    "limitations": [
+      "俯视图用于观察背棱和鳍肢的相对长度。皮下骨片、咽部和腹面结构需另读资料。",
+      "独立专业复核及亲子试读待开展。"
+    ]
+  },
+  "prompt": "One detailed museum natural history teaching plate for readers ages 6–12, landscape 3:2 warm ivory softly textured paper, fine naturalist pen with calm transparent watercolor, no labels, characters or numbers. Draw a single full adult leatherback sea turtle, Dermochelys coriacea, top dorsal view directly above, nose pointing LEFT, tail and tapered posterior shell to RIGHT, large centered full body, plenty of clear margin all directions. Anatomy is the lesson. Unbroken matte slate-charcoal leathery surface on the elongated tapered shell with lightly scattered ivory speckles and a few very subtle wrinkles, with EXACTLY seven long distinct raised longitudinal ridges (one on the dorsal midline, plus three evenly spaced parallel or gently converging ridges on each side), left-to-right along the long body from shoulder end toward rear end. Each of the seven represented by ONE subtle narrow lighter raised central crest line over gently rounded continuous leather. The crest lines remain visibly individually separate over the middle 60% of shell, with natural shoulders and posterior convergence. Do not add secondary highlights or dark parallel borders that look like extra ridges. Include outer three pairs inside or just on shell shoulders, distinguish outer line from the drawn shell contour, no thick edge line that looks like an extra ridge. DO NOT draw polygonal shield plates or plates outlined in squares or rows. One very long swept foreflipper on each side, two smaller hind flippers, all flat wide skin-covered WITHOUT claws, normal leatherback head and blunt black beak. No landscape or marine symbols, no decorative graphical accents, no watermark, no vignette surroundings, no labels, no arrow, no digits, no text. Fine shading and accurate natural proportions, not cute or stylized. Study the single dorsal surface not underside, not dissection."
+}

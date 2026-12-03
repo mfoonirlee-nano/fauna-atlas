@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/tyrannosaurus-rex/forelimb-and-two-fingers.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "309565c8581a2ffe6cda61470ff5e88cfc92a381938b5835ac191b75a3af755c",
+    "bytes": 109188
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-005687fe-a3de-44fb-acd2-acbaabe94bb3.png",
+    "sha256": "4a09a37fb40e442840c22d8e52814b0839cc2815291df244cdb571d2068af306",
+    "retention": "临时转换副本验收后删除。工具生成的原文件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "T1",
+      "title": "Natural History Museum: How did Tyrannosaurus use its arms?",
+      "url": "https://www.nhm.ac.uk/discover/how-did-tyrannosaurus-use-its-arms.html"
+    },
+    {
+      "id": "T2",
+      "title": "Natural History Museum: Tyrannosaurus",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/tyrannosaurus.html"
+    },
+    {
+      "id": "T3",
+      "title": "Australian Museum: Tyrannosaurus rex",
+      "url": "https://australian.museum/learn/dinosaurs/fact-sheets/tyrannosaurus-rex/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查源 PNG 与转换后的 WebP。另核对运行文件尺寸和 SHA-256。",
+    "reviewer": "本次助手参考对照与目视检查。独立专业复核待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身侧面图只显示两条从髋部伸出的后腿，躯干接近水平，粗长尾巴离地。",
+      "可见前肢位于胸前且明显短于后腿。全身图可见的近侧手与放大的骨骼图各有两根带爪的主要手指。",
+      "放大图以线描简化前肢骨骼，只用于对照主要手指，不用来判断前肢的具体活动方式。"
+    ],
+    "limitations": [
+      "全身的颜色与皮肤细节属于复原选择。骨骼图为不按比例的教学示意，未详画退化的第三掌骨等细节。",
+      "尚未独立专业二审或亲子试读。"
+    ]
+  },
+  "prompt": "Create a scientifically grounded T. rex anatomy teaching plate for a Chinese children's natural history atlas, ages 6–12. Exactly 1536×1024 where available, landscape 3:2. Warm ivory matte paper, natural-history museum watercolor washed in restrained ochre and gray-olive plus precise fine pen outlines, generous margins and clear separation. No rendered text, letters, labels, numbers, title, logo, scale bar, panels, framing, watermarks, photos or simulated fossil photography. The main drawing is a full-body adult Tyrannosaurus rex, scientific reconstruction, on the left and center, facing left in strict lateral profile, massive deep broad skull with blunt big muzzle well distinct from a narrow crocodile snout, neck naturally curved, strong hind legs bent at natural joints with three forward weight-bearing toes on each fully shown foot, a long straight-to-gently-curving muscular tapering tail lifted clear of the ground and fully within frame, trunk approximately horizontal. Accurate adult proportions, not upright kangaroo posture, not a movie monster; mouth naturally closed, muted color and subtle skin lines, no scene or prey. A single very short near-side forelimb is clearly visible at upper chest, bent at the elbow with TWO ONLY short functional clawed fingers pointing inward/medially, palm never facing down; far forelimb hidden behind torso. Emphasize the simple classroom contrast between giant head, strong walking legs and tiny forelimb. To lower right, under the main tail and with a clear area of blank paper between drawings, a separate enlarged osteological diagram of a Tyrannosaurus rex forelimb from upper-arm bone to a tiny hand. Show humerus plus paired radius and ulna then exactly TWO FUNCTIONAL jointed, claw-bearing fingers, one slightly longer. The tiny reduced third metacarpal need not be depicted in this simplified functional anatomy. No third visible claw or finger. The large inset is a plain fine-ink cream-and-sepia outline of bones on the same clean paper without shadow, a simplified anatomical diagram rather than an authentic fossil. Anatomically restrained: there are no extra forearms, no superimposed limbs, no red flesh, no scattered bones. No typography or marking anywhere. Balanced naturalist book plate, one whole animal and one enlarged forelimb only.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-9b1b2bb2-d038-4816-a4d4-e1e52727b68a.png",
+      "sha256": "a0888cb66ed70d11fb675e52b5c2dee53c8daa4f4abf19996df981b2ddea84b0",
+      "decision": "初稿错误画出三条后腿，未公开。依据双足体态进行图像编辑，返修稿保留两条后腿并复核前肢及骨骼示意。",
+      "prompt": "Make a precise scientific-anatomy repair to this warm ivory watercolor museum plate, preserve style, use landscape 1536x1024, same subject and two-fingered bone inset. In the supplied whole dinosaur, THREE thighs and three hind feet are a clear visual mistake. ERASE the whole extraneous LEFTMOST leg, the one under the FRONT BELLY, including its ankle, clawed front-facing foot and all its lines. Fill that zone with blank ivory paper up to the natural curve of the front belly; the tiny chest forearm with its two claws stays exactly where it is. Preserve ONLY the central near-side hind leg with the three front toes (the big leg under the HIP, approximately x=630) and the right-side far hind leg stepping back from the SAME HIP (the one approximately x=855). The animal must now have exactly TWO hind legs, both originating at the hip in the middle of the body, nowhere near the chest. Trace and count the final feet before rendering: two planted hind feet and one visible short two-finger forearm. There must be no limb artifact or shadow in the erased front-belly area. Keep the existing separated enlarged two-clawed-finger bone inset inside the canvas, and no extra inset or callout. Improve spacing a little by bringing the animal's snout and tail in from the edges, without changing bone inset, layout, species, posture or color style; head is broad, spine horizontal and long tail raised off the ground. Cream watercolor paper with fine pen, no labels, no numbers, no typography. Make the minimum anatomical corrections necessary."
+    }
+  ]
+}

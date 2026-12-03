@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/tyrannosaurus-rex.js';
 
 const profile = {
   "id": "tyrannosaurus-rex",
@@ -74,6 +75,7 @@ const profile = {
   ],
   "summary": "霸王龙的头骨大而深，后腿强壮，前肢却短，每只手有两根主要手指。粗长尾巴帮助平衡身体，行走时尾端抬离地面。",
   "description": "霸王龙的头骨大而深，后腿强壮，前肢却短，每只手有两根主要手指。粗长尾巴帮助平衡身体，行走时尾端抬离地面。先比较头骨、前肢和后腿的比例。化石支持粗壮牙齿与强大的颌部，短前肢的具体用途仍有多种解释。研究者比较头骨、牙齿、咬痕和部分皮肤印痕。印痕提供局部鳞片证据，不能据此确定全身颜色，也不能排除未保存部位的未知外观。",
+  "learning": learningProfile,
   "storySections": [
     {
       "key": "appearance",
@@ -225,11 +227,12 @@ const profile = {
       "url": "https://www.nhm.ac.uk/discover/how-did-tyrannosaurus-use-its-arms.html",
       "kind": "general",
       "accessedAt": "2026-10-20"
-    }
+    },
+    ...learningSources
   ],
   "featured": true,
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/axolotl/external-gills-and-tail-fin.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d8309cc748f006df7d4e2aae38b6dc19cae9c64a3ce678a8350b2e5b49a22ad3",
+    "bytes": 162172
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e1b8459b-327a-4a60-b949-6b25d759c603.png",
+    "sha256": "955c26f8dd17504777c94ed34375cd2212d53a1e372218203997445e8437eeb6",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "A1",
+      "title": "Axolotl — San Diego Zoo Wildlife Alliance",
+      "url": "https://animals.sandiegozoo.org/animals/axolotl"
+    },
+    {
+      "id": "A2",
+      "title": "Ambystoma mexicanum — New Zealand Herpetological Society",
+      "url": "https://www.reptiles.org.nz/herpetofauna/exotic-pet/ambystoma-mexicanum"
+    },
+    {
+      "id": "A3",
+      "title": "Axolotl — Shubenacadie Wildlife Park, Nova Scotia",
+      "url": "https://wildlifepark.novascotia.ca/species/axolotl"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料中的外形或栖息地描述，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "本次助手资料对照与目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "近侧可辨认三根外鳃主柄和各自的细丝。远侧由身体遮挡。",
+      "从背缘到尾端再到尾腹缘，薄鳍与尾部主体的轮廓可区分。",
+      "深灰褐色斑纹和宽扁头部与野生型参考相符，头、可见外鳃和尾尖完整。"
+    ],
+    "limitations": [
+      "侧面示意用于观察外鳃和尾鳍的位置，大小及比例以实测活体资料为准。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create a single sophisticated children's natural-history teaching plate ages 6–12, landscape 3:2, one full adult wild-type Mexican axolotl (Ambystoma mexicanum) crisply shown in direct side profile facing LEFT. Warm ivory textured paper with generous whitespace and no scene elements, restrained translucent muted earth watercolor with precise delicate dark natural-history pen lines, beautiful clear museum vertebrate anatomy illustration. From LEFT TO RIGHT show its broad gently rounded flat salamander head, small eyes, then the gills directly behind the head, cylindrical muscular trunk, and long tapering laterally compressed tail. On the near side behind the jaws show EXACTLY THREE SEPARATE SHORT STALKS growing from THREE discrete visible bases, slightly separated in silhouette: the longest upper stalk points up-back, the middle stalk is diagonal and shorter, the bottom slightly shorter points back. Each of these three has several fine feathery gill filaments along the inner side of its own stem. Individual filaments are thin and not extra stalks. The three gill stalks on the opposite side are naturally occluded in the direct side view; show no extra stalk tips or bases. Emphasize the high thin continuous dorsal fin growing low along back and high along top of the rounded laterally compressed tail, continuing smoothly around the tail tip into the low ventral fin. Show normal small rounded amphibian limbs in natural stance: in direct side profile near front and rear limb are visible, forefoot can show four toes, hindfoot five if visible, far limbs hidden behind body. Fin edges look thin translucent gray-olive and darker internal tail muscles are visible through watercolor contour for distinction. Skin dark mottled gray-brown olive with fine dark and pale flecks, darker gray/muted reddish-brown gill stalks blending with wild-type skin, small dark eye, no pink or pale leucistic pet form. Present calm neutral anatomical posture without a grin. No inset, no arrows, no labels, no numbers, no text, no decorative marks, no logo, no photo, not in a jar."
+}

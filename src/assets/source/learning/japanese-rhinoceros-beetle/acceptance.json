@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/japanese-rhinoceros-beetle/male-and-female-horns.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d213c221effdcb247f5625f9c105b727f52001329b638e9125fcfddb08f2e03d",
+    "bytes": 85356
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-745d97d0-a685-4e67-a12d-cf0b75b55f18.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "13d0d25e6353de7bc38ec43099b728a03edd22374ac019f99d7b17eda24ff533",
+    "retention": "验收后删除临时转换副本。生成 PNG 原文件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "B1",
+      "title": "Scientific Reports 2023 — The draft genome sequence of the Japanese rhinoceros beetle Trypoxylus dichotomus septentrionalis towards an understanding of horn formation, Figure 1a",
+      "url": "https://www.nature.com/articles/s41598-023-35246-w",
+      "use": "取图 1a 的雌雄成虫照片部分作为形态参考。该日本亚种样本支持长头角、短前胸角及雌性外观的对照，不用于外推其他地理种群角长或比例。",
+      "visualInput": {
+        "filename": "beetle-sexes-reference.png",
+        "sha256": "bbae6045ed073de51621615cc45e5d3fb9dad0027ae28706652d716142e98745"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Proceedings of the Royal Society B 2014 — Structural limits to the design of sexually selected weapons: a new hypothesis for the evolution of rhinoceros beetle horns",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4046419/",
+      "use": "头角与前胸角位置，以及头角参与争斗。"
+    }
+  ],
+  "review": {
+    "method": "对照形态参考及资料，分别目视检查生成 PNG 和转换后的 WebP，核对运行图解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左侧雄虫的长角从头部伸出并分叉，短角连着其后的前胸，可分辨两个着生位置。",
+      "右侧雌虫前胸和头部缺少同样突出的角，头、前胸和两片闭合的鞘翅仍可辨认。",
+      "两只成虫之间有留白，没有第三只动物或覆盖形态的文字。"
+    ],
+    "limitations": [
+      "示意对照不按比例。该视角遮住了部分足，不用于数足、确认地理种群或估计角长。",
+      "未做独立专业复核或亲子试读。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 children's natural-history teaching plate at 1536×1024. Full pale warm ivory field paper, crisp fine museum pen contours and restrained matte watercolor, realistic proportions, simple clean hierarchy and open space. All subject edges well inside the canvas. This is a new composition, do not copy reference background or layout. No rendered labels, text, numbers, title, border, logo, or watermark. No photorealism. Two separate adult Trypoxylus dichotomus side-by-side, viewed in matched elevated three-quarter dorsal views facing forward-left, generous open gap. Large enough to read details and individually count all six legs per adult, no limbs overlapping or merging; each beetle has EXACTLY three legs on either side attached to the THORAX, articulated with short hooked claw tips. Head in front between eyes, broad dark pronotum, two hard closed wing cases with clean central seam and compact round rear. Use reference for true species, rich restrained castaneous walnut brown with a dark reddish-black pronotum, subtle watercolor highlights. LEFT adult male with a single long upright forked head horn attached only to head; typical moderately sized male's horn tip splits into two bifurcated pairs of prongs; a single distinct shorter forward-curved forked horn grows from upper FRONT THORAX behind the head horn, clearly separated by empty space. Do not make the horns oversized or resemble stag beetle mandibles. RIGHT adult female structurally similar, a little rounder, WITHOUT elongated head or thorax horns; naturally smooth dark pronotum and less glossy brown elytra, no tiny fantasy horn, no outward prominent jaws. Tuck one pair of tiny club-tipped antennae close to head on each beetle, if visible do not make them resemble legs. No action, landscape, labels, sticks, shadows causing confusion, open wings, extra legs, spikes from elytra or other beetles. Delicate pale wash underneath adults to ground them. Show the complete silhouette of both with every leg tip held within margin, entire body articulated correctly."
+}

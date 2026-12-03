@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/tiger.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -238,6 +239,7 @@ const profile = {
       '研究者可凭独特条纹识别个体；虎跨越亚洲多种森林与草地景观，却只保有不足 7% 的历史分布。',
     description:
       '虎生活在苏门答腊雨林、孙德尔本斯红树林、印度半干旱林地和东北亚温带森林等亚洲生境。橙赭底色与各不相同的黑色条纹帮助它隐入植被，也让研究者从重复相机记录中识别个体。成年虎多独自活动，依靠潜近和短距离伏击捕获野猪、水鹿等猎物。保护虎需要守住繁殖地、恢复猎物、维持跨保护地的森林廊道，并减少非法贸易与人虎冲突。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'stripes',
@@ -391,10 +393,10 @@ const profile = {
         },
       ],
     },
-    sources: TIGER_SOURCES,
+    sources: [...TIGER_SOURCES, ...learningSources],
     featured: true,
     publishedAt: TIGER_CONTENT_DATE,
-    updatedAt: TIGER_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

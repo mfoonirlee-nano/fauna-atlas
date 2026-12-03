@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/brown-throated-sloth.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -233,6 +234,7 @@ const profile = {
       '褐喉树懒生活在中南美洲森林树冠，用三枚弯爪抓住枝干，主要吃叶。它也能利用部分再生林和荫蔽农林地，但仍需要食物树与连续树冠。',
     description:
       '褐喉树懒以褐色喉部、深色眼纹、长前肢和四足各三枚弯爪区别于二趾树懒。它在树冠选择嫩叶和多种树叶，昼夜都可能出现短促活动，个体节律差异很大。粗毛可承载绿藻与多样附生生物，绿色调有直接证据，伪装和营养收益仍待检验。母兽通常每次育有一只贴在腹部的幼仔。IUCN 2022 将本种评为无危、趋势下降；森林破碎、火灾、道路死亡、猎捕、宠物贸易和抓抱自拍已造成局地压力。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'three-clawed-suspension',
@@ -387,7 +389,7 @@ const profile = {
     sources: BROWN_THROATED_SLOTH_SOURCES,
     featured: true,
     publishedAt: BROWN_THROATED_SLOTH_CONTENT_DATE,
-    updatedAt: BROWN_THROATED_SLOTH_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/coelacanth.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const COELACANTH_SOURCE_DATE = '2026-08-25' as const;
@@ -263,6 +264,7 @@ const profile = {
       '西印度洋矛尾鱼生活在深水岩坡，白天多在洞穴或岩棚内悬停，夜间缓慢游动觅食。它可能活到近百岁，成熟很晚，深水刺网兼捕对种群威胁很大。',
     description:
       '西印度洋矛尾鱼身体粗壮，成对的鳍有肉质基部，体表散布浅色斑点，尾鳍分成三叶，中央还有一个小叶。它在科摩罗、东非沿岸、南非东岸和马达加斯加有记录，各地是否长期驻留和繁殖，证据程度有所不同。潜水器观察到它白天躲在洞穴或岩棚内，夜间缓慢接近深水鱼、鳗形鱼和头足类。鳞片研究推算其寿命接近一百年，数十年才成熟，妊娠可能接近五年。腔棘鱼支系历史古老，现生物种仍在演化；坦桑尼亚和马达加斯加深置鲨鱼刺网造成的兼捕是明确的人为威胁。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'lineage-still-changing',
@@ -439,7 +441,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: COELACANTH_CONTENT_DATE,
-    updatedAt: COELACANTH_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

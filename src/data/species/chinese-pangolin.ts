@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/chinese-pangolin.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -225,6 +226,7 @@ const profile = {
       '中华穿山甲披着角蛋白鳞片，挖洞休息，专食蚂蚁和白蚁。它主要分布于中国南部、东部及东南亚，南喜马拉雅种群在 2026 年被另列为 Manis aurita。',
     description:
       '中华穿山甲是以台湾为模式产地的鳞甲目哺乳动物，具有圆锥形头部、明显耳廓、宽菱形重叠角蛋白鳞片、发达五爪前肢和相对较短的尾。它在中国南部、东部及东南亚的森林、次生林、竹林与低强度农林镶嵌中建立并轮换休息洞，专食蚂蚁和白蚁。2026 年整合分类研究把南喜马拉雅的 Manis aurita 从旧广义种中恢复，令分布和保护资料必须重新校正；IUCN 当前仍沿用拆分前的 2019 年评估，将其列为极危、趋势下降。过度利用和非法贸易是全球核心威胁，生境破碎、犬伤、兽夹、路杀及潜在污染和疾病风险在不同地区叠加。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'aurita-split',
@@ -375,6 +377,7 @@ const profile = {
     },
     sources: [
       ...CHINESE_PANGOLIN_SOURCES,
+      ...learningSources,
       {
         title: 'Smithsonian Q?rius：穿山甲没有牙齿，使用舌头摄食',
         url: 'https://qrius.si.edu/taxonomy/term/12162',
@@ -384,7 +387,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: CHINESE_PANGOLIN_CONTENT_DATE,
-    updatedAt: CHINESE_PANGOLIN_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/domestic-silkworm/larva-cocoon-and-pupa.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b81408aad32bb114baaedd943ce1cf2d9120a5b76a982140ccb624d616402eba",
+    "bytes": 133398
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-09d35c94-271e-4a27-a890-8d4c52b1a4ae.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "bc1ec12ee5169701a4cf00785c21adcf091839a273b72f7aef5b06afd8c91c72",
+    "bytes": 2567014,
+    "retention": "验收后删除临时转换副本。生成 PNG 原文件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "NARO — Secrets of Silkworms (life cycle)",
+      "url": "https://www.naro.go.jp/english/Information/laboratory/nias/165757.html",
+      "use": "对照五龄幼虫、完整茧和茧内蛹三个形态。",
+      "visualInput": {
+        "file": "silkworm-life-ref.png",
+        "sha256": "304eb08aa0380093233557046cd62387c513b5e095536866969f8ac1aa77d0f6"
+      }
+    },
+    {
+      "id": "S2",
+      "title": "FAO — Silk Reeling and Testing Manual: sericulture",
+      "url": "https://www.fao.org/4/x2099e/x2099e02.htm",
+      "use": "区分吐丝结茧过程和后续成虫羽化。"
+    }
+  ],
+  "review": {
+    "method": "对照所列形态资料，目视检查生成 PNG 和转换后的 WebP，并核对运行图片解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左侧是桑叶上的浅色幼虫，头部和尾端区分清楚，近头胸足与软腹足有不同轮廓。",
+      "中间是完整白色茧，右侧是开窗示意，展示棕色蛹仍在丝茧内。",
+      "丝壳和蛹分别表现为细丝和光滑分节。"
+    ],
+    "limitations": [
+      "图并列展示部分生命阶段，未画出卵或成蛾，也不用于计量各阶段体型或持续时间。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "A new original museum natural-history teaching illustration for children aged 6–12. Landscape 3:2, 1536x1024. Pale warm ivory paper, fine natural-history ink and restrained transparent watercolor, quiet open space, accurate believable morphology, all important structures wholly within the image. No text, numbers, arrows, decorative frames, signatures, logos or watermark. No photorealism. Do not replicate reference compositions exactly. Domestic silkworm Bombyx mori. Exactly THREE clearly separated objects left to right: LEFT an intact ivory white mature fifth-instar larva on a small green mulberry leaf, cream segmented cylindrical body with natural small brownish head at the left, three pairs of small pointed dark true thoracic legs directly behind head, four pairs of softer mid-abdominal prolegs with single anal pair at rear, body gently curved, short single posterior horn on top of penultimate segment. It is a larva, no wings or moth antennae. CENTER one completely intact densely wound white oval cocoon, with subtle natural filament texture and rounded ends, on a sparse twig support. RIGHT one PARTLY OPEN white cocoon of the SAME oval shape, clearly showing one smooth live brown-orange silkworm pupa occupying it. That pupa has closed outline and low transverse abdominal rings on its rear half, no crawling larval legs, no humanlike face, no beetle wings, no butterfly wings, no exposed organs or gore. The open cocoon can be a naturally illustrative window on the side to explain what is inside. Emphasize the contrast between the pupa's smooth brown body and cocoon's white continuous silk wrapper, and the different pale caterpillar. Plenty of deliberate separation and text-free composition. Do not illustrate eggs, adult moth, a fabricated time interval or exact life sizes; use the NARO life diagram only to check stages and shapes."
+}

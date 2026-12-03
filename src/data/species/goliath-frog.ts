@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/goliath-frog.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const GOLIATH_FROG_SOURCE_DATE = '2026-08-27' as const;
@@ -367,6 +368,7 @@ const profile = {
     },
     sources: [
       ...GOLIATH_FROG_SOURCES,
+      ...learningSources,
       {
         title: 'GBIF: Conraua goliath (Boulenger, 1906) nomenclatural record',
         url: 'https://www.gbif.org/species/2428946',
@@ -374,9 +376,10 @@ const profile = {
         accessedAt: '2026-10-11',
       },
     ],
+    learning: learningProfile,
     featured: true,
     publishedAt: GOLIATH_FROG_CONTENT_DATE,
-    updatedAt: GOLIATH_FROG_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/asian-elephant.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -289,6 +290,7 @@ const profile = {
       '亚洲象分布在亚洲 13 个国家，前额有两个隆起，耳较小，鼻端有一个指状突。雌性亲族会分开、重聚，生境破碎则让象群更常与人相遇。',
     description:
       '亚洲象利用低地森林、落叶林、灌丛和草地。它既吃草，也取食叶、枝、树皮、根与果实，食物比例随季节改变。长距离移动可以传播种子，折枝和踩踏也会改变植被。雌性与幼象维持长期社会关系，群体会分开和重聚；成年雄性可独行，也可与其他雄性保持松散关系。全球 IUCN 状态为濒危且趋势下降，保护重点包括连接生境、减少人象冲突、改造道路和电力设施，以及打击非法贸易。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'not-a-small-african-elephant',
@@ -443,10 +445,10 @@ const profile = {
         },
       ],
     },
-    sources: ASIAN_ELEPHANT_SOURCES,
+    sources: [...ASIAN_ELEPHANT_SOURCES, ...learningSources],
     featured: true,
     publishedAt: ASIAN_ELEPHANT_CONTENT_DATE,
-    updatedAt: ASIAN_ELEPHANT_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

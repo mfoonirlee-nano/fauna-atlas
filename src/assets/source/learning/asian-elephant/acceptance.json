@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/asian-elephant/trunk-tip-and-grass.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "8d82cb6a7a87af08abd629d581ab5d8cc4e7bc59386cf3ad6b1357041dfd8f16",
+    "bytes": 189444
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-631de278-9644-4117-94c8-65c277157f2d.png",
+    "sha256": "658ee9f02df2b2387e03879b4c013e8e08dcda6df51704615f4211f50de5ed7b",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "E1",
+      "title": "Smithsonian National Zoo — Asian elephant trunk and grasping",
+      "url": "https://nationalzoo.si.edu/animals/asian-elephant"
+    },
+    {
+      "id": "E2",
+      "title": "Communications Biology — Elephant trunk tip musculature reflects species differences in grasping behavior, figure 1",
+      "url": "https://www.nature.com/articles/s42003-025-08998-6"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成年亚洲象的双圆拱额部、较小耳朵和完整长鼻可见，长鼻末端弯起并卷住草。",
+      "放大框显示背侧上缘唯一指状突起，下面为圆钝厚唇，两处鼻孔位于其间。",
+      "画面只展示外部形状，未添加内部剖面。"
+    ],
+    "limitations": [
+      "局部框展示伸展状态下的鼻尖轮廓，未按全图的比例绘制。卷草姿势是动作示意，无法凭图判断肌肉用力。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate watercolor and fine ink on warm pale ivory paper, natural-history science plate for children ages 6–12, landscape 3:2, 1536×1024, no frame, lettering, numerals, text, logo, watermarks or arrows, ample natural blank margins and muted gray and olive colors. One whole recognizable adult female Asian elephant Elephas maximus in a natural walking-to-forage pose facing slightly left, anatomically convincing four column legs, two dome peaks on crown, small round-tipped ears that do not extend up over the head or down much below chin, gray subtly wrinkled skin with sparse bristles, no long tusks, intact trunk from face to its tip. One elephant only. The full large female stands in sparse short grass with the end of the trunk naturally curling inward around a little loose bundle of longer grass blades, gathering them. In a separate muted circular inset in upper right, draw only one external trunk tip in a clear three-quarter side view, aligned horizontally to the left with the dorsal outer edge uppermost and ventral bottom edge beneath. Exact Asian elephant anatomy: one visibly distinct small tapered thumb-like blunt finger on the dorsal TOP tip edge above the two tiny realistic rounded nostril openings, and a broad rounded smooth bottom rim or rounded moist lip under nostrils, with NO second point, lower protrusion, second finger, split trunk or grasping pincers. The upper finger is attached and extends only a little past the rest of trunk tip. Fine wrinkles emphasize continuous gray trunk skin. No internal cutaway, no labeled chart or measuring marks. Actual Asian elephant shape, calm focus, eyes small, no African broad triangular high sails, huge ears, pronounced tusks, fantasy dinosaur features or extra legs. The child should see the entire curved trunk and the one fleshy extension on top separately. Artwork matches refined museum natural-history drawing color printing, realistic proportions, no photographic gloss.",
+  "revisions": []
+}

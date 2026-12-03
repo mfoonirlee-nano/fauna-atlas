@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/chambered-nautilus.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -303,6 +304,7 @@ const profile = {
       '现生少数保留完整外壳的头足类之一，软体只住在盘卷壳最外侧体室，旧壳室承担浮力；它用无晶状体针孔眼、九十余条无吸盘触手样附肢和嗅觉在昏暗礁坡活动。',
     description:
       '鹦鹉螺 Nautilus pompilius 属于软体动物门头足纲。成体壳最大直径约 10 至 22 厘米，地点差异与近年的种界拆分使这个范围不能代表普通个体。身体只占最外侧体室，后方约三十个旧壳室由隔壁分开；贯穿隔壁的连室细管缓慢移除新壳室液体，漏斗则负责即时喷水推进，两套结构不能混为一根“喷水管”。它的眼没有晶状体，九十余条细长附肢没有吸盘，口侧纵脊用黏性分泌物抓持食物。多种方法把性成熟估在约 10 至 17 年，寿命至少约 20 年；雌体一次附着一枚大卵，圈养胚胎孵化记录为 269 至 362 日，幼体以有壳小型个体直接孵出，不经历浮游幼体期。IUCN 2026-1 仍未收录本种，全球种群趋势未知。整个鹦鹉螺科列入 CITES 附录 II，美国自 2018 年按 ESA 列为受威胁物种，中国名录把鹦鹉螺列为国家一级重点保护野生动物。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'species-boundary',
@@ -490,7 +492,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: CHAMBERED_NAUTILUS_CONTENT_DATE,
-    updatedAt: CHAMBERED_NAUTILUS_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -2,7 +2,7 @@
 
 此文件由 `npm run audit:learning` 生成，请勿手改。覆盖 858 份动物档案；不包含微生物专题。
 
-其中 5 份已接入儿童讲解。接入进度不代表专业审核或试读已经完成。
+其中 46 份已接入儿童讲解。接入进度不代表专业审核或试读已经完成。
 
 字段检查及中文关键词候选检索；不代表科学审核、链接可访问性验证或内容合格。无候选不等于没有相关内容。
 
@@ -13,10 +13,10 @@
 | 主题 | 找到候选 | 未找到候选 |
 | --- | ---: | ---: |
 | 身体构造 | 808 | 50 |
-| 觅食过程 | 742 | 116 |
-| 活动与交流 | 593 | 265 |
-| 繁殖与成长 | 527 | 331 |
-| 生态关系 | 51 | 807 |
+| 觅食过程 | 745 | 113 |
+| 活动与交流 | 598 | 260 |
+| 繁殖与成长 | 531 | 327 |
+| 生态关系 | 86 | 772 |
 
 ## 配图记录
 
@@ -31,11 +31,11 @@
 | 大熊猫 | [giant-panda](../../src/data/species/giant-panda.ts) | VU / 2016 | 均有候选 | 无 | 6 | 否 |
 | 小熊猫 | [red-panda](../../src/data/species/red-panda.ts) | EN / 2015 | 生态关系 | 无 | 6 | 否 |
 | 水獭 | [eurasian-otter](../../src/data/species/eurasian-otter.ts) | NT / 2020 | 生态关系 | 无 | 6 | 否 |
-| 雪豹 | [snow-leopard](../../src/data/species/snow-leopard.ts) | VU / 2016 | 生态关系 | 无 | 6 | 否 |
+| 雪豹 | [snow-leopard](../../src/data/species/snow-leopard.ts) | VU / 2016 | 均有候选 | 无 | 6 | 否 |
 | 荒漠猫 | [chinese-mountain-cat](../../src/data/species/chinese-mountain-cat.ts) | VU / 2021 | 生态关系 | 无 | 6 | 否 |
-| 蓝鲸 | [blue-whale](../../src/data/species/blue-whale.ts) | EN / 2018 | 生态关系 | 无 | 6 | 否 |
+| 蓝鲸 | [blue-whale](../../src/data/species/blue-whale.ts) | EN / 2018 | 均有候选 | 无 | 6 | 否 |
 | 非洲草原象 | [african-savanna-elephant](../../src/data/species/african-savanna-elephant.ts) | EN / 2020 | 均有候选 | 无 | 6 | 否 |
-| 鸭嘴兽 | [platypus](../../src/data/species/platypus.ts) | NT / 2014 | 生态关系 | 无 | 6 | 否 |
+| 鸭嘴兽 | [platypus](../../src/data/species/platypus.ts) | NT / 2014 | 均有候选 | 无 | 6 | 否 |
 | 大猩猩 | [western-gorilla](../../src/data/species/western-gorilla.ts) | CR / 2016 | 生态关系 | 无 | 6 | 否 |
 | 北极熊 | [polar-bear](../../src/data/species/polar-bear.ts) | VU / 2015 | 身体构造、生态关系 | 无 | 6 | 否 |
 | 红袋鼠 | [red-kangaroo](../../src/data/species/red-kangaroo.ts) | LC / 2015 | 生态关系 | 无 | 6 | 否 |
@@ -43,72 +43,72 @@
 | 漂泊信天翁 | [wandering-albatross](../../src/data/species/wandering-albatross.ts) | VU / 2018 | 活动与交流、生态关系 | 无 | 6 | 否 |
 | 红喉北蜂鸟 | [ruby-throated-hummingbird](../../src/data/species/ruby-throated-hummingbird.ts) | LC / 2020 | 生态关系 | 无 | 6 | 否 |
 | 帝企鹅 | [emperor-penguin](../../src/data/species/emperor-penguin.ts) | EN / 2026 | 均有候选 | 无 | 6 | 否 |
-| 鲸鲨 | [whale-shark](../../src/data/species/whale-shark.ts) | EN / 2025 | 生态关系 | 无 | 6 | 否 |
-| 科莫多巨蜥 | [komodo-dragon](../../src/data/species/komodo-dragon.ts) | EN / 2019 | 生态关系 | 无 | 6 | 否 |
+| 鲸鲨 | [whale-shark](../../src/data/species/whale-shark.ts) | EN / 2025 | 均有候选 | 无 | 6 | 否 |
+| 科莫多巨蜥 | [komodo-dragon](../../src/data/species/komodo-dragon.ts) | EN / 2019 | 均有候选 | 无 | 6 | 否 |
 | 网纹蟒 | [reticulated-python](../../src/data/species/reticulated-python.ts) | LC / 2011 | 生态关系 | 无 | 6 | 否 |
-| 恒河鳄 | [gharial](../../src/data/species/gharial.ts) | CR / 2017 | 生态关系 | 无 | 6 | 否 |
-| 绿海龟 | [green-sea-turtle](../../src/data/species/green-sea-turtle.ts) | LC / 2025 | 生态关系 | 无 | 6 | 否 |
-| 墨西哥钝口螈 | [axolotl](../../src/data/species/axolotl.ts) | CR / 2019 | 活动与交流 | 无 | 6 | 否 |
-| 中国大鲵 | [chinese-giant-salamander](../../src/data/species/chinese-giant-salamander.ts) | CR / 2020 | 生态关系 | 无 | 6 | 否 |
+| 恒河鳄 | [gharial](../../src/data/species/gharial.ts) | CR / 2017 | 均有候选 | 无 | 6 | 否 |
+| 绿海龟 | [green-sea-turtle](../../src/data/species/green-sea-turtle.ts) | LC / 2025 | 均有候选 | 无 | 6 | 否 |
+| 墨西哥钝口螈 | [axolotl](../../src/data/species/axolotl.ts) | CR / 2019 | 均有候选 | 无 | 6 | 否 |
+| 中国大鲵 | [chinese-giant-salamander](../../src/data/species/chinese-giant-salamander.ts) | CR / 2020 | 均有候选 | 无 | 6 | 否 |
 | 金色箭毒蛙 | [golden-poison-frog](../../src/data/species/golden-poison-frog.ts) | EN / 2016 | 生态关系 | 无 | 6 | 否 |
 | 锈斑熊蜂 | [rusty-patched-bumble-bee](../../src/data/species/rusty-patched-bumble-bee.ts) | CR / 2014 | 觅食过程、生态关系 | 无 | 6 | 否 |
 | 帝王蝶 | [monarch-butterfly](../../src/data/species/monarch-butterfly.ts) | LC / 2021 | 均有候选 | 无 | 6 | 否 |
 | 鹿角珊瑚 | [staghorn-coral](../../src/data/species/staghorn-coral.ts) | CR / 2021 | 活动与交流 | 无 | 6 | 否 |
-| 海月水母 | [moon-jelly](../../src/data/species/moon-jelly.ts) | NE / 未记录或不适用 | 活动与交流、生态关系 | 无 | 6 | 否 |
+| 海月水母 | [moon-jelly](../../src/data/species/moon-jelly.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 弧边招潮蟹 | [bowed-fiddler-crab](../../src/data/species/bowed-fiddler-crab.ts) | NE / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
-| 中华穿山甲 | [chinese-pangolin](../../src/data/species/chinese-pangolin.ts) | CR / 2019 | 生态关系 | 无 | 6 | 否 |
-| 儒艮 | [dugong](../../src/data/species/dugong.ts) | VU / 2015 | 生态关系 | 无 | 6 | 否 |
+| 中华穿山甲 | [chinese-pangolin](../../src/data/species/chinese-pangolin.ts) | CR / 2019 | 均有候选 | 无 | 6 | 否 |
+| 儒艮 | [dugong](../../src/data/species/dugong.ts) | VU / 2015 | 均有候选 | 无 | 6 | 否 |
 | 白犀 | [white-rhinoceros](../../src/data/species/white-rhinoceros.ts) | NT / 2020 | 均有候选 | 无 | 6 | 否 |
-| 褐喉树懒 | [brown-throated-sloth](../../src/data/species/brown-throated-sloth.ts) | LC / 2022 | 生态关系 | 无 | 6 | 否 |
+| 褐喉树懒 | [brown-throated-sloth](../../src/data/species/brown-throated-sloth.ts) | LC / 2022 | 均有候选 | 无 | 6 | 否 |
 | 欧亚河狸 | [eurasian-beaver](../../src/data/species/eurasian-beaver.ts) | LC / 2016 | 均有候选 | 无 | 6 | 否 |
 | 高原鼠兔 | [plateau-pika](../../src/data/species/plateau-pika.ts) | LC / 2016 | 均有候选 | 无 | 6 | 否 |
 | 中华菊头蝠 | [chinese-rufous-horseshoe-bat](../../src/data/species/chinese-rufous-horseshoe-bat.ts) | LC / 2019 | 生态关系 | 无 | 6 | 否 |
 | 中华鲟 | [chinese-sturgeon](../../src/data/species/chinese-sturgeon.ts) | CR / 2019 | 活动与交流、生态关系 | 无 | 6 | 否 |
-| 西印度洋矛尾鱼 | [coelacanth](../../src/data/species/coelacanth.ts) | CR / 2000 | 生态关系 | 无 | 6 | 否 |
-| 虎 | [tiger](../../src/data/species/tiger.ts) | EN / 2021 | 生态关系 | 无 | 6 | 否 |
-| 海獭 | [sea-otter](../../src/data/species/sea-otter.ts) | EN / 2020 | 生态关系 | 无 | 6 | 否 |
+| 西印度洋矛尾鱼 | [coelacanth](../../src/data/species/coelacanth.ts) | CR / 2000 | 均有候选 | 无 | 6 | 否 |
+| 虎 | [tiger](../../src/data/species/tiger.ts) | EN / 2021 | 均有候选 | 无 | 6 | 否 |
+| 海獭 | [sea-otter](../../src/data/species/sea-otter.ts) | EN / 2020 | 均有候选 | 无 | 6 | 否 |
 | 川金丝猴 | [golden-snub-nosed-monkey](../../src/data/species/golden-snub-nosed-monkey.ts) | EN / 2015 | 生态关系 | 无 | 6 | 否 |
 | 藏羚 | [tibetan-antelope](../../src/data/species/tibetan-antelope.ts) | NT / 2016 | 生态关系 | 无 | 6 | 否 |
 | 亚洲象 | [asian-elephant](../../src/data/species/asian-elephant.ts) | EN / 2019 | 均有候选 | 无 | 6 | 否 |
-| 针鼹 | [short-beaked-echidna](../../src/data/species/short-beaked-echidna.ts) | LC / 2015 | 生态关系 | 无 | 6 | 否 |
+| 针鼹 | [short-beaked-echidna](../../src/data/species/short-beaked-echidna.ts) | LC / 2015 | 均有候选 | 无 | 6 | 否 |
 | 长江江豚 | [yangtze-finless-porpoise](../../src/data/species/yangtze-finless-porpoise.ts) | CR / 2012 | 生态关系 | 无 | 6 | 否 |
-| 朱鹮 | [crested-ibis](../../src/data/species/crested-ibis.ts) | EN / 2018 | 生态关系 | 无 | 6 | 否 |
-| 丹顶鹤 | [red-crowned-crane](../../src/data/species/red-crowned-crane.ts) | VU / 2021 | 生态关系 | 无 | 6 | 否 |
+| 朱鹮 | [crested-ibis](../../src/data/species/crested-ibis.ts) | EN / 2018 | 均有候选 | 无 | 6 | 否 |
+| 丹顶鹤 | [red-crowned-crane](../../src/data/species/red-crowned-crane.ts) | VU / 2021 | 均有候选 | 无 | 6 | 否 |
 | 金雕 | [golden-eagle](../../src/data/species/golden-eagle.ts) | LC / 2021 | 生态关系 | 无 | 6 | 否 |
 | 游隼 | [peregrine-falcon](../../src/data/species/peregrine-falcon.ts) | LC / 2021 | 生态关系 | 无 | 6 | 否 |
-| 雪鸮 | [snowy-owl](../../src/data/species/snowy-owl.ts) | VU / 2021 | 生态关系 | 无 | 6 | 否 |
+| 雪鸮 | [snowy-owl](../../src/data/species/snowy-owl.ts) | VU / 2021 | 均有候选 | 无 | 6 | 否 |
 | 绿孔雀 | [green-peafowl](../../src/data/species/green-peafowl.ts) | EN / 2018 | 生态关系 | 无 | 6 | 否 |
 | 北极燕鸥 | [arctic-tern](../../src/data/species/arctic-tern.ts) | LC / 2018 | 生态关系 | 无 | 6 | 否 |
 | 非洲鸵鸟 | [african-ostrich](../../src/data/species/african-ostrich.ts) | LC / 2025 | 生态关系 | 无 | 6 | 否 |
 | 喙头蜥 | [tuatara](../../src/data/species/tuatara.ts) | LC / 2019 | 生态关系 | 无 | 6 | 否 |
 | 尼罗鳄 | [nile-crocodile](../../src/data/species/nile-crocodile.ts) | LC / 2017 | 生态关系 | 无 | 6 | 否 |
-| 棱皮龟 | [leatherback-turtle](../../src/data/species/leatherback-turtle.ts) | VU / 2013 | 生态关系 | 无 | 6 | 否 |
-| 海鬣蜥 | [marine-iguana](../../src/data/species/marine-iguana.ts) | VU / 2019 | 生态关系 | 无 | 6 | 否 |
-| 非洲巨蛙 | [goliath-frog](../../src/data/species/goliath-frog.ts) | EN / 2018 | 生态关系 | 无 | 6 | 否 |
+| 棱皮龟 | [leatherback-turtle](../../src/data/species/leatherback-turtle.ts) | VU / 2013 | 均有候选 | 无 | 6 | 否 |
+| 海鬣蜥 | [marine-iguana](../../src/data/species/marine-iguana.ts) | VU / 2019 | 均有候选 | 无 | 6 | 否 |
+| 非洲巨蛙 | [goliath-frog](../../src/data/species/goliath-frog.ts) | EN / 2018 | 均有候选 | 无 | 6 | 否 |
 | 厦门文昌鱼 | [belchers-lancelet](../../src/data/species/belchers-lancelet.ts) | NE / 未记录或不适用 | 活动与交流、生态关系 | 无 | 6 | 否 |
 | 海七鳃鳗 | [sea-lamprey](../../src/data/species/sea-lamprey.ts) | LC / 2022 | 生态关系 | 无 | 6 | 否 |
-| 巨骨舌鱼 | [arapaima](../../src/data/species/arapaima.ts) | DD / 1996 | 生态关系 | 无 | 6 | 否 |
-| 大西洋蓝鳍金枪鱼 | [atlantic-bluefin-tuna](../../src/data/species/atlantic-bluefin-tuna.ts) | LC / 2021 | 生态关系 | 无 | 6 | 否 |
+| 巨骨舌鱼 | [arapaima](../../src/data/species/arapaima.ts) | DD / 1996 | 均有候选 | 无 | 6 | 否 |
+| 大西洋蓝鳍金枪鱼 | [atlantic-bluefin-tuna](../../src/data/species/atlantic-bluefin-tuna.ts) | LC / 2021 | 均有候选 | 无 | 6 | 否 |
 | 大弹涂鱼 | [great-blue-spotted-mudskipper](../../src/data/species/great-blue-spotted-mudskipper.ts) | VU / 2024 | 均有候选 | 无 | 6 | 否 |
-| 中华鲎 | [chinese-horseshoe-crab](../../src/data/species/chinese-horseshoe-crab.ts) | EN / 2018 | 活动与交流 | 无 | 6 | 否 |
+| 中华鲎 | [chinese-horseshoe-crab](../../src/data/species/chinese-horseshoe-crab.ts) | EN / 2018 | 均有候选 | 无 | 6 | 否 |
 | 巨人捕鸟蛛 | [goliath-birdeater](../../src/data/species/goliath-birdeater.ts) | NE / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
 | 中华大刀螳 | [chinese-mantis](../../src/data/species/chinese-mantis.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
-| 七星瓢虫 | [seven-spotted-ladybird](../../src/data/species/seven-spotted-ladybird.ts) | NE / 未记录或不适用 | 活动与交流 | 无 | 6 | 否 |
+| 七星瓢虫 | [seven-spotted-ladybird](../../src/data/species/seven-spotted-ladybird.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 皇帝蜻蜓 | [emperor-dragonfly](../../src/data/species/emperor-dragonfly.ts) | LC / 2015 | 身体构造、活动与交流、生态关系 | 无 | 6 | 否 |
-| 家蚕 | [domestic-silkworm](../../src/data/species/domestic-silkworm.ts) | NE / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
+| 家蚕 | [domestic-silkworm](../../src/data/species/domestic-silkworm.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 南极磷虾 | [antarctic-krill](../../src/data/species/antarctic-krill.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
-| 椰子蟹 | [coconut-crab](../../src/data/species/coconut-crab.ts) | VU / 2018 | 生态关系 | 无 | 6 | 否 |
-| 鹦鹉螺 | [chambered-nautilus](../../src/data/species/chambered-nautilus.ts) | NE / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
+| 椰子蟹 | [coconut-crab](../../src/data/species/coconut-crab.ts) | VU / 2018 | 均有候选 | 无 | 6 | 否 |
+| 鹦鹉螺 | [chambered-nautilus](../../src/data/species/chambered-nautilus.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 普通章鱼 | [common-octopus](../../src/data/species/common-octopus.ts) | LC / 2016 | 均有候选 | 无 | 6 | 否 |
 | 大西洋海神海蛞蝓 | [atlantic-blue-sea-slug](../../src/data/species/atlantic-blue-sea-slug.ts) | NE / 未记录或不适用 | 活动与交流、生态关系 | 无 | 6 | 否 |
-| 巨砗磲 | [giant-clam](../../src/data/species/giant-clam.ts) | CR / 2024 | 活动与交流 | 无 | 6 | 否 |
+| 巨砗磲 | [giant-clam](../../src/data/species/giant-clam.ts) | CR / 2024 | 均有候选 | 无 | 6 | 否 |
 | 僧帽水母 | [portuguese-man-of-war](../../src/data/species/portuguese-man-of-war.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 棘冠海星 | [crown-of-thorns-starfish](../../src/data/species/crown-of-thorns-starfish.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 仿刺参 | [japanese-sea-cucumber](../../src/data/species/japanese-sea-cucumber.ts) | EN / 2010 | 生态关系 | 无 | 6 | 否 |
 | 巨蚯蚓 | [giant-gippsland-earthworm](../../src/data/species/giant-gippsland-earthworm.ts) | EN / 2013 | 觅食过程、生态关系 | 无 | 6 | 否 |
 | 土豚 | [aardvark](../../src/data/species/aardvark.ts) | LC / 2014 | 均有候选 | 无 | 6 | 否 |
 | 星鼻鼹 | [star-nosed-mole](../../src/data/species/star-nosed-mole.ts) | LC / 2016 | 生态关系 | 无 | 6 | 否 |
-| 鸮鹦鹉 | [kakapo](../../src/data/species/kakapo.ts) | CR / 2018 | 生态关系 | 无 | 6 | 否 |
+| 鸮鹦鹉 | [kakapo](../../src/data/species/kakapo.ts) | CR / 2018 | 均有候选 | 无 | 6 | 否 |
 | 麝雉 | [hoatzin](../../src/data/species/hoatzin.ts) | LC / 2024 | 生态关系 | 无 | 6 | 否 |
 | 扬子鳄 | [chinese-alligator](../../src/data/species/chinese-alligator.ts) | CR / 2017 | 生态关系 | 无 | 6 | 否 |
 | 美国毒蜥 | [gila-monster](../../src/data/species/gila-monster.ts) | NT / 2007 | 生态关系 | 无 | 6 | 否 |
@@ -194,7 +194,7 @@
 | 大白鲨 | [great-white-shark](../../src/data/species/great-white-shark.ts) | VU / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
 | 东方蜜蜂 | [eastern-honey-bee](../../src/data/species/eastern-honey-bee.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 双斑蟋蟀 | [two-spotted-cricket](../../src/data/species/two-spotted-cricket.ts) | LC / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
-| 独角仙 | [japanese-rhinoceros-beetle](../../src/data/species/japanese-rhinoceros-beetle.ts) | NE / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
+| 独角仙 | [japanese-rhinoceros-beetle](../../src/data/species/japanese-rhinoceros-beetle.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 枯叶蛱蝶 | [orange-oakleaf](../../src/data/species/orange-oakleaf.ts) | NE / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
 | 红胸水萤 | [heike-firefly](../../src/data/species/heike-firefly.ts) | NE / 未记录或不适用 | 繁殖与成长、生态关系 | 无 | 6 | 否 |
 | 穴兔 | [european-rabbit](../../src/data/species/european-rabbit.ts) | EN / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
@@ -208,7 +208,7 @@
 | 小蓝企鹅 | [little-blue-penguin](../../src/data/species/little-blue-penguin.ts) | LC / 未记录或不适用 | 活动与交流、生态关系 | 无 | 6 | 否 |
 | 亚达伯拉象龟 | [aldabra-giant-tortoise](../../src/data/species/aldabra-giant-tortoise.ts) | VU / 未记录或不适用 | 觅食过程、繁殖与成长、生态关系 | 无 | 6 | 否 |
 | 黄海马 | [yellow-seahorse](../../src/data/species/yellow-seahorse.ts) | VU / 2012 | 生态关系 | 无 | 6 | 否 |
-| 普通海星 | [common-starfish](../../src/data/species/common-starfish.ts) | NE / 未记录或不适用 | 觅食过程、繁殖与成长、生态关系 | 无 | 6 | 否 |
+| 普通海星 | [common-starfish](../../src/data/species/common-starfish.ts) | NE / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 海象 | [walrus](../../src/data/species/walrus.ts) | VU / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
 | 大斑啄木鸟 | [great-spotted-woodpecker](../../src/data/species/great-spotted-woodpecker.ts) | LC / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
 | 切叶蚁 | [leafcutter-ant](../../src/data/species/leafcutter-ant.ts) | NE / 未记录或不适用 | 活动与交流、繁殖与成长 | 无 | 6 | 否 |
@@ -728,10 +728,10 @@
 | 白鹡鸰 | [white-wagtail](../../src/data/species/white-wagtail.ts) | LC / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
 | 南美白对虾 | [whiteleg-shrimp](../../src/data/species/whiteleg-shrimp.ts) | NE / 未记录或不适用 | 觅食过程、生态关系 | 无 | 6 | 否 |
 | 黄脚胡蜂 | [yellow-legged-hornet](../../src/data/species/yellow-legged-hornet.ts) | NE / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
-| 渡渡鸟 | [dodo](../../src/data/species/dodo.ts) | EX / 2016 | 觅食过程、繁殖与成长、生态关系 | 无 | 6 | 否 |
+| 渡渡鸟 | [dodo](../../src/data/species/dodo.ts) | EX / 2016 | 均有候选 | 无 | 6 | 否 |
 | 罗德里格斯孤鸽 | [rodrigues-solitaire](../../src/data/species/rodrigues-solitaire.ts) | EX / 2016 | 繁殖与成长、生态关系 | 无 | 6 | 否 |
-| 旅鸽 | [passenger-pigeon](../../src/data/species/passenger-pigeon.ts) | EX / 2016 | 生态关系 | 无 | 6 | 否 |
-| 大海雀 | [great-auk](../../src/data/species/great-auk.ts) | EX / 2016 | 生态关系 | 无 | 6 | 否 |
+| 旅鸽 | [passenger-pigeon](../../src/data/species/passenger-pigeon.ts) | EX / 2016 | 均有候选 | 无 | 6 | 否 |
+| 大海雀 | [great-auk](../../src/data/species/great-auk.ts) | EX / 2016 | 均有候选 | 无 | 6 | 否 |
 | 袋狼 | [thylacine](../../src/data/species/thylacine.ts) | EX / 2012 | 生态关系 | 无 | 6 | 否 |
 | 斯特勒海牛 | [stellers-sea-cow](../../src/data/species/stellers-sea-cow.ts) | EX / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
 | 大角鹿 | [giant-deer](../../src/data/species/giant-deer.ts) | EX / 未记录或不适用 | 繁殖与成长、生态关系 | 无 | 6 | 否 |
@@ -758,8 +758,8 @@
 | 芬氏鸭 | [finschs-duck](../../src/data/species/finschs-duck.ts) | EX / 未记录或不适用 | 繁殖与成长、生态关系 | 无 | 6 | 否 |
 | 南岛巨鹅 | [south-island-goose](../../src/data/species/south-island-goose.ts) | EX / 未记录或不适用 | 生态关系 | 无 | 6 | 否 |
 | 南岛厚嘴鹤 | [south-island-adzebill](../../src/data/species/south-island-adzebill.ts) | EX / 未记录或不适用 | 繁殖与成长、生态关系 | 无 | 6 | 否 |
-| 霸王龙 | [tyrannosaurus-rex](../../src/data/species/tyrannosaurus-rex.ts) | EX / 未记录或不适用 | 繁殖与成长、生态关系 | 无 | 6 | 否 |
-| 三角龙 | [triceratops-horridus](../../src/data/species/triceratops-horridus.ts) | EX / 未记录或不适用 | 觅食过程、繁殖与成长、生态关系 | 无 | 6 | 否 |
+| 霸王龙 | [tyrannosaurus-rex](../../src/data/species/tyrannosaurus-rex.ts) | EX / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
+| 三角龙 | [triceratops-horridus](../../src/data/species/triceratops-horridus.ts) | EX / 未记录或不适用 | 均有候选 | 无 | 6 | 否 |
 | 装甲剑龙 | [stegosaurus-stenops](../../src/data/species/stegosaurus-stenops.ts) | EX / 未记录或不适用 | 繁殖与成长、生态关系 | 无 | 6 | 否 |
 | 巨型腕龙 | [brachiosaurus-altithorax](../../src/data/species/brachiosaurus-altithorax.ts) | EX / 未记录或不适用 | 繁殖与成长、生态关系 | 无 | 6 | 否 |
 | 卡内基梁龙 | [diplodocus-carnegii](../../src/data/species/diplodocus-carnegii.ts) | EX / 未记录或不适用 | 繁殖与成长、生态关系 | 无 | 6 | 否 |

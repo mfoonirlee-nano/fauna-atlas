@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/seven-spotted-ladybird.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -332,6 +333,7 @@ const profile = {
       '红色鞘翅上通常排列七枚黑斑，成虫与幼虫追踪蚜虫，也会利用其他小型猎物和替代食物。',
     description:
       '七星瓢虫是瓢虫科瓢虫属的捕食性甲虫。标准成虫的红橙色鞘翅上有七枚黑斑：左右各三枚，另有一枚跨越鞘翅缝；斑数不记录年龄，个体也会出现斑纹融合。硬化鞘翅保护折叠的膜质后翅，飞行时才向两侧抬起。它经历卵、四龄幼虫、蛹和成虫的完全变态，幼虫与成虫都以蚜虫为重要食物。受扰时，腿部关节会渗出含瓢虫素的黄色血淋巴。它原生于古北界，在北美属于引入种；IUCN 尚未评估本种，CITES 当前未列入，全球趋势未知。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'seven-spots-not-seven-certainties',
@@ -498,7 +500,7 @@ const profile = {
     sources: SEVEN_SPOTTED_LADYBIRD_SOURCES,
     featured: true,
     publishedAt: SEVEN_SPOTTED_LADYBIRD_CONTENT_DATE,
-    updatedAt: SEVEN_SPOTTED_LADYBIRD_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

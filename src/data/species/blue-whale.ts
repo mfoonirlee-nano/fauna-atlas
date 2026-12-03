@@ -1,10 +1,9 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/blue-whale.js';
 import { CONTENT_DATE, animalTaxonomy, conservation, taxon } from './shared.js';
 
 const BLUE_WHALE_SOURCE_DATE = '2026-08-18' as const;
-
-const BLUE_WHALE_CONTENT_DATE = '2026-08-18' as const;
 
 const BLUE_WHALE_SOURCES = [
   {
@@ -207,6 +206,7 @@ const profile = {
     summary: '蓝鲸是现生体型最大的动物，会冲向密集的磷虾群并张口吞入。研究者通过不同海域的歌声类型和远距离录音，了解分散的种群。',
     description:
       '蓝鲸的不同海区种群有各自的歌型、移动节律和恢复情况，现行分类承认北方、南极、侏儒与北印度洋四个亚种。工业捕鲸曾使全球数量大幅减少。IUCN 记录总体趋势上升，但估计成熟个体仍只有约 5,000 至 15,000 只。船撞、渔具缠绕，以及需要继续研究的噪声和气候压力，会给各海区种群带来不同程度的风险。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'ocean-giant',
@@ -367,7 +367,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: CONTENT_DATE,
-    updatedAt: BLUE_WHALE_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

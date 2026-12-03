@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/blue-whale/throat-pleats-and-baleen.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "377e0d3bc641789d67289d272959080a07de6b1e48a922b43f2e195960e81524",
+    "bytes": 50178
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-05a623e4-0633-4eee-b8c4-f472da63bd0b.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "585f666b6c9e977906c898f58c0c0eeaed2d19237df87e5dbf4ffa72eae8a2aa",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "BW1",
+      "title": "NOAA Fisheries — Blue Whale",
+      "url": "https://www.fisheries.noaa.gov/species/blue-whale?page=1"
+    },
+    {
+      "id": "BW2",
+      "title": "NOAA Fisheries — Recovery Plan for the Blue Whale",
+      "url": "https://repository.library.noaa.gov/view/noaa/27399/noaa_27399_DS1.pdf"
+    },
+    {
+      "id": "BW3",
+      "title": "Goldbogen et al. 2011 — Mechanics and energetics of blue whale lunge feeding",
+      "url": "https://doi.org/10.1242/jeb.048157"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料并目视检查源 PNG 及转换后的 WebP，核对尺寸、字节和 SHA-256。",
+    "reviewer": "本次助手完成资料对照与目视检查，独立专业复核与亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左侧为一头闭口的完整蓝灰色蓝鲸。浅色腹侧自下颌向后有可辨认的长褶，背鳍低矮且靠后。",
+      "右侧单独放大少量垂挂的鲸须板，板侧有细毛。放大图明确分离于鲸体，以免误认解剖位置。",
+      "两幅示意在源图和 WebP 中均未被裁切，喉褶和鲸须细毛的教学对照仍清楚。"
+    ],
+    "limitations": [
+      "全身外形与鲸须放大图的比例各自独立，鲸须板、喉部褶纹的数量和长度均不能用图测量。",
+      "画面呈现静态闭口外形与鲸须结构，取食动作和滤水过程由正文解释。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-d322957e-ea31-478e-b598-e1ba7f0c1864.png",
+      "sha256": "397508cf93767b59f844a43593dff0d0c36c8cc78c250fea69f4fafb6b2ff19e",
+      "decision": "replaced",
+      "reason": "初稿的吻端和鲸须板靠近画面边缘，尾鳍和放大图间距太小。返修增大外边距和两幅示意之间的留白。",
+      "prompt": "Create a single landscape 3:2 natural-history educational illustration for ages 6–12 on warm ivory paper with refined fine ink contours and restrained soft blue-gray watercolor. The illustration explains exterior features of a blue whale (Balaenoptera musculus) and the shape of its baleen. Keep two separate clearly different representations within generous warm paper margins: LEFT two-thirds, one complete natural adult blue whale, head facing left and shown in a slightly low side view, mouth CLOSED, long blue-gray mottled streamlined trunk and broad low U-shaped head (broad blunt rostrum front distinctly wider than a fin whale); throat has many fine parallel lengthwise pleats running from under the lower jaw backwards along front belly; short pointed pectoral flippers, small rear-set low curved dorsal fin and flat horizontal flukes shown by perspective. A single whale only, wholly within paper. RIGHT one clearly separate large simple inset without circle or connective line: a short row of 6–8 dark tapering overlapping keratin baleen plates suspended from one small piece of pale upper jaw tissue, with very fine fringes on the inner edge, all plates dangling downward, like long flattened tapered triangular strips, close together, comb fringes rather than teeth; no other body parts and no prey drawn. Leave plenty of blank space between animal and inset, enough to distinguish scale and content. No numbers, words, labels, caption, lines that point to anything, typography, logo, signature, photography, tooth shapes, whale tail held vertical, knobby humpback flippers, humpback song symbols, splash or bubbles. Muted limited palette, clear contrast, scholarly marine museum teaching book appearance. Closed mouth means no baleen visible on the full whale; the isolated plates are the only place baleen is visible."
+    }
+  ],
+  "prompt": "Polish this blue whale natural-history teaching plate. Keep both existing views (one closed-mouth complete blue whale with pleats and one separate short row of fringed baleen), excellent thin ink and soft blue-gray watercolor on ivory paper and the unlabelled 3:2 layout. Zoom out the whole artwork, to leave at least 9% of the canvas as unmarked paper on the left and the right. Add noticeably more blank paper between the right endpoint of the blue whale's tail and inset; they should look fully separate. Keep a realistic narrow streamlined whale with broad flat head and the same small far-back dorsal fin. Throat pleats should be very simple longitudinal parallel grooves ONLY on the ventral throat and front belly below the eye-to-flipper area, not tracing rings around the eye, going across the side, or reaching the tail. Whale closes its mouth, use the original elegant gray-blue mottling and paddle-shaped lateral flippers, maintain horizontally flattened twin flukes. The baleen stays dark with fine soft inner bristle fringes under a small isolated upper gum section. No new wildlife, inset border, anatomically impossible organs, labels, arrows, logo, numbers or decoration. Both views must be well inside the canvas, neither very close to its edge."
+}

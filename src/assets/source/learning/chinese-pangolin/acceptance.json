@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/chinese-pangolin/scales-and-digging-claws.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "69b372b57f820ad1fbb312bfd5b6bd3c5c16ed4bbde70cb3612d5e5bc37e207f",
+    "bytes": 172270
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-850dfa4b-d8fb-4a98-88be-c1210faf9691.png",
+    "sha256": "aa3ed60c307f0101690f1dd837b7f56a9ca185bb6933078335f84ea021a747ed",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "香港渔农自然护理署：中华穿山甲物种行动计划，第 2.2 和 2.3 节",
+      "url": "https://www.afcd.gov.hk/english/conservation/Con_hkbsap/bsap2016/files/Chinese_Pangolin_SAP_Dec2019.pdf"
+    },
+    {
+      "id": "P2",
+      "title": "Communications Biology：南喜马拉雅穿山甲分类研究与比较形态",
+      "url": "https://doi.org/10.1038/s42003-026-10314-9"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "尖鼻吻、小圆耳、覆鳞的弓背、尾巴和裸露腹侧均可辨认。",
+      "圆形放大框对应背部，可辨认覆盖相邻鳞片的边缘。",
+      "前爪粗而弯，贴着松土，图中可见部分中央长爪。"
+    ],
+    "limitations": [
+      "图示用来观察鳞片叠覆和弯爪形状。圆框未按统一比例绘制，泥土遮住了部分趾。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "An original scientific natural-history illustration for a Chinese children's encyclopedia, ages 6–12. Landscape 3:2 image, 1536 by 1024 if possible. Warm pale ivory paper, exact fine pencil and ink with translucent restrained natural watercolors. Museum-quality realistic zoological artwork. Clear silhouettes, simple neutral grounds and enough whitespace, no frame, no lettering, numbers or labels, no logos or watermarks. Leave comfortable margins. No photorealism, no cartoon faces. Teaching theme: scale armor and front digging claws of the Chinese pangolin, Manis pentadactyla. One large whole adult Chinese pangolin on the left, natural lower side view with its slightly raised shoulders, slender pointed tapering muzzle, small distinct rounded ear, long entire gently curved tapering tail shorter than the head-body length. The brow and cheeks are mostly bare and darker, eyes small. Broad flattened roof-tile scales are brown, arranged in diagonally overlapping rows down the arched back and along the tail, each narrow base tucked underneath the preceding row, visible rounded/pointed distal edges facing back toward tail. The belly near ground is naked brown-gray skin with sparse tiny hairs. The nearer front paw rests in soft bare soil with a believable small clustered group of downward-curving keratin claws, the central claws longer; some toes naturally obscured by soil and perspective. It may scratch a tiny indentation in the dirt, body stable. Upper right a single clear circular magnified swatch of the same back scales in 3 staggered overlapping rows, a modest dotted leader from the flank, no words. This is a surface swatch, not sectioned skin or a reptilian skin pattern. Lower right stays airy. Do not add armor to face or belly, a second animal, thorn spines, teeth, a tongue, large insect, jewelry or contrived action. No six-finger feet. Focus on the relationship between overlapping plates and broad digging claws, with the animal filling most of the page.",
+  "revisions": []
+}

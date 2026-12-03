@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/great-auk/bill-and-wing.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "78c3ce11de24750ea5596268206bd3da52f8f246dc3bb23bd849240274161c56",
+    "bytes": 129988
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-7af63fef-22a4-43b0-bb32-ae38099dabae.png",
+    "sha256": "81fc887cddd49864e3ac4c29bd712a1d4b3c355b1323de294a2c19843472da9b",
+    "retention": "临时转换副本验收后删除。工具生成的原文件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "A1",
+      "title": "Natural History Museum: When worlds collide, the lesson of the great auk",
+      "url": "https://www.nhm.ac.uk/discover/worlds-collide-great-auk.html"
+    },
+    {
+      "id": "A2",
+      "title": "University of Michigan Museum of Zoology: Pinguinus impennis",
+      "url": "https://animaldiversity.org/accounts/Pinguinus_impennis/"
+    },
+    {
+      "id": "A3",
+      "title": "McGill University Archival Collections: Great Auk, drawing from an eighteenth-century specimen",
+      "url": "https://archivalcollections.library.mcgill.ca/index.php/great-auk"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视核对原始 PNG 及转换后的 WebP，并检查实际尺寸和哈希。",
+    "reviewer": "本次助手对照资料与目视核查。独立专业复核待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身图与头部放大图均采用带眼前白斑的繁殖羽，黑头、黑背与白腹界面清楚。",
+      "侧面粗厚黑喙的前部带弯曲沟纹。短翅贴近身体，可辨认局部飞羽轮廓，脚趾间有蹼。",
+      "头部细节单独放大，画面的身体轮廓和黑白羽色用于辨认大海雀。"
+    ],
+    "limitations": [
+      "画面是 AI 科学复原示意。眼斑形状、沟纹与羽毛细节随个体而异，局部不按比例。",
+      "尚未独立专业二审或亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-science teaching illustration of the extinct great auk Pinguinus impennis, 1536×1024 landscape 3:2. Museum children's field guide, soft warm ivory paper, precise fine pen line + restrained watercolor in charcoal, white and gently gray, elegant empty margins, no frames, no text, no title, numbers, glyphs, labels, watermark, scale bar, arrows or logo. Carefully grounded in preserved great auk study skins: this is an ALCID of the North Atlantic, not a penguin. LEFT a complete single breeding-plumage adult side view facing right, upright on a tiny faint rock wash, huge black head continuing into short thick black neck and flat black back, white clean breast and belly sharply separated from black throat without a penguin yellow cheek, no colored bill or ear patches. The most important species marker: ONE prominent clean white egg-shaped spot between bill base and eye on the visible side, the small DARK EYE is at the back edge of the white spot or distinctly just to the right of it from the bird's perspective looking head-on, i.e. IN LATERAL RIGHT-FACING VIEW the eye is to the LEFT/rear of the white oval. The crown, cheek behind eye and space above the bill's upper border remain dark black around the white patch; no ring around the eye and never put white patch at throat or behind eye. Massive obliquely high compressed black bill, deep at base, lower bill rising toward the tip and upper edge arched downward into a modest hook, conspicuous narrow vertical curved grooves etched near the front half of bill, subtle gray-black rather than pale stripes, no thick white bands and no orange color. WINGS: one raised dark feathered short wing visible on the adult's near flank, no penguin's long paddle. With a simple posture the short feathered outer wing appears like a compact flipper, with slender white trailing margin only if subtle, visibly far shorter than the body. Far wing is naturally occluded. Two dark-footed naturally webbed sets of three forward digits, one can overlap the other in true profile, not standing on toes; tail small dark and naturally attached. Right half: ONE separate right-facing enlarged head and bill ink-and-watercolor detail that faithfully matches the full figure, clearly shows the single white spot anterior to the small dark eye and bill grooves, no extra head or tail elsewhere. Strong contrast and generous separation, grounded look, no simulated museum specimen, no specimen base, no photoreal surface. Unmarked light paper only apart from animals and very small rock wash. No baby or eggs, no hunting action, no graphic effects."
+}

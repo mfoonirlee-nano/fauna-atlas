@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/moon-jelly.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const MOON_JELLY_SOURCE_DATE = '2026-08-21' as const;
@@ -215,6 +216,7 @@ const profile = {
     summary: '海月水母在北大西洋沿岸收缩伞体游动，生活史中还有附着在海底的水螅体阶段。过去人们把全球多种外形相似的水母都归入这个名字，如今需要重新分清物种范围。',
     description:
       '海月水母的透明伞下常见四枚马蹄形性腺、四条口腕与细密的伞缘触手。分散的神经网和通常八个缘感器协调脉动，伞体收缩推动身体，也把猎物带到捕获面。成体有性繁殖产生浮浪幼体，幼体附着成水螅体，再横裂释放碟状幼体。2021 年修订提出多种外形重叠的海月属物种，四枚马蹄形性腺只能提供辨识线索，确定物种常需结合地点、标本和 DNA。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'cryptic-identity',
@@ -349,6 +351,24 @@ const profile = {
     sources: [
       ...MOON_JELLY_SOURCES,
       {
+        title: 'Costello & Colin 1994 — Swimming currents and prey capture in Aurelia',
+        url: 'https://docs.rwu.edu/fcas_fp/106/',
+        kind: 'ecology',
+        accessedAt: '2026-12-03',
+      },
+      {
+        title: 'Orton 1922 — Feeding on plankton in Aurelia',
+        url: 'https://www.nature.com/articles/110178a0',
+        kind: 'ecology',
+        accessedAt: '2026-12-03',
+      },
+      {
+        title: 'SeaLifeBase — Aurelia aurita (assessment listing)',
+        url: 'https://www.sealifebase.se/summary/Aurelia-aurita',
+        kind: 'conservation',
+        accessedAt: '2026-12-03',
+      },
+      {
         title: '海月水母：描述与命名记录',
         url: 'https://www.marinespecies.org/aphia.php?id=135306&p=taxdetails',
         kind: 'taxonomy',
@@ -357,7 +377,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: MOON_JELLY_CONTENT_DATE,
-    updatedAt: MOON_JELLY_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

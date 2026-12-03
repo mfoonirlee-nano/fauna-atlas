@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/passenger-pigeon.js';
 
 const profile = {
   "id": "passenger-pigeon",
@@ -84,6 +85,7 @@ const profile = {
   ],
   "summary": "旅鸽曾在北美洲成群迁飞。长而尖的尾羽与翅膀，和现存标本一起留下了辨认线索。",
   "description": "旅鸽身体修长，翅尖和尾羽较尖。雄鸟胸部带红褐色，头背呈蓝灰色，雌鸟颜色较暗淡。图集采用雄鸟外观，不用同一种羽色代表雌雄及所有年龄。研究者可观察皮张、骨骼和历史文献。Martha 是一只雌鸟，封面采用雄鸟的羽色示意；生成图不声称描绘 Martha 本身，也不冒充其标本照片。",
+  "learning": learningProfile,
   "storySections": [
     {
       "key": "appearance",
@@ -248,7 +250,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

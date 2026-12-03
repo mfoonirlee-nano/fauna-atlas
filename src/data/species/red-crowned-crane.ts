@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/red-crowned-crane.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -227,6 +228,7 @@ const profile = {
       '丹顶鹤生活在东亚湿地，头顶的红色部分是裸露皮肤。大陆种群季节性迁徙，北海道种群则主要全年留居。',
     description:
       '丹顶鹤的一部分沿东亚湿地链迁徙，另一部分主要全年留居北海道。繁殖巢依赖稳定浅水，越冬活动连接潮滩、河流和农田。2024/25 冬季同步普查记录 5,887 只全龄个体，其中大陆迁徙种群 3,737 只、日本留居种群 2,150 只；IUCN 2021 年评估为易危、趋势下降，采用 2,000 至 2,650 只成熟个体估计，两个统计口径不能互换。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'two-annual-cycles',
@@ -389,7 +391,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: RED_CROWNED_CRANE_CONTENT_DATE,
-    updatedAt: RED_CROWNED_CRANE_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

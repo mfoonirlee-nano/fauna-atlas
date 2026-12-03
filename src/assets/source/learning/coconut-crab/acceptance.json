@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/coconut-crab/asymmetric-claws-and-armour.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d28065c6316c81af8b042673f0292839d54bac3159cf94190082b540d78767a5",
+    "bytes": 300304
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-4659d68a-d7e3-4995-99b9-42d378a1bee9.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "329f9652599eea1fdf85c143d88b0dc1e33f720eb04595d7efb6cdf406fbfda1",
+    "bytes": 3263773,
+    "retention": "验收后删除临时转换副本。生成 PNG 原文件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "C1",
+      "title": "Oka et al. 2016 — A Mighty Claw: Pinching Force of the Coconut Crab, Figure 1",
+      "url": "https://doi.org/10.1371/journal.pone.0166108",
+      "use": "外形参照依据图 1 的冲绳个体及凭证标本，核对螯指、两只螯的大小差和腹节硬甲。",
+      "visualInput": {
+        "file": "coconut-force-ref.png",
+        "sha256": "2e2a3358f4cd4b5440cc4591223c3ce48bc17382669d5b4b4319136164b2e0b0"
+      }
+    },
+    {
+      "id": "C2",
+      "title": "Parks Australia — Robber Crab",
+      "url": "https://christmasislandnationalpark.gov.au/discover/nature/animals/crabs/robber-crab/",
+      "use": "核对成体腹部硬化和陆上生活。Chris Bray 拍摄的照片作为环境和整体体型参考。",
+      "visualInput": {
+        "file": "coconut-park-ref.jpg",
+        "sha256": "9bcd4ccdfc29b8461051f782c7d2444e4f0fb0bb71ef885ce1e399977caaf4ec"
+      }
+    }
+  ],
+  "review": {
+    "method": "对照所列形态资料，目视检查生成 PNG 和转换后的 WebP，并核对运行图片解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "前方两只螯大小不同，各能辨认相对的两支螯指。",
+      "头胸后方的腹部有清楚的横向硬片，成体没有携带贝壳。",
+      "保留阶段性外形差别，图中没有测力仪或比例刻线。"
+    ],
+    "limitations": [
+      "用于对照螯和成体腹部外观，图姿不用于数足、估计夹力或推断各地种群的比例。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "A new original museum natural-history teaching illustration for children aged 6–12. Landscape 3:2, 1536x1024. Pale warm ivory paper, fine natural-history ink and restrained transparent watercolor, quiet open space, accurate believable morphology, all important structures wholly within the image. No text, numbers, arrows, decorative frames, signatures, logos or watermark. No photorealism. Do not replicate reference compositions exactly. ONE complete adult coconut crab Birgus latro in a slightly elevated almost dorsal frontal pose, oriented vertically with the head and the two front pincers LOW in the frame, abdomen and tail end at TOP. A correctly elongated bumpy broad carapace, laterally bulging oval hard segmented abdomen with curved transverse protective plates, abdomen NOT a spiral shell and not a long lobster tail. Show natural muted gray blue and earthy terracotta rust watercolor. Two strong claw-bearing arms project FORWARD on either side of the face, with adult LEFT claw (on viewer's RIGHT in head-on orientation) bulkier than right: a real large stocky two-fingered chela like the shape in the field photo, each claw one fixed stout finger and its single moving opposing finger with visibly joined hinge. A pair of small eyes on natural short stalks and slim antennae point ahead from the center of the face. Behind the pincer pair, two main pairs of long robust jointed walking legs fan to the sides; the third visible rear pair distinctly smaller and tucked near the abdomen as in the reference specimen, the minute last appendages under body need not be visible. No duplicate pincers, no added legs, do not render a leg from a pincer. Reef land crab broad gripping toes with no paddle. A little patterned leaf litter or muted soil wash only beneath crab. Avoid machinery, people, numbers or copied insets from the scientific ref, no coconut or object in claw, no limbs detached. Quiet readable silhouette, anatomically exact external claws and plates for structured comparison."
+}

@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/atlantic-bluefin-tuna.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const ATLANTIC_BLUEFIN_TUNA_SOURCE_DATE = '2026-08-27' as const;
@@ -340,6 +341,7 @@ const profile = {
       '北大西洋与地中海的巨型远洋金枪鱼，靠流线体型、区域性内温和广阔垂直活动范围穿行冷暖水团；全球 IUCN 无危不等于两个 ICCAT 管理种群均已完全恢复。',
     description:
       '大西洋蓝鳍金枪鱼有粗壮的纺锤形身体、蓝黑色背部、银白腹部、短胸鳍、红褐色第二背鳍和尾前的小型黄黑鳍。个体能跨越大西洋，也会潜至一千米以下；逆流热交换血管网让深层肌肉等区域保留代谢热，但并非全身恒温。地中海和西大西洋是两个主要繁殖区域，本种在暖水外海体外受精；新的仔鱼与电子标记研究又显示西侧产卵分布和两个来源群体的混合比传统二分法更复杂。IUCN 2021 全球等级为 LC、趋势未知。ICCAT 以 45°W 分设管理区并通过管理程序、配额、观察和电子渔获文件管制捕捞与贸易；本种当前未列入 CITES 附录。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'streamlined-ocean-giant',
@@ -518,7 +520,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: ATLANTIC_BLUEFIN_TUNA_CONTENT_DATE,
-    updatedAt: ATLANTIC_BLUEFIN_TUNA_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

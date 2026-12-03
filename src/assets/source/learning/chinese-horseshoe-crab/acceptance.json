@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/chinese-horseshoe-crab/tail-and-righting.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "58b0ca30c28fefa1b934d8e0935ffd0b51008a3579cb3b44d2210af755cbbb85",
+    "bytes": 102888
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e027952b-b496-4a62-81a9-ab50134b0782.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fbb7bb3695888d4ebda71e4ba3a8b5a5a407a6161ba348541f2a7262a49bffc7",
+    "retention": "临时转换副本验收后删除。工具生成的 PNG 原文件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "H1",
+      "title": "香港生物多样性资讯站 — Chinese Horseshoe Crab",
+      "url": "https://bih.gov.hk/en/fast-facts/iconic-species/index-id-14.html",
+      "use": "中华鲎物种照片与前壳、后体和尾剑描述。",
+      "visualInput": {
+        "filename": "hkbi-chinese-horseshoe-crab.jpg",
+        "sha256": "3fd8c309343195f121a1f0baa3b9cb6186aba0c6741275a8b61277b028f39a98"
+      }
+    },
+    {
+      "id": "H2",
+      "title": "香港渔农自然护理署 — What happens if a horseshoe crab is overturned?",
+      "url": "https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_hor/con_mar_hor_life/con_mar_hor_life_hap.html",
+      "use": "鲎翻过身时尾剑触地和身体侧滚的连续照片，物种形态以 H1 为准。",
+      "visualInput": {
+        "filename": "afcd-righting.jpg",
+        "sha256": "03a6faa3685dc82ea61bb6935cefbe4d770c8dce17bcc687af309ebb5f3ca94e",
+        "description": "由该页四张翻身参考照片排列成的临时参考板。"
+      }
+    }
+  ],
+  "review": {
+    "method": "对照所列形态和行为资料，分别目视检查源 PNG 和转换后的 WebP，并解码核对运行图尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左上可见马蹄形前壳、较小的带棘后体及完整尾剑。",
+      "右下可见从前壳侧缘和尾剑尖到同一沙面的两个接触处，步足位于前壳下方。",
+      "浅背景上没有遮住尖端的文字或标注。图注指向正确的接触点。"
+    ],
+    "limitations": [
+      "图只展示翻身中尾剑支撑的一刻，不按比例，附肢和棘的绘制不可用于计数或鉴定。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original scientific teaching plate for ages 6–12. Landscape exact 3:2, 1536 by 1024, broad breathing room, full-bleed warm ivory archival paper, subtle organic texture, precise fine brown-gray natural-history pen contours and restrained olive, warm gray and cool teal watercolor. Beautiful museum field guide, simple and very crisp; subject is biologically accurate and reads clearly from 400 pixels wide. No photorealism, no heavy borders, no photomanipulation or copied reference composition, no external decorative objects, no grid, no text, no labels, no lettering, no numerals, no signatures, logo or watermark. LEFT two-thirds: one complete adult Chinese horseshoe crab Tachypleus tridentatus shown dorsally with its head at upper left and fully visible tail pointing right, specifically use the first reference photograph for the species' observable anatomy. Large smooth broad horseshoe-shaped olive-brown prosomal carapace shields all limbs, with very small natural eyes, paired shallow ridges and smooth convex front margin; clearly joined smaller angular rear body with short tapered spines confined to its lateral margins. A long, straight, unsegmented triangular-section tail spike begins at center on the aft margin and narrows to one clean intact tip, no barb or hook. RIGHT a slightly smaller separate side/three-quarter instructional view of the same animal gently tilted partway over, showing how the tip of that single straight telson touches and braces against a short pale sand ground line. Use second reference series for righting posture (middle frame); hind body and base of tail remain physically attached. In the smaller view the carapace is resting on one SIDE edge, face not anthropomorphized, a few tucked limbs only, no anatomical detail of gills. Tail tilts downward as one straight solid spike to point of contact at far right; body is supported by shell EDGE and tail tip, not the rear of its broad shell. Little pale sand cues only under smaller view, otherwise ivory. No floating tail, human hands, true crab pincers, insect antennae, or arrows. Two alternate views clearly separate, no circles, no visible photo texture. Avoid drawing many prominent spines or using spine count as the teaching theme.",
+  "revisions": [
+    {
+      "reason": "初版小图的前壳接触位置像向前俯身。重新画为前壳侧缘触地、露出部分腹面并以尾剑末端辅助支撑的姿态。",
+      "input": {
+        "filename": "exec-ac52561c-3595-48c2-95e1-a7c742e30357.png",
+        "sha256": "4f3d248884a9270511347b076fec553c6b5e66d96d9164dd81d42c1fca52c1b5"
+      },
+      "prompt": "Edit the first provided original illustration. Keep the landscape 3:2 canvas, warm ivory natural paper, same understated natural-history ink and watercolor, arrangement, and exact large dorsal view on the left. Correct only the smaller SECOND view on the right to show a mechanically truthful sideways righting stage for a live Chinese horseshoe crab. Use the far-right lower photograph in the second image as the POSING, not stylistic, reference. Ground is a horizontal streak of sand. The animal is midway between UPSIDE DOWN and rolling on its LEFT shell margin, nearly on its side; several jointed ventral legs within the underside of the front shield clearly face the viewer and upward, with tips held above the ground, NOT standing normally on feet and NOT doing a straight forward nose-stand. Ground contact is the low LATERAL EDGE of the broad horseshoe shell a short distance left of center; show side roll with that shell tilted. The smaller rear section remains naturally attached behind the broad front shield. Draw ONE straight narrow triangular tail securely attached at the posterior joint, angled toward the right and downward like a diagonal prop. Its very tip clearly braces against the same flat sand level as the left SHELL SIDE rim. Two models remain separate; retain the large dorsal plate intact, and copy neither background details nor open legs from the photograph beyond correcting the anatomy and mechanics. Keep the smaller pose loose and easy to read; do not render countable tiny gills, injury, eyes facing both directions, claws above the dorsal shell, extra tail, arrows, text, letters or symbols. Preserve the elegant, restrained pencil and watercolor style.",
+      "result": "exec-e027952b-b496-4a62-81a9-ab50134b0782.png"
+    }
+  ]
+}

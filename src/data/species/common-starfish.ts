@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/common-starfish.js';
 
 const profile = {
   "id": "species-asterias-rubens",
@@ -101,6 +102,7 @@ const profile = {
   ],
   "summary": "普通海星通常有五条腕，腕下面的小管足帮助它附着和爬行。受伤或再生中的个体，腕数可能不同。",
   "description": '普通海星生活在岩石、砂砾等海底，也常见于贝床。它可以呈橙色、浅褐色或紫色，活动时腕能弯曲，腕尖有时向上翘。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'arms',
@@ -176,6 +178,7 @@ const profile = {
     }
   ],
   "sources": [
+    ...learningSources,
     {
       "title": "ADW — 普通海星分类与生活",
       "url": "https://animaldiversity.org/accounts/Asterias_rubens/",
@@ -269,7 +272,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

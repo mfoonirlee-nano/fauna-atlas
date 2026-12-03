@@ -1,10 +1,10 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/axolotl.js';
 import { CONTENT_DATE, animalTaxonomy, conservation, taxon } from './shared.js';
 
 const AXOLOTL_SOURCE_DATE = '2026-08-17' as const;
 
-const AXOLOTL_CONTENT_DATE = '2026-08-17' as const;
 
 const AXOLOTL_SOURCES = [
   {
@@ -133,6 +133,7 @@ const AXOLOTL_SOURCES = [
     kind: 'conservation',
     accessedAt: AXOLOTL_SOURCE_DATE,
   },
+  ...learningSources,
 ] as const satisfies readonly SpeciesSource[];
 
 const profile = {
@@ -327,9 +328,10 @@ const profile = {
       ],
     },
     sources: AXOLOTL_SOURCES,
+    learning: learningProfile,
     featured: true,
     publishedAt: CONTENT_DATE,
-    updatedAt: AXOLOTL_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

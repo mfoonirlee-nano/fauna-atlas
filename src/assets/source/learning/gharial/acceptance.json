@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/gharial/adult-snout-comparison.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "732415c8b0ebffb392bd69551a63a0514af7a9b7901c8732fad4bd3d5705227a",
+    "bytes": 224440
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-273d3ec2-cbb1-41ae-aa1a-c8abc93f3e83.png",
+    "sha256": "4cdbcc99ecbede61f025563c6bbc4a67222cd59f0001fd3bcda32211c60d8b1f",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "G1",
+      "title": "Gharial — Smithsonian’s National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/gharial"
+    },
+    {
+      "id": "G2",
+      "title": "Gharial — IUCN SSC Crocodile Specialist Group",
+      "url": "https://iucncsg.org/crocodylians/gavilis-gangeticus/"
+    }
+  ],
+  "review": {
+    "method": "参照列明的资料，分别目视核对生成 PNG 和 WebP 的教学部位。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两幅均为成年恒河鳄窄而长的吻，上图在吻端鼻孔附近呈壶状隆起，下图吻端平缓。",
+      "上下两图朝向相同，吻端互不遮挡，便于看壶状突起的位置。"
+    ],
+    "limitations": [
+      "用于比较成熟雄性与雌性的吻部形状。图中动物大小不按同一比例，牙齿也不用于计数。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 single uncluttered original natural history teaching plate for children ages 6–12, with warm ivory delicately textured drawing paper, fine museum naturalist ink contours and restrained transparent watercolor, realistic species-specific anatomy, generous bare paper around the subject, no words, numbers, captions, lettering, border, logo, magnification overlay or photographic effects. Compare ONLY two isolated dorsal three-quarter head-and-short-neck profiles of ADULT gharials Gavialis gangeticus facing LEFT, arranged in two clear rows, top mature male, bottom adult female. Slender extraordinarily long tapering jaws evenly straight rather than broad mugger alligator's snout. On the male only show one modest rounded hollow-pot-shaped natural ghara swelling right at the TIP of the upper snout, blending into the tip above the nose, not midway up the snout, not a horn or separate object. On the female upper snout tip is low and unbulged. Keep matched angles, body parts separated with generous open paper, anatomical proportions referenced to real living gharial heads. Muted dark olive and charcoal field scales, fine light variation, eyes towards rear of skull, wide-at-eyes but remarkably narrow forward jaws. Lips relaxed slightly open only if needed, small interlocking teeth appear as a neat tiny row and not long protruding saber fangs. No roaring, no aggressive pose, no second hump, no other species, no full landscape. Main objective is readable comparative location of the two long snouts and male ghara."
+}

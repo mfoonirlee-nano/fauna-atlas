@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/coconut-crab.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -339,6 +340,7 @@ const profile = {
       '现存最大的陆生节肢动物，也是成体不再背壳的陆寄居蟹亲属；极大个体可超过 4 千克、足展接近 1 米，陆生成体仍必须借海洋幼体完成生活史。',
     description:
       '椰子蟹 Birgus latro 属于十足目异尾类的陆寄居蟹科，不是短尾下目的“真蟹”，也不是所有现生蟹类中体型最大者。幼体在海中经历蚤状幼体和大眼幼体阶段，登陆时借用小型腹足类贝壳；幼蟹腹部硬化后弃壳，成体依靠钙化腹甲、强螯、鳃室肺、节水排泄和灵敏的空气嗅觉生活在热带岛屿森林。冲绳 29 只野生个体的最大实测夹力为 1,765.2 N；常见的 3,300 N 数字来自对 4 kg 假定个体的回归外推。全球 IUCN 在 2018 年评估本种为易危 A2cd+4cd，趋势下降；捕捞、森林和海岸生境丧失、道路碾压及入侵种使许多岛屿种群缩小或消失。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'hermit-relative-without-adult-shell',
@@ -522,7 +524,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: COCONUT_CRAB_CONTENT_DATE,
-    updatedAt: COCONUT_CRAB_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

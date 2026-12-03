@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/japanese-rhinoceros-beetle.js';
 
 const profile = {
   "id": "japanese-rhinoceros-beetle",
@@ -99,6 +100,7 @@ const profile = {
   ],
   "summary": "雄性独角仙用分叉的长头角伸到对手身下，再尝试把对手掀离树干。角力常发生在有树汁的地点，雌虫也会到这些位置取食。",
   "description": "独角仙属于金龟科，雄虫长有夸张的头角和较短的前胸角，雌虫没有这样的长角。幼虫是生活在腐殖质中的蛴螬，与树干上披着硬鞘翅的成虫外形不同。",
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'identity',
@@ -171,6 +173,7 @@ const profile = {
     }
   ],
   "sources": [
+    ...learningSources,
     {
       "title": "NCBI — 独角仙分类",
       "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=273928&mode=Info",
@@ -270,7 +273,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/marine-iguana/swimming-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "c27522a1be67f17d7f8c1dfa9706d8ad8825a2ee95ab3c0ce6ef73533e90efa9",
+    "bytes": 110488
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e0d7d978-3c74-4c43-944a-5f6e814426ec.png",
+    "sha256": "6d560a06124f2035678bbe5cec8f8837768865b0a46bc3d25c820c78d48bbbd1",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "M1",
+      "title": "Marine iguanas of the Galápagos — Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/shrinking-galapagos-marine-iguanas.html"
+    },
+    {
+      "id": "M2",
+      "title": "Wikelski & Trillmich — Foraging Strategies of the Galapagos Marine Iguana",
+      "url": "https://library.iucn-isg.org/documents/1994/Wikelski_1994_Behaviour.pdf"
+    }
+  ],
+  "review": {
+    "method": "参照列明的资料，分别目视核对生成 PNG 和 WebP 的教学部位。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "深色身体、短钝吻和背棘可辨认，尾部完整且由粗渐细。",
+      "靠近观察者的一侧可见前后脚收拢在身体旁，尾部的侧面轮廓清晰。"
+    ],
+    "limitations": [
+      "本图展示一个游泳姿势。没有用多个时刻或剖面表现摆尾动作和尾部断面，也无法从图上测量游速。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 single uncluttered original natural history teaching plate for children ages 6–12, with warm ivory delicately textured drawing paper, fine museum naturalist ink contours and restrained transparent watercolor, realistic species-specific anatomy, generous bare paper around the subject, no words, numbers, captions, lettering, border, logo, magnification overlay or photographic effects. One complete adult Galápagos marine iguana, Amblyrhynchus cristatus, swimming slowly underwater in strict side view angled just enough from above that the laterally compressed tail appears as a vertically deep narrow paddle-like muscular silhouette viewed from the side. Left-facing blunt iguana head with dark gray nearly black marine iguana scales, realistic short closed snout and flat brow, modest line of separate low triangular neck/dorsal spines that decrease behind shoulders, natural robust low trunk, four clawed limbs resting close to its sides while swimming, far limbs can be naturally hidden. One long muscular tail thicker/taller at base, flattened side-to-side, tapering gradually to its intact tip in a slight sideways swimming curve, visible end well inside image. No separate fish tail fin, sail, flipper, frill, horns, bright green land iguana colors, no above-water salt spray. Use isolated soft pale slate blue feathered underwater tint behind the black animal and broad ivory margins. This is a teaching view of true marine iguana tail and external form, no anatomy section, other animals, anatomy overlays, sea vegetation, complex scenery or arrows."
+}

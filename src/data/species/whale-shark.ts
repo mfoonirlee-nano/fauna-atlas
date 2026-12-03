@@ -1,10 +1,10 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/whale-shark.js';
 import { CONTENT_DATE, animalTaxonomy, conservation, taxon } from './shared.js';
 
 const WHALE_SHARK_SOURCE_DATE = '2026-08-16' as const;
 
-const WHALE_SHARK_CONTENT_DATE = '2026-08-16' as const;
 
 const WHALE_SHARK_SOURCES = [
   {
@@ -232,6 +232,7 @@ const profile = {
     ],
     summary: '鲸鲨是现生最大的鱼类，会随季节性食物变化在近岸与外洋之间移动。研究者能比对身上的斑纹，再次认出同一个体。',
     description: '鲸鲨是鲸鲨科唯一现生种。它以冲压滤食和口咽泵吸捕获浮游动物、鱼卵等食物，也会同化藻类来源物质；标记研究显示个体可跨越洋盆，偶发深潜记录更进入两千米以下。沿岸聚集多偏向未成熟雄性，而成年雌性、交配和产仔地点仍是生活史中的巨大空白。缓慢生长、晚熟，加上捕捞、兼捕与船舶碰撞，使其全球种群继续下降。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'identity',
@@ -377,6 +378,12 @@ const profile = {
     sources: [
       ...WHALE_SHARK_SOURCES,
       {
+        title: 'Florida Museum — Whale Shark',
+        url: 'https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/whale-shark/',
+        kind: 'general',
+        accessedAt: '2026-12-03',
+      },
+      {
         title: '鲸鲨：科学描述与命名资料',
         url: 'https://australian.museum/learn/animals/fishes/whale-shark-rhincodon-typus-smith-1828/',
         kind: 'taxonomy',
@@ -385,7 +392,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: CONTENT_DATE,
-    updatedAt: WHALE_SHARK_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

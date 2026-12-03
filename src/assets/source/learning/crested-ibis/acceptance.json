@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/crested-ibis/seasonal-plumage.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "670683d8ba921b0e1968431e0a5fdf1dff07ca88eab1ba688695db8900de196c",
+    "bytes": 61844
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-4524e729-69ea-47d4-bcf6-deb929f06d4f.png",
+    "sha256": "d75b42c7e29e6199acc0b94860faf7e1e4e0e4b2f02b1d5ac1c64ad17de9d8bf",
+    "retention": "临时转换副本验收后删除。工具生成的原文件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "I1",
+      "title": "Uchida: On the color change in Japanese Crested Ibis",
+      "url": "https://www.jstage.jst.go.jp/article/jyio1952/6/1-2/6_1-2_54/_article"
+    },
+    {
+      "id": "I2",
+      "title": "Bird Research: Crested Ibis",
+      "url": "https://www.bird-research.jp/1_shiryo/seitai/toki.pdf"
+    },
+    {
+      "id": "I3",
+      "title": "日本环境省：第 5 次日本红色名录朱鹮物种资料",
+      "url": "https://www.env.go.jp/nature/kisho/5th-rl-2026/BI0054_RDB5th.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视核对原始 PNG 及转换后的 WebP，并检查实际尺寸和哈希。",
+    "reviewer": "本次助手对照资料与目视核查。独立专业复核待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左右以接近的观察角度对照同种成鸟。左侧为非繁殖期，右侧灰色集中在头颈、肩与上背。",
+      "两侧均可辨认红色裸脸、后脑冠羽、向下弯的长喙和红腿。两只鸟各有一对正常站立的腿。",
+      "检查右侧浅色翼部和下体与灰色头颈仍能区分，淡粉色限于少量可见飞羽。"
+    ],
+    "limitations": [
+      "灰色深浅和边界是代表性教学示意。图中展示两个季节的成鸟外形，涂抹行为通过正文说明。",
+      "尚未独立专业二审或亲子试读。"
+    ]
+  },
+  "prompt": "Original children's science illustration focusing on two naturally occurring adult plumage phases of the crested ibis, Nipponia nippon. Landscape 3:2 exactly 1536x1024 if possible. Same coherent children's museum field-guide style across the plate: light warm ivory paper, clean restrained Chinese natural-history watercolor with fine pen, true to life, sparse ink marks, balanced margins and generous blank space. NO titles, labels, letters, symbols, guide lines, arrows, numbers, ticks, symbols, watermark, logo or photograph. Two full adult specimens alongside with ample blank separation, equal size, identical anatomically correct visible right-facing SIDE PROFILE posture and on same faint nearly blank ground wash. The pale adult on the LEFT in the nonbreeding phase has white head, slender crest of long narrow lance-shaped swept-back feathers down at the nape (not a furry tuft, upright crown or spoonbill crest), white long-neck and upper back, white body with a hint of salmon pink at folded flight feathers only. The breeding adult on the RIGHT of THE SAME SPECIES has a distinct charcoal gray wash on feathery crown, nape, neck and across the upper back/shoulder only. Folded wings, belly and lower body stay white, just the faint blush in flight feathers. Each has unmistakably the SAME visible scarlet-red bare skin across foreface around eye and along base of the very long, slim, gradually downward-curving black ibis bill with a narrowly red tip. Bill is round in section, not broad or spoon-ended, not short, no other red along the bill. The sharp downward curve is smooth not sharply hooked. Both have two slender medium-length red wading legs and toes, distinctly not a stork or crane. Real body proportions of the crested ibis, compact balanced body, slightly arched neck that does not form a dramatically elongated S. Red eye/face stays red in both. Both adults unique rather than mirrored duplicated pixel art, but visually comparable. Two discreet side-by-side subjects only, no young or nest, no scene, complete animals in frame and ample whitespace particularly around the bill tips and feet. Depict the contrasting region, not a gray/black wing or a white face on the gray bird. Draw all visible legs so each bird clearly has only two legs naturally attached under its own body. Do not add colored fields, panels or captions."
+}

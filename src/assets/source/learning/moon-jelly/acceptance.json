@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/moon-jelly/bell-and-tentacles.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "94aecf1f4272fe286d1fafa111e71e363c36c315312537b4e562f446512eb8de",
+    "bytes": 136500
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-3a26410f-c011-4dae-833a-234429fbaa0f.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "819c4e9240527c78c3fb22e43a62a2407be332948f324c3c5a36a80765a241e7",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "MJ1",
+      "title": "Naturalis — Aurelia aurita in the North Sea species catalogue",
+      "url": "https://ns-crustacea.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&epi=210&id=131594"
+    },
+    {
+      "id": "MJ2",
+      "title": "Lawley et al. 2021 — Systematics of the moon jellyfish genus Aurelia",
+      "url": "https://doi.org/10.7717/peerj.11954"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料并目视检查源 PNG 与转换后的 WebP，核对尺寸、字节和 SHA-256。",
+    "reviewer": "本次助手完成资料对照与目视检查，独立专业复核与亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "完整的透明圆伞没有裁掉边缘。圆伞内可以辨认四枚分开的马蹄形性腺。",
+      "褶皱的口腕从伞下中央伸出，长在边缘的细短触手与口腕分开。",
+      "源图和 WebP 均可辨认中央性腺、口腕和伞边触手，图注提醒近亲也具有相似外形。"
+    ],
+    "limitations": [
+      "色彩和姿态用于示意，口腕根部有自然叠影，图不用于测量、数触手或数水管。",
+      "四枚马蹄形性腺是外形线索。物种级鉴定还需要地点、标本和必要的遗传资料。"
+    ]
+  },
+  "prompt": "Create one high-resolution landscape 3:2 natural-history museum teaching illustration for children ages 6–12, on warm ivory paper. Restrained soft watercolor and fine taupe-gray pen, ample warm off-white blank space around the single specimen. No text, labels, letters, numbers, legend, arrows, border, photorealism, logo or signature. Show the complete North Atlantic moon jelly Aurelia aurita medusa in a slightly oblique view looking at the underside. A single broadly circular, flat saucer-shaped translucent umbrella bell, softly blue-lilac. Its circular edge is visible the whole way around and edged with a short dense fringe of fine delicate marginal tentacles; no long trailing stingers. Through the center of the umbrella show exactly four distinct subtle dusty rose horseshoe-shaped gonads, one in each quadrant surrounding the center, with clean, readable separation. Below the umbrella at the central mouth there are exactly four small translucent, frilled oral arms with separate soft trailing edges, oriented short enough to end around the umbrella outline, arranged so the gonads above remain fully visible. Keep many fine branching radial canal lines quiet, simpler and less prominent than the four gonads. Accurate naturally gelatinous body volumes without mechanical symmetry, impossible sliced organs, or glowing neon. Show an intact animal; no cutaway, separate anatomy parts, shadow object, second specimen or colored scene. Position the full subject centered within safe margins with gentle warm natural-history textbook finish, ink and watercolor, fine paper grain. Prioritize four separate readable horseshoe organs, central frilled oral arms and the perimeter's short fringe as three distinguishable visible regions."
+}

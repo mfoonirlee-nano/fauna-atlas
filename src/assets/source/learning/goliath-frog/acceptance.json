@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/goliath-frog/folded-hind-legs.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f1dfd5727342b11b74ddb72f5c20be348524ffba2bcfe67c0cb0b33e1045ac09",
+    "bytes": 317858
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-aa3c0271-78e2-4a38-8ebe-6a4a4d6b509e.png",
+    "sha256": "27c6ab5a56106ab524a0b8569700d6cfac9bc9b9d4d06290ba6bfc2132903c85",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "F1",
+      "title": "Goliath frog — San Diego Zoo Wildlife Alliance",
+      "url": "https://animals.sandiegozoo.org/animals/goliath-frog"
+    },
+    {
+      "id": "F2",
+      "title": "Conraua goliath — Animal Diversity Web, University of Michigan Museum of Zoology",
+      "url": "https://animaldiversity.org/accounts/Conraua_goliath/"
+    }
+  ],
+  "review": {
+    "method": "参照列明的资料，分别目视核对生成 PNG 和 WebP 的教学部位。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "侧影能辨认宽头、颗粒状橄榄褐色皮肤以及较短的前腿和粗壮弯折的后腿。",
+      "前景岩石自然遮住后脚的一部分，只露出少量蹼面，重点是蹲伏姿势和后腿的粗细。"
+    ],
+    "limitations": [
+      "图用于观察蹲伏姿势和后腿轮廓，比例为示意。部分脚趾被石块遮挡。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 single uncluttered original natural history teaching plate for children ages 6–12, with warm ivory delicately textured drawing paper, fine museum naturalist ink contours and restrained transparent watercolor, realistic species-specific anatomy, generous bare paper around the subject, no words, numbers, captions, lettering, border, logo, magnification overlay or photographic effects. ONE believable full adult goliath frog Conraua goliath West African torrent frog, in natural crouching position on one understated bare wet rounded rock, shown in close three-quarter dorsal side view, head LEFT and rear feet RIGHT, very clean well-separated outline. Froglike correct heavy body with big powerful folded long hind legs and large broad extensively webbed hind feet, near hind foot with five narrow toes joined by smooth thin webbing where naturally exposed; near foreleg is shorter, supporting the body, near hand four slimmer fingers with no colored adhesive discs. Far limbs can be naturally hidden. Head broad flattened somewhat tapering with rounded snout, olive-brown dark pebbled granular dorsal skin mottled irregularly, pale yellow-olive gular flank underside where naturally visible, real slightly protruding copper-dark eye on side of head with dark nearly horizontal pupil. Adult frogs lack tails. Show near rear leg and foot clearly against neutral ivory margins; one foot ends entirely in frame. Keep the animal realistic, actually like Conraua goliath. No tropical tree-frog suction discs, extra limbs, exaggerated claws, horns or human features, no measuring marks or scale bars, no other animal, no eggs, no scenery except rock.",
+  "revisions": [
+    {
+      "rejectedFilename": "exec-8ade4fd0-03cc-46b5-96af-a02fcede3510.png",
+      "rejectedSha256": "e344365d15835020fa883ffb77a98b191b8c44d671bf07afbd5b93d5f6a3dbab",
+      "prompt": "Draw a single adult Goliath frog Conraua goliath posed naturally on a wet riverside granite ledge for a 6–12 year-old natural history book teaching plate. True wildlife anatomy and photo-reference proportions, warm ivory lightly textured blank paper, 3:2 landscape, fine precise pen and subdued olive-brown watercolors. One centered right-facing adult frog in a slightly above side portrait from the broad flat snout and slightly above-set eyes toward the long muscular folded hind legs. Make head slightly tapered and flatter than a bullfrog, strong folded knees, olive mottled fine grain skin with weak longer skin folds along upper flanks; no giant warts, avoid exaggerated or rounded toe discs. The frog is crouched in a narrow gentle recess between two very small rock forms. Its very broad FIVE-toed webbed near rear foot runs backward behind a low foreground rock and is almost entirely hidden. Along the far edge of the rock, a SMALL SECTION of thin webbing between two SINGLE narrow tapered tips of the same hidden foot can be seen, as partial foot detail. Conceal all other toes naturally behind the rock, no complete toe count or fully spread webs attempted. Actual frog rear legs are considerably longer than the forelegs. Near forefoot lies calmly on the rock with four short visible fingers or is naturally partially occluded. Far legs softly occluded by its body, body fully in frame. No scale object and no text/digits/inset/leader lines, no plate border, no logo, no decorative flourishes, no other animals, no eggs, no lush scene, a sparse river rock only. The slate-grey rock and leaf-olive adult contrast cleanly with the paper.",
+      "result": "首稿的后脚趾数难以辨认。采用重画后的侧影，前景岩石自然遮住部分后脚，保留所需的蹲伏姿势和后腿。"
+    }
+  ]
+}

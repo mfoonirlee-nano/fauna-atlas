@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/short-beaked-echidna/spines-and-digging-claws.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "dd00da65051cec18772de482400edf3a0d20d27b2a7bd692ccb8809e7fe892b5",
+    "bytes": 305178
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-27712fef-7c96-4293-af9a-f7bf2958b56a.png",
+    "sha256": "a6d12f9a8b336a02ab44bee4cbd824370db0cdbe8dc7123e1f209956a8211145",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "E1",
+      "title": "NSW Environment — Echidnas: foreclaws, spine coverage and defensive digging",
+      "url": "https://www.environment.nsw.gov.au/topics/animals-and-plants/native-animals/native-animal-facts/land-mammals/echidnas"
+    },
+    {
+      "id": "E2",
+      "title": "Nicol (2026) — Short-beaked echidna morphology and variation",
+      "url": "https://doi.org/10.1071/AZ26020"
+    },
+    {
+      "id": "E3",
+      "title": "Australian Museum — Short-beaked Echidna: identification and specimen",
+      "url": "https://australian.museum/learn/animals/mammals/short-beaked-echidna/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "低矮而圆拱的躯体，短腿、小眼和管状裸吻均可观察。",
+      "浅色硬刺分布在上背及体侧，棕褐色的毛在刺之间可见。圆框局部放大表面两类细节。",
+      "靠近视点的宽厚前爪贴近松土，局部趾爪有遮挡。"
+    ],
+    "limitations": [
+      "图示用于观察刺、毛和近侧前爪，局部放大框未按全图比例绘制。体色和刺长随地区及个体变化。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original realistic zoological illustration for a Chinese children's encyclopedia, ages 6–12, landscape 3:2, 1536×1024. Warm pale ivory paper, fine pencil with thin exact ink and translucent natural watercolor, restrained bush browns and warm gray. Museum-quality scientific natural-history illustration, large clear subject with margins, no lettering, numbers, labels, arrows, border, logo, no cartoon face. Teach two visible external features of the SHORT-BEAKED ECHIDNA Tachyglossus aculeatus: stiff hair-derived spines on upper back and sturdy wide foreclaws which are used to dig. Show one complete anatomically coherent adult only, low sturdy domed body, natural side three-quarter angle, facing left with head just above the ground and nearest front foot placed down into a very shallow scuff in leaf litter. Real short-beaked echidna silhouette: the bare grayish, slender and tubular straight snout is about one sixth of total head-body length, slopes down from the small dark furred head and ends blunt, with a tiny closed mouth at the tip and tiny nostril, a small dark eye on the side and no projecting external ear. Narrow neck and solid arched body. The back and side carry individually clear stiff, unbranched, light tan straight spines with darker tips, angled generally rearwards and radiating outward over the dome from a dense coarse brown fur layer. Spine lengths naturally vary, with shorter spines near head, sides and rear. Spines are not hair fibers, claws, reptile scales, armor plates, plant thorns, or porcupine quills with dramatic black and white stripes. Underside and face remain brownish fur, and low limbs are stocky and dark fur covered. Its nearest broad, muscular front foot is directly beneath the shoulder, resting against exposed loose bare soil, with broad slightly flattened, bluntly pointed digging claws rather than a dog paw or human hand. The two or three longest front claws are clear, outer toes partially obscured by side view and dirt, credible short proportion. Further limbs overlap in profile. Rear leg small and low to the ground, very short inconspicuous tail blends into rear silhouette. No tongue, prey, holes, under-skin structures, flying dirt, bright light or scenery. A single unobtrusive, separate round enlarged material swatch at upper right, loosely anchored to the dorsal back by a thin dotted leader if it helps, shows three plain pointed cream spines against differently textured short dark coat hairs. No cross-section. Lower right airy, tiny quiet leaf-litter grounding only. Portray a true short-beaked echidna, not hedgehog, porcupine, pangolin, long-beaked echidna, platypus or anteater.",
+  "revisions": []
+}

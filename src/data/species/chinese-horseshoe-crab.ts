@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/chinese-horseshoe-crab.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const CHINESE_HORSESHOE_CRAB_SOURCE_DATE = '2026-08-27' as const;
@@ -251,6 +252,7 @@ const profile = {
       '中华鲎生活在东亚至东南亚浅海，成体到沙滩产卵，幼体在沙泥潮滩生长。含铜的血蓝蛋白使氧合血淋巴呈蓝色，全球评估为濒危。',
     description:
       '中华鲎是海生铰口类节肢动物，有马蹄形前体、带棘后体和长尾剑。成体平时生活在近岸海床，繁殖时返回上部潮间带沙滩；幼体又依赖沙泥质育幼滩，经多年蜕皮后才转入海中。氧合血蓝蛋白让血淋巴呈蓝色，变形细胞中的凝固级联则成为 TAL 细菌内毒素试剂的基础，两套机制不能混写。捕捞与海岸开发同时切断成体、卵、幼体和亚成体环节，IUCN 因此在 2018 年按 EN A4bcd 评估其全球风险。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'chelicerate-not-crab',
@@ -412,6 +414,7 @@ const profile = {
     },
     sources: [
       ...CHINESE_HORSESHOE_CRAB_SOURCES,
+      ...learningSources,
       {
         title: 'GBIF: Tachypleus tridentatus (Leach, 1819) nomenclatural record',
         url: 'https://www.gbif.org/species/1010608',
@@ -421,7 +424,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: CHINESE_HORSESHOE_CRAB_CONTENT_DATE,
-    updatedAt: CHINESE_HORSESHOE_CRAB_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/crested-ibis.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const CRESTED_IBIS_SOURCE_DATE = '2026-08-25' as const;
@@ -105,9 +106,9 @@ const CRESTED_IBIS_SOURCES = [
   },
   {
     title: 'Endo & Nagata 2013 — Seasonal foraging habitats and prey on Sado',
-    url: 'https://doi.org/10.1017/S0959270913000035',
+    url: 'https://doi.org/10.1017/S0959270912000457',
     kind: 'ecology',
-    accessedAt: CRESTED_IBIS_SOURCE_DATE,
+    accessedAt: '2026-12-03',
   },
   {
     title: 'Okahisa et al. 2022 — Integrated population model in Japan',
@@ -227,6 +228,7 @@ const profile = {
       '朱鹮是东亚湿地鸟类，用弯喙在浅泥中探食，并在高树筑巢。1981 年陕西重新发现 7 只后，种群逐步恢复；繁殖期它会把皮肤分泌物涂在白羽上，形成灰色外观。',
     description:
       '朱鹮以红色裸脸、下弯黑喙、朱红腿和鲑橙飞羽辨识，在高树筑巢，到附近稻田、河岸和浅水湿地探食。1981 年陕西洋县仅发现 7 只，此后通过巡护、繁育、栖息地管理和中日韩重引入恢复到全球超过 11,000 只。IUCN 正式评估仍为 2018 年濒危、趋势上升，准则 B1ab(iii)，其成熟个体估计沿用 2006 年数据；恢复不等于遗传瓶颈、污染和生境风险已经消失。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'seven-founders',
@@ -389,7 +391,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: CRESTED_IBIS_CONTENT_DATE,
-    updatedAt: CRESTED_IBIS_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

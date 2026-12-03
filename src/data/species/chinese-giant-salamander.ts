@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/chinese-giant-salamander.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const CHINESE_GIANT_SALAMANDER_SOURCE_DATE = '2026-08-21' as const;
@@ -321,10 +322,11 @@ const profile = {
         },
       ],
     },
-    sources: CHINESE_GIANT_SALAMANDER_SOURCES,
+    sources: [...CHINESE_GIANT_SALAMANDER_SOURCES, ...learningSources],
+    learning: learningProfile,
     featured: true,
     publishedAt: CHINESE_GIANT_SALAMANDER_CONTENT_DATE,
-    updatedAt: CHINESE_GIANT_SALAMANDER_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

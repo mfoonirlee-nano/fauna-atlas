@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/dugong.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const DUGONG_SOURCE_DATE = '2026-08-22' as const;
@@ -228,6 +229,7 @@ const profile = {
     summary: '儒艮属于海牛目，用下弯、带触须的吻部贴着海底取食。它育幼时间长，兼捕和海草床损失造成的种群损失难以迅速恢复。',
     description:
       '儒艮是儒艮科唯一现生种，终生生活在海洋中，是大型草食哺乳动物。宽阔下弯的吻部、分成两叶的上唇和新月形水平尾鳍，帮助它在海底取食与移动。现存种群分布于印度洋和西太平洋沿岸，许多地区数量稀少而分散。刺网兼捕、捕杀、船撞与海草床退化造成的损失，因它繁殖缓慢而难以迅速恢复。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'dugong-not-manatee',
@@ -376,7 +378,7 @@ const profile = {
     sources: DUGONG_SOURCES,
     featured: true,
     publishedAt: DUGONG_CONTENT_DATE,
-    updatedAt: DUGONG_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

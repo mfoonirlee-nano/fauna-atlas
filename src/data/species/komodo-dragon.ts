@@ -1,10 +1,9 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/komodo-dragon.js';
 import { CONTENT_DATE, animalTaxonomy, conservation, taxon } from './shared.js';
 
 const KOMODO_DRAGON_SOURCE_DATE = '2026-08-17' as const;
-
-const KOMODO_DRAGON_CONTENT_DATE = '2026-08-17' as const;
 
 const KOMODO_DRAGON_SOURCES = [
   {
@@ -402,9 +401,10 @@ const profile = {
         accessedAt: '2026-10-11',
       },
     ],
+    learning: learningProfile,
     featured: true,
     publishedAt: CONTENT_DATE,
-    updatedAt: KOMODO_DRAGON_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/leatherback-turtle.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const LEATHERBACK_TURTLE_SOURCE_DATE = '2026-08-27' as const;
@@ -377,9 +378,10 @@ const profile = {
         accessedAt: '2026-10-11',
       },
     ],
+    learning: learningProfile,
     featured: true,
     publishedAt: LEATHERBACK_TURTLE_CONTENT_DATE,
-    updatedAt: LEATHERBACK_TURTLE_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

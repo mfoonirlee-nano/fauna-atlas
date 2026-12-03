@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/komodo-dragon/forked-tongue-sensing.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "05613257c64d41dd3b9b9dda0c5c24d6ac802ed752e28788b59aadca73e4da80",
+    "bytes": 201140
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-7fa95392-e51b-4b33-ada7-9d84b65a9bb7.png",
+    "sha256": "e8aaf4e575d75fda5f8a6834fc4fa23ac70f7b04e548d5b0e88551054131cc6c",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "K1",
+      "title": "Komodo dragon — Smithsonian’s National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/komodo-dragon"
+    }
+  ],
+  "review": {
+    "method": "参照列明的资料，分别目视核对生成 PNG 和 WebP 的教学部位。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "浅黄色长舌从合拢的嘴前伸出，清晰可见同一条舌头和两条分开的舌尖。",
+      "鼻孔、嘴唇和分叉舌的位置可以分辨，画面集中在头颈与舌头。"
+    ],
+    "limitations": [
+      "头部特写用于观察舌的外形。口腔中的感受器、气味分子和方向判断需配合正文。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 single uncluttered original natural history teaching plate for children ages 6–12, with warm ivory delicately textured drawing paper, fine museum naturalist ink contours and restrained transparent watercolor, realistic species-specific anatomy, generous bare paper around the subject, no words, numbers, captions, lettering, border, logo, magnification overlay or photographic effects. Subject: an adult Komodo dragon Varanus komodoensis using its forked tongue to sample airborne odors; ONE large realistic very low side three-quarter view of the head and upper neck clearly to the right, facing LEFT, neck fading unobtrusively into paper. Use gray-beige/brown fine pebbly lizard scales, robust flattened but softly tapered rounded head, small brown forward-side eye, low snout with nostril on forward side well above mouth, elastic fleshy lips and a naturally almost closed jaws. One single LONG, thin, flexible pale yellow tongue extends forward from the middle of the mouth, with the final third split into EXACTLY TWO separately visible slender gently curving tips; a visibly connected undivided yellow base leads into the mouth. Reserve clear ivory paper on left/lower-left so the two delicate tips contrast; do not make it look like a snake head, crocodile, forked mouth, flame, beard, animal attack, open maw, fang, teeth or gore. No other animal, no prey or fake anatomical cutaways."
+}

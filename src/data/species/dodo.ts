@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/dodo.js';
 
 const profile = {
   "id": "dodo",
@@ -82,6 +83,7 @@ const profile = {
   ],
   "summary": "渡渡鸟是毛里求斯不会飞的鸽形鸟。粗大的喙、缩小的翅膀和骨骼，帮助我们认识它的外形。",
   "description": "渡渡鸟有粗大的弯喙、缩小的翅膀和强壮的腿。较新的研究复原出更直立的身体姿态。早期画作之间有差别，羽毛的具体颜色仍有不确定性，不能把肥胖迟钝的卡通形象当作证据。研究者结合历史文字、画作与骨骼复原渡渡鸟。很多展出的骨架由多个个体的骨头组合而成，现代模型也经过复原，不能当作保存完好的活体外观记录。",
+  "learning": learningProfile,
   "storySections": [
     {
       "key": "appearance",
@@ -236,11 +238,12 @@ const profile = {
       "url": "https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T22690059A93259513.en",
       "kind": "conservation",
       "accessedAt": "2026-10-19"
-    }
+    },
+    ...learningSources
   ],
   "featured": true,
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

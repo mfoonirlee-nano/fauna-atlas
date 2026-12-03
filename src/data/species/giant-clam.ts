@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/giant-clam.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const GIANT_CLAM_SOURCE_DATE = '2026-08-29' as const;
@@ -294,6 +295,7 @@ const profile = {
       '现生壳长纪录最大的双壳类，栖居东部印度洋至中太平洋约 2 至 20 米深的透光浅礁；它过滤水中颗粒，也接收外套膜共生甲藻的光合产物，长期采捕与环境退化使 IUCN 于 2024 年将其评为极危。',
     description:
       '巨砗磲 Tridacna gigas 是鸟蛤科砗磲属的海生双壳类。厚重双壳通常具有 4 至 6 条深放射褶和宽大三角形壳缘突起，外表缺少鳞砗磲那种密集叶片状鳞片；最大报道壳长 137 厘米，常见壳长约 80 厘米，超过 225 千克只描述极大个体的报道总重。黄褐至橄榄绿色外套膜布满细小蓝绿环斑，鳃负责滤食，细胞外分支管道中的共生甲藻提供部分光合产物，两条营养通道共同支持生长。移动阴影会触发外套膜回缩和双壳部分靠拢，这是一种防御反应，没有证据支持主动夹捕人类的“食人贝”故事。个体先形成雄性功能，随后成为同时具备雄、雌性功能的雌雄同体；平均一次可排约 5 亿枚卵，但低密度会降低外部受精机会。壳龄研究记录到约 60 至 76 年，最大寿命仍未确定。IUCN 2024 依据过去三个世代约 100 年内估计下降 84%，将本种列为 CR A2acd，全球成熟个体数仍未知。CITES 附录 II 要求国际贸易许可和非致危判断，并不等于全面禁贸。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'deep-folded-shell',
@@ -476,7 +478,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: GIANT_CLAM_CONTENT_DATE,
-    updatedAt: GIANT_CLAM_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/sea-otter/rock-anvil.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a563d1559cb95ab92cf2b2dd8a2204af7d199217bd8b77f6480c0539f154a62f",
+    "bytes": 178490
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-d6906ce8-aa74-4f41-b038-6ca6cded8f35.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "20f254fd7ed5883f7159438dfe3b6662675ea518e0a14a52966b020424eaa16b",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "SO1",
+      "title": "US Fish & Wildlife Service — Southern Sea Otter",
+      "url": "https://www.fws.gov/species/southern-sea-otter-enhydra-lutris-nereis"
+    },
+    {
+      "id": "SO2",
+      "title": "Fujii, Ralls & Tinker 2015 — Ecological drivers of variation in tool-use frequency",
+      "url": "https://doi.org/10.1093/beheco/aru220"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "海獭仰浮，腹部托着一块灰色石头，两只前爪拿住一个深色贝壳，壳与石头在画面中清楚分开。",
+      "宽后足位于后方，水面下隐约有尾轮廓，四肢未被构图裁掉。",
+      "图注只讲以石为砧的动作，图中贝壳状态未被当作成功破壳的证据。"
+    ],
+    "limitations": [
+      "只画一种已记录的用工具方式，使用频率、猎物种类和原因不能由图推断。",
+      "毛发及后足细节可帮助认姿势，插画不用于测量毛密度或辨认亚种。"
+    ]
+  },
+  "prompt": "One high-resolution landscape 3:2 museum natural-history teaching illustration on warm ivory paper for children. Accurate sea otter Enhydra lutris in a gentle natural watercolor and fine ink drawing, no arrow, writing, lettering, numbers, labels, logos, border or photorealistic effect. One complete sea otter lying on its back semi-reclined on a subtle sea-waterline vignette, head to the left, long body and broad webbed hind feet to the right, tail mostly below water but faintly readable, with ample empty warm ivory margins. Dark brown dense wet fur with slightly paler adult head, short rounded ears, whiskers. This image explains using a stone as an anvil: a single gray oval rock rests stably on its upper abdomen on fur, not attached to it; the otter brings one distinct dark bluish mussel shell with its comparatively small front paws against the TOP OF THE STONE. Shell and rock are visibly two separate objects, both supported and no levitating parts or stones in each paw. One ocean animal only, no river habitat, no people. Hinder feet have visible webbing and natural five-digit appearance if seen; two short bent forepaws are separate from the large hind feet; no human hands, accidental extra limbs, prop-like eyebrows, exposed white belly patch, or large flattened beaver tail. Keep anatomy, shell contacting stone and tummy clearly visible. Restrained natural pigments, airy paper space and soft lines, designed as an AI teaching depiction of one documented technique."
+}

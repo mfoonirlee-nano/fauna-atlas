@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/dugong/grazing-muzzle-and-flukes.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a55fd95c44c5e31438deeb0922903db0773ccbea088af22d67c2dfea164e71fd",
+    "bytes": 89130
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-047d67d0-d8e3-4841-b0ff-baf3d21b8ab2.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a4a4dea9166684ab61b32c599c84445ab486551333724278a83f8480fd977e57",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "D1",
+      "title": "Australian Government DCCEEW — Dugongs",
+      "url": "https://www.dcceew.gov.au/environment/marine/marine-species/dugongs"
+    },
+    {
+      "id": "D2",
+      "title": "Great Barrier Reef Marine Park Authority — Dugong",
+      "url": "https://www.gbrmpa.gov.au/learn/animals/dugong"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "吻部宽圆下弯，短触须可见，嘴接近有窄叶的海草。",
+      "完整动物入画，头部无外耳廓，背部无背鳍，前鳍肢清楚，水平尾鳍有两个宽叶。",
+      "源图与 WebP 的吻部、海草和尾部轮廓相符，图注说明取食和游动功能。"
+    ],
+    "limitations": [
+      "简化沙底和海草用于示意，不能据此识别海草种或栖地所在海湾。尾鳍宽度和姿态不用于测量。",
+      "一张画不说明儒艮吃了多少草或用鳍接触底面的频率。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-7458ee0d-db81-4c6b-ab11-ff9be612357d.png",
+      "sha256": "c3a8b7516968e1568a87e8625ae6b9fdf45f4657495944ce5d65f17f3ff3971e",
+      "decision": "replaced",
+      "reason": "初稿尾端靠边且尾叶分叉不够明显。调整了边距和尾鳍角度，使两叶易辨。",
+      "prompt": "Create one 1536x1024 landscape 3:2 high-resolution natural-history teaching plate for children about a dugong (Dugong dugon) browsing seagrass. Same illustration design as a museum book: warm ivory paper background, fine ink drawing with quiet soft blue-gray/brown and muted seagrass watercolor, no border, captions, text, numbers, labels, logos, arrows or photographs. One full adult dugong in a readable side and slightly quartered view, broad low rounded body and head left, tail right. The distinctively downturned, broad blunt, bristled muzzle faces and just meets the crown of a small clearly recognizable seagrass clump rooted in sand. Small eye, no visible external ear, one pair of short paddle-shaped foreflippers, no hind limbs or dorsal fin. Show the flat HORIZONTAL broad tail flukes clearly in an oblique view, with a recognizable shallow central notch separating the two lobes (a dugong tail, not a circular manatee paddle and not a vertical fish tail). The low sandy ground and a few seagrass blades are indicated as a very restrained vignette fading to paper, with lots of surrounding unmarked ivory space. The animal and complete outline must fit naturally with comfortable margins. No dolphins, manatees, sharks, reef, tusks, human visitors, excess vegetation, or cutaway. Focus on the relative position of herbivore mouth, seagrass and two-lobed tail."
+    }
+  ],
+  "prompt": "Polish this dugong educational drawing while keeping the single low-faced grazing dugong and beautiful natural-history watercolor on warm ivory paper. Set the complete animal and soft seagrass vignette back a small distance so there is 8% clear paper margin on BOTH horizontal sides. Correct the tail anatomy and pose as the principal teaching feature: keep the head and body left-facing but tilt the tail fluke in a clear oblique overhead three-quarter view so both balanced halves of a broadly CRESCENT shaped, horizontal tail are visible. The two fluke lobes have a natural distinct centered V-shaped shallow notch in the far trailing edge, like a dugong-tail silhouette, never a continuous rounded manatee paddle or vertically oriented fish fin. The foreflippers remain lifted close to the seabed without visibly standing like an animal on feet. Only the soft downturned herbivorous muzzle reaches the rooted tuft of seagrass. Keep all four requested traits visible: tiny eye and smooth rounded back with no dorsal fin, visible sensitive bristles on the big downturned mouth, two short foreflippers, and a separate two-lobed fluke. Keep the small seagrass tuft off the left edge, still centered under the mouth. No text, labels, borders, branding, arrows, other animals or background complexity."
+}

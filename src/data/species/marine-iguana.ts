@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/marine-iguana.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const MARINE_IGUANA_SOURCE_DATE = '2026-08-27' as const;
@@ -373,6 +374,7 @@ const profile = {
     },
     sources: [
       ...MARINE_IGUANA_SOURCES,
+      ...learningSources,
       {
         title: 'GBIF: Amblyrhynchus cristatus Bell, 1825 nomenclatural record',
         url: 'https://www.gbif.org/species/5224602',
@@ -380,9 +382,10 @@ const profile = {
         accessedAt: '2026-10-11',
       },
     ],
+    learning: learningProfile,
     featured: true,
     publishedAt: MARINE_IGUANA_CONTENT_DATE,
-    updatedAt: MARINE_IGUANA_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

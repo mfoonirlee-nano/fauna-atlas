@@ -150,12 +150,12 @@ test('built images remain reachable when dist is hosted below a subpath', async 
 test('the initial JS stays small and full profiles load independently without data loss', async (context) => {
   const manifest = JSON.parse(await readFile(join(distDirectory, '.vite/manifest.json'), 'utf8'));
   const visited = new Set();
-  function collectInitial(key) {
+  function collectImports(key) {
     if (visited.has(key)) return;
     visited.add(key);
-    for (const dependency of manifest[key].imports ?? []) collectInitial(dependency);
+    for (const dependency of manifest[key].imports ?? []) collectImports(dependency);
   }
-  collectInitial('index.html');
+  collectImports('index.html');
   let initialBytes = 0;
   for (const key of visited) {
     const bytes = (await readFile(join(distDirectory, manifest[key].file))).byteLength;
@@ -166,6 +166,8 @@ test('the initial JS stays small and full profiles load independently without da
   const learningReader = 'src/components/SpeciesLearningReader.tsx';
   assert.ok(manifest[learningReader]?.isDynamicEntry, 'the reader is loaded only when opening a learning profile');
   assert.ok(!visited.has(learningReader), 'the reader must not increase the initial JS download');
+  collectImports('src/App.tsx');
+  assert.ok(!visited.has(learningReader), 'the animal browsing page must also defer the reader');
 
   const { species } = await import(new URL('../node_modules/.tmp/taxonomy-test/data/species.js', import.meta.url).href);
   const profiles = Object.entries(manifest).filter(([key]) => key.startsWith('virtual:species-profile/'));
