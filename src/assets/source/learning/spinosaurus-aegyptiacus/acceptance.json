@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/spinosaurus-aegyptiacus/dorsal-sail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "07f1c8af2c49c913900d1acfedde58b1cf48b35ecbc7de793aae3e1227d589cc",
+    "bytes": 197282
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5dd6e6b9-81eb-44fd-91c6-51f5ffddb7a3.png",
+    "sha256": "a1b89dcad87e136f8ac5846e669dec5d901bd7c37d6a612d6746cfcc67d4dd28",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "Natural History Museum · Spinosaurus body sail, head and habitat",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/spinosaurus.html"
+    },
+    {
+      "id": "S2",
+      "title": "Ibrahim et al. · Spinosaurus osteology and reconstruction, figure 1b/g",
+      "url": "https://doi.org/10.1038/s41586-020-2190-3"
+    }
+  ],
+  "review": {
+    "method": "查看伦敦自然史博物馆正文，比较所列论文图 1 的骨骼线索。在原分辨率检查生成 PNG 与转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "局部侧视明确呈现高背帆在躯干上方的位置。帆的上缘完整，颈部和腰臀逐渐淡出。",
+      "背帆是一整块带皮肤的结构，没有画成一列外露尖刺，也没有画入假想的骨骼剖面。",
+      "画面只供观察背帆的外部位置与侧面轮廓。"
+    ],
+    "limitations": [
+      "背帆外缘、表面纹理和颜色有复原选择。躯干局部不展示尾部，不用来推断整身比例、背帆内部结构或游动行为。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original scientific natural-history teaching plate for children, careful pencil and fine ink outlines with light muted warm watercolor on warm ivory paper, landscape 3:2, 1536 × 1024, generous margins. No titles, words, letters, numbers, marks, key, arrows, map, photo, logo, watercolor splatters or watermark. Detail study of ONLY the central trunk and raised dorsal sail of Spinosaurus aegyptiacus, in clear left-facing anatomical side view. Cropped EXHIBITION STUDY, not a full-bodied animal picture: include part of long neck emerging toward left and body continuing toward hips on right, both softly fading into bare paper. Head, hindlimbs and the ENTIRE TAIL EXCLUDED from the canvas, do not imply a short or amputated tail. Show the torso moderately elongated, with ONE single tall continuous body sail, rising from behind the shoulder and sitting upright above the back, tall from mid-back to just in front of hip, sweeping down into the torso. Portrait of contour with most height a little rearward of center and slightly uneven wide rounded top, taper down cleanly at both edges, plausible for the evidence from long dorsal neural spines. Skin continuous over the whole structure; fine subdued vertical ink shadows at the upper sail with fine texture, not exaggerated showy stripes or exposed dorsal ribs, no separate spikes, fins, punctures, holes, bones, scales enlarged or arbitrary color patterns. Do not make it look like a Dimetrodon lizard or turn the sail into a striped mountain or dragon wing. Trunk and pale blank page are the entire composition. The visible structure should be a big simple dark sand-brown silhouette, with pale ivory paper around the whole intact sail for clarity. Very natural, precise original museum artwork.",
+  "revisions": [
+    {
+      "reason": "初稿尾部从中段较早收窄，没有表达论文图 1b 和 1g 支持的、延续到更靠后部位的较深侧面轮廓。重画为与现有证据相符的背帆局部，尾部证据保留在正文。",
+      "rejectedFilename": "exec-d593df56-35dc-43a7-ac67-36c7caf87f26.png",
+      "rejectedSha256": "266bf2d1f0e2eae3fd2cc761aa4288dba350409e7d2ca6362dbbcc5426c226f9",
+      "rejectedRuntimeSha256": "04fe5eef017594e247e0675775d6f913f0e71352801d39a0516c264f928a33dd",
+      "rejectedPrompt": "Original exquisitely accurate natural-history scientific reconstruction teaching plate, traditional watercolor plus precise fine ink on warm pale ivory paper, subdued authentic colors, landscape 3:2 1536×1024, no text or letters or numerals, no arrows, watermark, frame, field atmosphere kept sparse and neutral. Sharp teaching silhouettes, not photorealism, preserve quiet blank margins, anatomy faithful to the specific species. One adult Spinosaurus aegyptiacus, North African Cenomanian spinosaurid, accurate in side view, full ordinary reconstruction across page, facing left, quietly standing at the shallow water edge on both short bent but strong rear legs, forearms held naturally off the ground with long claws near chest. This is not hunting or doing a specific disputed swimming behavior; one static experimental body pose. LONG low slender distinctly spinosaurid crocodile-like narrow jaws from front of face to near eyes with terminal slight rosette, mouth mostly closed, tapered neck, no fancy blowhole, no gashed predatory action. IMPORTANT there is NO TALL NARROW SCIMITAR HEAD CREST and no spiny brow; only low gentle change of contour on top of skull, not the newly described Spinosaurus mirabilis. Main tall continuous rounded broad body sail over MIDDLE of trunk and before hips, smooth semicircular arched gently uneven upper edge curved naturally without torn skin, subtly show several parallel longitudinal ribbed shading lines under sail without graphic labels. Distinct long laterally flattened deep tail, widest near its middle section with soft high upper tail outline supported by neural spines, tapered to a blunt narrow end, do not end in a forked fish or dolphin fluke. Head and entire tail uncropped. Distant North African mud and pale water washes just suggested, no prey or other dinosaur, gray-olive and brown are hypothetical; fine ink edge shows difference between trunk sail and deep tail.",
+      "result": "exec-5dd6e6b9-81eb-44fd-91c6-51f5ffddb7a3.png"
+    }
+  ]
+}

@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/common-cuttlefish.js';
+
 const profile = {
   "id": "species-sepia-officinalis",
   "slug": "common-cuttlefish",
+  learning: learningProfile,
   "names": {
     "zh": "普通乌贼",
     "en": "Common Cuttlefish",
@@ -46,7 +49,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN；来源与核实范围见保护章节"
+    "assessedYear": 2009,
+    "assessor": "IUCN 于 2009 年完成全球评估，2012 年发布，目前标为需要更新。"
   },
   "distribution": {
     "realms": [
@@ -237,6 +241,18 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List — Sepia officinalis 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2012-1.RLTS.T162664A939991.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Mäthger 等 — 普通乌贼 W 形瞳孔研究',
+      url: 'https://doi.org/10.1016/j.visres.2013.02.016',
+      kind: 'general',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "Animal Diversity Web — Sepia officinalis 形态与生活",
       "url": "https://animaldiversity.org/accounts/Sepia_officinalis/",
       "kind": "ecology",
@@ -263,7 +279,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

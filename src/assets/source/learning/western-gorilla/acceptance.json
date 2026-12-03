@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/western-gorilla/silverback-and-long-forearms.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f19ea5d0b0e0ab02049cedfb180f6f342b52ce18bd1009869e7dad88480995ea",
+    "bytes": 128170
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ae981aef-9673-41bf-ba75-32074132e827.png",
+    "sha256": "0d6677175c56dd1fb48979a6a25aa15e37ba759b5ede5de9d40f968a46b1d007",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "G1",
+      "title": "Smithsonian National Zoo — Western Lowland Gorilla, physical description and locality",
+      "url": "https://nationalzoo.si.edu/animals/western-lowland-gorilla"
+    }
+  ],
+  "review": {
+    "method": "查对所列来源并分别目视检查生成 PNG 和转换后 WebP。",
+    "reviewer": "助手进行资料与图片对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成体雄性侧背朝向读者，银灰毛主要落在腰背、臀部和大腿上部，向深色肩部交界自然过渡。",
+      "前臂较长，身体由四肢支撑，能够看出前臂向地面伸展的姿态。",
+      "手部由毛发和视角遮挡，画面未增加手指细部特写。"
+    ],
+    "limitations": [
+      "画的是西部低地亚种的成年雄性。可观察银背分布、四肢姿态与外形，不能用来数指或判断手指各处的受力。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history science plate for children, landscape 3:2 (1536 × 1024), warm pale ivory paper, watercolor and fine ink, carefully observed anatomy, muted natural pigments, calm backdrop, generous clear margins, no lettering, numerals, titles, arrows, watermark or frame. Structures are external and panel scales differ. No photorealistic rendering. One clearly identifiable mature adult male western LOWLAND gorilla Gorilla gorilla gorilla, whole creature, three-quarter rear view crossing a low brown leaf-strewn forest clearing, moving toward upper left while looking very slightly to the side so profile brow and muzzle can be recognized. Key feature is natural silvery gray hair in broad saddle over lumbar back stretching onto upper hips and thighs, distinctly varied from dark neck and shoulders, dark face and long powerful dark forearms. Silvery hairs gently blend into dark coat without a bright stripe or artificial white band. Forelimb poses mostly from back or side with hands partly hidden by angle; one supported curled hand can be seen only in ordinary four-limb gait, do not anatomically illustrate individual fingers. Broad shoulders, elongated forearms naturally longer than hind limbs; realistic body proportions, no extra limbs, no human fingers in a gesture. Wide open ivory around the main silhouette with sparse grounding leaves. No additional animals, no inset, no graphic arrows.",
+  "revisions": []
+}

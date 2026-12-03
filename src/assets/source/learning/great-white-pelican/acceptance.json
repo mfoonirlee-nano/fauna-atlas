@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/great-white-pelican/expanding-throat-pouch.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7671f420059b2b0da492311d1e71d3d43d24547aa848e717b67cc54aec0d5758",
+    "bytes": 75998
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-1c2cfdf4-3d14-4383-957d-0a84a9e3f36a.png",
+    "sha256": "6a40edcfffe3376a9fa1c6df227ebd53fe3bacac58fadf2d4d7855ec656d844f",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "University of Michigan Museum of Zoology: Pelecanus onocrotalus",
+      "url": "https://animaldiversity.org/accounts/Pelecanus_onocrotalus/"
+    },
+    {
+      "id": "R2",
+      "title": "BirdLife South Africa: Great White Pelican",
+      "url": "https://www.birdlife.org.za/red-data-book/red-list/great-white-pelican/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "水面侧视和头部放大都显示淡色头颈、长喙和下喙边缘相连的黄色喉囊。",
+      "放大图张开下喙，喉囊向下增加深度，未绘兜住食物或保留水。"
+    ],
+    "limitations": [
+      "合喙及张喙的囊形为不同姿态的简化示意。喉囊深度及张开的角度不按比例，水底的脚不可见。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-history museum teaching illustration for ages 6–12, exactly 1536×1024 or equivalent landscape 3:2. Realistic restrained watercolor wash and precise fine pencil/ink on clean warm ivory paper. Plain ivory background and broad clear blank margins at all edges, even feather tips. Composition should be legible at thumbnail reading size. Show only the listed views, without overlays. Absolutely no text, lettering, punctuation, labels, arrows, diagrams with marks, scales, frames or watermark. Pelecanus onocrotalus, specifically adult great white pelican. Left whole adult on calm water in side profile, close to nature. White to slight blush plumage, an enormous straight long pale bill ending in a restrained little downward tip, thin pink face near eye, characteristic broad pendulous pale yellow gular skin pouch below the lower jaw. The rested bill is closed, the throat pouch sits between its long lower-bill edges and the throat, its lower curve shallow. Realistic pelican, not a large-billed duck, not brown pelican. Right enlarged isolated head and upper neck of same subject from the side, bill opened just modestly so the large pale gold flexible throat skin hangs much deeper beneath the lower jaw, and terminates near the base of throat. Pouch must clearly be a continuous part of the lower bill stretching from close to the tip back to the neck, NOT an external sack on top of the bill or under its neck. No captured fish inside, no gulping, no pouring. Spacious illustration with fully visible bill tips."
+}

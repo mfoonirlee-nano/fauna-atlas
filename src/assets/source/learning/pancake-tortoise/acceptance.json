@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/pancake-tortoise/flat-shell-and-rock-crevice.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7418ebf841e69ad7c879c07aa7ac3d29c6a22a026beb5af3e3a72ce1713627df",
+    "bytes": 241792
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-aed859a2-a893-41a9-a022-a22bab3af0b7.png",
+    "sha256": "8339f3f7e3259d747c9acdc6ef1cd84f949b4808c7cdd93bce3c079374a44dc8",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "African pancake tortoise — Smithsonian's National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/african-pancake-tortoise"
+    },
+    {
+      "id": "REF2",
+      "title": "Pancake tortoise — Belfast Zoo",
+      "url": "https://www.belfastcity.gov.uk/zoo/our-animals/reptiles/pancake-tortoise"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "从侧面能辨认低而扁的壳，龟头自然朝向岩石间的水平开口。",
+      "壳沿完整可辨，未遮住扁平轮廓。"
+    ],
+    "limitations": [
+      "这一姿势用于比较低背甲和缝隙外形，壳高和岩缝宽度不可用画面测量。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 museum natural-history teaching illustration for children aged 6–12, warm ivory delicately textured paper, realistic fine ink contours and restrained traditional watercolor washes, soft non-directional light, clear negative space, no text or letters, numbers, diagram labels, legend, border, scale bar, logo, vignette frame, extra specimens or photographic effects. One realistic adult East African pancake tortoise Malacochersus tornieri in low ground-level side view, its unusually low flat ochre-brown scuted shell mostly visible beside a modest dark horizontal slit formed by two neutral warm-gray rock slabs. Tortoise is in natural walking posture with retractable head and olive limbs, facing the crevice, just outside the crevice so the entire flat shell silhouette is readable, with head not hidden. Low rear shell profile with radial brown markings and normal scale texture, a little pale ochre ground wash, no shiny surface. Show that the opening between rocks is low and horizontally oriented; no arrow or diagram, no force implied, no squeezing, no cracked or hinged shell, no other animals or props."
+}

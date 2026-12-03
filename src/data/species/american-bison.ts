@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/american-bison.js';
+
 const profile = {
   "id": "american-bison",
   "slug": "american-bison",
@@ -45,7 +47,8 @@ const profile = {
       "en": "Near Threatened"
     },
     "trend": "unknown",
-    "assessor": "IUCN；等级来源与适用范围见来源记录"
+    "assessedYear": 2016,
+    "assessor": "IUCN 全球红色名录评估于 2016-09-01 完成，2017 年发布。"
   },
   "distribution": {
     "realms": [
@@ -94,6 +97,7 @@ const profile = {
   ],
   "summary": "美洲野牛前半身粗壮，肩背隆起，下巴长着长毛。肩背的强壮肌肉有骨骼支撑，帮助它在冬天摆头拨开积雪。",
   "description": '美洲野牛头颈和肩部毛浓密，下巴有长毛，雌雄都有角。幼仔常呈红褐色。牛群组成随年龄、性别和季节变化。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'hump',
@@ -129,7 +133,7 @@ const profile = {
       key: 'conservation',
       label: '生活与认识',
       title: '让野生牛群有草地',
-      body: '美洲野牛全球 IUCN 等级为近危，仍依赖持续保护。保护连通的活动空间、维持野生种群遗传多样性，都不能用牧场饲养数量代替。',
+      body: 'IUCN 于 2016 年完成美洲野牛全球评估，2017 年发布，等级为近危。野生种群仍依赖持续保护。保护连通的活动空间、维持野生种群遗传多样性，都不能用牧场饲养数量代替。',
     },
     {
       key: 'discovery-naming',
@@ -248,7 +252,7 @@ const profile = {
       "accessedAt": "2026-09-13"
     },
     {
-      "title": "NPS — 美洲野牛基本资料",
+      "title": "NPS — 美洲野牛名称、形态与生态资料",
       "url": "https://www.nps.gov/subjects/bison/bison-facts.htm",
       "kind": "ecology",
       "accessedAt": "2026-09-13"
@@ -266,21 +270,21 @@ const profile = {
       "accessedAt": "2026-09-13"
     },
     {
-      "title": "NPS — Bison bison 名称与分类",
-      "url": "https://www.nps.gov/subjects/bison/bison-facts.htm",
-      "kind": "taxonomy",
-      "accessedAt": "2026-09-13"
-    },
-    {
       title: 'GBIF：Bison bison 的命名作者与年份',
       url: 'https://www.gbif.org/species/2441176',
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2017: Bison bison (2016 assessment)',
+      url: 'https://www.iucnredlist.org/species/2815/123789863',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-13",
-  "updatedAt": "2026-09-13"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

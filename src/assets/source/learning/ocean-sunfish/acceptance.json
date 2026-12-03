@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/ocean-sunfish/clavus-and-swimming-fins.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "aaf8b4195888664580cc637ef6c3ac488bf18f56a0768b8d14f95145cb47cf5f",
+    "bytes": 75006
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5da31559-8ee8-4a86-8abc-50116a9c16fa.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3fc5a9962cfaad60ba3ee0bfde1b31a3b2c2f09ab9f130a0532f92cc5c347f8b",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "MO1",
+      "title": "Australian Museum — Ocean Sunfish, Mola mola",
+      "url": "https://australian.museum/learn/animals/fishes/ocean-sunfish-mola-mola/"
+    },
+    {
+      "id": "MO2",
+      "title": "Monterey Bay Aquarium — Ocean Sunfish",
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/ocean-sunfish"
+    },
+    {
+      "id": "MO3",
+      "title": "Sawai et al. 2018 — Redescription of Mola alexandrini and designation of a neotype for Mola mola",
+      "url": "https://doi.org/10.1007/s10228-017-0603-6"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "身体侧视近圆盘状。靠后位置的长背鳍向上、长臀鳍向下，末端轮廓完整。",
+      "背鳍和臀鳍之间是短宽、轻微波状的舵鳍，身体后面没有另绘细长尾柄。"
+    ],
+    "limitations": [
+      "舵鳍线条只表示外轮廓，不能据图数鳍条和骨片，也不能仅用图中的外形辨认近亲。",
+      "上下鳍尖靠近边缘，原图和网页文件可见两个完整尖端。"
+    ]
+  },
+  "prompt": "One 1536 × 1024 landscape 3:2 children’s natural-history teaching plate: warm ivory paper, thin scientific pen and restrained natural watercolor, clear gentle museum-book look, substantial unpainted paper margins all around, no writing, numbers, labels, arrows, borders, logo, photorealism, or scene clutter. Show one complete anatomically correct adult ocean sunfish Mola mola in upright pose, neutral true LEFT-FACING side profile facing left, ocean natural gray-silver tones with small pale irregular stippling, small mouth with two fused flat beak plates if visible but mouth closed and a small modest eye. Distinctive extremely deep laterally flattened round-oval body, very short back end with continuous moderately rounded claval structure forming blunt truncate trailing boundary, scalloped lightly (few tiny rounded lobulations), ABSOLUTELY NO fish tail stalk or forked tail. Tall triangular DORSAL and ANAL fins extend freely up and down respectively from rear half near the clavus, roughly opposed, with gently swept leaning tapered tips, clear gaps before the claval rear silhouette above and below; small rounded pectoral fin behind eye and small gill opening, no pelvic fins, no lower paired fins. Mola mola classic rounded profile, not a slender sharptail Masturus and not an exaggerated head growth or hood of another species. Choose position and orientation with entire fins and profile comfortably inside central 70% width and height. Plain fine ink and delicate muted watercolor, ivory paper, no habitat vignette, objects or diagram insets. Teaching scope overall blunt back and the dorsal/anal pair first, not claval ossicle count, geographic ID or precise morphometrics."
+}

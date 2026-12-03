@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/two-spotted-cricket/paired-forewing-spots.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 197474,
+    "sha256": "ae6f8a7ff89c27154c57cf5ca250ec7b4ae5ffec01c8c5acf8178d53028840ba"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-acfcd79b-5966-4dde-96a2-d93260a41be6.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2877791,
+    "sha256": "a99802e9e899a416309720b9a8323fde5bc5b1a7affbe1f5da9dab7bb6d6aad3",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Orthoptera Species File — Gryllus bimaculatus",
+      "url": "https://orthoptera.speciesfile.org/otus/829311",
+      "use": "Axel Hochkirch 的加那利群岛个体照片帮助核对深色前翅基部一对浅色斑、长触角、后足和体形。",
+      "visualInput": {
+        "file": "cricket.jpg",
+        "sha256": "209e39330105446261c9564a5b9d7ae57248e57a180bc802bdd0ea4f487f37ed"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Orthoptera & Allied Insects — Gryllus bimaculatus",
+      "url": "https://orthoptera.org.uk/species/gryllus-bimaculatus",
+      "use": "核对浅色斑的外部观察特征。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查生成 PNG 和转换后的 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "深色前翅靠近头部的一端有两个较亮的斑，一左一右分开。",
+      "能循前翅轮廓找到浅斑位置，粗壮后足与细长触角也各自可见。",
+      "主体与背景重新构图，画面没有参考照片或网页文字。"
+    ],
+    "limitations": [
+      "画的是翅膀合拢的静态侧上方视图，不用于推断鸣叫动作、判断性别或查看前腿的微小鼓膜。",
+      "远侧步足有遮挡，浅斑不单独用于分类鉴定。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "One original natural history watercolor teaching plate appropriate to a 6–12 year old reader, 1536 × 1024 landscape, warm ivory lightly textured clean museum paper, fine ink details and restrained accurate watercolor, purposeful empty margins, no frame. Absolutely no rendered words, arrows, labels, branding, numbers, scales, decorative elements or marks. Use supplied research image for anatomy only. Redraw a genuinely distinct view without its background. Draw one living adult Gryllus bimaculatus, dark charcoal to dark brown field cricket, in clear moderately elevated three-quarter dorsal view standing quietly on muted earth and a few fine dry grasses. Exactly two cream-yellow rounded spots, one on the near basal shoulder of each closed flat leathery forewing just immediately behind the pronotum, spatially separated by the narrow central meeting seam. The two symmetrical spots are the main focus and the upper thorax must not obscure them. Don't draw any further cream spots on the body or head. Realistic enlarged muscular hind femur attached near the rear thorax, long thorny hind shins; only standard six limbs (some joints can be hidden by the angle), stout small front and middle legs, and two very thin distinctly separate antennae longer than the head connecting to head and kept in frame. Don't depict a long ovipositor or merely a glossy beetle. The near collar is black and forewings have dark lengthwise subtle veins. One natural adult resting, do not illustrate any sound, earholes, or cutaway. Bright near-basal spots are pigment, not lights."
+}

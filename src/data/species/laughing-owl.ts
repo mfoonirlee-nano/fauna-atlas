@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/laughing-owl.js';
 
 const profile = {
   "id": "laughing-owl",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Laughing Owl"
   },
   "scientificName": "Ninox albifacies",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -219,7 +221,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

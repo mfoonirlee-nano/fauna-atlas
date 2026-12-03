@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/binturong/prehensile-tail-on-branch.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7badc5ada2e63343c820ce34be8dc5b62b477c22ff3ee777893623db8ac80dfd",
+    "bytes": 205598
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8ebede7e-7bd5-4ab2-82b7-7ceed604033a.png",
+    "sha256": "68350f68cc73346097ad13590c0df976115d789cbb23c9df5cc5febdefb6ab1f",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Smithsonian’s National Zoo: Binturong",
+      "url": "https://nationalzoo.si.edu/animals/binturong"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "深色粗毛，脸旁的浅色长胡须明显。",
+      "长尾从臀后连续伸出，沿一根细枝弯曲绕握。"
+    ],
+    "limitations": [
+      "示意在树上移动时尾巴的一个可能位置，抓握用力和动作过程需用录像观察。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate animal natural-history teaching illustration for a children's encyclopedia. 1536×1024 wide 3:2 landscape, very pale warm ivory paper, fine pen and graphite with restrained layered watercolor, realistic proportions and subtle natural ground only. Animal isolated, with an ample 8% blank safety margin around relevant features where possible. No letters, labels, arrows, inset, border, brand, decorative vignette or other animals. Exactly one adult binturong Arctictis binturong, heavy elongated shaggy charcoal-bodied Asian viverrid with long white prominent whiskers, small dark nearly round ears fringed with pale fur, grizzled gray facial tones around blunt muzzle, all four paws in reasonable branch grasp posture. Side view walking carefully on a single thick horizontal tropical branch; long muscular furry prehensile tail emerges continuously from rump behind, curves downward and partially wraps A SEPARATE thin but sturdy upward-slanting secondary branch behind, with the tail tip on the other side clearly visible. Tail-genuine grip with one modest natural curl, NOT two tails, not a spiral decoration, tail thick at base thinning at tip and visibly separate from legs and wood. Quiet pale background and a couple of leaves on tips. Anatomically realistic squat viverrid, no sloth claw exaggeration or bear claws, focus on tail anchor and whiskers.",
+  "revisions": []
+}

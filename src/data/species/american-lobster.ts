@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/american-lobster.js';
+
 const profile = {
   "id": "american-lobster",
   "slug": "american-lobster",
@@ -46,7 +48,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "stable",
-    "assessor": "依据来源所载全球等级；未单独核实评估日期，地方等级另见保护章节"
+    "assessedYear": 2009,
+    "assessor": "世界自然保护联盟（IUCN）全球评估，2011 年发表。各海区的资源状况见地区调查。"
   },
   "distribution": {
     "realms": [
@@ -89,6 +92,7 @@ const profile = {
   ],
   "summary": "美洲螯龙虾伸出长触角，前方两只大螯的形状不同。活体通常呈橄榄绿或绿褐色，分节腹部的末端展开成尾扇。",
   "description": '美洲螯龙虾在海底用步足行走，休息时躲进岩石缝隙。遇险时，它能收缩分节腹部，向后退游；雌虾把卵附在腹部下方的游泳足上，直到幼体孵出。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'claws',
@@ -124,7 +128,7 @@ const profile = {
       key: 'conservation',
       label: '生活与认识',
       title: '给龙虾留下长大的时间',
-      body: 'IUCN 数据转载记录为无危、趋势稳定；这不代表每个海区的资源状况相同。渔业管理会限制捕捞规格，并保护抱卵雌虾。',
+      body: 'IUCN 于 2009 年完成全球评估，2011 年发布。评估将它列为无危，记录的种群趋势为稳定。各海区的资源状况各有差异。渔业管理会限制捕捞规格，并保护抱卵雌虾。',
     },
     {
       key: 'discovery-naming',
@@ -252,10 +256,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      "title": "IUCN Red List — 美洲螯龙虾全球物种评估",
+      "url": "https://doi.org/10.2305/IUCN.UK.2011-1.RLTS.T170009A6705155.en",
+      "kind": "conservation",
+      "accessedAt": "2026-12-03"
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/archaeopteryx-lithographica.js';
 
 const profile = {
   "id": "archaeopteryx-lithographica",
@@ -78,6 +79,7 @@ const profile = {
   ],
   "summary": "始祖鸟有羽毛和翅膀，也保留带牙的颌骨、带爪的手指与长骨尾。",
   "description": "始祖鸟有羽毛和翅膀，也保留带牙的颌骨、带爪的手指与长骨尾。展开的飞羽沿翅膀排列，长尾两侧也有羽毛。骨骼中可见牙齿和分开的手指，这些结构与现生鸟类的短尾、融合手骨不同。画中的暗色羽毛只是保守示意，不能用一根羽毛的研究确定整只动物的配色。伦敦标本保留大部分骨架以及翅和尾羽印痕。研究者能逐一比较骨骼和羽毛的位置。属内不同标本的种级归属有讨论，本档案不把所有标为 Archaeopteryx 的化石都当成本种的同一个体，也不指定它是所有现生鸟类的直接祖先。",
+  "learning": learningProfile,
   "storySections": [
     {
       "key": "appearance",
@@ -235,11 +237,12 @@ const profile = {
       "url": "https://api.gbif.org/v1/species/match?name=Archaeopteryx%20lithographica",
       "kind": "taxonomy",
       "accessedAt": "2026-10-22"
-    }
+    },
+    ...learningSources
   ],
   "featured": true,
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

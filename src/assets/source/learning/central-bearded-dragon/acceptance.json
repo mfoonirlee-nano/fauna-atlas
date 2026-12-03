@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/central-bearded-dragon/beard-scales.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "33f35bdbd03618fec6490d510cd4fa69ae1626aaa83a0626dbab1655d13486a7",
+    "bytes": 310834
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-cee4eeca-49fe-462a-9c75-11089a9523b1.png",
+    "sha256": "aac2c6be7934cf2eec66e3f9637203530f464c96e72e1a95f5182d05ad670512",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "B1",
+      "title": "Central Bearded Dragon — Australian Museum",
+      "url": "https://australian.museum/learn/animals/reptiles/central-bearded-dragon/"
+    },
+    {
+      "id": "B2",
+      "title": "Pogona vitticeps — Animal Diversity Web, University of Michigan Museum of Zoology",
+      "url": "https://animaldiversity.org/accounts/Pogona_vitticeps/"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头颈侧面能看出下颌下方的一片深色尖鳞，鳞的边缘与周围皮肤相连。",
+      "喉部尖鳞和颈背、体侧的浅色尖鳞可以分别辨认。"
+    ],
+    "limitations": [
+      "侧面画的是喉部颜色变深、稍鼓起的一种姿态。颜色和展开程度会随个体和状态而变。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one original natural history teaching illustration for ages 6–12. Landscape 3:2, warm ivory subtly textured drawing paper, realistic scientific ink contours with restrained transparent watercolor, soft natural light, museum teaching plate, uncluttered composition and paper margins, no labels, text, characters, digits, logo, scale marks, arrows, border, photo styling or magnified inset. Show one correctly proportioned adult central bearded dragon, Pogona vitticeps, from a carefully observed close side portrait showing its entire blunt triangular head, back of head, throat, raised front shoulder, and a little of the foreleg fading toward the paper. Head to the left. Body mottled sandy tan and light orange brown. Mouth comfortably closed. On the lower jaw and under the chin is a distinct broad low fan of dark slate pointed but short keeled throat scales, a naturally slightly expanded beard that projects down a little, skin integrated with the throat. The black beard is part of this animal's skin and scales, not fur, mustache, huge frill or protruding teeth. Separate small cheek and flank ridges of short spiny skin scales. One normal lizard eye at the side, one small ear opening at the rear of the cheek, nose and chin entirely framed. Draw a calm anatomical example of a partly spread throat, no threat or prey scene."
+}

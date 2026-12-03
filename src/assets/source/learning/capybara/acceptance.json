@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/capybara/waterline-senses.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f9e40a8ede8e1a02b49e04b544efa1358fae3fa8e00894d0265ea073c18dccae",
+    "bytes": 296456
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-62eeac41-f703-432c-aa37-5bf3dba472f3.png",
+    "sha256": "07140fe14993b3d12467fddbbbba2ab62233097d27c8036e295859bcc55875d9",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Animal Diversity Web: Hydrochoerus hydrochaeris",
+      "url": "https://animaldiversity.org/accounts/Hydrochoerus_hydrochaeris/"
+    },
+    {
+      "id": "P2",
+      "title": "San Diego Zoo: Capybara",
+      "url": "https://zoo.sandiegozoo.org/animals/capybara"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "侧面画出了宽钝的吻部、深色眼睛和小圆耳。",
+      "近侧鼻孔、眼睛和小耳高于水线，下方身体没入水中。"
+    ],
+    "limitations": [
+      "近景用于看头部与水线。水下的脚和对侧头部被遮挡。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original children’s natural-history watercolor and fine ink illustration on pale warm ivory paper, landscape format 3:2 1536×1024. A single adult greater capybara Hydrochoerus hydrochaeris floating quietly with most of its bulky body in a slow tropical South American freshwater pool. Simple natural zoological side or three-quarter view from near the water surface, facing left or toward viewer a little. Clearly show ONE large head in proportion and unmistakably accurate anatomy, with one visible small rounded ear toward the rear at the upper head, a calm little dark eye high on side just forward of the ear, and one visible dark sideways-facing nostril near the upper edge of its broad squared blunt elongated snout. Three structures visible in one continuous view ABOVE the same low horizontal waterline; water should cross only the lower cheek and chin and run behind into partly submerged coarse reddish-tan brown back. No extra ears, nostrils or eyes. Capybara’s little ears not large or conical, muzzle not a pink pig snout, fur wet and naturally separated meeting calm water surface, no head below water, mouth shut, no whisker exaggeration, broad forehead subtly slopes to nostril at end rather than a bulbous guinea pig face. The near ear, eye and nose must read sharply; calm, accurate features, mid-sized silhouette with the full head inside ivory margins. No cutaway, no underwater front legs in impossible pose, no horizontally detached duplicate heads, no giant aquatic bubbles, no prop, no waterline arrow, no labels, no characters, no accompanying animals, no human, no logo. Quiet few sparse reed stalks at one corner and transparent pale slate-green tinted water fading into paper. Visual lesson: three high-set head features stay above surface for swimming or resting. Original soft watercolor and delicate warm ink paper, not a photograph or cartoon.",
+  "revisions": []
+}

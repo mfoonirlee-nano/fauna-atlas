@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/japanese-sea-cucumber/tube-feet-and-papillae.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 177672,
+    "sha256": "d9492dd3f9cc03086f200b2f015724e26252522f8233be4cefdd2a116ad0f24b"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f4b954f1-f03c-48f5-99ee-c3c8626d3276.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2829486,
+    "sha256": "ea7b7aa75e90d74e6a1b27cd641410075f8fcf981087970c05ee7b7ff4efb495",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Woo et al. 2017 — A taxonomic revision of the genus Apostichopus, Figure 6 and descriptions",
+      "url": "https://doi.org/10.11646/zootaxa.4350.1.7",
+      "use": "使用图 6 的固定模式标本及其物种描述，核对背部圆锥突起和较平的腹面与管足；固定标本颜色不用于活体复原。",
+      "visualInput": {
+        "file": "sea-type-page.png",
+        "sha256": "67e3334e8772276aca196e90d77677c6811884e3d4d1fd6832f0174bbd8d8b98"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Fauna Atlas — 既有仿刺参封面",
+      "url": "./images/species/japanese-sea-cucumber/01-rocky-reef-red-adult-portrait.webp",
+      "use": "既有 AI 科学情景重建，供红褐活体色调和体态参考。结构核对使用 Woo et al.。",
+      "visualInput": {
+        "file": "01-rocky-reef-red-adult-portrait.webp",
+        "sha256": "7d8355dcfd3d1e7dcf085a3ed30b01ad8d8b853f2da7152974f27a5060d93fc8"
+      }
+    }
+  ],
+  "review": {
+    "method": "对照所列形态资料，目视检查生成 PNG 和转换后的 WebP，核对运行图解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "红褐体表与背部的小锥形突起可辨认。",
+      "少量浅色短管足伸自较平的腹面，末端接触岩面，和背部突起不混淆。",
+      "只画可见的外部结构，没有口端触手数、体内器官或种级鉴定骨片。"
+    ],
+    "limitations": [
+      "图示限定管足位置和外形，不用来数管足或鉴定种，体色亦不能单独作鉴定依据。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original museum natural-history teaching watercolor for children 6–12, landscape 3:2 1536×1024, warm ivory paper, clean fine sepia ink and restrained transparent natural pigments, uncomplicated shapes, ample empty margins, every focal structure inside frame. No lettering, numbers, arrows, labels, diagrams of hidden organs, decorative frames or logos; no photorealism. Use reference only for morphology, draw new composition. One intact adult Apostichopus japonicus (strict red form, Japan sea cucumber), faithful elongated plump cylinder in a gently oblique low view AS IF viewed at the side of a shallow smooth rock underwater. Tapered rounded anterior at left gently on the rock, posterior at right naturally rounded, no protruding tentacle crown as mouth is withdrawn. Dark rufous red-brown skin with many modest smooth conical papillae along dorsal longitudinal bands, including two somewhat larger staggered dorsal rows plus scattered smaller papillae. A natural flattened ventral belly surface at lower side, one small group of short pale extended tube feet emerging ONLY from the belly, visibly reaching down to touch rock, distinguish these pale short soft stalks with flat tips from reddish pointed papillae above. Give the broad red dorsal upper profile and the small lower feet definite enough contrast for young reader. No artificially gridded dot rows, no spikes on underside, no fins, eyes, fishlike mouth, open internal cutaway, exposed organs, body doubling, raised display for touching, no mouth crown or appendages mistaken for true legs. Neutral ivory backdrop with muted blue wash and a small stone. Do not copy preserved pale museum colour; shape and surface structures only from type specimen. Keep scale unstated."
+}

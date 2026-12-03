@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/portuguese-man-of-war.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const PORTUGUESE_MAN_OF_WAR_SOURCE_DATE = '2026-08-29' as const;
@@ -317,6 +318,7 @@ const profile = {
       '僧帽水母由许多出芽形成、永久相连的个体单位组成，浮囊受风和表层流推动，长触手捕获猎物。现行本种主要见于大西洋；搁浅群体和断裂触手仍可能蜇伤。',
     description:
       '僧帽水母 Physalia physalis 是许多个体单位（zooid）永久相连的克隆群体。浮囊内含空气和比例可变的一氧化碳；肌肉与囊内压力抬起帆脊，风、表层流、左右帆型与触手阻力共同影响漂移。无口的触手体（tentacular palpon）带有捕食触手，有口的摄食体（gastrozooid）负责消化，生殖枝（gonodendron）承载繁殖个体。2025 年的 151 份基因组研究识别出五个强分化谱系和至少四种，2026 年第五个名称发表后，WoRMS 接受五种；本种可靠范围主要在北大西洋和西南大西洋。群体雌雄异体，卵、浮浪幼体及部分繁殖过程仍未连续直接观察。触手通常约 10 米，极端可达 30 米，搁浅、断裂或看似干燥的组织也可能蜇伤。应离水，不触摸、不揉搓或用淡水冲洗伤处，并遵循当地卫生、救生或毒物中心协议；醋的使用须遵循当地规则。IUCN 尚未评估，全球趋势未知。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'surface-colony',
@@ -502,7 +504,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: PORTUGUESE_MAN_OF_WAR_CONTENT_DATE,
-    updatedAt: PORTUGUESE_MAN_OF_WAR_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

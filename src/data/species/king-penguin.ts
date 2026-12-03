@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/king-penguin.js';
 
 const profile = {
   "id": "king-penguin",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessor": "BirdLife International",
+    "assessedYear": 2020
   },
   "distribution": {
     "realms": [
@@ -90,6 +92,7 @@ const profile = {
   ],
   "summary": "王企鹅的体型仅次于帝企鹅，颈侧有鲜亮的橙黄色斑块。它在无冰海岸繁殖，到海中捕食。",
   "description": '王企鹅用鳍状翅划水，在海里捕捉小鱼和鱿鱼。它不筑巢，将一枚卵放在脚背上，用腹部皮褶孵化；棕色绒羽的幼鸟在岸上等待亲鸟带回食物。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -229,22 +232,11 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "Australian Antarctic Program：王企鹅",
       "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/king-penguin/",
       "kind": "ecology",
-      "accessedAt": "2026-09-16"
-    },
-    {
-      "title": "Australian Antarctic Program：王企鹅全球保护等级",
-      "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/king-penguin/",
-      "kind": "conservation",
-      "accessedAt": "2026-09-16"
-    },
-    {
-      "title": "King Penguin：学名与分类",
-      "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/king-penguin/",
-      "kind": "taxonomy",
       "accessedAt": "2026-09-16"
     },
     {
@@ -256,7 +248,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

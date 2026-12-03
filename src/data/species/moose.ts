@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/moose.js';
+
 const profile = {
   "id": "moose",
   "slug": "moose",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 LC；独立评估日期与趋势尚未确认。'
+    "assessedYear": 2015,
+    "assessor": "IUCN 全球评估于 2015-09-27 完成，2016 年发布，已标记需要更新。"
   },
   "distribution": {
     "realms": [
@@ -81,6 +84,7 @@ const profile = {
   ],
   "summary": '驼鹿在北方森林和湖沼边吃枝叶、水生植物。雄鹿的掌状角会脱落重长，雌鹿通常无角，长腿适合涉水。',
   "description": '驼鹿生活在欧亚大陆和北美洲北部的森林、湖沼边缘，吃枝叶和水生植物。长腿与宽蹄帮助它涉水。成年雄鹿有掌状大角，角会周期性脱落重长，雌鹿通常无角。幼鹿由母鹿照顾。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -116,7 +120,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '观察与保护',
-      body: '本种的全球保护等级为 LC（无危），独立评估日期和趋势尚未确认。寒冷地区的厚毛帮助保暖，雄鹿角会周期性脱落、重新生长。观察带幼仔的母鹿时应保持距离。',
+      body: 'IUCN 于 2015 年完成驼鹿的全球评估，2016 年发布，等级为无危。这份评估已标记需要更新。寒冷地区的厚毛帮助保暖，雄鹿角会周期性脱落、重新生长。观察带幼仔的母鹿时应保持距离。',
     },
     {
       key: 'discovery-naming',
@@ -152,7 +156,7 @@ const profile = {
       "key": "conservation",
       "label": "保护等级",
       "value": "无危",
-      "note": "沿用 MDD 的单种 Alces alces 口径，包含曾单列为 Alces americanus 的北美及亚洲东部种群。MDD 列全球 LC；独立评估日期和趋势未核实。"
+      "note": "沿用 MDD 的单种 Alces alces 口径，包含曾单列为 Alces americanus 的北美及亚洲东部种群。IUCN 2015 年评估为全球无危，2016 年发布，已标记需要更新。"
     }
   ],
   "media": {
@@ -240,10 +244,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2016: Alces alces (2015 assessment)',
+      url: 'https://doi.org/10.2305/IUCN.UK.2016-1.RLTS.T56003281A22157381.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-23",
-  "updatedAt": "2026-09-23"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

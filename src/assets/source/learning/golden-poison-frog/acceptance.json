@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/golden-poison-frog/golden-warning-color.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3e00b842deb9b306b33a31ea8702631da84655adc4fdf00c8b1bbf79ebdeb906",
+    "bytes": 130520
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ce2ae8e0-0f40-42c2-a0ef-a2c099bbd863.png",
+    "sha256": "2570ac6742e14e6e5a2376a61116df47f9f817e2f4df5ed02e0881a31883d2de",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "F1",
+      "title": "Golden Poison Frog, OLogy — American Museum of Natural History",
+      "url": "https://www.amnh.org/explore/ology/ology-cards/352-golden-poison-frog?view=modal"
+    },
+    {
+      "id": "F2",
+      "title": "Discovering the Golden Poison Frog — American Museum of Natural History",
+      "url": "https://www.amnh.org/explore/news-blogs/golden-poison-frog-discovery"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头部、躯干及可见四肢为明亮金黄色，与色彩较深的眼睛和下方单叶分开。",
+      "体色从头延续到后腿，可辨认一种较均匀的成年色型。"
+    ],
+    "limitations": [
+      "成体的黄色型用于观察警戒色，也存在其他色型。图中颜色为示意，不能据此判断单个动物的防御能力。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one carefully observed natural-history teaching illustration for ages 6–12. Landscape 3:2 composition, warm ivory subtly textured untouched sketch paper, fine realistic naturalist pen contours and restrained transparent watercolors, neutral daylight, clear broad margins and ample clear space, no text, labels, logo, characters, numbers, arrows, border, photo effects or anthropomorphic features. Show ONE wild golden poison frog Phyllobates terribilis, adult of the yellow color form from western Colombia, in normal resting posture on one modest moss-free leaf, an elevated side view pointing left. Smooth luminous golden yellow head, back, sides, upper limbs, and hands, small DARK nearly black eyes, large but not giant robust frog body, rounded short head, fine dry watercolor surface. Bright yellow through the same body with realistic slight shades, no black stripes or dots, blue marks, or giant warts. The frog is a natural dart frog without cartoon eye proportions; small round unobtrusive finger pads, anatomy hidden by posture as natural, no unusual feet, no tails. No other animals, predator, costumes, arrows, droplets, arrows, toxins represented, human hand, human interaction or habitat surroundings. Color comparison with ivory paper makes the yellow easy to see, natural specimen plate not oversaturated."
+}

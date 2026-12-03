@@ -1,10 +1,9 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/staghorn-coral.js';
 import { CONTENT_DATE, animalTaxonomy, conservation, taxon } from './shared.js';
 
 const STAGHORN_CORAL_SOURCE_DATE = '2026-08-17' as const;
-
-const STAGHORN_CORAL_CONTENT_DATE = '2026-08-17' as const;
 
 const STAGHORN_CORAL_SOURCES = [
   {
@@ -122,6 +121,7 @@ const profile = {
     slug: 'staghorn-coral',
     names: { zh: '鹿角珊瑚', en: 'Staghorn Coral', aliases: [] },
     scientificName: 'Acropora cervicornis',
+    learning: learningProfile,
     taxonomy: animalTaxonomy(
       taxon('Cnidaria', '刺胞动物门'),
       taxon('Anthozoa', '珊瑚纲'),
@@ -350,7 +350,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: CONTENT_DATE,
-    updatedAt: STAGHORN_CORAL_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

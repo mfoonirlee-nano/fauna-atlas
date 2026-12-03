@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/secretary-bird.js';
 
 const profile = {
   "id": "secretary-bird",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 EN（濒危）；独立评估日期与种群趋势尚未确认。'
+    "assessor": "BirdLife International",
+    "assessedYear": 2020
   },
   "distribution": {
     "realms": [
@@ -87,6 +89,7 @@ const profile = {
   ],
   "summary": '蛇鹫迈着长腿在非洲草原找食物，后脑有一簇黑色长羽。它能飞，也会在树上筑巢和过夜。',
   "description": '蛇鹫生活在撒哈拉以南非洲的开阔草原，常迈着长腿在地面寻找昆虫和小型脊椎动物，食物包括蛇。后脑的一簇黑色长羽和橙色脸部容易辨认。它也能飞，飞行时长腿向后伸；一对蛇鹫会在树上用枝条筑巢，并到树上过夜。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -225,6 +228,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "圣迭戈动物园：蛇鹫生活史",
       "url": "https://animals.sandiegozoo.org/animals/secretary-bird",
@@ -246,7 +250,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

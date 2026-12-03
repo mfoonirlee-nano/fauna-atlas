@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/humpback-whale/long-flippers-and-head-knobs.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "42fd771ed55cb1cf9b107927d5e04baea64c5264eddd2df45aaebfde6979c4f5",
+    "bytes": 59838
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-304d19c5-059e-421f-88f4-01dd50d406df.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0fadf268e44ae4f0d591ad4f42bbc5612a49f638984b576efc48759885f619d5",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "HW1",
+      "title": "NOAA Fisheries — Humpback Whale",
+      "url": "https://www.fisheries.noaa.gov/species/humpback-whale"
+    },
+    {
+      "id": "HW2",
+      "title": "The Marine Mammal Center — Humpback Whale",
+      "url": "https://www.marinemammalcenter.org/animal-care/learn-about-marine-mammals/cetaceans/humpback-whale"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头部有圆形小突起，近侧长胸鳍完整，前缘的小圆突起也能看到。",
+      "从斜侧面可辨对侧胸鳍和末端的两片尾叶，三类部位没有被图边裁掉。"
+    ],
+    "limitations": [
+      "构图只讲胸鳍和头部外形。突起数量、相对尺寸和体色斑纹不可作个体鉴定数据。",
+      "喉褶为外部形态的简化，未画出嘴里的鲸须或展示吞吐动作。"
+    ]
+  },
+  "prompt": "One 1536 × 1024 landscape 3:2 children’s natural-history teaching plate: warm ivory paper, thin scientific pen and restrained natural watercolor, clear gentle museum-book look, substantial unpainted paper margins all around, no writing, numbers, labels, arrows, borders, logo, photorealism, or scene clutter. Depict one adult humpback Megaptera novaeangliae in a relaxed underwater slight three-quarter ventrolateral view with whole body. Head at left, tail at right: dark gray-blue upper body, small eye and low flexible blunt snout with a number of TINY realistic evenly spaced rounded tubercles only on upper jaws and crown, not wart-like spikes. Mouth closed and quiet. Two unmistakably very long slender flattened pectoral flippers with modest knobbly humps along the leading edge, foreground flipper extends downward and slightly diagonally right, one far flipper if visible behind the body. Flippers are ~one-third body length; dark-gray top and muted off-white lower margin, avoid killer whale pattern. Natural softly rounded head, a discreet short curved dorsal fin on the aft back, thin tail stock, and two broad horizontally spreading tail flukes shown obliquely to read as flattened across body rather than vertical fish tail. Subtle short parallel throat-fold marks may be suggested below mouth but no cutaway or emphasis. Whale floats in clean ivory paper without strong water lines or plants, complete flippers, back, tail, head within central 73% width, no extra fins, no fantasy features, no second animal."
+}

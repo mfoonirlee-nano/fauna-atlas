@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/red-fox.js';
+
 const profile = {
   "id": "red-fox",
   "slug": "red-fox",
@@ -46,7 +48,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN（由 Animal Diversity Web 转引）"
+    "assessedYear": 2016,
+    "assessor": "IUCN 全球评估于 2016-03-01 完成，2021 年发布修订版。"
   },
   "distribution": {
     "realms": [
@@ -109,6 +112,7 @@ const profile = {
   ],
   "summary": "赤狐会停下来听，再跃起扑向草地。常见的红色型有红褐色毛、黑色小腿和白色尾尖，但同种也有其他毛色。",
   "description": '赤狐能利用林缘、草地、农田和部分城镇绿地。它是杂食动物，吃小型哺乳动物、鸟、昆虫及果实，食物比例随地区和季节变化。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'body',
@@ -144,7 +148,7 @@ const profile = {
       key: 'conservation',
       label: '生活与认识',
       title: '远远观察野生狐狸',
-      body: '赤狐的全球 IUCN 等级为无危。野外观察时保持距离，不追逐幼狐或干扰洞穴，也不通过投喂吸引它靠近道路。引入地区需要依当地生态影响管理。',
+      body: 'IUCN 于 2016 年把赤狐评为全球无危，2021 年发布修订版。野外观察时保持距离，不追逐幼狐或干扰洞穴，也不通过投喂吸引它靠近道路。引入地区需要依当地生态影响管理。',
     },
     {
       key: 'discovery-naming',
@@ -255,21 +259,9 @@ const profile = {
   },
   "sources": [
     {
-      "title": "Animal Diversity Web — 赤狐分类与分布",
+      "title": "Animal Diversity Web — 赤狐分类、分布、形态与生态",
       "url": "https://animaldiversity.org/accounts/Vulpes_vulpes/",
       "kind": "taxonomy",
-      "accessedAt": "2026-09-12"
-    },
-    {
-      "title": "Animal Diversity Web — 赤狐形态、捕食和食谱",
-      "url": "https://animaldiversity.org/accounts/Vulpes_vulpes/",
-      "kind": "ecology",
-      "accessedAt": "2026-09-12"
-    },
-    {
-      "title": "Animal Diversity Web — 赤狐全球 IUCN 等级",
-      "url": "https://animaldiversity.org/accounts/Vulpes_vulpes/",
-      "kind": "conservation",
       "accessedAt": "2026-09-12"
     },
     {
@@ -284,10 +276,22 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2021: Vulpes vulpes (amended 2016 assessment)',
+      url: 'https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T23062A193903628.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Australian Government: Threat abatement plan for predation by the European red fox (2008)',
+      url: 'https://www.dcceew.gov.au/environment/biodiversity/threatened/publications/tap/predation-european-red-fox-2008',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-12",
-  "updatedAt": "2026-09-12"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

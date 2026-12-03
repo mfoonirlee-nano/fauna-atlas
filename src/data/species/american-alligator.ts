@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/american-alligator.js';
 
 const profile = {
   "id": "american-alligator",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessor": "Elsey, R.、Woodward, A. 和 Balaguera-Reina, S. A.，IUCN 2018 年评估、2019 年发布",
+    "assessedYear": 2018
   },
   "distribution": {
     "realms": [
@@ -222,7 +224,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "Smithsonian 国家动物园：美洲短吻鳄",
       "url": "https://nationalzoo.si.edu/animals/american-alligator",
@@ -244,7 +248,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-17",
-  "updatedAt": "2026-09-17"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

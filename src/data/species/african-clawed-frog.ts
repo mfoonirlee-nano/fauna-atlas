@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/african-clawed-frog.js';
+
 const profile = {
   "id": "african-clawed-frog",
   "slug": "african-clawed-frog",
@@ -230,6 +232,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "ASW：非洲爪蟾分类与范围",
       "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Pipidae/Dactylethrinae/Xenopus/Xenopus-laevis",
@@ -249,9 +252,10 @@ const profile = {
       "accessedAt": "2026-09-20"
     }
   ],
+  "learning": learningProfile,
   "featured": true,
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

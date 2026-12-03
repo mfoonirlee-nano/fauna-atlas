@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/tasmanian-devil.js';
+
 const profile = {
   "id": "tasmanian-devil",
   "slug": "tasmanian-devil",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 EN（濒危）；独立评估日期尚未确认。'
+    "assessedYear": 2008,
+    "assessor": "IUCN 全球评估于 2008 年完成并发布。"
   },
   "distribution": {
     "realms": [
@@ -86,6 +89,7 @@ const profile = {
   ],
   "summary": '袋獾头宽、腿短，夜间靠嗅觉寻找食物，也吃腐肉。白天它藏在洞穴或中空树干，幼仔早期在育儿袋里生长。',
   "description": "袋獾是食肉的有袋类，头宽、腿短、身体结实。它常在夜间寻找食物，白天利用洞穴或中空树干躲藏。",
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -241,10 +245,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2008: Sarcophilus harrisii (global assessment)',
+      url: 'https://www.iucnredlist.org/species/40540/10331066',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

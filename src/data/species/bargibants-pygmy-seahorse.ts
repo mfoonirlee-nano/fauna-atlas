@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/bargibants-pygmy-seahorse.js';
+
 const profile = {
   "id": "bargibants-pygmy-seahorse",
   "slug": "bargibants-pygmy-seahorse",
+  learning: learningProfile,
   "names": {
     "zh": "皇冠海马",
     "en": "Bargibant’s Pygmy Seahorse",
@@ -39,13 +42,14 @@ const profile = {
   },
   "conservation": {
     "system": "IUCN Red List",
-    "code": "DD",
+    "code": "LC",
     "label": {
-      "zh": "数据缺乏",
-      "en": "Data Deficient"
+      "zh": "无危",
+      "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "Fishes of Australia 列为 IUCN DD；未核实独立评估日期与全球趋势。资料缺乏不等于种群安全。"
+    "assessedYear": 2023,
+    "assessor": "IUCN 于 2023 年完成全球评估，2024 年发布，取代较早的全球数据缺乏等级。"
   },
   "distribution": {
     "realms": [
@@ -130,7 +134,7 @@ const profile = {
       key: 'observation-6',
       label: '保护与分类',
       title: '保护它抓住的海扇',
-      body: '资料缺乏表示评估所需信息不足。观察时不掰动海扇、不赶出海马，保留完整宿主和礁坡环境，才有机会持续记录它。',
+      body: 'IUCN 于 2023 年完成全球评估，列为无危，评估于 2024 年发布。观察时不掰动海扇、不赶出海马，保留完整宿主和礁坡环境，才有机会持续记录它。',
     },
     {
       key: 'discovery-naming',
@@ -169,8 +173,8 @@ const profile = {
     {
       "key": "status",
       "label": "全球保护等级",
-      "value": "数据缺乏",
-      "note": "Fishes of Australia 列为 IUCN DD；未核实独立评估日期与全球趋势。资料缺乏不等于种群安全。"
+      "value": "无危",
+      "note": "IUCN 2023 年全球评估于 2024 年发布。该物种依赖适合的宿主海扇。"
     }
   ],
   "media": {
@@ -241,13 +245,19 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List — Hippocampus bargibanti 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T10060A250508253.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "澳大利亚博物馆：物种辨识与体型",
       "url": "https://australian.museum/learn/animals/fishes/pygmy-seahorse-hippocampus-bargibanti-whitley-1970/",
       "kind": "taxonomy",
       "accessedAt": "2026-10-06"
     },
     {
-      "title": "Fishes of Australia：分布、自然史与 DD",
+      "title": "Fishes of Australia：分布与自然史",
       "url": "https://fishesofaustralia.net.au/home/species/1540",
       "kind": "conservation",
       "accessedAt": "2026-10-06"
@@ -255,7 +265,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-06",
-  "updatedAt": "2026-10-06"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

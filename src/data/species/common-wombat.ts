@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/common-wombat.js';
+
 const profile = {
   "id": "common-wombat",
   "slug": "common-wombat",
@@ -46,7 +48,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN（由 Australian Museum 转引）"
+    "assessedYear": 2024,
+    "assessor": "IUCN 全球评估于 2024-10-11 完成，2025 年发布。"
   },
   "distribution": {
     "realms": [
@@ -101,6 +104,7 @@ const profile = {
   ],
   "summary": "裸鼻袋熊用前爪拨开泥土。它有粗厚的灰褐色毛、短腿和宽鼻子，鼻子表面没有毛。",
   "description": '裸鼻袋熊属于有袋类，幼仔在育儿袋中继续发育。它用有力四肢和扁平爪挖洞，常在日落后出去吃草，天亮前回洞休息。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'body',
@@ -136,7 +140,7 @@ const profile = {
       key: 'conservation',
       label: '生活与认识',
       title: '给洞穴和草地留出空间',
-      body: 'Australian Museum 列出的全球 IUCN 等级为无危，但部分地区的分布已缩小。保护林地、草地及洞穴周围的环境，可以保留它觅食和藏身的地方。',
+      body: 'IUCN 于 2024 年完成全球评估，2025 年发布，等级为无危。部分地区的分布已缩小。保护林地、草地及洞穴周围的环境，可以保留它觅食和藏身的地方。',
     },
     {
       key: 'discovery-naming',
@@ -245,21 +249,9 @@ const profile = {
   },
   "sources": [
     {
-      "title": "Australian Museum — 裸鼻袋熊分类与分布",
+      "title": "Australian Museum — 裸鼻袋熊形态、分布、挖洞、食性与育幼",
       "url": "https://australian.museum/learn/animals/mammals/bare-nosed-wombat/",
       "kind": "taxonomy",
-      "accessedAt": "2026-09-12"
-    },
-    {
-      "title": "Australian Museum — 裸鼻袋熊挖洞、食性与育幼",
-      "url": "https://australian.museum/learn/animals/mammals/bare-nosed-wombat/",
-      "kind": "ecology",
-      "accessedAt": "2026-09-12"
-    },
-    {
-      "title": "Australian Museum — 裸鼻袋熊全球 IUCN 等级",
-      "url": "https://australian.museum/learn/animals/mammals/bare-nosed-wombat/",
-      "kind": "conservation",
       "accessedAt": "2026-09-12"
     },
     {
@@ -268,10 +260,22 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2025: Vombatus ursinus (2024 assessment)',
+      url: 'https://doi.org/10.2305/IUCN.UK.2025-1.RLTS.T40556A258654868.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Linley et al. 2024: Wombat burrows are hotspots for small vertebrates in a landscape subject to gigafire',
+      url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11285166/',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-12",
-  "updatedAt": "2026-09-12"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

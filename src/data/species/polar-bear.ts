@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/polar-bear.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -216,6 +217,7 @@ const profile = {
     tags: ['环北极海洋哺乳动物', '海冰依赖', '顶级捕食者', '20 个管理亚种群', 'IUCN 易危', 'CITES 附录 II', 'CMS 附录 II'],
     summary: '北极熊依靠环北极海冰接近并捕食海豹，目前处于易危状态。二十个管理亚种群的局地趋势不同，但长期海冰减少是共同的威胁。',
     description: '北极熊依靠海冰接近海豹，在呼吸孔或雪下育幼穴旁等候猎物。长颈、小耳、宽掌和厚脂肪层帮助它在冰面与冰间水道移动。五个分布范围国划定了二十个管理亚种群，各地短期趋势从增加到下降不等，一半仍资料不足，因此 IUCN 的全球趋势为未知。长期海冰减少会缩短捕猎时间，陆地食物只能提供有限补充。保护行动需要减排，维护觅食和产仔区域，并与原住民共同管理、减少冲突、污染和工业风险。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'sea-ice-platform',
@@ -363,10 +365,10 @@ const profile = {
         },
       ],
     },
-    sources: POLAR_BEAR_SOURCES,
+    sources: [...POLAR_BEAR_SOURCES, ...learningSources],
     featured: true,
     publishedAt: POLAR_BEAR_CONTENT_DATE,
-    updatedAt: POLAR_BEAR_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

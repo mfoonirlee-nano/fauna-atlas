@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/common-thresher-shark.js';
+
 const profile = {
   "id": "common-thresher-shark",
   "slug": "common-thresher-shark",
+  learning: learningProfile,
   "names": {
     "zh": "狐形长尾鲨",
     "en": "Common Thresher Shark"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": "依据所列来源的全球等级；未填未经核验的评估年份。"
+    "assessedYear": 2018,
+    "assessor": "IUCN 于 2018 年完成全球评估，2019 年发布，2022 年发布修订版。"
   },
   "distribution": {
     "realms": [
@@ -219,6 +223,12 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List — Alopias vulpinus 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T39339A212641186.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "www.floridamuseum.ufl.edu：Alopias vulpinus",
       "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/thresher-shark/",
       "kind": "general",
@@ -233,7 +243,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

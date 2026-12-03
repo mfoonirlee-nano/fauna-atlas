@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/eurasian-lynx.js';
+
 const profile = {
   "id": "eurasian-lynx",
   "slug": "eurasian-lynx",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料中的全球等级；未单独核实评估日期"
+    "assessedYear": 2014,
+    "assessor": "IUCN 全球评估于 2014-04-20 完成，2015 年发布，2017 年发布勘误版，已标记需要更新。"
   },
   "distribution": {
     "realms": [
@@ -86,6 +89,7 @@ const profile = {
   ],
   "summary": "欧亚猞猁有长腿、宽脚掌和耳尖的黑色长毛，短尾末端也是黑色。身上斑纹随个体和地区而变化。",
   "description": '欧亚猞猁常独自活动，借草木掩护接近有蹄类、野兔和鸟。冬季脚掌上的毛更密，宽脚掌帮助它在雪中行走；幼崽跟随母亲生活，长大后寻找自己的活动区域。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -234,21 +238,21 @@ const profile = {
       "accessedAt": "2026-09-15"
     },
     {
-      "title": "IUCN 猫科专家组：生态与全球等级",
-      "url": "https://www.catsg.org/living-species-eurasianlynx",
-      "kind": "conservation",
-      "accessedAt": "2026-09-15"
-    },
-    {
       title: 'GBIF：Lynx lynx 的命名作者与年份',
       url: 'https://www.gbif.org/species/2435240',
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2015: Lynx lynx (global assessment, 2017 errata)',
+      url: 'https://www.iucnredlist.org/species/12519/121707666',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-09-15"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

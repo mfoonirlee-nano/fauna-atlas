@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/hoatzin.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const HOATZIN_SOURCE_DATE = '2026-08-30' as const;
@@ -216,6 +217,7 @@ const profile = {
       '南美洲河岸林里的麝雉以巨大嗉囊和后段食管发酵叶片；雏鸟还能用翼爪攀枝并协调四肢游泳。',
     description:
       '麝雉是麝雉目现存唯一物种，留居于亚马孙、奥里诺科和圭亚那地区的河岸林、淹水森林与湿地边缘。它以嫩叶和细枝为主食，在胃前的多腔嗉囊与后段食管内依靠复杂微生物群发酵植物。成鸟有蓝色裸露面皮、红眼和红橙色冠羽，能作短距离飞行；雏鸟每翼两枚可动爪，可配合喙和足攀爬，也具水面及水下游泳能力。群体常合作繁殖，巢多见于水道上方。IUCN 2024 年仍列无危，但趋势下降，全球成熟个体数未量化。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'one-living-lineage',
@@ -392,6 +394,7 @@ const profile = {
     },
     sources: [
       ...HOATZIN_SOURCES,
+      ...learningSources,
       {
         title: 'GBIF: Opisthocomus hoazin (Statius Muller, 1776) nomenclatural record',
         url: 'https://www.gbif.org/species/2496202',
@@ -401,7 +404,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: HOATZIN_CONTENT_DATE,
-    updatedAt: HOATZIN_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

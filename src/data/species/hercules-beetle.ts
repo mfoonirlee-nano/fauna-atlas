@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/hercules-beetle.js';
+
 const profile = {
   "id": "species-dynastes-hercules",
   "slug": "hercules-beetle",
@@ -85,6 +87,7 @@ const profile = {
   ],
   "summary": '雄性赫克力士长戟大兜虫用头部和胸部的两支角争斗。幼虫吃朽木，成虫吃熟烂水果；雌虫没有长角。',
   "description": '赫克力士长戟大兜虫的雄虫一支角长在胸部，另一支长在头部，争斗时能夹举对手；雌虫颜色较暗，没有这样的长角。幼虫在腐朽木材中生长，成虫取食熟烂水果。图库展示小安的列斯群岛的指名类群；旧资料曾合并多个中南美洲近缘类群，不能混用其分布和最大尺寸。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -250,7 +253,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

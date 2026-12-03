@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/great-white-shark.js';
+
 const profile = {
     "id": "great-white-shark",
     "slug": "great-white-shark",
@@ -11,7 +13,7 @@ const profile = {
     "scientificName": "Carcharodon carcharias",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -112,6 +114,7 @@ const profile = {
     ],
     "summary": "大白鲨的牙齿会持续更替：前排牙齿脱落后，后面的牙齿向前补位，维持捕食时使用的齿列。",
     "description": '锥形吻部、三角形背鳍和新月形尾鳍组成大白鲨的轮廓。灰色背部与较白的腹部之间有明显分界。',
+    learning: learningProfile,
     "storySections": [
       {
         key: 'identity',
@@ -186,6 +189,12 @@ const profile = {
       }
     ],
     "sources": [
+      {
+        "title": "IUCN Red List — Carcharodon carcharias (assessed 2018; amended publication 2022)",
+        "url": "https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T3855A212629880.en",
+        "kind": "conservation",
+        "accessedAt": "2026-12-03"
+      },
       {
         "title": "Florida Museum — 大白鲨",
         "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/white-shark/",

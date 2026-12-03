@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/kea.js';
 
 const profile = {
   "id": "kea",
@@ -43,7 +44,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": "采用所列机构来源的 IUCN 全球等级；独立评估年份未核实，全球趋势未录入。"
+    "assessor": "BirdLife International",
+    "assessedYear": 2017
   },
   "distribution": {
     "realms": [
@@ -84,6 +86,7 @@ const profile = {
   ],
   "summary": '啄羊鹦鹉用嘴和脚探索物体，生活在新西兰南岛的山地与森林，飞行时露出橙红色翼下羽毛。',
   "description": '啄羊鹦鹉生活在新西兰南岛，从山地森林、高山岩坡到部分近海低地都有分布。它会用弯嘴和脚探索周围物体，在地面寻找果实、种子、嫩植物和无脊椎动物，也吃腐肉。合拢翅膀时，身体多呈橄榄绿，飞行时能露出橙红色翼下羽毛。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -159,7 +162,7 @@ const profile = {
       "key": "conservation",
       "label": "保护等级",
       "value": "濒危",
-      "note": "采用所列机构来源的 IUCN 全球等级；独立评估年份未核实，全球趋势未录入。"
+      "note": "IUCN 2017 年全球评估为濒危（EN）。"
     }
   ],
   "media": {
@@ -229,6 +232,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "ADW：广义鸮鹦鹉科分类",
       "url": "https://www.animaldiversity.org/accounts/Strigopidae/",
@@ -262,7 +266,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-09-29"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

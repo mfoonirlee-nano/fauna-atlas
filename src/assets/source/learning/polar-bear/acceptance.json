@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/polar-bear/broad-paws-on-snow.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "98a82fb303cddec81e21266dc16f5750f0f43345987d6f601b0fd15b4c4ec1d9",
+    "bytes": 101166
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-c1b5d2b9-1cb5-4857-9606-1086042f1bde.png",
+    "sha256": "789673e3c6fb588dc54faee4c03d7e6592040dc79c2fa5797e75212c30c0e3da",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "A1",
+      "title": "Parks Canada — Polar bears in Wapusk: broad paws, fur and insulation",
+      "url": "https://parks.canada.ca/pn-np/mb/wapusk/nature/faune-animals/mammiferes-mammals/ours-bears/polaire-polar"
+    },
+    {
+      "id": "A2",
+      "title": "Polar Bear Range States — Movement and Migration",
+      "url": "https://polarbearagreement.org/polar-bear-biology/movement-and-migration"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "近侧前掌贴着雪，展开部分明显宽于下腿，可作为接触面积的观察点。",
+      "近侧前爪有少量短尖露出，其他爪尖被毛或雪遮挡。",
+      "长而低的头颈、小圆耳、黑鼻和浅淡的厚毛容易辨认。"
+    ],
+    "limitations": [
+      "示意步态与宽掌，透视影响相对大小，图不用于数趾、测量脚掌或推断海冰的安全厚度。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original scientific natural-history illustration for Chinese children’s encyclopedia, ages 6–12, realistic fine ink and colored pencil with delicate watercolor on warm pale ivory paper in wide 1536×1024 3:2 landscape. Do not include text, lettering, logo, border, scales, arrows, legends, inset or people. Exactly one whole adult polar bear Ursus maritimus, dramatic but entirely natural broadside three-quarter walking pose facing left on firm pale snow over sea ice. Fit full bear with ample ivory margins. Distinct polar bear physique: long neck almost horizontal, long narrow slightly tapered muzzle with black nose, small rounded ears, small dark eyes and short tail almost concealed, dense smooth off-white fur with pale ivory and light gray shadows. Tall powerful shoulders, massive barrel body and four coherently attached muscular somewhat short limbs. Move slowly with nearer front foot in focus, wide broad paw lowered on the snow with the front fingers together and subtle short darker claws only if naturally seen under fur. Other paws partly occluded by perspective; forefeet are wider than long oval hindfeet and visibly wider than the legs above. Do not make toes splayed or claws oversized. One or two faint soft-edged impressions in snow indicate its path with no discrete stylized toe marks, avoid a footprint inset or exact toe count. Snow stays monochrome cream with cool shadows and an unobtrusive light wash suggesting distant blue-gray ice; room around the bear; no colored signs, no seal, no blue cartoon ice, no other wildlife, no snowy trees or comic faces. One teaching concept: the width of the big forepaw relative to the lower leg; depict how a broad paw meets the snow, not a pose that pretends to measure traction or safe ice thickness.",
+  "revisions": []
+}

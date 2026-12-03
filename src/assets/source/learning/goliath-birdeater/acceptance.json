@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/goliath-birdeater/walking-legs-and-pedipalps.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 258256,
+    "sha256": "b8f4c8d8623291c2d3383a1849652bf647dbe11ba4403d3edf797dc2378f22f3"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-d1d1f4f5-73c6-4476-a1a2-4a127d98cfec.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3158564,
+    "sha256": "d02a6abfcd2b4f784580c35be34ce404ecebfe39d2ca8878309e4a0267dfa343",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Smithsonian's National Zoo — Goliath bird-eating tarantula",
+      "url": "https://nationalzoo.si.edu/animals/goliath-bird-eating-tarantula",
+      "use": "物种照片和正文提供毛色、步足、触肢、螯肢位置和整体外形参考。",
+      "visualInput": {
+        "file": "spider_ref.jpg",
+        "sha256": "907f0b5d9bb727e5a826595f1f3cba3ca30a2d2fe7b131a4434264ca6a39ff4d"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Natural History Museum — The world’s most extreme spiders",
+      "url": "https://www.nhm.ac.uk/discover/the-worlds-most-extreme-spiders.html",
+      "use": "核对物种外形与体型表述。"
+    }
+  ],
+  "review": {
+    "method": "对照所列形态资料，目视检查生成 PNG 和转换后的 WebP，核对运行图解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头胸部左、右各有四条长步足，所有步足可追踪到末端。",
+      "嘴旁独立的一对短触肢可辨认，内侧为更靠前的螯肢轮廓。",
+      "背面示意没有攻击姿态或暴露的毒牙。"
+    ],
+    "limitations": [
+      "用于步足和触肢的比较，不按比例，不作为数眼、刚毛或腿节的依据。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original museum natural-history teaching watercolor for children 6–12, landscape 3:2 1536×1024, warm ivory paper, clean fine sepia ink and restrained transparent natural pigments, uncomplicated shapes, ample empty margins, every focal structure inside frame. No lettering, numbers, arrows, labels, diagrams of hidden organs, decorative frames or logos; no photorealism. Use reference only for morphology, draw new composition. A single real Goliath bird-eating tarantula, Theraphosa blondi, centered on paper in clear symmetrical dorsal top-down dorsal view, front oriented toward TOP. Adults' anatomy: exactly FOUR pairs of long walking legs, eight total; four fully visible distinct stalks on LEFT of cephalothorax and four on RIGHT, anchored solely to the broad oval darker front body not to soft rear abdomen. Arrange the four legs per side in a clearly separate arc, with one foremost pair aimed upward diagonally, the middle two pairs to sides and the rear pair angled down. All eight endpoints comfortably inside the frame and no overlap that obscures roots. Between the foremost walking-leg pair and near mouth, show one much SHORTER pair of leg-like pedipalps curving ahead gently, smaller interior pair unmistakably close to the face, distinct from legs. No other leglike appendage. Subdued soft forest browns, realistic tiny hairs and fine pale joint bands without striped zebra bands; rounded abdomen with quiet hair, small inconspicuous cluster of eyes. Non-threatening resting posture, medium natural leg splay, no fangs displayed, no prey, webs, scales, smile, extra legs or intruding objects. A very faint earth shadow under spider only; leg roots and endpoints separated enough for counting all eight."
+}

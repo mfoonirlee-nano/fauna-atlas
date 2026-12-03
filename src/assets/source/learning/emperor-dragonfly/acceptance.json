@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/emperor-dragonfly/two-pairs-of-wings.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 136330,
+    "sha256": "6c86ab4e07dbdb2741db368a24175e62bacf5e6ff3a4a28995324313905a2880"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-74931f17-21a5-470d-a5f1-94bc4e0cedda.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2502415,
+    "sha256": "78e62c017d8dabb6ed946e96d488b123e22592a32726e2769859deb9869ebc7a",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "British Dragonfly Society — Emperor Dragonfly",
+      "url": "https://british-dragonflies.org.uk/species/emperor-dragonfly/",
+      "use": "Steve Plume 的雄虫背面照片供核对颜色、前后翅位置和蓝色腹部的深色背线。",
+      "visualInput": {
+        "file": "dragon_dorsal.jpg",
+        "sha256": "3587453cbd26f7f5f0399707b330502174fc072effa778dbbd69dd93f89b8960"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Natural History Museum — Dragonflies: the ultimate hunters",
+      "url": "https://www.nhm.ac.uk/discover/dragonflies-the-ultimate-hunters.html",
+      "use": "核对蜻蜓四片膜翅参与飞行的一般结构。"
+    }
+  ],
+  "review": {
+    "method": "对照所列形态资料，目视检查生成 PNG 和转换后的 WebP，核对运行图解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "从胸部可追踪左右各一片前翅和一片后翅，轮廓不重叠。",
+      "后翅基部宽于前翅，雄虫绿色胸部与蓝腹黑背线可见。",
+      "腹部及翅尖均在图内，无额外的翅片或标记。"
+    ],
+    "limitations": [
+      "不按比例。翅脉图案用于理解膜翅构造，不能作为鉴定翅脉的检索图。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original museum natural-history teaching watercolor for children 6–12, landscape 3:2 1536×1024, warm ivory paper, clean fine sepia ink and restrained transparent natural pigments, uncomplicated shapes, ample empty margins, every focal structure inside frame. No lettering, numbers, arrows, labels, diagrams of hidden organs, decorative frames or logos; no photorealism. Use reference only for morphology, draw new composition. Single adult mature male emperor dragonfly Anax imperator in anatomically true dorsal view with head at top and slender abdomen ending near bottom, wings stretched either side. Absolutely exactly FOUR fully distinct membranous wings attached to thorax: a long clear forewing extending on EACH side from upper chest, a separate slightly broader-base hindwing on EACH side below it, both pairs shown completely with clear narrow margins between wings on same side. Intricate subtle wing reticulation and small dark pterostigma near front edge outward; clear membranes over ivory, not butterfly wings, no false extra winglets, no detached wings. Head with close large blue-green compound eyes and tiny fine antennae; mature male green chest, long blue segmented abdomen with one continuous dark central dorsal band. Six SMALL dark legs naturally mostly tucked near thorax rather than prominent arms or fins. Large readable simple silhouette with ample blank paper all around. Single specimen without prey, pond, action trails or accessories."
+}

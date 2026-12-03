@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/red-lionfish/pectoral-fan.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "75ca07286751098527c20f1b2b573d26268666bbc6b2743f331f7a0e6e9ca8e2",
+    "bytes": 127362
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-a574901d-0591-4e9c-ae0c-b51d03a55e5b.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "270fe4ebc021cd8852b72978846a8229b7ed7bdb97dd126a6d03fdf251b697bf",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "RL1",
+      "title": "Florida Museum — Red Lionfish",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/red-lionfish/"
+    },
+    {
+      "id": "RL2",
+      "title": "Smithsonian Tropical Research Institute — Pterois volitans",
+      "url": "https://biogeodb.stri.si.edu/caribbean/en/thefishes/species/4640"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "胸鳍从头后一侧展开，可分辨扇面、细鳍条和相连的薄膜。",
+      "用局部示意使胸鳍基部和扇形外缘清楚。"
+    ],
+    "limitations": [
+      "局部图只讲胸鳍，不用作棘和鳍条计数或判定有毒位置。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-542270ba-2b0e-48fc-ac6c-84f689d920e9.png",
+      "sha256": "f8ed7a64e40e2688e0ed385696f5ea524acc28f33108f441304fe734bca8832f",
+      "decision": "replaced",
+      "reason": "首稿全身图的可见长背鳍棘过少，改作仅展示胸鳍的局部，精确棘数交由物种资料。",
+      "prompt": "Create one 1536 × 1024 landscape 3:2 natural-history teaching plate for children in fine naturalist pen and muted watercolor on warm ivory paper only. Maintain room around the whole subject whenever drawn in full. Silent illustration with zero text, labels, arrows, numbers, legend, borders or logo, no drawing-paper shadows or photo look. One accurate single red lionfish Pterois volitans in an oblique side front three-quarter view, leftward, warm brown maroon and pale cream vertical stripes on broad head and main fish body. Focus two DIFFERENT fins: very broad graceful fan-shaped pectoral fin spreading almost horizontally out to foreground and curving down, showing separate elongated fin rays joined near bases by subtle lightly translucent membrane and loose tips; dorsal fin along TOP of body shows several long thin separately spaced tapering spines sticking up and backward and connected by limited pale thin membrane, not arranged as all spines radiating from gills. Avoid an exact spine count in visual design, no toxin shown and no action. Far pectoral partially hidden only, true short fan-shaped caudal fin still visible at right with small mottled spots. One fish, quiet and soft-margined, entire top spines and pectoral fringe well inside canvas, no plants or sparks."
+    }
+  ],
+  "prompt": "Make an anatomically grounded 1536 by 1024 landscape natural-history drawing of Pterois volitans from the supplied watercolor, focused on ONLY the pectoral fin and the part of the head/trunk it attaches to. Preserve the burgundy and cream stripes and the single fan-like broad striped pectoral fin on the near side. Crop in closer to show one eye and cheek to the left, shoulder and edge of adjoining body to the upper right, and one entire large foreground pectoral fin fanned outward down and right. At the very top the watercolor torso fades naturally out of view; its back and all dorsal spines, tail, second fin and other fins are intentionally not depicted in this educational detail. Let their source paint diffuse into plain warm ivory paper, rather than a drawn hard crop line. Respect the pectoral fin base at the side behind the gill covering, distinct fin rays with thin semitransparent pale bands of membrane and tips separating. No exact count or grid, no text, no numbers, no arrows or written labels. Airy original watercolor-on-ivory book style with gentle proportions. A single fan shows how rays attach, not a detached specimen. Add wider blank margins enclosing the entire near pectoral fin."
+}

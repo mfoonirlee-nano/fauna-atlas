@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/ankylosaurus-magniventris/armour-and-tail-club.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4de86eb5facd756d61eb96212a1c1497d3bce9c9e33074957c5252bacb128411",
+    "bytes": 304114
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-00ab2a29-0603-4a1d-8d2a-c9b850f7d385.png",
+    "sha256": "e55397d264d74ea3d40a694d900b45cc752b5f5378cf8fc2d7fc955eea478c86",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "A1",
+      "title": "Natural History Museum · Ankylosaurus, fossils and tail club",
+      "url": "https://www.nhm.ac.uk/discover/dino-directory/Ankylosaurus.html"
+    },
+    {
+      "id": "A2",
+      "title": "Arbour and Mallon · Unusual cranial and postcranial anatomy in Ankylosaurus magniventris",
+      "url": "https://doi.org/10.1139/facets-2017-0063"
+    }
+  ],
+  "review": {
+    "method": "对照来源正文、化石研究或历史资料，分别检查生成 PNG 与转换后的 WebP。",
+    "reviewer": "助手资料与图像对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "身体低宽，背面覆盖低平甲片，背脊没有竖起的剑龙式骨板。",
+      "全身的尾端连着扁宽的尾锤。俯视局部能辨认细长的尾柄和尾锤左右扩宽的钝圆轮廓。",
+      "两种视角的尾锤没有尖刺，画面不含猜测的尾部内部剖面。"
+    ],
+    "limitations": [
+      "甲片的完整排列、体表纹理和动作含复原选择。俯视局部与全身图比例不同，不用于测量尾锤大小或推断挥尾幅度。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original carefully researched traditional museum natural-history reconstruction illustration for children, precise fine ink with quiet warm sepia watercolor on pale warm ivory paper, landscape 3:2 (1536 × 1024), ample neutral margins, watercolor paper visible, subtle natural colors, no labels, words, numbers, marks, border, logo, arrow or watermark. This is explicitly an artistic reconstruction, no fabricated photographic fossils. Draw biologically restrained naturalistic anatomy, avoid exaggerated fantasy shapes. Ankylosaurus magniventris, single mature North American animal, low wide four-legged heavy body, low triangular head, strong short limbs. Draw an oblique rear three-quarter full body view, so armored oval scutes low across broad back and the tail and intact terminal club are clear, head and four feet visible where naturally in view. Broad low flattish shield-like osteoderms in a few irregular lines, no dramatic spikes or stegosaur plates along spine. Tail attaches normally to rear body and narrows into a long fairly straight stiff handle, whose distal end swells into one broad, low, side-to-side oval club knob, anatomically plausible shallow split between two rounded major sides. Never spherical, no spikes on club, not a flail, no cartoon weapon, no narrow vertical bar, preserve complete silhouette. On right a separate circular top-view close-up of just the external club with last section of narrow straight handle, twice its width but not a giant boulder. The knob footprint is broad laterally and has left and right blunt oval lobes forming a flattened continuous terminal mass. Do not show invented skeletal cutaway. Muted clay browns, sparse late Cretaceous fern ground far in background.",
+  "revisions": []
+}

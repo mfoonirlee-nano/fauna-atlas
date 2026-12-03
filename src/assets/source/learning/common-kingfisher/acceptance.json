@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/common-kingfisher/straight-bill-and-short-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0210d9fb97c5ad57290ea860440179996215f31bd7ba2146bbef2d7459755c8f",
+    "bytes": 124056
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-909bdbca-4ddc-4e93-a6d8-233bacacf74a.png",
+    "sha256": "bd034b6444151a359ce760e4726360ac59a0f6b5f8d9749c53770156434eccb2",
+    "retention": "验收后删除临时转换副本。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "RSPB: Kingfisher",
+      "url": "https://www.rspb.org.uk/birds-and-wildlife/kingfisher"
+    },
+    {
+      "id": "R2",
+      "title": "University of Michigan Museum of Zoology: Alcedo atthis",
+      "url": "https://animaldiversity.org/accounts/Alcedo_atthis/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料并目视检查源 PNG 和运行 WebP，复核实际解码尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对与目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成鸟背部蓝绿、腹部橙色，喉和颈侧可见浅色羽毛。脚的站姿自然。",
+      "全身与头部特写都保留尖长的直喙。修订后下喙近基部没有橙红色线条，用于表示雄性成鸟。"
+    ],
+    "limitations": [
+      "画面采用成年雄鸟外形。长喙和短尾用于辨认，局部比例与全身图不同。",
+      "独立专业复核和亲子试读尚待开展。"
+    ]
+  },
+  "prompt": "Original bird science teaching plate, age 6–12, natural-history museum illustration. Exact 1536×1024 landscape 3:2 if supported. Smooth light warm ivory paper, restrained accurate watercolor with fine ink, open whitespace around motifs. No text, labels, glyphs, numbers, scale, frames, arrows, brand marks, or photographs. Birds have natural adult proportions, no anthropomorphism. Adult Eurasian common kingfisher (Alcedo atthis; not a belted kingfisher, not kookaburra). LEFT one whole perched adult male on a simple thin twig facing right, small very compact bird, oversized rounded head, very long straight black sharp dagger bill held slightly down, tiny red-orange feet gripping twig, short square-shaped tail, blue-green crown with subtle speckles, vivid blue/turquoise back panel, glossy greenish blue wings, rich burnt orange breast and side of head, small clean white throat and white side-neck patch behind orange ear patch. Adult male with dark bill and no falsely hooked end or elaborate crown. Two naturally attached well-posed small feet. RIGHT just one isolated close-up of a matching adult head side profile with the long narrow straight dark bill completely visible to the tip, precisely plain black bill with a simple center seam, no bright base or hook, orange cheek separated by white neck spot, blue-green speckled forehead. Absolute fine-ink realism, not a flamboyant generic kingfisher. Blank ivory negative space with no fish, no surface ripple or underwater graphic, only twig wash supporting the adult. Complete major structures clearly inside margin and separate enough to read.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-53bb08f9-2293-4e9b-b737-8ae3c2deef34.png",
+      "sha256": "c0309d80bb7a379ae3ca78160790054008bbd0fed781b67556f8a64f02a4814a",
+      "decision": "初稿在喙基部画了橙红色细线，与雄鸟示意不符。修订为黑色上下喙，并增加右侧喙尖的留白。",
+      "prompt": "Make an anatomical repair to this specific existing ink watercolor plate of a breeding adult MALE common kingfisher Alcedo atthis. Preserve all exact colors and feather details of its body, perched pose, orange feet, orange face patch and white neck patch. For BOTH the perched drawing and the enlarged head inset, REMOVE the orange/red streak that the draft erroneously put in the seam of the bill at the underside base next to the gape. Make the entire upper AND lower bill solid neutral charcoal black tip-to-base, including the seam and the anterior exposed jaw base in both views, because this plate depicts a male. No reddish line along bill even at the gape; the nearby separate orange cheek feathers remain orange. Keep both bills straight and pointed, no hook. Move the entire close-up slightly to the left and reduce its size very gently, so its bill tip has visible 70px ivory paper margin to the right without touching the other bird. Preserve ivory paper, branch, adult body and fine watercolor grain. Exact 1536×1024 landscape 3:2. No labels, numbers, arrows, borders, new shapes or new bird."
+    }
+  ]
+}

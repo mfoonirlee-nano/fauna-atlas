@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/alligator-snapping-turtle.js';
 
 const profile = {
   "id": "alligator-snapping-turtle",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessedYear": 2023,
+    "assessor": "IUCN 全球评估于 2023-08-02 完成，2025 年发布。"
   },
   "distribution": {
     "realms": [
@@ -120,7 +122,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '留住它的生活环境',
-      body: '所列资料记录的全球等级为濒危。保护河流与岸边植被、减少废弃钓线与渔具。',
+      body: 'IUCN 2023 年全球评估为濒危，2025 年发布。保护河流与岸边植被、减少废弃钓线与渔具。',
     },
     {
       key: 'discovery-naming',
@@ -224,7 +226,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "美国鱼类与野生动物管理局：大鳄龟",
       "url": "https://www.fws.gov/species/alligator-snapping-turtle-macrochelys-temminckii",
@@ -252,7 +256,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-18",
-  "updatedAt": "2026-09-18"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

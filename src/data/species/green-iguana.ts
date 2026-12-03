@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/green-iguana.js';
 
 const profile = {
     "id": "green-iguana",
@@ -11,7 +12,7 @@ const profile = {
     "scientificName": "Iguana iguana",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -194,7 +195,9 @@ const profile = {
         "value": "头顶感光"
       }
     ],
+    learning: learningProfile,
     "sources": [
+      ...learningSources,
       {
         "title": "Animal Diversity Web — 绿鬣蜥",
         "url": "https://animaldiversity.org/accounts/Iguana_iguana/",

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/great-white-pelican.js';
 
 const profile = {
   "id": "great-white-pelican",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球等级为无危；南非 2025 年地区评估为易危。全球独立评估日期与种群趋势尚未核实。'
+    "assessor": "BirdLife International（2020 年全球评估，2021 年出版）",
+    "assessedYear": 2020
   },
   "distribution": {
     "realms": [
@@ -89,6 +91,7 @@ const profile = {
   ],
   "summary": '白鹈鹕用黄色喉囊兜鱼，排水后吞下猎物。它常在湖泊结群活动，展开白色翅膀可见黑色飞羽。',
   "description": '白鹈鹕生活在非洲、欧洲东南部和亚洲部分地区的湖泊、湿地，常结群活动，有时一起把鱼赶向浅水。捕鱼时，它用能伸展的黄色喉囊兜住鱼和水，再排水吞鱼。短腿上的蹼足用于划水，白色身体展开翅膀后能看见黑色飞羽。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -227,6 +230,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "BirdLife 南非：白鹈鹕全球与区域评估",
       "url": "https://www.birdlife.org.za/red-data-book/red-list/great-white-pelican/",
@@ -248,7 +252,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-21",
-  "updatedAt": "2026-09-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

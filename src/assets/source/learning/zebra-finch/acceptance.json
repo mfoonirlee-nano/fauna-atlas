@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/zebra-finch/cheek-and-chest-patterns.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f1e4c43167a17e7991e586f87f52195e275cc9d1f73493c2c139178f0c3f00b8",
+    "bytes": 107490
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-44066a2b-735b-4025-8b22-fc2900afe694.png",
+    "sha256": "3e5b4c2d049e988280714ab1487d248a2ba9fb55593de56f595bbb66d1fb941d",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "BirdLife Australia: Zebra Finch",
+      "url": "https://birdlife.org.au/bird-profiles/zebra-finch/"
+    },
+    {
+      "id": "R2",
+      "title": "BirdLife DataZone: Australian Zebra Finch",
+      "url": "https://datazone.birdlife.org/species/factsheet/australian-zebra-finch-taeniopygia-castanotis"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左侧成年雄鸟呈现橙脸斑、胸前黑白横纹和棕色带白斑体侧。灰褐色雌鸟不具有这三组斑纹。",
+      "两只鸟都显示深色泪纹与尾上部分的黑白斑。"
+    ],
+    "limitations": [
+      "示意澳大利亚斑胸草雀野外型的典型成鸟羽色。喙的色差受年龄、个体和光线影响，观察以羽毛斑纹为主。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create an original scientifically accurate museum field-guide teaching plate for children 6–12. Landscape 3:2 at exactly 1536×1024 if supported. Matte light ivory paper, restrained naturalistic watercolor with fine ink and soft natural hue, no photorealism, no words, logos, letters, glyphs, symbols, scale or border. Lots of ivory-space separation and minimum 65 px clear margins for every structure. TWO full-bodied adult native wild-pattern AUSTRALIAN zebra finches, Taeniopygia castanotis (old name Taeniopygia guttata castanotis); NO domesticated color morphs. Side-by-side separate fine twigs, each full bird in side profile facing a little toward right, same size. LEFT one male: rounded gray head, bright orange cheek patch behind eye, black tear stripe separated from orange patch by little white area if any, orange red short triangular finch bill, black-and-white fine horizontal zebra bars across throat/chest above black breast band, pale white/light belly, warm chestnut flanks with numerous small natural discrete white dots, gray closed wings, all visible. A single white and black barred rump/upper tail detail, no banded entire back. RIGHT one female: gray head and back, dark subtle tear mark, moderate orange slightly paler bill, plain gray-buff chest/flanks and light belly, no orange cheek patch, no barred throat or black chest band, no white-spotted chestnut flanks; same shape/size and modest short dark tail. Bird feet naturally grip own twig, two legs each. Adult typical marker comparison, keep gentle smaller field-guide ink detail and correct eyes, no labels. Keep both beaks and all short tails fully inside the page at comfortable margin.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-dab5bf35-93ac-4c8d-a8ec-6f283c2e4b29.png",
+      "sha256": "ea0ec0f71f7abd675afd17567f3c1fda09e1e8820b63e566db396808958b2364",
+      "decision": "初稿雌鸟的尾上黑白斑不清楚，修订补齐，与雄鸟共享的特征仍可辨认。",
+      "prompt": "Make a precise species-identification repair to this teaching plate of Australian zebra finches. Keep both current adults exactly in their positions, feet/twigs and colors, clean warm ivory paper, naturalistic watercolor and fine ink, landscape 3:2 1536×1024, no text. LEFT male unchanged. RIGHT female remains gray and pale beige, with dark line under eye, no orange cheek spot, no chest barring or black chest band. BUT the adult female ALSO has visible BLACK-AND-WHITE markings across the upper tail-coverts near the rump/BASE of her tail, just like the male: add two or three modest light rectangular bands or oval whitish fastidiously inked feather areas separated by dark bands, limited to a SMALL banded area on the upper side of her tail base about midway between her rump and first quarter of thin tail. No markings on her belly or wing or farther tail, no chestnut side area, no other new colors. This scientifically accurate edit prevents the diagram from wrongly suggesting barred tail-coverts distinguish these sexes. Maintain original airy margins, proportions and species."
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/ringed-caecilian.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -136,7 +137,7 @@ const profile = {
       taxon('Siphonopidae', '环管蚓科'),
       taxon('Siphonops', '环管蚓属'),
     ),
-    conservation: conservation('LC', 'unknown', 2014),
+    conservation: conservation('LC', 'unknown', 2013),
     distribution: {
       realms: ['terrestrial'],
       continents: ['南美洲'],
@@ -227,7 +228,7 @@ const profile = {
     summary:
       '环纹蚓螈是南美洲湿土中的无足两栖动物，以蓝灰色圆柱身体和浅色环沟辨识；母体在地下守护陆生卵，孵化后的幼体会周期性取食富脂表皮，并摄食来自母体泄殖孔的营养分泌物。',
     description:
-      '环纹蚓螈属于蚓螈目环管蚓科，广布于安第斯山脉以东的南美洲森林、稀树草原和部分农林生境。它没有四肢，蓝灰至板岩色身体被浅色环沟分段，小眼和眼鼻之间的感觉触须帮助适应地下生活；头部富集黏液腺，身体后端富集皮肤毒腺。现有最大总长记录为 72 厘米，但来自一只异常巨大的保存标本。它卵生并直接发育，母体在浅层土巢中守卵，幼体孵化后用暂时性多尖牙齿取食母体富脂外层表皮，还会摄食输卵管腺经泄殖孔释放的乳状营养分泌物。IUCN 现行条目沿用 2014 年无危评估，全球种群趋势和数量仍未知；分类边界、局地土壤生境变化与低检出率需要持续研究。',
+      '环纹蚓螈属于蚓螈目环管蚓科，广布于安第斯山脉以东的南美洲森林、稀树草原和部分农林生境。它没有四肢，蓝灰至板岩色身体被浅色环沟分段，小眼和眼鼻之间的感觉触须帮助适应地下生活；头部富集黏液腺，身体后端富集皮肤毒腺。现有最大总长记录为 72 厘米，但来自一只异常巨大的保存标本。它卵生并直接发育，母体在浅层土巢中守卵，幼体孵化后用暂时性多尖牙齿取食母体富脂外层表皮，还会摄食输卵管腺经泄殖孔释放的乳状营养分泌物。IUCN 于 2013 年评估为无危，2014 年发布的条目已标记需要更新，全球种群趋势和数量仍未知；分类边界、局地土壤生境变化与低检出率需要持续研究。',
     storySections: [
       {
         key: 'an-amphibian-without-legs',
@@ -263,7 +264,7 @@ const profile = {
         key: 'wide-range-hidden-questions',
         label: '广布谜题',
         title: '广布种仍有种界和监测空白',
-        body: '现有记录横跨安第斯山脉以东的南美洲，IUCN 因范围广和生境耐受性在 2014 年列为无危。然而全球数量和趋势没有可靠估计，几个相隔范围块还可能混有采集空缺或未识别谱系。保存湿润有机土和荫蔽农林生境的同时，分类修订与跨区域监测仍是核心任务。',
+        body: '现有记录横跨安第斯山脉以东的南美洲，IUCN 因范围广和生境耐受性在 2013 年评估为无危，2014 年发布。然而全球数量和趋势没有可靠估计，几个相隔范围块还可能混有采集空缺或未识别谱系。保存湿润有机土和荫蔽农林生境的同时，分类修订与跨区域监测仍是核心任务。',
       },
       {
         key: 'discovery-naming',
@@ -302,7 +303,7 @@ const profile = {
       '一次完整食皮事件持续七分钟，不能据此制定固定觅食日程。',
       '母体输卵管腺产生富含脂质和碳水化合物的乳状营养分泌物。',
       '2024 年研究观察到幼体约两个月从母体泄殖孔摄食该分泌物。',
-      'IUCN 现行条目为 2014 年无危，全球种群趋势和成熟个体数仍未知。',
+      'IUCN 2013 年评估为无危，2014 年发布，条目已标记需要更新。全球种群趋势和成熟个体数仍未知。',
     ],
     threats: [
       'IUCN 尚未识别全范围重大威胁，但评估年份较旧且全球趋势未知',
@@ -412,6 +413,7 @@ const profile = {
         },
       ],
     },
+    learning: learningProfile,
     sources: [
       ...RINGED_CAECILIAN_SOURCES,
       {
@@ -423,7 +425,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: RINGED_CAECILIAN_CONTENT_DATE,
-    updatedAt: RINGED_CAECILIAN_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

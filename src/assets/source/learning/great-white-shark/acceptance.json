@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/great-white-shark/gill-slits-and-silhouette.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d815bab764a3f3c66924a05d7c6dd7f45538033741c354bf5db7c7333dceeeaa",
+    "bytes": 94754
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-2a3fd575-768c-48f3-a941-fdc9171576dc.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "70559daa0423137031c0593840578bd0e58c1404221bcc29aed26db35823b3d7",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "WS1",
+      "title": "Florida Museum — White Shark",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/white-shark/"
+    },
+    {
+      "id": "WS2",
+      "title": "NOAA Fisheries — White Shark",
+      "url": "https://www.fisheries.noaa.gov/species/white-shark"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "同侧眼后、胸鳍根前可见五道分别能辨认的鳃裂。",
+      "可从尖吻、身体深浅交界、前背鳍和完整弯月形尾鳍读取侧身轮廓。"
+    ],
+    "limitations": [
+      "鳃裂只展示了身体一侧。游姿和各鳍比例只作形态提示，不能由图测量。",
+      "吻端及尾叶靠近纸边，源图和网页文件仍保留完整轮廓。"
+    ]
+  },
+  "prompt": "One 1536x1024 landscape 3:2 museum teaching plate of Carcharodon carcharias, warm ivory fine art paper, restrained soft gray-blue watercolor and precise narrow graphite-gray ink contours, ages 6–12; no labels, numbers, arrows, text, titles, border, logo, photo effects. One full recognizable great white shark in a strictly readable left-facing side view, 76–80% of the canvas width centered with generous margin. Show a short robust conical pointed snout, a small dark eye, exactly FIVE separate distinct vertical/slightly angled gill SLITS on the visible flank behind its head and before the base of the pectoral fin (each fairly short, five distinct incised slit shapes with space between, not five groups of two). Closed or nearly closed mouth underneath with no teeth, adult spindle-shaped streamlined powerful body with blue-gray back and pale underside with a subtle countershading boundary, one primary tall triangular dorsal fin at mid-front back, a much smaller second dorsal fin set far back, sturdy near-side pectoral, smaller pelvic/anal as appropriate, slender keeled caudal peduncle with a vertically oriented lunate tail where both lobes are developed and upper lobe only slightly more prominent than lower. No prey, host, aggression, people, cage, divers, wounds or blood. No fins on face, thresher long tail, hammerhead, whale shark dots, giant smile or cartoon. Purpose limited to identifying an exterior silhouette and row of gill slits. Pale sterile paper with superb old natural-history book quality."
+}

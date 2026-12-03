@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/atlas-moth.js';
+
 const profile = {
   "id": "atlas-moth",
   "slug": "atlas-moth",
@@ -95,6 +97,7 @@ const profile = {
   ],
   "summary": '乌桕大蚕蛾的翅膀有半透明三角斑。幼虫吃叶、吐丝结茧，成蛾口器退化，靠幼虫时储存的能量生活。',
   "description": '乌桕大蚕蛾生活在亚洲热带和亚热带森林。褐红大翅上有浅色纹带与半透明三角斑，绿色幼虫则有突起和白色蜡质覆盖，吃叶后吐丝结茧。成蛾口器退化，依靠幼虫时储存的能量生活。雄蛾用宽羽状触角感受雌蛾释放的气味。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -267,7 +270,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-21",
-  "updatedAt": "2026-09-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

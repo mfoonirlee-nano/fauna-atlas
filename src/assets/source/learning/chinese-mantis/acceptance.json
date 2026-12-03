@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/chinese-mantis/spined-grasping-forelegs.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 113344,
+    "sha256": "285d7970964beb8012da5bbc644128f78a038b8083855d469d7fdd5e873b9c5d"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-464c5ffa-ba60-4af8-a5a3-7c4fe6ab229f.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2497785,
+    "sha256": "4785694c8e049afb264e8f8c4ad6c901893d36fdd35c7c5ca0f6fc220e65bbb2",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "NC State Extension — Chinese mantid",
+      "url": "https://content.ces.ncsu.edu/chinese-mantid",
+      "use": "Robert L. Anderson（USDA Forest Service，Bugwood.org）的照片供核对中华大刀螳的整体体形、带刺前足和折叠翼；采用正文的捕捉足形态。",
+      "visualInput": {
+        "file": "mantis_ref.jpg",
+        "sha256": "a7aed7c5e3caaaea6a9549a6cd537c3bbabdc38e630f5fa7a4372ec8915edfb5"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "ZooKeys 2024 — Revision of mantis species in Korea",
+      "url": "https://doi.org/10.3897/zookeys.1206.123355",
+      "use": "核对现用物种名称与附肢形态。"
+    }
+  ],
+  "review": {
+    "method": "对照所列形态资料，目视检查生成 PNG 和转换后的 WebP，核对运行图解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两只靠头的前足可分别追踪，一只展开、客观可见相对的带刺节段；另一只向下折起。",
+      "两对较细的步足与细长触角分别可见，长翅沿腹部收拢。",
+      "未引用参考照片中的猎物或背景情节。"
+    ],
+    "limitations": [
+      "只展示捕捉足位置和形状，不能用于测棘长、判定个体性别或模拟一次捕食全过程。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original museum natural-history teaching watercolor for children 6–12, landscape 3:2 1536×1024, warm ivory paper, clean fine sepia ink and restrained transparent natural pigments, uncomplicated shapes, ample empty margins, every focal structure inside frame. No lettering, numbers, arrows, labels, diagrams of hidden organs, decorative frames or logos; no photorealism. Use reference only for morphology, draw new composition. One Chinese mantis (Tenodera sinensis) perched at a slight right-facing three-quarter angle on a short soft olive stem, realistic clear anatomy. Exactly SIX legs: one pair of heavily modified grasping forelegs projecting to right near the long tubular prothorax with articulated short coxa, thick femur lined on its inside with short distinct spines and hinged tapering tibia with smaller opposed spines; one foreleg opened partly so the spines are visible, second held naturally folded and distinguishable. Two balanced pairs of slim long walking legs anchored to the thorax near wing bases, not to the abdomen. Long green narrow body resting, elytra-like overlapping veined forewings along abdomen, triangular head with two small rounded compound eyes and exactly two fine threadlike antennae. Avoid bug extra claw, ant eyes on stalks, beetle wing shells, large spikes covering every limb, aggressive prey scene, prey, hands, labels. Long-winged adult, simple placement across page on small muted twig leaving room around antennae and all limbs; do not copy the prey in the reference."
+}

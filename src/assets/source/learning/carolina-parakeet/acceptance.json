@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "growth",
+  "runtime": {
+    "image": "./images/learning/carolina-parakeet/adult-and-young-plumage.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a2d4dd152b2b90b156f1c88c400b35f09cf9f5c8d6e093a84301f2cdd03d0c87",
+    "bytes": 100120
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-2cfbc31a-074e-4b84-985d-d6b30a1f8193.png",
+    "sha256": "f89f800932a4269547f3c62e48356bd902153a66a72d1466298ad664c87db898",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "C1",
+      "title": "University of Michigan Museum of Zoology · Animal Diversity Web, Carolina parakeet adult and juvenile plumage",
+      "url": "https://animaldiversity.org/accounts/Conuropsis_carolinensis/"
+    },
+    {
+      "id": "C2",
+      "title": "Smithsonian Libraries · Carolina parakeet historical accounts",
+      "url": "https://blog.library.si.edu/blog/2014/07/04/carolina-parakeet-a-splendor-of-beauty-gone-forever/"
+    }
+  ],
+  "review": {
+    "method": "对照物种资料、标本记录和所列研究，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成鸟与已长出飞羽的幼鸟分画在两段枝条上。左侧头颈为黄、额面有橙红色，右侧头部为绿色。",
+      "两只鸟的浅色弯喙和向后伸出的尖尾完整可见。对照主题为不同生长阶段的头色。",
+      "没有文字符号、具体馆藏复制或成鸟照顾幼鸟的动作。"
+    ],
+    "limitations": [
+      "头部颜色据资料复原。画面不用于测量尾长、判断幼鸟的确切年龄、鉴定地理型或归纳翼羽颜色。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original exquisitely accurate natural-history scientific reconstruction teaching plate, traditional watercolor plus precise fine ink on warm pale ivory paper, subdued authentic colors, landscape 3:2 1536×1024, no text or letters or numerals, no arrows, watermark, frame, field atmosphere kept sparse and neutral. Sharp teaching silhouettes, not photorealism, preserve quiet blank margins, anatomy faithful to the specific species. Conuropsis carolinensis, extinct Carolina parakeet of eastern North America. Two separate non-overlapping neat left-facing side-profile studies, adult left and a feathered juvenile right, in two distinct vignettes separated by clear ivory, each resting upright on its own small clean section of deciduous branch. These are age-stage comparisons, not a natural meeting or parental scene. Both have correct fairly slender New World parakeet body form, very LONG pointed tapered tails with several slender overlapping green feathers, no fan or short rounded tail, smooth crown no crest, robust short curved pale ivory bill with obvious downward hooked upper maxilla, gray-brown grasping feet. Adult green entire body with slightly lighter underside, bright lemon yellow head and neck with clearly discrete warm orange-red frontal patch around forehead and lores in front of and near eye, no orange cheeks extending into entire head, head not blue, wings green, long tail fully visible. Juvenile nearly same posture and mature feather function, green head and green body with paler green underparts, completely NO yellow crown, NO orange forehead, NO face jewelry, no false baby fuzz, fit both complete tails and feet inside canvas. Subtle reference museum ornithological plate with graceful angular long parrots, no budgie barring, no ringneck, no fantasy crest.",
+  "revisions": []
+}

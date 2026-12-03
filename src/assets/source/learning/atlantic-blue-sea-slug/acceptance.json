@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/atlantic-blue-sea-slug/three-pairs-of-cerata-fans.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 166362,
+    "sha256": "81d83b96b7f7b7f0b7f93eb8ed6f10d8ce930aeb8e72612205fc163061a13577"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-bf30b4e8-3ef2-4ef1-86df-bdcb56a1f5b3.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2742287,
+    "sha256": "b124272dbeb2096046fe66d829bf964980c3bf5c6b9ab72c1e77c4e3941815d7",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "台湾海洋保育署 — 大西洋海神海蛞蝓",
+      "url": "https://www.oca.gov.tw/ch/home.jsp?dataserno=202202240024&id=522&mcustomize=ocamaritime_view.jsp&parentpath=0%2C298%2C386",
+      "use": "参照鉴定照片核对身体蓝银配色和两侧成组鳃突，采用新绘的表层倒挂俯视场景。",
+      "visualInput": {
+        "file": "glaucus.jpg",
+        "sha256": "a5bbf807abc00fa9a2018837d560e3ecf857757e2bf2f3ac15fe48bad5682b7c"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Churchill 等，2014 — 海面漂浮裸鳃类形态与分类",
+      "url": "https://doi.org/10.1071/IS13038",
+      "use": "依据形态重描述确认三对明显鳃突和近尾一对小鳃突。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查生成 PNG 和转换后的 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "有三个明显成对的侧面鳃突群，细尾之前还有一对明显较小的鳃突群。",
+      "蓝银色扁平身体置于浅色海水晕染内，头尾相连，使用新构图。"
+    ],
+    "limitations": [
+      "小扇状结构的分枝数和长度仅用于查找位置，不用于鉴定标本。",
+      "倒置俯视示意不表现漂动轨迹或捕食。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create a NEW original 1536x1024 landscape museum teaching illustration, fine ink and restrained watercolor, warm ivory with just a hint of light marine blue around one anatomically faithful Glaucus atlanticus floating inverted, seen from above. Viewed this way the blue striped foot and flattened slender elongated silvery torso face the sky. Head at right, tail narrowing to the left. Show this animal's distinctive EIGHT ceratal groups, strictly four pairs of separate lateral sprigs on the two symmetrical sides. Three vivid long dense groups on each flank look like fans of thin blue tapering fingers, and behind the three there is ONE EXTRA PAIR of SMALL, SHORT lateral sprigs right at the rear before the narrow tail, only two or three small tapered fingers in each short group. Exactly three strong pairs AND one very short pair, with the short fourth visibly arising from BODY on each flank near tail and separate from third pair. Clean proportion moderately long back tail with these small fourth near-tail groups, subdued color at tips. Use reference photo for nature and clean blue‐silver appearance, do not reproduce text, background, or watermark. No other specimens and absolutely no lettering, symbols, frame or graphic sizes. Use clear museum paper margins and understated environmental ripple."
+}

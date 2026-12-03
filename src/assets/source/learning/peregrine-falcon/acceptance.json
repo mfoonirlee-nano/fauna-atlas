@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/peregrine-falcon/malar-stripe-and-talons.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d759f459f92ae0068375968325f85c70faaf08ae4e2ee79e6cea7e5a9fbdab58",
+    "bytes": 140738
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e19f4145-f877-46ba-9772-f43766f48f81.png",
+    "sha256": "dbbed1fade887e251fa75534b229b1964d8e1a157e7a53ad57db30da12ab56af",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Cornell Lab of Ornithology: Peregrine Falcon identification",
+      "url": "https://www.allaboutbirds.org/guide/Peregrine_Falcon/id"
+    },
+    {
+      "id": "R2",
+      "title": "Cornell Lab of Ornithology: Peregrine Falcon life history",
+      "url": "https://www.allaboutbirds.org/guide/Peregrine_Falcon/lifehistory"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身为典型成鸟的灰蓝上体与腹部横纹，黄色脚上可见深色钩爪。",
+      "全身和特写的深色髭纹均位于眼睛下方，钩喙与脸颊区域清楚。"
+    ],
+    "limitations": [
+      "成鸟羽色和髭纹有个体和地区差异，头部放大图不按比例。画面只用于外形观察。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original animal science teaching art for a Chinese children's natural history museum atlas, ages 6–12. Landscape 3:2, exactly 1536x1024 if possible. Pale warm ivory paper, naturalistic restrained watercolor and precise fine pen, quietly elegant layout with margins and whitespace, accurate species-appropriate anatomy, not a cute cartoon. No text, numbers, letters, marks, arrow lines, symbols, frames, logos, watermarks, mock photograph, exhibit labels or printed scale. Adult peregrine falcon (Falco peregrinus), same individual in two related illustrations, feature study. LEFT a complete adult bird standing on a tiny neutral stone/branch wash with its head turning slightly right (view from a slight front-side profile). Two normal yellow scaly legs and two naturally attached bird feet with dark curved talons touching the perch, avoid extra claws; adult blue-gray crown and mantle, dark slate leaden wings folded elegantly, stiff pointed wing ends, belly and flanks pale cream with narrow horizontal dark barring, pale cheeks and upper throat contrasting with BROAD DARK MOUSTACHIAL stripe falling vertically as dark wedge from below the eye toward the corner of the throat. No reddish chest of a hobby, no large hawk hooked shape; keep shoulders natural and body alert streamlined peregrine. Yellow eye-ring and yellow cere around hooked dark-gray beak, large dark-brown iris, muted body color. RIGHT just one large side view close-up of HEAD and a little upper chest, same distinct dark cheek stripe on cream sides, slate cap, dark eye with warm yellow rim and hooked beak with yellow cere. Head inset clearly separated with open margins and no body duplicate, no prey, no attack depiction, no logo. Large shapes easy to compare."
+}

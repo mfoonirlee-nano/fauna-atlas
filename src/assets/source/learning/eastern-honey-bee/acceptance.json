@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/eastern-honey-bee/worker-pollen-basket.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 184178,
+    "sha256": "37cc6d85355464b79b2e9af6b6f37bf9827ffa558238727cdbf0592f8b997a22"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-92285c33-7531-4131-afa5-5efdb3b348cb.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2784022,
+    "sha256": "4dcd1a71ed792df79c9cad175ad6545411a6ed8a9580b9d8ae6fc3f4497d4966",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "IUCN — 泰国红树林中的东方蜜蜂",
+      "url": "https://iucn.org/news/asia/201612/bees-income-generator-and-mangrove-conservation-tool-community-thailand",
+      "use": "查阅东方蜜蜂蜂群照片和场景资料，纸面单只工蜂访花为新增示意。",
+      "visualInput": {
+        "file": "bee_colony.jpg",
+        "sha256": "c8c1b35ca064034fe033fc731751406ba47b8ed0edac2db41007c1a14c50fa24"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Suwannapong、Benbow 和 Nieh — Biology of Thai Honeybees",
+      "url": "https://labs.biology.ucsd.edu/nieh/papers/ThaiHoneybeesPageProofs.pdf",
+      "use": "查阅后腿外侧花粉篮的描述，参考第 36 页图 24 的东方蜜蜂扫描电镜图。",
+      "visualInput": {
+        "file": "bee-pollen-page.png",
+        "sha256": "ea3e416b768ed649e017f4a0e4cdfa91b8cbfaa95f251799c6e5da68c6681af9"
+      }
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查 1536 × 1024 的生成 PNG 和转换 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "侧面近处三条腿清楚可分。靠腹部的后腿外侧有一团颗粒状的金黄花粉，下方仍有细足。",
+      "花粉团和较宽的后腿节段能分辨，前两条腿和腹部未绘制花粉团。",
+      "蜂体、花、足和花粉团一同可见，图面未加入显微图或任何字样。"
+    ],
+    "limitations": [
+      "只展示可见一侧工蜂后腿的花粉团及其位置。远侧附肢有遮挡，花粉颜色和花卉形状只供示意。",
+      "图仅用于理解后腿的功能和位置，不用于区分蜂种或亚种。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one brand-new original classroom natural history illustration for Chinese children ages 6–12. 3:2 landscape, 1536×1024. Warm ivory matte paper, delicate precise graphite and brown ink contour, soft restrained natural watercolor, clean museum study rather than cartoon, strong legibility, generous breathing room on all sides. Only specimen and subtle environmental context if requested. Absolutely no text, letters, labels, diagram arrows, numbers, branding, frame, watermark or typography. Use the research refs for morphology only, do not reproduce their layout, labels, lighting, or watermarks. Draw a single coherent specimen that looks natural and anatomically plausible. Species Apis cerana, Asian honey bee worker. Show a single worker in large crisp unobstructed true side profile landing on a simple off-white small flower at lower edge. Soot brown and ochre-black rather than cartoon yellow, compact furry thorax, tapered banded abdomen, natural pair of translucent veined wings visible on near side and fine rear side overlaps, two compound eyes and antennae consistent with profile occlusion. Six legs attach anatomically to thorax with the near three readily distinguished; no disconnected feet. Clearly show ONE naturally packed oval golden ochre mass of pollen sticking on the OUTER side of the widened flattened tibia segment of the visible last, hind leg, the large jointed leg below the front of the abdomen (not the thin foot and not the abdomen or flower). The pollen is a compact textured lump, not a separate limb joint or bubble, and the fine slender foot extends below the lump toward the petal. No pollen loads on foreleg or midleg. The father light rear side may be concealed. The supplied microscope reference describes the pollen collection hairs and basket on actual worker hind-leg; show natural external morphology, no extra diagram."
+}

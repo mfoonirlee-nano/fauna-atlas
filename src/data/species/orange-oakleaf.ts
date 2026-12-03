@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/orange-oakleaf.js';
+
 const profile = {
   "id": "orange-oakleaf",
   "slug": "orange-oakleaf",
@@ -98,6 +100,7 @@ const profile = {
   ],
   "summary": "枯叶蛱蝶合起翅膀时，褐色斑纹、叶脉状线条和后翅尾突拼成枯叶轮廓。它张开翅膀后，又会露出蓝紫色与橙色的翅面。",
   "description": '枯叶蛱蝶合翅停栖时，外露的褐色翅腹面像枯叶，捕食者较难将它识别为食物。触角、身体和足仍藏在翅旁；这种伪装有时也会被识破。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'identity',
@@ -269,7 +272,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

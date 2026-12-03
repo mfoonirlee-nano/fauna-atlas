@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/fire-salamander.js';
 
 const profile = {
   "id": "fire-salamander",
@@ -45,7 +46,8 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": "IUCN SSC Amphibian Specialist Group"
+    "assessedYear": 2022,
+    "assessor": 'IUCN 2022-07-26 完成全球评估，2023 年发布。'
   },
   "distribution": {
     "realms": [
@@ -138,7 +140,7 @@ const profile = {
       key: 'conservation',
       label: '生活与认识',
       title: '留住潮湿林地',
-      body: 'IUCN 在 2023-1 全球等级变更表中将火蝾螈从无危调整为易危；一些旧网页仍显示无危。壶菌 Bsal 引起的疾病能使局部种群大幅减少，林地破碎化和水体污染也会影响它。保护林地与溪流、避免把两栖动物及其携带的病原移到其他地点，有助于减少威胁。',
+      body: 'IUCN 在 2022 年作出全球评估，2023 年发布的名录将火蝾螈从无危调为易危。壶菌 Bsal 引起的疾病能使局部种群大幅减少，林地破碎化和水体污染也会影响它。保护林地与溪流、避免把两栖动物及其携带的病原移到其他地点，有助于减少威胁。',
     },
     {
       key: 'discovery-naming',
@@ -248,7 +250,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "AMNH — 火蝾螈现行分类与分布",
       "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Salamandrinae/Salamandra/Salamandra-salamandra",
@@ -282,7 +286,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-09-10"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/sharksucker/head-suction-disc.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "c39eab4c6341e5aefb33da8fbc0e1cd1ba13a0d9e0b6f1cd5dafa5f9bc4a0ecd",
+    "bytes": 87630
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-4b1c0ff1-c9d0-42d5-a76f-7e9fc8f60ac3.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "31102887af472b3447417971c3db96fce9b05d05f22cebccaa955179a1c944b7",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "SH1",
+      "title": "Florida Museum — Sharksucker",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sharksucker/"
+    },
+    {
+      "id": "SH2",
+      "title": "Fishes of Australia — Sharksucker, Echeneis naucrates",
+      "url": "https://fishesofaustralia.net.au/home/species/3711"
+    },
+    {
+      "id": "SH3",
+      "title": "Kenaley et al. 2019 — Comparative Functional and Phylogenomic Analyses of Host Association in the Remoras",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7671162/"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "椭圆形吸盘整块置于头顶，鳍片样的细横向结构在狭窄的中央分界线两边对应分布。",
+      "前端和两侧小眼可辨，体后的鳍和尾在局部图外。"
+    ],
+    "limitations": [
+      "盘面仅表现排列与位置，不能据此数鳍片、判断附着力或推断精细作用。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-7e4947c8-1aff-472d-af51-f848577a31d5.png",
+      "sha256": "2a7fb6cbf07fcffc9eda1f08b53fe31416c2c0e267886ae63b909b3d016f5955",
+      "decision": "replaced",
+      "reason": "初稿的吸盘横纹没有可见的中间界线，俯视图中尾段鳍的投影不清楚。修订为只聚焦头顶单块吸盘和两侧横纹。",
+      "prompt": "Create one 1536 × 1024 landscape 3:2 natural-history teaching plate for children in fine naturalist pen and muted watercolor on warm ivory paper only. Maintain room around the whole subject whenever drawn in full. Silent illustration with zero text, labels, arrows, numbers, legend, borders or logo, no drawing-paper shadows or photo look. One accurate single remora or sharksucker Echeneis naucrates in dorsal (from above) view, clear elongated slim gray-brown fish outline running diagonally with head at upper-left and tail toward lower-right. Teach its oval flattened suction disc on TOP of head: place one pale elongated oval disc centered lengthwise at the top of the head directly over the forehead and extending backward into anterior back; tightly-spaced parallel transverse darker ridges inside it, not an inset and not a drawn patch on a host. Keep a clear front rounded snout ahead of disc and small lateral eyes flanking the front head. Gray dorsal body with gentle dark side strips only hinted from above, narrow paired fins, slender long body, possibly abbreviated dorsal/anal view and detached tail region with modest fork. No host or attachment scene, no extreme facial caricature, no label, no exact ridge count, straight single fish of recognizably slim profile with ample cream margins."
+    }
+  ],
+  "prompt": "Edit supplied natural history watercolor of an Echeneis naucrates, same ivory paper, same single fish and dorsal view. The head disc is the exact teaching subject. Correct the inner ridges: a THIN LOW central longitudinal seam along the full midline of the SINGLE oval suction disc, cutting the transverse ridges into two side-by-side short aligned half-rows (each original ridge is split in two at that low central seam, but remain a one-piece disc). Keep oval shape, head, snout and eyes. Crop through a soft vignette where the body exits at the lower right, picturing HEAD and anterior trunk only at a gentle diagonal, so the far rear fins and tail are out of view by design, ample margin around whole snout and disc. Keep only the two small natural paired pectorals visible if enough trunk in frame. Use a 3:2 landscape. Do not add separate diagram, text, labels, host or anatomical cutaway; maintain original warm ivory watercolor and ink. Make the seam clear but not rendered as an unrealistic thick ribbon."
+}

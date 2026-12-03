@@ -1,6 +1,8 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/reticulated-giraffe.js';
 
 const profile = {
+    learning: learningProfile,
     "id": "species-giraffa-reticulata",
     "slug": "reticulated-giraffe",
     "names": {
@@ -14,7 +16,7 @@ const profile = {
     "scientificName": "Giraffa reticulata",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -197,6 +199,12 @@ const profile = {
       }
     ],
     "sources": [
+      {
+        title: 'Denver Zoo — 网纹长颈鹿形态、食性、社群与幼鹿成长',
+        url: 'https://denverzoo.org/animals/reticulated-giraffe/',
+        kind: 'general',
+        accessedAt: '2026-12-03',
+      },
       {
         "title": "IUCN 2025 — 正式认可四种长颈鹿",
         "url": "https://iucn.org/press-release/202508/four-giraffe-species-officially-recognised-major-conservation-reclassification",

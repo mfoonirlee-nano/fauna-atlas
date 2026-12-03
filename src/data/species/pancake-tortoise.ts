@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/pancake-tortoise.js';
 
 const profile = {
   "id": "pancake-tortoise",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Critically Endangered"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 CR（极危）；独立评估日期与种群趋势尚未确认。'
+    "assessedYear": 2018,
+    "assessor": 'IUCN 2018-10-25 完成全球评估，2019 年发布。'
   },
   "distribution": {
     "realms": [
@@ -223,7 +225,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "史密森国家动物园：饼干龟形态与生活史",
       "url": "https://nationalzoo.si.edu/animals/african-pancake-tortoise",
@@ -245,7 +249,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-21",
-  "updatedAt": "2026-09-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/mandarin-duck.js';
 
 const profile = {
     "id": "mandarin-duck",
@@ -11,7 +12,7 @@ const profile = {
     "scientificName": "Aix galericulata",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -118,6 +119,7 @@ const profile = {
     ],
     "summary": "鸳鸯在树洞里筑巢。雏鸟孵化后会响应母鸟的呼唤，从洞口跳下，再跟随母鸟前往水域。",
     "description": "繁殖羽雄鸟背上立着橙色帆状羽，雌鸟则以灰褐色为主，眼周有白圈，眼后延伸一条白纹。",
+    "learning": learningProfile,
     "storySections": [
       {
         key: 'identity',
@@ -191,6 +193,7 @@ const profile = {
       }
     ],
     "sources": [
+      ...learningSources,
       {
         "title": "Animal Diversity Web — 鸳鸯",
         "url": "https://animaldiversity.org/accounts/Aix_galericulata/",

@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/quokka.js';
+
 const profile = {
   "id": "quokka",
   "slug": "quokka",
@@ -45,7 +47,8 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": "IUCN（由 Australian Museum 转引）"
+    "assessedYear": 2012,
+    "assessor": "IUCN 全球评估于 2012 年完成，2020 年发布修订版。"
   },
   "distribution": {
     "realms": [
@@ -101,6 +104,7 @@ const profile = {
   ],
   "summary": "短尾矮袋鼠有圆耳朵和较大的后脚，属于袋鼠科。坐着时前爪靠近胸前，向前跳跃时会伸展后腿。",
   "description": '短尾矮袋鼠有灰褐色厚毛、圆耳和毛较稀的短尾。它主要夜间吃植物，白天利用密生灌丛休息，大后脚帮助身体向前跳跃。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'feet',
@@ -259,12 +263,6 @@ const profile = {
       "accessedAt": "2026-09-12"
     },
     {
-      "title": "Australian Museum — 短尾矮袋鼠全球 IUCN 等级",
-      "url": "https://australian.museum/learn/animals/mammals/quokka/",
-      "kind": "conservation",
-      "accessedAt": "2026-09-12"
-    },
-    {
       "title": "Perth Zoo — 短尾矮袋鼠食性与栖地",
       "url": "https://perthzoo.wa.gov.au/data/animals/quokka",
       "kind": "ecology",
@@ -276,10 +274,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2020: Setonix brachyurus (2012 global assessment)',
+      url: 'https://doi.org/10.2305/IUCN.UK.2020-1.RLTS.T20165A166611530.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-12",
-  "updatedAt": "2026-09-12"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

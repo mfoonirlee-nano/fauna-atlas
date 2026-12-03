@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/atlantic-salmon/juvenile-parr-marks.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "917eee1772019ea374b7dc7833e230f80daf54fdefcd228cb1a6687ff59a72b0",
+    "bytes": 104556
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5ad57134-5293-40fb-897c-6ef48d37f25a.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "420f4a714f68776b9fe237e00903d0f676611349ce27eccbae659608a1e24be2",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "AS1",
+      "title": "NOAA Fisheries — Atlantic Salmon",
+      "url": "https://www.fisheries.noaa.gov/species/atlantic-salmon"
+    },
+    {
+      "id": "AS2",
+      "title": "COSEWIC — Multiple populations of Atlantic Salmon (Salmo salar), 2025",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/multiple-populations-atlantic-salmon-2025.html"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "淡褐色幼鱼侧面有一排深色竖纹，纹与尾部轮廓清楚可读。",
+      "沿背部可分辨主背鳍、后方的小脂鳍和尾鳍。脂鳍以没有鳍条的较小圆滑轮廓表现。"
+    ],
+    "limitations": [
+      "画面展示淡水阶段的外形，竖纹和小斑点的数量、颜色都不可作为判龄或单独鉴定依据。",
+      "水底砾石为生境线索，不能据比例估测鱼长。"
+    ]
+  },
+  "prompt": "One 1536 × 1024 landscape 3:2 children’s natural-history teaching plate: warm ivory paper, thin scientific pen and restrained natural watercolor, clear gentle museum-book look, substantial unpainted paper margins all around, no writing, numbers, labels, arrows, borders, logo, photorealism, or scene clutter. One single juvenile freshwater Atlantic salmon parr Salmo salar (not a silver smolt or trout, not adult). Natural complete pure side profile facing left, bright quiet water-gray olive back, warm silvery-buff flank. Roughly 8-10 well-separated soft bluish slate vertical oval parr marks centered across flank from behind the gill cover towards the tail, subdued tiny dark and a few orange/red pin-dots between or above marks, no horizontal stripes and none across belly. One upright true dorsal fin centered slightly anterior to midbody, behind it a separate small smooth natural adipose fin low on back before the narrow peduncle, a forked tail fin, small paired pectoral and pelvic fins along lower body and a true posterior anal fin. Small eye, short jaw without hook, fins with subtle fine ink rays except adipose. A quiet suggestion of a few river gravel stones below but no splashes or dark scene. Subject centered and comfortably contained inside 76% width. Emphasize the lateral marks and external adipose fin, no counting guide, no measurement chart, no ocean and no eggs, no other fish."
+}

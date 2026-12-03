@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/huia/contrasting-adult-bills.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "da7432f46960c01bc67b90b58fc8fb5aca76c1dc772cec62919ff68b2c9a39f8",
+    "bytes": 101292
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-c492af68-b0aa-4c51-a79f-cc70c0e56918.png",
+    "sha256": "70988dfc32f0a4187f68a78d001a6a699413735233ef2ce2ff48db0397f4daba",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "H1",
+      "title": "New Zealand Birds Online · Huia adult bill dimorphism, orange wattles and white tail tips",
+      "url": "https://www.nzbirdsonline.org.nz/species/huia"
+    }
+  ],
+  "review": {
+    "method": "对照物种资料、标本记录和所列研究，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左侧雄鸟的浅色喙短而较直，右侧雌鸟的喙明显较长而下弯，喙尖均完整。",
+      "两只鸟都有深色羽毛、橙色的小型肉垂及白色尾端。",
+      "两只成鸟以独立枝条和相同方向排开，画面未表现配对、取食或捕猎事件。"
+    ],
+    "limitations": [
+      "本图用于比较成年雌雄的喙轮廓；场景、虹彩角度和体型比例为示意，不从图画测量自然个体。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original exquisitely accurate natural-history scientific reconstruction teaching plate, traditional watercolor plus precise fine ink on warm pale ivory paper, subdued authentic colors, landscape 3:2 1536×1024, no text or letters or numerals, no arrows, watermark, frame, field atmosphere kept sparse and neutral. Sharp teaching silhouettes, not photorealism, preserve quiet blank margins, anatomy faithful to the specific species. Heteralocha acutirostris, the extinct New Zealand Huia. Two exactly comparable adult bird scientific profile studies, complete left-facing silhouettes on separate isolated horizontal branches with blank space; Adult MALE on left and FEMALE on right, no meeting or social scene. Same dark lustrous nearly black plumage on both and slightly green-blue iridescent reflection in black only, both have relatively long rounded black tails with distinct sharp contrasting small WHITE terminal bands across end, long gray legs in restful grip, dark eyes and one small discrete rich orange fleshy flattened wattle hanging at the CORNER of bill base on the visible cheek side, not a huge red throat flap or separate eye spot. Male ivory bill on left is strong, strongly tapered to a bluntly pointed end, SHORT and almost straight with a very subtle bend, roughly no longer than the visible head front to back. Female bill on right is obvious MUCH longer narrower and strongly downcurved in a smooth continuous scythe arc, same pale ivory with slightly dusky base, with closed upper/lower portions sharing the same curved profile. Direct contrast should be immediately visible. No red skin around eyes, no white wings, no crest, no crow-sized thick black bill, leave whole bills and white-tipped tails inside blank margins.",
+  "revisions": []
+}

@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/meerkat.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const MEERKAT_SOURCE_DATE = '2026-09-04' as const;
@@ -121,6 +122,12 @@ const MEERKAT_SOURCES = [
     kind: 'ecology',
     accessedAt: MEERKAT_SOURCE_DATE,
   },
+  {
+    title: 'Smithsonian’s National Zoo & Conservation Biology Institute: Meerkat',
+    url: 'https://nationalzoo.si.edu/animals/meerkat',
+    kind: 'general',
+    accessedAt: '2026-12-03',
+  },
 ] as const satisfies readonly SpeciesSource[];
 
 const profile = {
@@ -236,6 +243,7 @@ const profile = {
       '狐獴是南部非洲干旱开阔地的昼行动物，群居、挖洞，以昆虫等小动物为食。觅食时常有成员站到高处警戒，群体还会合作照顾幼崽。',
     description:
       '狐獴有黑眼斑、背部暗纹、四趾足和黑色尾尖。白天，群体离洞寻找昆虫、蝎和其他小动物，夜间返回洞系。成员会守洞、给幼崽递食，并相继承担高处警戒；警戒叫声能减少同伴反复抬头和无人值守的空档。个体的贡献随体况、年龄、地位和风险改变。2015 年评估列为无危，后续局地研究仍发现气候和结核病会影响群体。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'open-country-not-empty-desert',
@@ -407,7 +415,7 @@ const profile = {
     sources: MEERKAT_SOURCES,
     featured: true,
     publishedAt: MEERKAT_CONTENT_DATE,
-    updatedAt: MEERKAT_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

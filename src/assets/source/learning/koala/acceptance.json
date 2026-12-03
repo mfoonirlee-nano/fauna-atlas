@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/koala/claws-on-eucalyptus.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "145a0684c176ca511099307ac51da716e44898cb68c302616ddbacbac94b1095",
+    "bytes": 150696
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-42818cf5-35d8-47f1-a370-f37ce175c23d.png",
+    "sha256": "d6370f9af8c2a8a1bd746bc0ffb780861f75a9110883e4c13014d0d801232166",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Australian Museum: Koala",
+      "url": "https://australian.museum/learn/animals/mammals/koala/"
+    },
+    {
+      "id": "P2",
+      "title": "Animal Diversity Web: Phascolarctos cinereus",
+      "url": "https://animaldiversity.org/accounts/Phascolarctos_cinereus/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "灰色厚毛、圆耳、大鼻尖和浅色胸口清楚。",
+      "前脚和近侧后脚的弯爪分别扣在枝条表面，抓握位置可见。"
+    ],
+    "limitations": [
+      "枝条挡住部分手指和脚趾，画面只用于观察弯爪抓握，无法分辨完整的趾序。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original carefully observed zoological watercolor plate with fine graphite and clean ink detail on warm pale ivory paper, landscape 3:2 1536×1024 for Chinese kids encyclopedia. Exactly one wholly visible adult koala Phascolarctos cinereus climbing slowly up a single slender diagonal brown eucalypt branch. Koala has a large broad head, big round furry ears with pale tufts, soft ash-gray dense fur, pale chest, small dark eyes and a broad dark hairless leathery nose. There is no external tail. Full head, body and all visible limbs in generous blank ivory margins, limb and body connections coherent. One nearer foreground front paw embraces the branch, curved short dark keratin claws curling around bark surface and some of the furred digits naturally hidden behind the branch. The other forepaw is partially obscured by trunk, no artificially splayed human palm, no exact digit count illustrated or claimed, and one nearer hind paw lower on the branch. It clings with its back toward viewer slightly oblique and calmly looks past its shoulder, not a teddy-bear smile. This is a single natural phase of gripping, so the branch should physically contact the curved claws and bear weight, posture secure and believable. Only an unobtrusive upper spray of long narrow eucalyptus leaves on same branch, without words, scale labels, close-up inset, humans, extra animals, child, teeth, cartoon, cutting lines, borders or brand. Muted grey, olive and bark browns, clean believable details that show the curved paw on the bark.",
+  "revisions": []
+}

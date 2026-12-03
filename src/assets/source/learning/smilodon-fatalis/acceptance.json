@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/smilodon-fatalis/long-upper-canines.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e2b32e18edf0e7a10663d25758bf958f90cbdf9547dd78303e8749bfb59cc570",
+    "bytes": 220390
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-6444553e-3847-4785-b26d-2a8c2521aa98.png",
+    "sha256": "d24740a98fb9ad94d00cda566164d94e6989609ab1ab584e6f69bf30278a09b0",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "Florida Museum · Smilodon fatalis, cranial and dental remains",
+      "url": "https://www.floridamuseum.ufl.edu/florida-vertebrate-fossils/species/smilodon-fatalis/"
+    },
+    {
+      "id": "S2",
+      "title": "Wysocki et al. · Timing of Tooth Eruption in Smilodon fatalis",
+      "url": "https://doi.org/10.1371/journal.pone.0129847"
+    }
+  ],
+  "review": {
+    "method": "对照来源正文、化石研究或历史资料，分别检查生成 PNG 与转换后的 WebP。",
+    "reviewer": "助手资料与图像对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "前躯复原可见粗壮前肢，近侧长上犬齿由头部向下伸出。",
+      "头骨局部有两枚长犬齿从上颌伸出，门牙较短；没有额外的同类长牙。",
+      "画面只展示牙齿位置和外形，没有捕猎动作、创口或骨组织剖面。"
+    ],
+    "limitations": [
+      "头骨是参考化石绘制的解释图，不代表某件具体馆藏标本。未绘出整个下颌，不能据此判断咬合动作、毛色或完整齿列。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original carefully researched traditional museum natural-history reconstruction illustration for children, precise fine ink with quiet warm sepia watercolor on pale warm ivory paper, landscape 3:2 (1536 × 1024), ample neutral margins, watercolor paper visible, subtle natural colors, no labels, words, numbers, marks, border, logo, arrow or watermark. This is explicitly an artistic reconstruction, no fabricated photographic fossils. Draw biologically restrained naturalistic anatomy, avoid exaggerated fantasy shapes. Smilodon fatalis, North American extinct saber-toothed feline. One stocky big cat half-body side view facing left in a calm standing pose, compact head, high thick shoulders and very strong straight forelimbs, tawny brown subtly textured fur, no stripes. Lips barely parted so the nearer curved flattened long upper canine extends down beside the lower jaw, subtle glimpse of farther tooth only if anatomically natural. No roaring, no blood, no hunt or prey, no distorted jaw. On the right one separate clean museum skull-drawing circular inset, clear three-quarter FRONT view of adult Smilodon fatalis UPPER CRANIUM with no lower jaw. EXACTLY TWO long saber upper canine teeth symmetrically behind a row of small upper incisors, one left and one right, both curved very slightly toward the lower back of the animal. Teeth attached naturally in the upper jaw, no elongated lower teeth or vampire fangs, lower edge clear of paper. Orbital openings in proper place, bone warm cream with graphite outlines; the inset is an anatomical schematic, not a concrete actual fossil specimen, not a photograph or cabinet. No arrows. Emphasize that sabers grow from upper jaw, not the animal's mouth soft tissues, natural anatomy.",
+  "revisions": []
+}

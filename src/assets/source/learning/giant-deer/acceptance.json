@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/giant-deer/broad-palmate-antlers.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f705bed43ff229b5a0d06a05a31789fb3a409c357da674c0c8964036c406dcf5",
+    "bytes": 163192
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5389ed55-8950-404e-80fa-6be6d2cffc79.png",
+    "sha256": "e7b19120c47637069daeddd03819ae6108142d1b18c0593d32beeca22dc35f06",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "D1",
+      "title": "Natural History Museum · Megaloceros skeletal and antler evidence",
+      "url": "https://www.nhm.ac.uk/discover/irish-elk-giant-deer.html"
+    }
+  ],
+  "review": {
+    "method": "对照物种描述、化石或标本记录与所列研究，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "每侧角从头顶伸出一根主干，向外扩成宽阔掌状，上下可辨分枝，不与耳朵相连。",
+      "两侧角尖完整可见，头部和粗厚肩颈能作为外形对照。"
+    ],
+    "limitations": [
+      "个体鹿角会有差异，角的长度和分枝不能从图画测定。毛色和姿势含复原选择。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history scientific reconstruction for a child reader, high-resolution landscape 3:2 1536 x 1024. Precise fine natural-history inks with muted watercolor on pale warm ivory paper, calm generous margins, anatomically grounded and slightly restrained. No text, letters, numerals, lines or arrows directing attention, watermark, frame, captions, fake specimen photos, charts or people. Do not add unsubstantiated action. One extinct adult male Megaloceros giganteus, giant deer also known as Irish elk. Clear near-front three-quarter head and shoulder portrait, ears alert at sides, calm eyes, narrow dark deer eyes, naturally slender long deer muzzle rather than a bulbous moose snout, robust neck and shoulder. Focus entire exceptional pair of branching bony antlers, grow as TWO main stems rising from symmetrical bases on skull, spread dramatically outward left and right. Each has broad continuous flattened palmate palm-like bone surfaces with moderately thin sharper tines branching outward/upward along margins; do not invent branches through ears or enormous crown of vertical white fangs, distinguish antlers from horns. Relative span broad but all tips clearly inside pale paper margins with no overlapping mesh. Natural muted dark reddish-brown coat as interpretive nonessential, no antler marks to guess wood pattern or use. Crop at body shoulders only. No other animal, no habitat narrative, antler symmetry gently varied.",
+  "revisions": []
+}

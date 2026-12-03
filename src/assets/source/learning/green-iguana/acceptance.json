@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/green-iguana/dewlap-and-cheek-scale.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b69ab172e05bf97c219ee38d244a9272c7e47d9a515012ae6d591af424c20d57",
+    "bytes": 281500
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e21fc7a7-3e90-4cbd-b31b-103c30e93db9.png",
+    "sha256": "9ab09d99a03209dd2ad32bc550dcdb518151563a3ac8bf5fabf8cf6eaa743a25",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "I1",
+      "title": "Iguana iguana — Animal Diversity Web, University of Michigan Museum of Zoology",
+      "url": "https://animaldiversity.org/accounts/Iguana_iguana/"
+    },
+    {
+      "id": "I2",
+      "title": "Iguana iguana — IUCN SSC Iguana Specialist Group",
+      "url": "https://www.iucn-isg.org/species/iguana-species/iguana-iguana/"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头颈侧面显示颈下展开的皮褶，边缘与肩部和下颌分开。",
+      "眼后的小耳孔和其下方的大圆鳞分别可辨，颈背上还有一排尖鳞。"
+    ],
+    "limitations": [
+      "只画一个头颈侧面的姿势。颜色、喉扇大小和背鳞轮廓不代表该物种所有个体。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "One realistic natural-history museum teaching plate ages 6–12, landscape 3:2, lightly textured warm ivory paper, fine precise naturalist ink and restrained transparent watercolors, no labels, numbers, text, logo, borders, arrows, inset, stylization, violence or captivity fixtures. Adult green iguana (Iguana iguana), a naturally green adult with dorsal crest and dewlap partly displayed. Single LARGE crisp left-facing side view of head, neck and shoulder only, fading cleanly into paper on right with generous margins. Show typically long rounded blunt snout and characteristic noticeably LARGE smooth round subtympanic scale at lower rear cheek, much smaller round ear membrane above and behind, small dark natural eye, fine cheek scales. Beneath jaw and neck show ONE broad thin triangular dependent loose skin fold (dewlap) extending from chin back toward shoulder, slight vertically wrinkled shading distinct from jaw but continuous with skin, NO inflated throat ball. A single line of long slender triangular dorsal crest spines beginning from nape and running back from head along top of neck, no horns or double rows. Pale olive and leaf green scale color with mild gray variations, depict one individual not universal color. No teeth, artificial contrast marks, no entirely detached crop of dewlap. Head tip, underside fold and dorsal crest clearly separated from background."
+}

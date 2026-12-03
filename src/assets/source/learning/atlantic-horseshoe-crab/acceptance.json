@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/atlantic-horseshoe-crab/shell-and-tail-spine.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 188102,
+    "sha256": "7278815538cd8b3e489088ef77ffbc12e0418bf574c0686419d202a68028b857"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-af953983-43f8-4360-9db1-1332371d78d4.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2867261,
+    "sha256": "5905bf43f3dcd9fca55835d07a01993c7d78c783e2ae8d0952e08982a96fc6f6",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "美国鱼类及野生动物管理局 — Atlantic Horseshoe Crab",
+      "url": "https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus",
+      "use": "对照该物种照片和三个主要体部的说明，核对大背甲、较小甲片及尾剑的附接关系。",
+      "visualInput": {
+        "file": "horseshoe.jpg",
+        "sha256": "cd0fa33c97a15c9ac74af237102ac4105304cc5d8dfb4ea7d7eac3a28e91be6e"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "IUCN Red List — 美洲鲎 2016 全球评估",
+      "url": "https://doi.org/10.2305/IUCN.UK.2016-1.RLTS.T11987A80159830.en",
+      "use": "核对物种身份、活动和浅岸环境语境。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查生成 PNG 和转换后的 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "前背甲较大且呈圆拱形，较小的后方甲片由清楚的分界线区分。",
+      "一根尾剑从第二块甲片后端一直延伸到完整尖端，与其他附肢分开。",
+      "画面展示沙上外部体形，无推定翻身轨迹或内脏结构。"
+    ],
+    "limitations": [
+      "按一个观察角度简化，不能用于分辨年龄、性别、背甲边缘刺数量或不同鲎种。",
+      "这张图展示尾剑的位置，动态翻身过程需要连续观察。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "One original natural history watercolor teaching plate appropriate to a 6–12 year old reader, 1536 × 1024 landscape, warm ivory lightly textured clean museum paper, fine ink details and restrained accurate watercolor, purposeful empty margins, no frame. Absolutely no rendered words, arrows, labels, branding, numbers, scales, decorative elements or marks. Use supplied research image for anatomy only. Redraw a genuinely distinct view without its background. Draw the exterior upper anatomy of one Atlantic horseshoe crab, Limulus polyphemus, at rest on flat faint beige wet sand, a near-dorsal three-quarter view angled diagonally so the short wide curved front dominates upper left and the single uninterrupted long triangular tapering spine trails to lower right, complete inside frame. Model the real anatomical attachment of that telson to the posterior apex of the SECOND, smaller movable plate, directly at rear central hinge, not to the middle of back or an appendage. Show wider rounded olive-brown dome front (large horseshoe-shaped smooth prosoma) with two minute low-profile dark lateral eyes on its raised ridges. Then modest naturally tapering roughly hexagonal, slightly narrower backplate visibly distinct by clear natural junction and very short marginal tips along sides. Not Asian Tachypleus; no three long dramatic bumps or abdominal plates, no segmented scorpion tail, no stinger action, no elongated toe claws. The tail is triangular in cross section, point narrows smoothly and rests along wet sand. Focus on the three exterior portions, including exact continuous whole spine. Use the dark olive/brown living species with matte ink contours and translucent colors and mild reflected sand water. The viewer can understand how the complete silhouette looks."
+}

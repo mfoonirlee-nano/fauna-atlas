@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/basking-shark/open-mouth-filter-feeding.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f61899fd7244e1790a789b0bc81adc44721078760debd46d27a39b99cfe454d7",
+    "bytes": 73806
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-39d44052-ebe7-47dc-b5d7-7aba07461dfc.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "91fe25e5da78d0931cf94b7bfbfb9b2dfd46d627ea122bdf52c7f618ac5dccbc",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "BS1",
+      "title": "Florida Museum — Basking Shark（外部形态与滤食）",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/basking-shark/"
+    },
+    {
+      "id": "BS2",
+      "title": "Shark Trust — About Basking Sharks",
+      "url": "https://www.sharktrust.org/about-basking-sharks"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "嘴向前敞开，嘴后和胸鳍前方清楚露出同侧的细长鳃裂。",
+      "头身和新月形尾鳍相连且完整，口腔为向内渐暗的轮廓，未画成器官剖面。"
+    ],
+    "limitations": [
+      "画面只显示张嘴滤食时的外形。水流方向和口内鳃耙由正文解释。",
+      "斜视效果用来表现嘴的张开幅度和鳃裂的位置，图形不用于测量。"
+    ]
+  },
+  "prompt": "One 1536 × 1024 landscape 3:2 children’s natural-history teaching plate: warm ivory paper, thin scientific pen and restrained natural watercolor, clear gentle museum-book look, substantial unpainted paper margins all around, no writing, numbers, labels, arrows, borders, logo, photorealism, or scene clutter. Illustrate adult basking shark Cetorhinus maximus calmly swimming and filter feeding in clear open water, nearly lateral left-facing whole-body view with just slight 3/4 turn near head to read a naturally open broad ENORMOUS rounded jaw opening. Interior subdued dark gray, no prominent teeth and no anatomy inset. Short tapered but rounded-tipped conical muzzle extends a little forward over mouth, tiny real eye ahead of and above gills, tall gently convex leading dorsal, small second dorsal far back, caudal peduncle, large asymmetrically crescent-shaped vertically forked tail with fully visible tips. Characteristic very long vertical gill slits from high on head nearly to belly, position clearly behind jaw opening, ahead of pectoral fin. FIVE slits only if clearly rendered; far side not visible. Soft brownish slate-gray natural colors with lighter belly. Fine sparse pale detached blue wash only below body acceptable, no floating prey labels, tiny specks, flow arrows or literal anatomy visible through jaw. Gentle field teaching scope mouth profile and exterior gill region only. Entire animal fits within the middle 78% width with all head and tail margins cleanly separated from boundaries."
+}

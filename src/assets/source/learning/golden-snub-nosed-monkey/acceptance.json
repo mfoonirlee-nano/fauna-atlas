@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/golden-snub-nosed-monkey/blue-face-and-nostrils.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7d584772dea0cb06b897801886bee14191bf30c24b3b98eec9457e23f97862c8",
+    "bytes": 153386
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5361000b-f6e3-4264-a755-e567d7454608.png",
+    "sha256": "922afc9d881b1d2c664b9b2314d4f8a0dc5ea4e2fddbf0b375c07ac8caa74fdb",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "M1",
+      "title": "北京野生动物园 — Golden snub-nosed monkey appearance",
+      "url": "https://www.bjwildlifepark.com/en/dwdaInfo_d5af4aaf75c543c594dec8cfc332e195.html"
+    },
+    {
+      "id": "M2",
+      "title": "西北大学 — 川金丝猴鉴别特征和分布",
+      "url": "https://cps.nwu.edu.cn/info/1118/1670.htm"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "面部裸露的浅蓝灰眼周和短而上翘的鼻子可辨，两处鼻孔朝前上方。",
+      "金橙色颊毛和肩毛与部分背部深色长毛相邻。",
+      "胸部以上的肖像保留完整头部，头顶与纸缘分开。"
+    ],
+    "limitations": [
+      "用于观察头面部颜色和鼻孔方向，图为成年雄猴肖像示意，毛量和颜色存在个体差异。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate and restrained natural-history illustration for a Chinese children’s encyclopedia, fine pencil and ink plus transparent watercolor on warm pale ivory paper, landscape 3:2 1536×1024, clear composition, no words, no border, no labels or logo. Exactly one Sichuan golden snub-nosed monkey, Rhinopithecus roxellana, mature male shown as a life-like chest-up portrait seated calmly on a branch, shown slightly from below in a natural three-quarter view so its facial features are clear. This scientifically recognizable Asian colobine has distinctive pale blue-gray nearly hairless skin around eyes and across the broad flat central face, paler light blue-gray muzzle, a very flattened little upturned nose flush with the face and exactly two close small brown-gray nostril openings pointed forward and a little upward. No giant projecting bridge or primate nostril snout, no large rim under the nose, no open grin. Eyes are two naturally set brown eyes, calm and alert. Rounded gently closed thin pale lip line, no showing teeth. Creamy copper and warm golden-orange fine soft fur framing the face, warmer cheek ruff and above the brow, sides of head thick fur so tiny ears barely visible. Long mixed golden and dark gray shoulder guard hair drapes down shoulder, subtle darker flecks. Hands natural on branch and mostly hidden below composition, branch enough to indicate tree life without asserting a pose, portrait can show head and torso only with intentional chest-up crop. Minimal very pale gray tree twig silhouettes and ivory space, no zoo enclosure, no extra animals, no circular duplicate, no human face or caricature, no Japanese macaque, gibbon or Yunnan black snub-nosed monkey. Real species silhouette and coloring, focus on modest raised nose with small forward nostrils surrounded by the pale blue face without implying any speculation about cold physiology.",
+  "revisions": [
+    {
+      "inputFilename": "exec-60a5fd45-8be9-4064-8ca6-c0090d6f62e1.png",
+      "inputSha256": "7ec56425ab8875b4d9f705b16eefda0ebf45e706d7a6f81f0f399cb0037677db",
+      "reason": "原生成图的头顶毛梢贴到画幅顶边，缩小肖像构图，保留完整头部轮廓。",
+      "prompt": "Refine the existing pencil, ink and watercolor scientific illustration of a single adult male Sichuan golden snub-nosed monkey Rhinopithecus roxellana for a children's encyclopedia. Keep the same muzzle structure and skin, color, posture, gold and dark shoulder hair, upturned short flattened nose with two small clear naturally upward-forward nostrils, and the same 3:2 landscape 1536×1024 warm ivory paper design. The only change is framing: back out the camera or shrink the chest-up portrait slightly to give a generous visible warm ivory paper margin over the COMPLETE crown, including all tips of golden and darker crown hairs, preferably at least 7% canvas height between crown and top edge. Mildly shift the monkey lower and to the center-right to keep an intentional chest-up composition; shoulders may be partially out of the lower frame as before, face large and crisp. If any new botanical element appears, make it just a hint of an existing twig, no additional monkey or visual details to distract. Keep the face and surrounding paper texture and fine scientific ink/watercolor. Do not add hands, text, border, logo, frame or figures.",
+      "result": "采用：头顶预留了纸面空白，面部仍可观察。"
+    }
+  ]
+}

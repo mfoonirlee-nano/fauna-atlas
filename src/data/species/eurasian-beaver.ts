@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/eurasian-beaver.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -273,6 +274,7 @@ const profile = {
       '欧亚河狸是分布于欧洲和亚洲北部的大型半水栖啮齿动物。它伐木、掘洞、挖沟，并在适宜条件下筑坝，改变河岸水流和生境。全球种群正在恢复，亚洲的孤立残存种群仍然脆弱。',
     description:
       '欧亚河狸有粗壮躯体、致密棕色双层被毛、具蹼大后足和宽扁覆鳞尾。它在水中移动，也上岸取食草本、叶、嫩枝、树皮和形成层。小水道中的坝能形成池塘和湿地镶嵌，较深河流与湖泊中的领地则可能只使用岸洞。保护与重引入让本种从 20 世纪初约 1,200 只遗存个体恢复到百万量级的非同步汇总估计；IUCN 当前为无危、趋势增加，中国新疆及蒙古等隔离种群仍面临河岸退化、水资源开发和遗传瓶颈。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'semi-aquatic-anatomy',
@@ -428,7 +430,7 @@ const profile = {
     sources: EURASIAN_BEAVER_SOURCES,
     featured: true,
     publishedAt: EURASIAN_BEAVER_CONTENT_DATE,
-    updatedAt: EURASIAN_BEAVER_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/african-savanna-elephant/two-trunk-tip-fingers.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1ce5d61868ebb08060716741b9e2cda59e4cedd0e192e9ed13f503c78bde1d61",
+    "bytes": 204690
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-c3abac34-31cf-438b-a4c7-817b3b7c331e.png",
+    "sha256": "0ef83776707f43e16c0795ebc8748d5695fc539944af47c13e8b46ce342c5eca",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "A1",
+      "title": "Communications Biology — Elephant trunk tip musculature reflects species differences in grasping behavior, figure 1",
+      "url": "https://www.nature.com/articles/s42003-025-08998-6"
+    },
+    {
+      "id": "A2",
+      "title": "Bonnald et al. — Morphological distinction of savanna, forest and intermediate elephants",
+      "url": "https://doi.org/10.1017/S0030605321001605"
+    }
+  ],
+  "review": {
+    "method": "查对所列来源并分别目视检查生成 PNG 和转换后 WebP。",
+    "reviewer": "助手进行资料与图片对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身显示非洲草原象较宽的双耳、完整象鼻和长柱状腿。",
+      "外部鼻尖放大图显示上缘与下缘各一处短突起，鼻孔在两处突起之间可辨。",
+      "放大图仅呈现鼻端表面，没有剖开皮肤，也未描画内部肌肉。"
+    ],
+    "limitations": [
+      "放大图与整象比例不同。上、下两个小突起与夹取功能有关，静态画面无法显示细物被夹住时的完整动作。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history science plate for children, landscape 3:2 (1536 × 1024), warm pale ivory paper, watercolor and fine ink, carefully observed anatomy, muted natural pigments, calm backdrop, generous clear margins, no lettering, numerals, titles, arrows, watermark or frame. Structures are external and panel scales differ. No photorealistic rendering. One whole adult female African savanna elephant Loxodonta africana walking across scant dry grass, huge broad triangular ears, slightly rounded single forehead, a pair of modest intact ivory tusks. Full long trunk hangs near a grass tuft, all four legs plausible, not a caricature. On the right isolated enlarged external close-up circular inset of one single trunk tip held horizontally pointing left in a three-quarter side view, gray wrinkled continuous skin, accurate natural anatomical topology: EXACTLY TWO short opposed fleshy prehensile projections like very short fingers on the outer rim, one dorsally on TOP pointing slightly down and left, one ventrally underneath pointing slightly up and left. They appear like naturally opposing short soft gripping tips; two nostril openings sit slightly behind the two finger tips within the face of the intact distal end. Keep openings legible without giant holes. Do not draw any other projection, seam, chopped-off cut surface, third protrusion, bones or exaggerated split trunk. No snake, no mandibles, no fingers in a separate row. Include clear silhouettes in the entire head and both small tip fingers.",
+  "revisions": []
+}

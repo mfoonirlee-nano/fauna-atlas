@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/peregrine-falcon.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const PEREGRINE_FALCON_SOURCE_DATE = '2026-08-26' as const;
@@ -257,6 +258,7 @@ const profile = {
       '除南极洲外六大洲广布的空中猎手。游隼以尖翼追击飞鸟，并以高空狩猎俯冲闻名；高纬种群远距离迁徙，部分低纬种群留居。',
     description:
       '游隼利用崖壁、海岸、湿地边缘、开阔地和城市高层结构繁殖或捕猎。它主要在空中截取鸟类，典型成鸟具有蓝灰上体、深色头罩、粗黑髭纹和腹部横斑。Cornell 采用 320 千米/小时作为高空俯冲的圆整科普值；野外雷达、训练鸟试验和气动模型给出不同结果，因此该数字不代表平飞或每次捕猎。2021 年 IUCN/BirdLife 全球评估为 LC、趋势上升，成熟个体初步估算为 248,000 至 478,000，资料质量为 poor。中国 2020 红色名录列为 NT，2021 年国家重点保护野生动物名录列为二级。禁用 DDT、圈养繁育和放归推动了北美恢复，非法捕捉、碰撞、污染、巢区干扰及区域性 HPAI 风险仍需管理。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'hood-and-pointed-wings',
@@ -426,7 +428,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: PEREGRINE_FALCON_CONTENT_DATE,
-    updatedAt: PEREGRINE_FALCON_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

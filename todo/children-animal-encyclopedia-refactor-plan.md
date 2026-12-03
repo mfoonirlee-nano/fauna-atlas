@@ -2,11 +2,11 @@
 
 日期：2026-11-09
 
-状态：实施中。第一阶段结构盘点已完成，已有 46 种儿童讲解接入档案。首批 5 种已上线，独立专业复核与试读待开展。
+状态：实施中。第一阶段结构盘点已完成，已有 194 种儿童讲解接入档案。首批 5 种已上线，独立专业复核与试读待开展。
 
 范围：项目全部动物物种档案、相关配图、探索入口、数据模型与页面展示。
 
-2026-11-11 将首批五种儿童讲解部署到 Cloudflare，代码提交为 `513c107b`。此后接入雪豹，并于 2026-12-03 分三批再接入四十种，扩充了水生动物、单孔类哺乳动物与近代灭绝动物等类群的讲解。文中的年龄、样板数量和批次规模仍需通过样板验证。[全量盘点说明](learning-refactor/README.md) · [首批内容样板](learning-refactor/samples/README.md) · [第一批十种](learning-refactor/ten-animal-update-2026-12-03.md) · [第二批十种](learning-refactor/ten-more-animals-2026-12-03.md) · [第三批二十种](learning-refactor/twenty-more-animals-2026-12-03.md)
+2026-11-11 将首批五种儿童讲解部署到 Cloudflare，代码提交为 `513c107b`。此后接入雪豹，并于 2026-12-03 分七批再接入 188 种。文中的年龄、样板数量和批次规模仍需通过样板验证。[全量盘点与各批记录](learning-refactor/README.md) · [首批内容样板](learning-refactor/samples/README.md)
 
 ## 1. 产品目标与现状
 

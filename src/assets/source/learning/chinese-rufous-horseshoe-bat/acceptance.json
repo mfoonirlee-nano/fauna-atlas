@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/chinese-rufous-horseshoe-bat/horseshoe-noseleaf.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "9d35efd61edfd0b71ddc58127926c73855ad60396a1599608493e25d7d7dd46e",
+    "bytes": 180256
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5f596362-84c6-4363-b936-8cc49d9f9a67.png",
+    "sha256": "59811f5e5556ca42ac12261c8b6e479552656e02e9dc54387c003e9463f7433b",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "B1",
+      "title": "University of Bristol · Bats in China — Rhinolophus sinicus morphology, photos and calls",
+      "url": "https://www.bio.bris.ac.uk/research/bats/China/rhinolophussinicus.htm"
+    },
+    {
+      "id": "B2",
+      "title": "Handbook of the Mammals of the World — Rhinolophus sinicus treatment",
+      "url": "https://doi.org/10.5281/zenodo.3808964"
+    }
+  ],
+  "review": {
+    "method": "查对所列来源并分别目视检查生成 PNG 和转换后 WebP。",
+    "reviewer": "助手进行资料与图片对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "正脸鼻叶显示环绕鼻孔前方的马蹄形基部和上方连续的短披针状轮廓。",
+      "中央小褶与上方三角形部分均与脸部相连；眼与耳的位置可见。",
+      "画面只展示鼻叶和身体表面，没有绘制声线，也未把鼻叶画成分离的植物结构。"
+    ],
+    "limitations": [
+      "鼻叶细边、耳廓比例与锈褐色调为绘画简化。可辨认主轮廓，物种精确鉴定、频率和声束范围需要另行观察。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history science plate for children, landscape 3:2 (1536 × 1024), warm pale ivory paper, watercolor and fine ink, carefully observed anatomy, muted natural pigments, calm backdrop, generous clear margins, no lettering, numerals, titles, arrows, watermark or frame. Structures are external and panel scales differ. No photorealistic rendering. One single Chinese rufous horseshoe bat Rhinolophus sinicus shown from close to frontal view, head and folded wing shoulders only, soft russet-and-gray fine fur, small dark eyes visible, big broad ears with pointed upper ends and softly rounded inner rim, natural real proportions. Center focus the real compact external shaped noseleaf: a relatively wide low horseshoe rim curved around nostrils underneath, a central small upright saddle over it and a short moderately pointed triangular upper lancet immediately above the saddle, arranged as one integrated layered fleshy gray-brown structure attached to muzzle. The lancet tip is relatively blunt compared to Rhinolophus affinis. Do not create loose plant leaves, exposed fangs, pig snout, exaggerated ears or an extra protruding nostril; fur stays behind rather than within noseleaf. Mouth closed, no ultrasonic rays, graphic lines or sound visualization. Slight sepia shadow under head, leave margins to see outline of both ears and small noseleaf. Biological study, calm and vivid but not mascot.",
+  "revisions": []
+}

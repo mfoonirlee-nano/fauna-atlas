@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/north-island-brown-kiwi.js';
 
 const profile = {
   "id": "north-island-brown-kiwi",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": "IUCN 2017 类别变更表支持全球 VU；独立评估日期未核实，不以出版年代替。"
+    "assessedYear": 2017,
+    "assessor": "BirdLife International 的 IUCN 全球评估于 2017-10-01 完成，同年发布。"
   },
   "distribution": {
     "realms": [
@@ -81,6 +83,7 @@ const profile = {
   ],
   "summary": '北岛褐几维不会飞，通常夜间在地面觅食。长嘴伸进土壤，嘴尖附近的鼻孔帮助它找到蚯蚓等小动物。',
   "description": '北岛褐几维生活在新西兰北岛，蓬松褐羽下有粗壮腿脚。它不会飞，夜间把长嘴伸入土壤和落叶，靠嘴尖附近的鼻孔与嗅觉寻找蚯蚓等小动物。白天躲在洞穴、树根或茂密植物下。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -116,7 +119,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '一起观察与保护',
-      body: '在几维分布区管好犬只，并支持当地捕食者控制和栖息地保护。',
+      body: 'BirdLife International 在 2017 年将北岛褐几维评为全球易危。管好分布区内的犬只、控制外来捕食者和保护栖息地，都能帮助它。',
     },
     {
       key: 'discovery-naming',
@@ -219,6 +222,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "www.doc.govt.nz：Apteryx mantelli",
       "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/brown-kiwi",
@@ -246,7 +250,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/peacock-mantis-shrimp.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const PEACOCK_MANTIS_SHRIMP_SOURCE_DATE = '2026-09-01' as const;
@@ -290,6 +291,7 @@ const profile = {
       '雀尾螳螂虾生活在印度洋和西太平洋的礁区，用锤状捕捉足击碎贝壳。它的复眼能探测颜色、紫外光和偏振光，常在碎石围成的洞口守候猎物。',
     description:
       '雀尾螳螂虾属于口足目，常见于珊瑚礁、碎石和砂岩混合海床。它把洞穴作为藏身处和捕食据点，以贝类、甲壳类等动物为食。捕捉足的外骨骼储存能量，再迅速释放，使末端的硬锤高速击中猎物；冲击产生的空化气泡还会形成第二次作用。眼部的多种感光通道各有用途，通道数量多并不直接说明它比人分辨更多颜色。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'stomatopod-body-plan',
@@ -470,7 +472,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: PEACOCK_MANTIS_SHRIMP_CONTENT_DATE,
-    updatedAt: PEACOCK_MANTIS_SHRIMP_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

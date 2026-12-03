@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/reticulated-python.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const RETICULATED_PYTHON_SOURCE_DATE = '2026-08-21' as const;
@@ -355,9 +356,10 @@ const profile = {
       ],
     },
     sources: RETICULATED_PYTHON_SOURCES,
+    learning: learningProfile,
     featured: true,
     publishedAt: RETICULATED_PYTHON_CONTENT_DATE,
-    updatedAt: RETICULATED_PYTHON_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

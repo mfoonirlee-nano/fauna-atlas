@@ -17,3 +17,11 @@
 同日第二批再增加十张。图注说明各图的观察范围，大海雀注明科学复原。逐图记录沿用同一验收格式。[第二批图片与章节对照表](../../../../todo/learning-refactor/ten-more-animals-2026-12-03.md#正文解说图)
 
 第三批增加二十张。图注说明各图的观察范围，旅鸽和三角龙注明科学复原。[第三批图片与验收记录](../../../../todo/learning-refactor/twenty-more-animals-2026-12-03.md#正文解说图)
+
+第四批增加三十张。袋狼和始祖鸟的图片注明科学复原。各图的尺寸、来源和目视检查范围见逐图记录。[第四批图片与验收记录](../../../../todo/learning-refactor/thirty-more-animals-2026-12-03.md#正文解说图)
+
+第五批增加三十张。五种灭绝动物的插图注明科学复原，逐图记录列明依据与绘画范围。[第五批图片与验收记录](../../../../todo/learning-refactor/fifth-batch-thirty-animals-2026-12-03.md#正文解说图)
+
+第六批增加三十张。灭绝动物的插图注明科学复原，并记录化石或历史标本能支持的细节。[第六批图片与验收记录](../../../../todo/learning-refactor/sixth-batch-thirty-animals-2026-12-03.md#正文解说图)
+
+第七批增加五十八张。图注说明每张的观察点，灭绝动物的图注明科学复原并记录不确定的细节。[第七批图片与验收记录](../../../../todo/learning-refactor/seventh-batch-fifty-eight-animals-2026-12-03.md#正文解说图)

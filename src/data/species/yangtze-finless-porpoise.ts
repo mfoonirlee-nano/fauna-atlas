@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/yangtze-finless-porpoise.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const YANGTZE_FINLESS_PORPOISE_SOURCE_DATE = '2026-08-25' as const;
@@ -304,6 +305,7 @@ const profile = {
       '长江江豚只生活在长江中下游的淡水中，没有背鳍，靠高频回声定位寻找鱼群。专项调查显示数量回升，与其现有种界对应的 IUCN 评估仍为极危。',
     description:
       '长江江豚是中国长江中下游特有的淡水鼠海豚。MDD v2.5 将它与海生东亚江豚拆为两个物种，SMM 仍保留亚种处理，因此历史资料必须先核对分类边界。它以圆钝头部、几乎不存在的吻突、无背鳍和狭窄瘤粒脊区别于宽吻海豚，依靠高频回声定位在浑浊干流、湖泊和连接水道中追逐鱼群。2025 年专项调查估算自然种群 1,426 头，比 2022 年增加 177 头；该数字是全龄调查估计，不能替代成熟个体数或自动改变 2012 年同域 IUCN CR、decreasing 评估。禁渔、岸线与江湖廊道修复、航运管理、声学监测、半自然故道保险种群和科学放归需要长期并行。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'freshwater-species-boundary',
@@ -466,7 +468,7 @@ const profile = {
     sources: YANGTZE_FINLESS_PORPOISE_SOURCES,
     featured: true,
     publishedAt: YANGTZE_FINLESS_PORPOISE_CONTENT_DATE,
-    updatedAt: YANGTZE_FINLESS_PORPOISE_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

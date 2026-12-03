@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/aldabra-giant-tortoise/domed-shell-and-stout-legs.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "de6cece83c194fe68839381b41d144cd1bc6ca711637cc837ec44a0e6ea99d7b",
+    "bytes": 279990
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-1e8c8680-1ae9-474c-b16c-0f7d5f1004bd.png",
+    "sha256": "5c2731f94b11f9b46de5882d8c31ec7e9511f167f5cb0b62cd52b5a135b39bd2",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Aldabra tortoise — Smithsonian's National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/aldabra-tortoise"
+    },
+    {
+      "id": "REF2",
+      "title": "Aldabrachelys gigantea — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Aldabrachelys/gigantea"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "背甲在体侧上方呈清楚的高拱轮廓。",
+      "近侧粗壮的两条腿与地面相接，头颈从壳前方自然伸出。"
+    ],
+    "limitations": [
+      "画面是一只成体的一种站姿。各甲片的纹理和腿脚比例仅作示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 museum natural-history teaching illustration for children aged 6–12, warm ivory delicately textured paper, realistic fine ink contours and restrained traditional watercolor washes, soft non-directional light, clear negative space, no text or letters, numbers, diagram labels, legend, border, scale bar, logo, vignette frame, extra specimens or photographic effects. An adult Aldabra giant tortoise (Aldabrachelys gigantea), dignified natural side three-quarter view with small dark gray head to the right, gently extended neck, very large high brown-gray domed relatively smooth shell with organic scutes and low growth rings, feet firmly supporting its heavy body. Ground is only a minimal wash of pale sand and sparse short grass. Carefully show two sturdy legs on the near side, rough charcoal elephantine scales along stout foreleg and broad weight-bearing foot, and high shell arch above them. Hidden distant legs stay naturally occluded. Realistic Aldabra proportions, not a cartoon giant or a box turtle, no dramatic spikes, no over-counted claws, no other species, no human size cue. Entire head and domed shell comfortably inside paper margin."
+}

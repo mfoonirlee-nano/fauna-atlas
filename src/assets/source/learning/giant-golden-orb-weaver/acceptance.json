@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/giant-golden-orb-weaver/round-web-radii-and-spiral.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 173498,
+    "sha256": "88be2633aeb82d8f634a39bd6fcdde6cbcda22002c576f1195794f9d45f1c8f1"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8012d960-4db2-45b1-8bd4-f8587adb463d.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1919ace4d664805d59e5db203f703ef349281609866b18da036b3b4af5fb8bb7",
+    "retention": "验收后删除临时转换副本，生成原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "title": "Tso 等 — 人面金蛛圆网的放射丝与捕获螺旋",
+      "url": "https://doi.org/10.1111/j.1439-0310.2007.01318.x"
+    },
+    {
+      "title": "James Cook University — Nephila pilipes",
+      "url": "https://www.jcu.edu.au/discover-nature-at-jcu/animals/miscellaneous-fauna/nephila-spp."
+    }
+  ],
+  "review": {
+    "method": "对照所列参考并分别目视检查原始 PNG 与解码后的 WebP。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "向网心汇拢的丝与围绕网心弯过的丝可以分辨。",
+      "网心在画面中心上方，细长雌蛛停在丝汇拢处，下方可见更多连续网面。"
+    ],
+    "limitations": [
+      "用于辨认两组网丝走向。单图无法追踪所有相交网丝、识别黏性或者测定网的尺寸。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate for a children's animal encyclopedia. Landscape 3:2 1536x1024. Restrained natural watercolor and fine scientific graphite/ink on pale warm ivory paper, subtle paper texture, uncluttered visual hierarchy. No lettering, typography, numbers, arrows, labels, watermark, or border. Scientific teaching detail of the golden orb web built by an adult female Nephila pilipes. Face-on nearly plan view of functional ROUND orb web across warm ivory paper, fragile golden straw silk on sparse blurred forest greens. Teaching focus is the contrast between fine straight radial spokes extending outward from a slightly ABOVE-center hub, and one continuous closely spaced open sticky capture spiral curving around the hub, every turn slowly increasing radius. Silk is fine, spaced and visually readable, full core and top margin visible; supporting outer lines fade. No perfect rings or spiderweb drawn with geometric millimeter exactness. One small accurate female spider at the hub, long thin black legs with yellow highlights, exactly eight legs attached to compact dark cephalothorax (four each side), and distinctly long narrow dark abdomen with longitudinal yellow streaks. Small enough that the viewer reads the spokes and curly silk first. No double spider, prey, blobs, or diagrams of internal organs.",
+  "revisions": []
+}

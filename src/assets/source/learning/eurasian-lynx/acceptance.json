@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/eurasian-lynx/ear-tufts-short-tail-and-wide-paws.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7d46b0771582a2b38c7b79723186504048a5d387a30d83a083ad6594c9c9f069",
+    "bytes": 162496
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e7a9053c-4e83-459d-820e-283719d15195.png",
+    "sha256": "d2fe5efa6803014901205fe2f2004a89675ccfdc1cbac7121086fcf5a71966ad",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "IUCN SSC Cat Specialist Group: Eurasian Lynx",
+      "url": "https://www.catsg.org/living-species-eurasianlynx"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两耳有清楚的深色耳尖毛簇，尾巴短且末端深色。",
+      "站在薄雪上的近侧脚掌较宽，可以比较前掌与细长四肢的轮廓。"
+    ],
+    "limitations": [
+      "画面供辨认外形。仅凭静态图无法估计雪地承重或积雪厚度。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate animal natural-history teaching illustration for a children's encyclopedia. 1536×1024 wide 3:2 landscape, very pale warm ivory paper, fine pen and graphite with restrained layered watercolor, realistic proportions and subtle natural ground only. Animal isolated, with an ample 8% blank safety margin around relevant features where possible. No letters, labels, arrows, inset, border, brand, decorative vignette or other animals. Adult Eurasian lynx Lynx lynx, full side three-quarter view facing left, standing on a thin patch of snow near forest edge. Powerful medium-large long-legged wild cat with broad densely furred front paw planted, gray-buff winter coat subtly spotted, short bob tail with DISTINCT black terminal tip, short broad feline face with outlined pale cheek ruff, triangular ears with long slim dark TUFTS extending visibly above each ear tip, soft clear fur details. Keep large pale negative space above both ear tufts and enough right margin to see short tail silhouette. Four feline limbs natural, near front paw wide without exposed claws, no extra digits, no leopard or mountain lion proportions, no dramatic leap. Sparse ground accents only. Focus ear tufts, short tail and broad paw.",
+  "revisions": []
+}

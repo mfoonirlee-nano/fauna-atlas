@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/common-cuttlefish/mantle-fin.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d350481c25e9d1758cbcd3d44ecc013a7fb02211d171a4cef23490501c3d6c3c",
+    "bytes": 145296
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-bd7d1e9e-de23-4f9c-963a-a6117bd154b8.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6a8a8da3c8014e99ebd67f451d002ec8c6686bb84978f8bf47ccf8915ceebe0f",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "CF1",
+      "title": "MarLIN — Common cuttlefish (Sepia officinalis)",
+      "url": "https://www.marlin.ac.uk/species/detail/1098"
+    },
+    {
+      "id": "CF2",
+      "title": "Animal Diversity Web — Sepia officinalis",
+      "url": "https://animaldiversity.org/accounts/Sepia_officinalis/"
+    },
+    {
+      "id": "CF3",
+      "title": "Mäthger et al. 2013 — The W-shaped pupil in cuttlefish (Sepia officinalis)",
+      "url": "https://doi.org/10.1016/j.visres.2013.02.016"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "靠近观察者一侧的薄鳍沿宽扁体缘展开，后段波纹和相邻身体轮廓可区分。",
+      "眼睛可见，腕在头前自然叠放，未画出正在伸长的两条捕食触手。"
+    ],
+    "limitations": [
+      "画面以薄鳍位置为主，瞳孔轮廓做了简化，不能据此判定亮度或视觉功能。",
+      "腕有遮挡，图不供计数。乌贼骨等内部结构没有绘出。"
+    ]
+  },
+  "prompt": "Create a single 1536×1024 landscape 3:2 natural history museum teaching illustration for children on plain warm ivory paper, readable fine naturalistic pen linework and restrained soft watercolor washes, ample unpainted margins. Never render any labels, letters, numerals, arrows, text, logo, border, photographic finish or fantastical visual effects. One complete common cuttlefish Sepia officinalis hovering neutrally in a graceful horizontal three-quarter left-side view, head left and oval mantle right, emphasizing its long thin undulating lateral FIN SKIRT attached naturally to the length of the broad subtly mottled sandy gray-brown mantle from its front by the collar to its rounded rear tip. Stick closely to real common cuttlefish: flattened broad robust oval mantle with pointed but rounded back, not a tubular squid and not an octopus body, marginal fins run almost full length along both sides with near side clear and opposite side skillfully partly hidden. Prominent clear side eye with a dark W-shaped pupil formed by the visible pupil and flesh edge, no smiling face. Short calm arm crown collected in front of mouth with several short overlapping natural arms held together pointing slightly down and forward (do not use as an exact count; no two extended hunting tentacles, no isolated appendages, no spiral octopus arms). No shell, internal mechanism, ink cloud, prey, arrows, coral, reef scene. Leave ample cream background around a complete animal, teaching the readable form of the lateral fin and eye."
+}

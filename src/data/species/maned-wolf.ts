@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/maned-wolf.js';
+
 const profile = {
   "id": "maned-wolf",
   "slug": "maned-wolf",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Near Threatened"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 NT（近危）；独立评估日期与种群趋势尚未确认。'
+    "assessedYear": 2015,
+    "assessor": "IUCN 全球评估于 2015 年完成。"
   },
   "distribution": {
     "realms": [
@@ -88,6 +91,7 @@ const profile = {
   ],
   "summary": '鬃狼用长腿穿过南美洲高草，常独自活动。脖子后的深色鬃毛很醒目，它既吃小动物，也吃狼果等果实。',
   "description": '鬃狼生活在南美洲中东部的塞拉多草原和灌丛，常在黄昏、夜间独自寻找食物。长腿把身体抬出高草，大耳朵能转动，听草丛中小动物的动静。它吃小动物，也吃当地称为狼果的植物果实。红褐色身体上有深色鬃毛，喉部和尾端有白毛。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -239,10 +243,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2015: Chrysocyon brachyurus (global assessment)',
+      url: 'https://www.iucnredlist.org/species/4819/88135664',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

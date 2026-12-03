@@ -1,10 +1,12 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/leafy-seadragon.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const profile = {
     id: 'species-phycodurus-eques',
     slug: 'leafy-seadragon',
+    learning: learningProfile,
     names: { zh: '叶海龙', en: 'Leafy Seadragon', aliases: ['叶形海龙', 'Leafy Sea Dragon'] },
     scientificName: 'Phycodurus eques',
     taxonomy: animalTaxonomy(
@@ -95,6 +97,7 @@ const profile = {
       ],
     },
     sources: [
+      { title: 'IUCN Red List — Phycodurus eques 全球评估', url: 'https://doi.org/10.2305/IUCN.UK.2017-2.RLTS.T17096A67622420.en', kind: 'conservation', accessedAt: '2026-12-03' },
       { title: 'Fishes of Australia — Phycodurus eques（分类、分布与形态）', url: 'https://fishesofaustralia.net.au/home/species/3126', kind: 'general', accessedAt: '2026-09-07' },
       { title: 'Monterey Bay Aquarium — Leafy sea dragon（育卵与栖息地压力）', url: 'https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/leafy-sea-dragon', kind: 'ecology', accessedAt: '2026-09-07' },
       { title: 'Waikīkī Aquarium — Leafy Seadragon（游泳与取食）', url: 'https://www.waikikiaquarium.org/experience/animal-guide/fishes/seahorses-seadragons-and-pipefishes/leafy-seadragon/', kind: 'ecology', accessedAt: '2026-09-07' },
@@ -107,7 +110,7 @@ const profile = {
         accessedAt: '2026-10-11',
       },
     ],
-    featured: true, publishedAt: '2026-09-07', updatedAt: '2026-09-07',
+    featured: true, publishedAt: '2026-09-07', updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

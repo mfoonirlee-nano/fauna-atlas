@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/aldabra-giant-tortoise.js';
 
 const profile = {
   "id": "species-aldabrachelys-gigantea",
@@ -43,7 +44,8 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": "IUCN（等级见所列保护来源）"
+    "assessedYear": 1996,
+    "assessor": 'IUCN 沿旧属名 Geochelone gigantea 于 1996 年评估并发布，条目标记需要更新。'
   },
   "distribution": {
     "realms": [
@@ -130,7 +132,7 @@ const profile = {
       key: 'conservation',
       label: '生活与认识',
       title: '守护环礁上的栖息地',
-      body: 'Smithsonian 引用 IUCN 将本种列为易危。保护亚达伯拉环礁、控制外来物种，并应对海平面上升与气候变化，有助于保留它的野外家园。',
+      body: 'IUCN 于 1996 年评估本种为全球易危，条目已标记需要更新。保护亚达伯拉环礁、控制外来物种，并应对海平面上升与气候变化，有助于保留它的野外家园。',
     },
     {
       key: 'discovery-naming',
@@ -171,7 +173,9 @@ const profile = {
       "value": "亚达伯拉环礁"
     }
   ],
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "The Reptile Database — 亚达伯拉象龟分类",
       "url": "https://reptile-database.reptarium.cz/Aldabrachelys/gigantea",
@@ -271,7 +275,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

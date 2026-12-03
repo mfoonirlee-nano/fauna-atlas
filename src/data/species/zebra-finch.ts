@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { assessmentSource, learningProfile } from '../learning/zebra-finch.js';
 
 const profile = {
   "id": "zebra-finch",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessedYear": 2024,
+    "assessor": "BirdLife International 全球评估历史记录斑胸草雀于 2024 年评估，适用于 Taeniopygia castanotis。"
   },
   "distribution": {
     "realms": [
@@ -82,6 +84,7 @@ const profile = {
   ],
   "summary": "斑胸草雀有短粗的红橙色嘴，能用脚抓住细枝。雄鸟脸颊橙褐色，胸前有细纹和黑带，雌鸟的花纹较少。",
   "description": '斑胸草雀常结群，在干燥开阔环境的地面拾取草籽，聚到水边饮水。雄鸟有橙褐脸颊、胸前细纹和黑带、带白点的体侧，也会收集筑巢材料；雌鸟花纹较少。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -117,7 +120,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '留住它的生活环境',
-      body: '斑胸草雀全球属无危。草籽、饮水位置和筑巢环境让它们繁衍，观察时保持距离。',
+      body: 'BirdLife International 在 2024 年将澳大利亚斑胸草雀评为全球无危。草籽、饮水位置和筑巢环境让它们繁衍，观察时保持距离。',
     },
     {
       key: 'discovery-naming',
@@ -220,6 +223,7 @@ const profile = {
     ]
   },
   "sources": [
+    assessmentSource,
     {
       "title": "BirdLife Australia：斑胸草雀",
       "url": "https://birdlife.org.au/bird-profiles/zebra-finch/",
@@ -241,7 +245,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-17",
-  "updatedAt": "2026-09-17"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

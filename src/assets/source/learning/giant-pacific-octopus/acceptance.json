@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/giant-pacific-octopus/arm-sucker-rows.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f21da5ae672237bd4909d5bbe3f848de180ecb06acf903f08dac96b903e9677f",
+    "bytes": 137328
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-71b56936-d973-414f-bebf-17178847a7cf.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "9804d9bf8af92fa14f5771c42381c579dc0e80d6436689bc14f94f67f2237f79",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "PO1",
+      "title": "Oregon Coast Aquarium — Giant Pacific Octopus",
+      "url": "https://aquarium.org/animals/giant-pacific-octopus/"
+    },
+    {
+      "id": "PO2",
+      "title": "Monterey Bay Aquarium — Giant Pacific Octopus",
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-pacific-octopus"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "单条腕的内侧可看到两排连续的吸盘，边缘与内凹的杯状部分能区分。",
+      "大吸盘与较小的近腕尖吸盘清楚，腕的近端淡出画面，主题是局部放大。"
+    ],
+    "limitations": [
+      "仅表现一段腕的排列和吸盘外形，不能据此数整条腕的吸盘或推定年龄、性别和大小。"
+    ]
+  },
+  "prompt": "Create a single 1536×1024 landscape 3:2 natural history museum teaching illustration for children on plain warm ivory paper, readable fine naturalistic pen linework and restrained soft watercolor washes, ample unpainted margins. Never render any labels, letters, numerals, arrows, text, logo, border, photographic finish or fantastical visual effects. A cropped natural-history close-up of ONE curled arm of a giant Pacific octopus Enteroctopus dofleini, using rich muted orange-red brown skin and pale cream-pink suckers. Picture just a single coherent arm segment curving gently from bottom left (beginning fades into a soft crop at lamp rail margin) upward and right within the central page and gradually tapering to a fine tip. The turned ventral/underside prominently shows numerous round cup-shaped suction cups in TWO clear parallel staggered rows from broad base toward end. They should be soft fleshy round cups subtly depressed in centers, diminishing in size toward tip and attached physically to the flatter underside of the single long flexible arm, not holes through skin, not gemstones and not circular wallpaper. The arm edge is recognizable, gently mottled rough outer dorsal surface along the curve, no sea creature attached, no head or other arms, no injury or severed end (vignette fades the wider part gently without hard cutline). No fake magnification inset, contrast or separate objects. Teaching focus two rows and cup shape, no need to count individual suckers. Refined precise ink and pale watercolor, recognizable marine naturalist sketch."
+}

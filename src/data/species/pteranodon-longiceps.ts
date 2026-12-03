@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/pteranodon-longiceps.js';
 
 const profile = {
   "id": "pteranodon-longiceps",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Pteranodon longiceps"
   },
   "scientificName": "Pteranodon longiceps",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -229,7 +231,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

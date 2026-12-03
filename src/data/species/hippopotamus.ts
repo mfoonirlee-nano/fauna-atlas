@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/hippopotamus.js';
+
 const profile = {
     "id": "species-hippopotamus-amphibius",
     "slug": "hippopotamus",
@@ -13,7 +15,7 @@ const profile = {
     "scientificName": "Hippopotamus amphibius",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -126,6 +128,7 @@ const profile = {
     ],
     "summary": "河马白天多在水中休息，潜下时闭合鼻孔、折拢耳朵，过几分钟再浮出换气。夜色降临后，它会走上岸边吃草。",
     "description": "它有桶状躯干、宽大的吻部和四条短腿。眼、耳与鼻孔的位置都较高，身体浸在水中时，头顶仍可露出水面。",
+    "learning": learningProfile,
     "storySections": [
       {
         key: 'identity',

@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/vampire-squid.js';
+
 const profile = {
     "id": "species-vampyroteuthis-infernalis",
     "slug": "vampire-squid",
@@ -47,7 +49,7 @@ const profile = {
     "metrics": {},
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "conservation": {
       "system": "IUCN Red List",
       "code": "NE",
@@ -103,6 +105,7 @@ const profile = {
     ],
     "summary": "幽灵蛸在低氧深海伸出细丝，收集缓缓下沉的海雪。遇到威胁时，它会把腕间膜翻起包住身体，还能释放发光黏液。",
     "description": "暗红褐色的身体两侧长着小鳍，八条腕之间连着宽阔的薄膜。腕内侧排列着柔软的指状突起，收集食物的细丝则能伸出身体很远。",
+    "learning": learningProfile,
     "storySections": [
       {
         key: 'identity',
@@ -206,6 +209,12 @@ const profile = {
         "url": "https://doi.org/10.1098/rspb.2012.1357",
         "kind": "ecology",
         "accessedAt": "2026-09-08"
+      },
+      {
+        "title": "Current Biology — 幽灵蛸的分批产卵证据",
+        "url": "https://doi.org/10.1016/j.cub.2015.02.018",
+        "kind": "ecology",
+        "accessedAt": "2026-12-03"
       },
       {
         "title": "MBARI — 水下与活体取食观察",

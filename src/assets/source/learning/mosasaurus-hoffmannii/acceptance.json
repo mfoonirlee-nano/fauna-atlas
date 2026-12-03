@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/mosasaurus-hoffmannii/four-paddle-limbs.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "34eed7012c080f02d788ed80eff349b003ff2270d3eb64ecb39ad7c9407d2ac3",
+    "bytes": 105482
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-2da151f0-9280-494b-9802-b0acd2159a2e.png",
+    "sha256": "ea37337c35dd8b0abada2dd6c813f8d89f0dd1c554a9b67b478a01f3f155aea1",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "M1",
+      "title": "Natural History Museum · What is a mosasaur? Marine limbs and tail",
+      "url": "https://www.nhm.ac.uk/discover/what-is-a-mosasaur.html"
+    },
+    {
+      "id": "M2",
+      "title": "Street and Caldwell · Rediagnosis and redescription of Mosasaurus hoffmannii",
+      "url": "https://doi.org/10.1017/S0016756816000236"
+    },
+    {
+      "id": "M3",
+      "title": "Lindgren et al. · A bilobed tail fin preserved in a related marine lizard",
+      "url": "https://portal.research.lu.se/en/publications/soft-tissue-preservation-in-a-fossil-marine-lizard-with-a-bilobed/"
+    }
+  ],
+  "review": {
+    "method": "对照物种资料、标本记录和所列研究，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "主体有完整的粗壮长颌、流线身体和尾部，没有添加背帆、鲨鱼鳃或鱼的背鳍。",
+      "观察两对鳍状肢的相对位置，头后较大的一对与躯干后段较小的一对分开。",
+      "尾端形成上下不对称的侧视轮廓，未用它推断确切活动速度或捕猎方式。"
+    ],
+    "limitations": [
+      "尾鳍形状来自近缘种软组织证据的比较，体表颜色、姿势和鳞片细节都是复原选择。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original exquisitely accurate natural-history scientific reconstruction teaching plate, traditional watercolor plus precise fine ink on warm pale ivory paper, subdued authentic colors, landscape 3:2 1536×1024, no text or letters or numerals, no arrows, watermark, frame, field atmosphere kept sparse and neutral. Sharp teaching silhouettes, not photorealism, preserve quiet blank margins, anatomy faithful to the specific species. One adult Mosasaurus hoffmannii, extinct late Cretaceous marine squamate NOT dinosaur, full three-quarter lateral view from slightly underneath, swimming horizontally left, intact slightly angular robust long head with low smooth dorsal outline, medium long neck and long powerfully streamlined body, no shark gills, fin on back, spiny sail, external ears or exposed teeth. Each of exactly 4 separately attached paddle-like limbs clearly traceable to its two belly-side positions: larger left and right front paddles just behind neck, smaller left and right rear paddles at hips. Angle and perspective show farther paddles behind/below torso without false joints or fifth limb; ends taper and maintain broad flat lizard marine paddles, not flipper fingers and not lobster claws. Long narrowing tail, far tip bends downward into a modest asymmetric vertical crescent fluke, upper soft lobe smaller and broad lower lobe; infer from relatives, don't emphasize exact shape. Keep head and tail complete, no open mouth or hunting or dramatic creature. Fine muted watery teal ground wash against warm paper spare, graphite edge on the four limbs. No fish like fin on dorsal torso. Reconstruct proportions as a large sleek aquatic reptile, pale mottled neutral back and light underside preserving educational silhouette.",
+  "revisions": []
+}

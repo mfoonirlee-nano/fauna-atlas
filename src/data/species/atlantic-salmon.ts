@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/atlantic-salmon.js';
+
 const profile = {
   "id": "atlantic-salmon",
   "slug": "atlantic-salmon",
+  learning: learningProfile,
   "names": {
     "zh": "大西洋鲑",
     "en": "Atlantic Salmon"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Near Threatened"
     },
     "trend": "decreasing",
-    "assessor": "依据所列资料中的全球等级；未单独核实评估日期"
+    "assessedYear": 2022,
+    "assessor": "IUCN 于 2022 年完成全球评估，2023 年发布。美国缅因湾野生种群的地区保护等级另列。"
   },
   "distribution": {
     "realms": [
@@ -227,16 +231,22 @@ const profile = {
   },
   "sources": [
     {
-      "title": "NOAA：大西洋鲑自然史与地区保护",
+      "title": "NOAA Fisheries：Salmo salar、自然史与地区保护",
       "url": "https://www.fisheries.noaa.gov/species/atlantic-salmon",
       "kind": "ecology",
       "accessedAt": "2026-09-14"
     },
     {
-      "title": "NOAA：Salmo salar",
-      "url": "https://www.fisheries.noaa.gov/species/atlantic-salmon",
-      "kind": "taxonomy",
-      "accessedAt": "2026-09-14"
+      "title": "IUCN Red List：Salmo salar 全球评估",
+      "url": "https://doi.org/10.2305/IUCN.UK.2023-1.RLTS.T19855A67373433.en",
+      "kind": "conservation",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "title": "加拿大 COSEWIC：大西洋鲑形态与加拿大种群评估报告",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/multiple-populations-atlantic-salmon-2025.html",
+      "kind": "general",
+      "accessedAt": "2026-12-03"
     },
     {
       "title": "IUCN：2023 年全球近危调整",
@@ -253,7 +263,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

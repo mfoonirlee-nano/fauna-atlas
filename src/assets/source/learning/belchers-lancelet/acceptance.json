@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/belchers-lancelet/oral-cirri-and-sand.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d8e729843e2f1bcdc0eb0d44c5129d11ca9d9448d67833de2038930b2175777a",
+    "bytes": 53514
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-61fbfffa-f69f-4d16-9276-4f4cd7cbf23b.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b56892acde7f6d290fa3d71a476abc310c2ce79961a8194d99a3eb6b46400a0e",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "BL1",
+      "title": "Kaneto & Wada 2011 — Regeneration of amphioxus oral cirri and its skeletal rods",
+      "url": "https://doi.org/10.1002/jez.b.21411"
+    },
+    {
+      "id": "BL2",
+      "title": "Bertrand et al. 2021 — The Ontology of the Amphioxus Anatomy and Life Cycle",
+      "url": "https://doi.org/10.3389/fcell.2021.668025"
+    },
+    {
+      "id": "BL3",
+      "title": "Zhang et al. 2006 — Branchiostoma japonicum and B. belcheri are distinct lancelets in Xiamen waters",
+      "url": "https://doi.org/10.2108/zsj.23.573"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "露出沙面的身体半透明，可见肌节轮廓。前端圆钝，口笠位于前端下方，口缘垂下一簇浅色细触手。",
+      "身体沿斜坡渐入沙中，尾部隐去。示意图避免画出脊椎动物的眼、颌或成对鳍。"
+    ],
+    "limitations": [
+      "侧视图仅画可见的部分口笠触手，不能据此数触手、肌节或确定物种。",
+      "放大的外部轮廓供观察；黏液和纤毛的滤食过程由正文解释。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-075bca5f-f2bf-45f0-b8d4-6f546263bd43.png",
+      "sha256": "754905c52066eeee8e2abb08d883f47da800cd35d4671956aad815d61e508b8d",
+      "decision": "replaced",
+      "reason": "初稿的端面口缘呈圆管状，弱化了腹侧开口与前端轮廓。修订使口笠后缩到下方。",
+      "prompt": "One unlabelled 1536×1024 landscape 3:2 educational museum natural-history illustration for children. Warm ivory paper, fine pencilled ink contours, restrained soft translucent watercolor, no labels, arrows, writing, logo, numbers, borders or photo effects. Show ONE recognizable adult Belcher's lancelet Branchiostoma belcheri, a very tiny chordate with pale cream-pink translucent blade-like body, no prominent eyes, no skull-like fish head, no paired fins, delicate repeated angular muscle blocks through the translucent body and a simple tapering lance-like profile. Magnified side and slightly front-oblique view. Its blunt narrow oral hood is at the upper left JUST above the sand with a modest tidy fringe of short separately visible soft oral cirri around the open rim, directed forward like fine translucent fingerlets screening water. The body runs diagonally down-right and is naturally half-buried; the pale thin rear body disappears under a quiet patch of sand fading to blank ivory paper. On the visible part, repeated subtle angled muscle segments suggest the axial body, without rendering a gory cross-section or hard backbone. No eyeshell, shrimp legs, pointed teeth, teeth-like fringe, tentacles on the whole body, gills around the outside, scales, fins like a fish, shell, people or extra species. Focus on easily distinguished oral entrance fringe and small area of fine sand. Large clean clear margins, suitable as a native resource in a consistent scientific watercolor series."
+    }
+  ],
+  "prompt": "Correct the mouth illustration of this exact delicate pale translucent lancelet, Branchiostoma belcheri, in fine ink and warm ivory watercolor. Keep the same simple small flank and sand vignette and 3:2 format, but redraw the anterior in clearly LATERAL view, with a short flat rounded smooth beaklike rostrum overhanging a separate small mouth opening on the VENTRAL UNDERSIDE a little BACK from the extreme tip. A tiny tuft of many fine short pale oral cirri projects diagonally forward/down from the underside of that oral hood; their roots should sit on the ventral mouth rim, not encircle the extreme body tip. Make the mouth a small narrowly visible slit in side profile rather than the existing front-facing round trumpet/suction ring. No eyes, fish jaws, gill dots, head caps, paired fins or lamprey mouth. Hide the rear third or half of body behind sand grains, keep mild chevron muscle outlines, show comfortable margins and no labels, arrows or border. Teaching points: mouth BELOW the blunt tip, small cirri only at this opening, rest of the body protected by sand. Preserve original quiet color and no extra organism."
+}

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/common-snapping-turtle.js';
 
 const profile = {
   "id": "common-snapping-turtle",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessedYear": 2023,
+    "assessor": "IUCN 全球评估于 2023-07-01 完成，2025 年发布。"
   },
   "distribution": {
     "realms": [
@@ -121,7 +123,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '留住它的生活环境',
-      body: '所列资料记录的全球等级为无危。保留湿地与陆地之间的通路、不放生外来龟类。',
+      body: 'IUCN 2023 年全球评估为无危，2025 年发布。保留湿地与陆地之间的通路、不放生外来龟类。',
     },
     {
       key: 'discovery-naming',
@@ -225,7 +227,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "The Reptile Database：鳄龟",
       "url": "https://reptile-database.reptarium.cz/Chelydra/serpentina",
@@ -253,7 +257,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-18",
-  "updatedAt": "2026-09-18"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

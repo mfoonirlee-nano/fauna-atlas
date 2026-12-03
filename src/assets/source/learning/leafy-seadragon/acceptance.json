@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/leafy-seadragon/leaf-shaped-appendages.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1b62fcdb944a093c8d34489e97862b43f37bb4bc7bfcc6f155a1593c429425b3",
+    "bytes": 79944
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ae5c1613-ec5a-4f1b-8470-34a0063e6600.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e10e0dfee269d8711ebbe67e1b29d462be4a2be030d591351ea9943d8fe104f9",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "LD1",
+      "title": "Fishes of Australia — Leafy Seadragon",
+      "url": "https://fishesofaustralia.net.au/home/species/3126"
+    },
+    {
+      "id": "LD2",
+      "title": "Monterey Bay Aquarium — Leafy Sea Dragon",
+      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/leafy-sea-dragon"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "鱼的细长吻、环状躯干和向后延伸的细尾可以连起来看。头、躯干和尾的部分叶状附肢可见，附肢各有与身体相连的柄。",
+      "画面下方的海藻以浅色虚化的形状呈现，能与连在鱼上的附肢区分。"
+    ],
+    "limitations": [
+      "附肢、骨环及透明小鳍的画法用于看总轮廓，不能凭图计数、测量或判断个体。"
+    ]
+  },
+  "prompt": "Create one 1536 × 1024 landscape 3:2 natural-history teaching plate for children in fine naturalist pen and muted watercolor on warm ivory paper only. Maintain room around the whole subject whenever drawn in full. Silent illustration with zero text, labels, arrows, numbers, legend, borders or logo, no drawing-paper shadows or photo look. One complete anatomically correct leafy seadragon Phycodurus eques in near side view, long narrow tubular snout and small eye to the left, slender elongated curved body diagonal gently down and right, long tapering tail without a fish caudal fin or gripping seahorse curl. Focus on individual translucent leaf-shaped golden olive appendages on stalks projecting at varied restrained angles from head, trunk and tail. Both the natural fish body and attachments easy to recognize; use actual pale delicate stripes and rounded leafy flaps with fine subtle veins, no floating foliage mistaken for extra fins, no extreme plant-mimic wings. A tiny real thin dorsal fin on hind trunk can be suggested, not necessary to label it. Plenty of margin around outgrowths and tail. One small very faint suggestion of kelp wash behind at bottom only if necessary. No eggs, scene or cluster of animals."
+}

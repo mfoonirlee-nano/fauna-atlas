@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/peacock-spider/raised-abdominal-fan.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 253574,
+    "sha256": "2d2cd0d15a13c94fc5aabf8964a829cc7abea1a2c4dca36bdb860e0472d4d6c1"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5e4cbde1-50ba-4460-80a3-7e6ea24c9e0f.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3052409,
+    "sha256": "20ea7ce80850d03f20452d5c17a53c396895fc37b1252fdaa30892656c585836",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Girard 等，2011 — Multimodal Courtship in the Peacock Spider",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0025390",
+      "use": "对照图 3 的展示动作，核对展开的腹部皮瓣和抬起的第三对足。画面另绘落叶上单只雄蛛。",
+      "visualInput": {
+        "file": "spider3.jpg",
+        "sha256": "17a33cf75772ed2b71f27daa6d6819a805e2691a86dc1744d5bb677985e8ebdb"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Australian Museum — Jumping spiders",
+      "url": "https://australian.museum/learn/animals/spiders/jumping-spiders/",
+      "use": "对照馆方对 Maratus volans 成雄前方圆形彩色扇面和眼睛的外形说明。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查生成 PNG 和转换后的 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "彩色扇面连着背后抬高的腹部，两条举起的足连接头胸部两侧，没有长在扇面上。",
+      "四只前部可见的眼睛、靠口的小触肢和落叶上的步足在图中相互可区分。"
+    ],
+    "limitations": [
+      "扇面颜色和花纹是一个示意个体，仅用于理解姿态。不用于精细鉴定近缘种。",
+      "静态展示不表示动作顺序和振动，不能据此测量身体比例。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original non-photographic natural-history watercolor teaching plate for ages 6–12, landscape 1536×1024 3:2, warm ivory textured museum paper, restrained accurate transparent watercolors with fine naturalistic ink, simple clear shape and space around focal features, no text, letters, logo, borders, arrows or labels. Use supplied scientific references only for shape and anatomy and create a new composition. One adult male Maratus volans, tiny Australian jumping spider in front view. Source experimental diagram shows actual pose. Closely observe anatomy: raised patterned abdominal fan ABOVE and behind the dark furry low head, continuous abdominal body centered on back, two lateral furrowed extensions are parts of ONE flattened abdominal flap, low oval fan with red-orange arching stripes crossing azure and dark turquoise scales with charcoal edging and some narrow pale hairs. Use realistic scientific anatomy, not a cartoon semicircular peacock tail of feathers. The third leg on each side held up as a long slender paired waving arm with whitish tufted tips on narrow segmented limbs at sides of abdominal fan; make legs connect near back of head/thorax, NOT attach to the fan or farther back abdomen. Remaining three leg pairs stand on one small dry leaf and are visible or plausibly occluded. Small pair of pale fuzzy pedipalps centered beside mouth only, no long extra forward \"legs\". Large pair dark jumping spider main eyes proportionally low on front cephalothorax. No giant head eyes in fan, extra legs, wings, words or arrows. Pose and abdominal fan position are focal, fresh composition. "
+}

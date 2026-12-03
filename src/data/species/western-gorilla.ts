@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/western-gorilla.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const WESTERN_GORILLA_SOURCE_DATE = '2026-08-20' as const;
@@ -132,6 +133,7 @@ const profile = {
       aliases: ['西部大猩猩'],
     },
     scientificName: 'Gorilla gorilla',
+    learning: learningProfile,
     taxonomy: animalTaxonomy(
       taxon('Chordata', '脊索动物门'),
       taxon('Mammalia', '哺乳纲'),
@@ -324,7 +326,7 @@ const profile = {
     sources: WESTERN_GORILLA_SOURCES,
     featured: true,
     publishedAt: WESTERN_GORILLA_CONTENT_DATE,
-    updatedAt: WESTERN_GORILLA_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

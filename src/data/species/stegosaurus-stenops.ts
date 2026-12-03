@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/stegosaurus-stenops.js';
 
 const profile = {
   "id": "stegosaurus-stenops",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Stegosaurus stenops"
   },
   "scientificName": "Stegosaurus stenops",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -231,11 +233,12 @@ const profile = {
       "url": "https://www.nhm.ac.uk/discover/news/2016/may/dinosaur-eating-habit-insights-stegosaurus-stenops.html",
       "kind": "general",
       "accessedAt": "2026-10-20"
-    }
+    },
+    ...learningSources
   ],
   "featured": true,
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

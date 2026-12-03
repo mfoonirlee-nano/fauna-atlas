@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/heike-firefly/abdominal-lantern.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 121172,
+    "sha256": "400d3f8df4eb5bcf19d29c218724563a0c1ab4846f4c6397df65fb03a0ca46b8"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-016f8506-17b1-4f58-8568-9dc90b75cd39.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2516063,
+    "sha256": "2c1b4b0c8d61c0bffb859f90c022a4e568b56b5597e31aa85bfc93dce1e150c9",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Insects 2024 — 水萤属分类修订",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10817006/",
+      "use": "参照图 3 的红胸水萤成虫背腹面，核对前胸背板、翅鞘轮廓和发光部位。图示仅采用标本形态。",
+      "visualInput": {
+        "file": "firefly_ref.jpg",
+        "sha256": "88744b6a544a826421873f187cf516af3daad203679b7daacf044eee88dbf4ff"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Scientific Reports 2023 — 红胸水萤的闪光与配偶识别",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9918520/",
+      "use": "核对成虫闪光参与配偶识别，用一次腹末亮光说明发光位置。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查 1536 × 1024 的生成 PNG 和转换 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头后方可见带深色斑的粉橙色前胸背板，深色鞘翅沿背延伸。",
+      "小面积浅黄绿色位于鞘翅后端下方，未画在头部、前胸背板或背部。",
+      "用浅冷色表现水边微暗环境，触角和腹部亮处都留在画面内。"
+    ],
+    "limitations": [
+      "发光的颜色和强弱为示意，图无法表达闪光节奏、持续时间或雌雄区别。",
+      "侧面有附肢遮挡，图不用于细分后腹节或鉴定相近水萤。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one brand-new original classroom natural history illustration for Chinese children ages 6–12. 3:2 landscape, 1536×1024. Warm ivory matte paper, delicate precise graphite and brown ink contour, soft restrained natural watercolor, clean museum study rather than cartoon, strong legibility, generous breathing room on all sides. Only specimen and subtle environmental context if requested. Absolutely no text, letters, labels, diagram arrows, numbers, branding, frame, watermark or typography. Use the research refs for morphology only, do not reproduce their layout, labels, lighting, or watermarks. Draw a single coherent specimen that looks natural and anatomically plausible. Species Aquatica lateralis, one adult red-chested aquatic firefly beetle. Use the reference's top row adults, translate morphology into a slightly side-on three-quarter ventrolateral view as the beetle holds a grass blade from its edge, so we see a little underside and the back outline. Small dark elongated flattish soft beetle body, parallel long dark chocolate wing cases that meet in a clean center seam, salmon-orange shield (pronotum) immediately behind its dark head with dark central marking, two slim segmented antennae, slender dark six legs with visibility based on perspective. Only underside of the very last part of abdomen, directly under back end of dark wings, emits a subtle small pale yellow-green patch of light. No orange glowing shield or glowing spots on back. One soft smokey desaturated blue-grey evening watercolor halo and tiny light tint on adjacent blade, fading quickly into the warm ivory background. Keep the insect crisp and in focus. Teach which end glows and which end faces forward, without implying a particular flash interval."
+}

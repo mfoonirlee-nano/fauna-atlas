@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/plains-zebra.js';
+
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const profile = {
@@ -28,6 +30,7 @@ const profile = {
     tags: ['黑白条纹', '草原', '马科', '家庭群', '季节性迁移'],
     summary: '平原斑马在非洲草地上结群吃草。每匹身上的条纹都有差别，研究者可以比对照片，认出曾经记录过的个体。',
     description: '平原斑马生活在东非和南部非洲的草原、稀树草原及开阔疏林，以草为主要食物。短直鬃毛、尾端毛簇和黑白体纹是外形线索，部分南部种群还有浅褐影纹。它常以家庭群生活，多个家庭可聚成大群；部分种群随草料和水源季节迁移。每匹条纹的差异也能帮助研究者用照片识别个体。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'identity',
@@ -100,7 +103,7 @@ const profile = {
       { title: 'IUCN 2016 — 平原斑马全球评估', url: 'https://doi.org/10.2305/IUCN.UK.2016-2.RLTS.T41013A45172424.en', kind: 'conservation', accessedAt: '2026-09-07' },
       { title: 'Caro等 2019 — 斑马条纹与虻的接近、降落行为实验', url: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831', kind: 'ecology', accessedAt: '2026-09-07' },
     ],
-    featured: true, publishedAt: '2026-09-07', updatedAt: '2026-09-07',
+    featured: true, publishedAt: '2026-09-07', updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

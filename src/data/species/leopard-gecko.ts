@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/leopard-gecko.js';
 
 const profile = {
   "id": "leopard-gecko",
@@ -45,7 +46,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN；全球等级见来源，独立评估日期与全球趋势未核实"
+    "assessedYear": 2019,
+    "assessor": 'IUCN 2019-08-07 完成全球评估，2021 年发布。'
   },
   "distribution": {
     "realms": [
@@ -242,7 +244,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
     "title": "2015 年研究：豹纹守宫尾部脂肪储存",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25935709/",
@@ -282,7 +286,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

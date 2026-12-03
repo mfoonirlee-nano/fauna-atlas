@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/megatherium-americanum/curved-claws-and-strong-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0eff05240e187ed195f8befde356910360dee2594f6f3da4f652c32651d42fa1",
+    "bytes": 176978
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-43df8396-b8f0-4e37-9b7b-2de5793fb13e.png",
+    "sha256": "3c9825b08cc6316c61da607d09971892eab7d59d807e98d46ce60b8ec6414819",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "G1",
+      "title": "Natural History Museum · What was Megatherium?",
+      "url": "https://www.nhm.ac.uk/discover/what-was-megatherium.html"
+    },
+    {
+      "id": "G2",
+      "title": "Field Museum · Megatherium americanum skeletal model",
+      "url": "https://mm.fieldmuseum.org/2892526d-cbee-4b7c-9123-9b8b39a30f1d"
+    }
+  ],
+  "review": {
+    "method": "对照物种资料、标本记录和所列研究，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "整体侧视可见头部、厚重的后半身、粗壮后肢和完整的渐细长尾。",
+      "前肢末端可找到弯曲的爪；不凭图解读手掌细小骨骼的排列。",
+      "没有画成悬挂于树下的现生树懒，没有夸张外伸的舌部或未经证实的食物动作。"
+    ],
+    "limitations": [
+      "毛色、长度和四足支撑动作是复原选择。图用于观察身体比例与外部位置，不用于确立指骨数量、关节受力或完整步态。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original exquisitely accurate natural-history scientific reconstruction teaching plate, traditional watercolor plus precise fine ink on warm pale ivory paper, subdued authentic colors, landscape 3:2 1536×1024, no text or letters or numerals, no arrows, watermark, frame, field atmosphere kept sparse and neutral. Sharp teaching silhouettes, not photorealism, preserve quiet blank margins, anatomy faithful to the specific species. Single extinct giant ground sloth Megatherium americanum in deliberately neutral evidence-based side view, all four limbs resting in a natural sturdy weight-bearing posture, facing left. Massive rounded archaic sloth body, powerful broad hips and distinctive heavy muscular tapering long tail nearly reaching ground, not cat, ape or hanging tree sloth. Hind limbs very robust and somewhat longer and heavier than front limbs, short massive bent joints, not standing upright, front forearms robust and elongated with clearly long strongly curved dark visible claws, showing profiles of a few individual visible claws but not interpreting exact counts. Claws fold inward slightly at ground rest, limbs bear on robust outer side of hand or foot, no flex of individual phalangeal elements, no distorted paws; pose is an interpretation. Head relatively small and long compared with trunk, short blunt rounded muzzle, understated tiny ears and eyes, no bear head or exposed teeth. Muted warm brown layered moderate shaggy coat as plausible reconstruction, not accurate fossil color. Thick tapering tail entirely visible at right, foreclaws and hindlimb at left/middle uncut. No fruit gathering, human or prey, no artwork of a fossil museum. A few sparse low grass marks and dirt to give stance scale, otherwise natural pale ivory.",
+  "revisions": []
+}

@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/leopard-slug.js';
+
 const profile = {
   "id": "leopard-slug",
   "slug": "leopard-slug",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球 LC 依据二级资料所引 Rowson 2017 评估；独立评估日期与种群趋势尚未确认。'
+    "assessedYear": 2016,
+    "assessor": "IUCN 于 2016-06-20 评估全球及欧洲为无危（LC），2017 年发布，记录当时的趋势为稳定。近期全球趋势待核实。"
   },
   "distribution": {
     "realms": [
@@ -88,6 +91,7 @@ const profile = {
   ],
   "summary": '豹纹蛞蝓常在潮湿夜间爬行，吃真菌和腐烂植物。它有两对触角，外套膜内仍保留小壳片。',
   "description": '豹纹蛞蝓原生于欧洲，常在潮湿林地和花园生活，其他地区也有引入种群。它用腹足爬行，夜间或潮湿时出来吃真菌、腐烂植物等有机物，可能留下黏液。头上有两对触角，长触角顶端有眼睛。外套膜常有暗点，后半身常有纵纹，内部仍保留小壳片。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -238,10 +242,16 @@ const profile = {
       "accessedAt": "2026-09-21"
     },
     {
-      "title": "维基百科所引 Rowson 2017 全球 LC 评估（原页读取受限）",
+      "title": "维基百科：豹纹蛞蝓概览与评估文献汇总",
       "url": "https://en.wikipedia.org/wiki/Limax_maximus",
       "kind": "conservation",
       "accessedAt": "2026-09-21"
+    },
+    {
+      "title": "IUCN Red List — 豹纹蛞蝓全球及欧洲评估",
+      "url": "https://doi.org/10.2305/IUCN.UK.2017-3.RLTS.T170900A85577040.en",
+      "kind": "conservation",
+      "accessedAt": "2026-12-03"
     },
     {
       title: 'GBIF：豹纹蛞蝓的科学命名记录',
@@ -252,7 +262,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-21",
-  "updatedAt": "2026-09-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/laughing-owl/pale-face-and-streaked-breast.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "bd76b46bca99da62b77fc0d5d2dcacc09ec674a1673dde540ed5d386950165cf",
+    "bytes": 202794
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-75327027-ed22-4566-8b9e-633872395764.png",
+    "sha256": "3b4fd5f0f10a2bb2747573951744f83fe334f1a10b430d8109cbcea23ec639c9",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "O1",
+      "title": "New Zealand Birds Online · Laughing owl morphology and historical specimen photographs",
+      "url": "https://www.nzbirdsonline.org.nz/species/laughing-owl"
+    }
+  ],
+  "review": {
+    "method": "对照物种描述、化石或标本记录与所列研究，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "眼睛周围的浅色面盘、黄色眼睛和短钩喙可辨。",
+      "胸前有向下延伸的纵纹，脚上方的腿部带浅色羽毛，头部没有额外羽角。"
+    ],
+    "limitations": [
+      "颜色随标本、个体和光照变化。图只作外形对照，不传达叫声、捕食动作或一次真实观测。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history scientific reconstruction for a child reader, high-resolution landscape 3:2 1536 x 1024. Precise fine natural-history inks with muted watercolor on pale warm ivory paper, calm generous margins, anatomically grounded and slightly restrained. No text, letters, numerals, lines or arrows directing attention, watermark, frame, captions, fake specimen photos, charts or people. Do not add unsubstantiated action. Single extinct New Zealand laughing owl Ninox albifacies also Sceloglaux albifacies, facing slightly toward viewer perched low on weatherworn rocky ledge, full body externally evidenced study from preserved specimen. Round head without projecting ear tufts, PALE gray-buff facial disks with dark eye rims, medium-size luminous yellow irises, hooked horn-yellow short beak, upper and lower body medium brown with strong vertically elongated dark brown streaks on warm ochre chest, somewhat banded wings, lower legs visibly clothed in bristly beige pale feathers down close to feet, normal short dark claw tips grip on visible rock. Eye disks give calm clear adult appearance, not white snowy owl, no barn owl completely heart-shaped mask, no giant cartoon eyes. Show contrasts between facial disks, longitudinal chest markings and pale feathered lower legs. Standing at rest without open singing mouth, sound rays, other animal or prey, every main feature visibly apart. Real gentle low contrast on ivory.",
+  "revisions": []
+}

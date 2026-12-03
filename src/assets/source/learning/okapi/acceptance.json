@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/okapi/striped-legs-and-rump.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a165babac8e6b6a363a21a88a95fbf3fc47bfee0ae73fc4120fe507c304030ff",
+    "bytes": 88372
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ce78b832-f586-4ce8-95e2-9b576d848729.png",
+    "sha256": "f825bbf6e6be0c50a36aebe1ce1db9f1ac166717fcb25a1930117be41df7b7f9",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "San Diego Zoo Wildlife Alliance: Okapi",
+      "url": "https://animals.sandiegozoo.org/animals/okapi"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "深褐颈背和躯干与臀部、腿的深浅横纹对比明显。",
+      "可以分辨较大的耳朵、较长颈部和四肢轮廓。"
+    ],
+    "limitations": [
+      "画中的条纹可用于观察部位，细节不对应真实个体。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate animal natural-history teaching illustration for a children's encyclopedia. 1536×1024 wide 3:2 landscape, very pale warm ivory paper, fine pen and graphite with restrained layered watercolor, realistic proportions and subtle natural ground only. Animal isolated, with an ample 8% blank safety margin around relevant features where possible. No letters, labels, arrows, inset, border, brand, decorative vignette or other animals. One full-body adult okapi Okapia johnstoni (not a zebra) calm diagonally left-facing SIDE three-quarter view on sparse damp rain forest leaf-litter. Its long beautiful brown/chocolate neck slopes to a reddish-brown torso and long legs, body is mostly solid deep ruddy chocolate, white patches/stripes restricted to hindquarters and upper legs with white lower leg sections contrasting dark joints and paired dark cloven hooves. Stripes curve around rump and high legs like actual natural okapi, neither the neck, chest nor barrel is zebra-striped. Big outward mobile ears, paler grey cheeks, slightly elongated muted grey muzzle. Use an adult female WITHOUT horns to avoid wrong ossicone. Four distinct legs in plausible standing position with subtle overlap, and slim short tufted tail. White margin around ears and hooves; no forest scene filling all backdrop. Focus restricted hindquarters stripes and body coat contrast.",
+  "revisions": []
+}

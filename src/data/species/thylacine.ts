@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/thylacine.js';
 
 const profile = {
   "id": "thylacine",
@@ -81,6 +82,7 @@ const profile = {
   ],
   "summary": "袋狼的后背有深色条纹，尾巴长而僵直。它是有袋类，历史影像和标本保留了它的外形。",
   "description": "袋狼有长吻、圆耳和逐渐变细的长尾，深色条纹分布在后背到尾根附近。它是袋鼬目袋狼科的有袋类，外形像犬，分类上属于另一支哺乳动物。袋狼有皮张、骨骼、黑白照片与历史影片。它们比纯骨骼记录提供更多外观线索，但复原图的光照、颜色和环境仍由绘制者选择，不能作为原始影像。",
+  "learning": learningProfile,
   "storySections": [
     {
       "key": "appearance",
@@ -239,7 +241,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

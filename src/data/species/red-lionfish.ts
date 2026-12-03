@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/red-lionfish.js';
+
 const profile = {
   "id": "red-lionfish",
   "slug": "red-lionfish",
+  learning: learningProfile,
   "names": {
     "zh": "翱翔蓑鲉",
     "en": "Red Lionfish"
@@ -43,7 +46,7 @@ const profile = {
     },
     "trend": "unknown",
     "assessedYear": 2015,
-    "assessor": 'FishBase 记载全球等级为 LC，评估日期为 2015-03-03；日期据检索记录核对，直接评估页未能确认。'
+    "assessor": "IUCN 于 2015 年完成全球评估，2016 年发布，目前标为需要更新。"
   },
   "distribution": {
     "realms": [
@@ -219,6 +222,12 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List — Pterois volitans 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2016-3.RLTS.T190468A78940195.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "佛罗里达自然历史博物馆：翱翔蓑鲉分类与自然史",
       "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/red-lionfish/",
       "kind": "ecology",
@@ -251,7 +260,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

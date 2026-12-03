@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/okapi.js';
+
 const profile = {
   "id": "okapi",
   "slug": "okapi",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": "IUCN；等级来源与适用范围见来源记录"
+    "assessedYear": 2015,
+    "assessor": "IUCN 全球评估于 2015 年完成并发布。"
   },
   "distribution": {
     "realms": [
@@ -89,6 +92,7 @@ const profile = {
   ],
   "summary": "霍加狓的躯干深褐色，臀部和腿上有白色条纹。它属于长颈鹿科。",
   "description": '霍加狓有大而直立、能够转动的耳朵，以及深色长舌。它在刚果民主共和国的雨林林下吃叶和芽，成年通常独自活动。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'stripes',
@@ -248,12 +252,6 @@ const profile = {
       "accessedAt": "2026-09-13"
     },
     {
-      "title": "IUCN — 全球保护等级（ASM MDD 转引）",
-      "url": "https://www.mammaldiversity.org/taxon/1006343/",
-      "kind": "conservation",
-      "accessedAt": "2026-09-13"
-    },
-    {
       title: 'GBIF：Okapia johnstoni 的命名作者与年份',
       url: 'https://www.gbif.org/species/2441207',
       kind: 'taxonomy',
@@ -265,10 +263,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2015: Okapia johnstoni (global assessment)',
+      url: 'https://doi.org/10.2305/IUCN.UK.2015-4.RLTS.T15188A51140517.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-13",
-  "updatedAt": "2026-09-13"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

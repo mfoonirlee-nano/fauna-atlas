@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/bornean-orangutan/long-arm-and-branch-grip.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a7674ca35773a31ab6057fe44ce99edbef58520a9800754389247e5b4a5180f2",
+    "bytes": 242840
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-818fa3c0-3e87-41be-a9aa-50c797acb7f8.png",
+    "sha256": "a2245d916ef3ec3a5122a8388d371dd79ec937472a667d876e6ae63c642ebfa6",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Smithsonian’s National Zoo: Orangutan",
+      "url": "https://nationalzoo.si.edu/animals/orangutan"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "雄性示意有宽颊垫、红褐色长毛，坐在低处的粗树枝上。",
+      "一侧手臂从肩部明显延伸到上方，一只手扣在高枝上。"
+    ],
+    "limitations": [
+      "部分手指和脚趾被身体和树枝挡住，供观察手臂和抓握位置。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate animal natural-history teaching illustration for a children's encyclopedia. 1536×1024 wide 3:2 landscape, very pale warm ivory paper, fine pen and graphite with restrained layered watercolor, realistic proportions and subtle natural ground only. Animal isolated, with an ample 8% blank safety margin around relevant features where possible. No letters, labels, arrows, inset, border, brand, decorative vignette or other animals. One adult male Bornean orangutan Pongo pygmaeus sitting balanced comfortably on one large sturdy horizontal rainforest branch, resting natural pose, trunk diagonally ascending behind separate from head, ONE very long muscular reddish shaggy arm reaching diagonally upward to hold a smaller sturdy branch, body seated and supported by branch, other arm relaxed bent down partly hidden. Mature broad symmetrical adult male cheek pads that are wide and rounded and fairly flat, close-set dark calm eyes, low facial hair, dark nearly hairless face, modest throat pouch and exposed long dark hands similar to orangutan. Feet partially hidden under sitting posture and leaves, no finger counts emphasized and don't add third arm. Leave margin around head and higher long arm, enough of the full arm visible to understand grasp, sparse leaves only. Real ape morphology, no human hands or smile; no infant. Main observation long forelimb shoulder to branch, grip optional structure.",
+  "revisions": []
+}

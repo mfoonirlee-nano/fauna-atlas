@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/african-clawed-frog/flattened-head-and-eyes.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3e562401f6f0ff9b97a590aabff5839d93ec9fd599fd80233f75480bbf474258",
+    "bytes": 203628
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-89726ea1-2208-4bcd-9571-819a0002a54d.png",
+    "sha256": "33e0d516ca686b3eb3b3358b6ef9eebc4edbdea0996eeb8f302db0e3f7f4db62",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "A1",
+      "title": "African Clawed Frog — Smithsonian’s National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/african-clawed-frog"
+    },
+    {
+      "id": "A2",
+      "title": "Xenopus laevis — Animal Diversity Web",
+      "url": "https://animaldiversity.org/accounts/Xenopus_laevis/"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两只小眼位于宽扁头部的上方，与下面贴近水的口缘可分辨。",
+      "成蛙体表为斑驳的灰褐色，前视近景观察眼位与扁平轮廓。"
+    ],
+    "limitations": [
+      "斜前方近景突出头部与眼位，未展示脚趾与蹼的全貌。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one carefully observed natural-history teaching illustration for ages 6–12. Landscape 3:2 composition, warm ivory subtly textured untouched sketch paper, fine realistic naturalist pen contours and restrained transparent watercolors, neutral daylight, clear broad margins and ample clear space, no text, labels, logo, characters, numbers, arrows, border, photo effects or anthropomorphic features. Show one correct wild African clawed frog Xenopus laevis swimming gently seen from an elevated rear-side angle, leg extended naturally with one near broad webbed hind foot in clear view, a single useful demonstration of hindfoot membrane and tiny claws. Natural gray olive flattened oval body narrowing to a blunt wedge head with small dorsally placed eyes, smooth olive mottled skin, no tympanum discs. No visible tail (adult). Small separate thin nonwebbed four-finger forelimbs held forward, much larger far rear thigh and one broad near hind foot with five slender webbed toes; THREE small dark hornlike nail tips on the three inner toes only (proper small dark keratin hooks), two longer outer toes with ordinary tips. If perspective obscures any, naturally overlap rather than add extra tips. Restrained pale blue underwater wash only, very clear distinction between webbing on hindfoot and delicate free fingers at front. No other fog, habitat, props, inset, labels, or imaginary frills. One complete swimmer, no extra detached diagram or multiple poses.",
+  "revisions": [
+    {
+      "rejectedFilename": "exec-6e09de8a-0de9-40fb-8c84-9dd7d881bfcb.png",
+      "rejectedSha256": "728ed52e428a8ed158ea75ed05aaa5ea0a65b68e24e86fa3d3c4c3c0379fafaf",
+      "prompt": "Create one accurate museum natural-history illustration of an adult African clawed frog (Xenopus laevis), landscape 3:2, warm ivory lightly textured paper, fine naturalistic ink and restrained transparent watercolor for ages 6–12. Show a low, flat, wide, mottled olive-gray aquatic adult body and blunt wedge-shaped head from near the front and slightly above, a close-up that ends softly just past its shoulders rather than attempting to show the whole animal; exactly TWO small separated eyes placed high on the top of the head, toward left and right edges of top surface, not huge and not on the ends of stalks. The head in front of the eyes drops smoothly into a low triangular muzzle, a subtle rounded closed mouth, no external ears or round tympanum discs, no limbs except perhaps the small near forelimb disappearing softly into a watery blue wash at the edge, no feet or toes shown for counting. Two subtly patterned shoulder regions and back fade softly into light blue watercolor water, no horizon or ecosystem graphics. The raised top eye placement and squat flat wedge-shaped head are the anatomy lesson. Accurate to living Xenopus laevis adult, not a turtle or bullfrog; not a tadpole. No words, labels, brand, border, numbers, extra eyes or decorative elements. Whitespace all around.",
+      "result": "首稿的黑色硬尖画在后脚的中间趾位置。采用扁头与眼位的近景重画，避免用图讲解后脚硬尖的位置。"
+    }
+  ]
+}

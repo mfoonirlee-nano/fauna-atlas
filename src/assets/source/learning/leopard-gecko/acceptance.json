@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/leopard-gecko/movable-eyelids.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f2b790db6f106ceab7416c69bce95eb7b615bddc85ba195b6478068e4f167378",
+    "bytes": 210992
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-4aaa0e28-bcca-4b77-abc4-fbca3b5334aa.png",
+    "sha256": "9a7e7c4c918ef4325fcf9557142b6c5167538fb662b3737577ea32aec8d7061f",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Leopard Gecko — San Diego Zoo Wildlife Alliance",
+      "url": "https://animals.sandiegozoo.org/animals/leopard-gecko"
+    },
+    {
+      "id": "REF2",
+      "title": "Eublepharis macularius — Animal Diversity Web",
+      "url": "https://animaldiversity.org/accounts/Eublepharis_macularius/"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "眼睛上下两侧可分别看到眼睑，虹膜与竖瞳仍露出一部分。",
+      "黄色皮肤上的不规则暗斑和眼睑轮廓分别可辨。"
+    ],
+    "limitations": [
+      "侧面近景只画半闭眼睛的姿势，用来寻找可活动眼睑的位置。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 museum natural-history teaching illustration for children aged 6–12, warm ivory delicately textured paper, realistic fine ink contours and restrained traditional watercolor washes, soft non-directional light, clear negative space, no text or letters, numbers, diagram labels, legend, border, scale bar, logo, vignette frame, extra specimens or photographic effects. Close natural left-facing side portrait of one wild-pattern adult leopard gecko Eublepharis macularius from nose and face to neck and front shoulder, warm muted yellow and beige granular skin with uneven small dark brown spots, golden iris and slim vertical pupil. Show the edge of true movable upper and lower eyelids as distinct fleshy natural rims around ONE naturally half-lidded eye still with iris visible. No eyelashes, no human eyebrow or exaggerated grin, mouth is neutrally closed, no ocular diagram. Nose and face in frame; let back fade into warm ivory blank paper. One image, no separate versions of the eye, use anatomically accurate realistic lizard eye placement. Primary lesson is the visible eyelid edges and spotted skin."
+}

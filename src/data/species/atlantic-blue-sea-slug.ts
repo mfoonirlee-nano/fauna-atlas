@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/atlantic-blue-sea-slug.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const ATLANTIC_BLUE_SEA_SLUG_SOURCE_DATE = '2026-08-29' as const;
@@ -248,6 +249,7 @@ const profile = {
       '倒置悬挂在热带和亚热带海面的蓝银色裸鳃类，随风与表层海流漂移，捕食僧帽水母等刺胞动物，并把猎物未发射的刺丝囊送入鳃突末端用于防御。',
     description:
       '大西洋海神海蛞蝓 Glaucus atlanticus 是终生生活在海气界面的海生腹足类。它吞入空气并把气体留在胃腔，以蓝色足面朝天、银白真背面朝向深水的姿态倒置悬挂；这种配色通常解释为反向保护色，但目前没有针对本种捕食风险的量化实验。系统学重描述记录每侧四组鳃突，其中前三组显眼且位于侧柄，靠尾的第四组小而无柄；观察角度可能使后组不易辨认。它随风和表层海流跨越热带、亚热带海域，五个副热带环流区之间仍存在基因流屏障。它捕食 Physalia、Velella 和 Porpita，将未发射刺丝囊转移到鳃突末端的刺胞囊；2025 年研究还记录前部鳃突抓握活猎物。两个个体均具有雌雄生殖系统，实验记录了短直卵带和 19°C 下约第 3 天孵出的带幼壳面盘幼体。IUCN 尚未评估本种，全球数量和趋势均未知。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'upside-down-neuston',
@@ -422,7 +424,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: ATLANTIC_BLUE_SEA_SLUG_CONTENT_DATE,
-    updatedAt: ATLANTIC_BLUE_SEA_SLUG_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

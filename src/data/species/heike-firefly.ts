@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/heike-firefly.js';
+
 const profile = {
   "id": "heike-firefly",
   "slug": "heike-firefly",
@@ -104,6 +106,7 @@ const profile = {
   ],
   "summary": "红胸水萤成虫在夜间闪光交流，幼虫却在稻田和湿地的浅水中捕食螺类。它的一生同时依赖水体、岸边土壤和地上的植被。",
   "description": '红胸水萤成虫有红色至粉红色前胸背板、深色鞘翅和腹末发光器官。旧文献常称它为 Luciola lateralis，现用学名为 Aquatica lateralis。幼虫在水中生活，成虫在水边植被及上方空间活动。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'identity',
@@ -269,7 +272,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

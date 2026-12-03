@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/eurasian-magpie/white-wing-panels-and-long-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "bf45758b5304ad4aec983870f049bf1bdcedcebc5c24e29481d17a87aee252fd",
+    "bytes": 71606
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e3df4f71-3e56-4000-a8a9-d2677cedb039.png",
+    "sha256": "bd3eb0abc7dc51bda59751aabd70ed360f20b323f4f3606da5600b9daff794f5",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Cornell Lab: Eurasian Magpie Identification",
+      "url": "https://www.allaboutbirds.org/guide/Eurasian_Magpie/id"
+    },
+    {
+      "id": "R2",
+      "title": "RSPB: Magpie",
+      "url": "https://www.rspb.org.uk/birds-and-wildlife/magpie"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "停栖图白肩和窄长尾形清楚，张翼图外侧飞羽呈白色羽区和深色羽尖。",
+      "两个视角均呈现黑白体羽，尾和部分深翼羽有适度蓝绿色光泽。完整翼尖在画面内。"
+    ],
+    "limitations": [
+      "插图仅表示站立及飞行角度可见的外形，视角和光源都会影响每个白斑的范围与光泽，不按羽毛数量区别近缘种。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-history museum teaching illustration for ages 6–12, exactly 1536×1024 or equivalent landscape 3:2. Realistic restrained watercolor wash and precise fine pencil/ink on clean warm ivory paper. Plain ivory background and broad clear blank margins at all edges, even feather tips. Composition should be legible at thumbnail reading size. Show only the listed views, without overlays. Absolutely no text, lettering, punctuation, labels, arrows, diagrams with marks, scales, frames or watermark. Pica pica, adult Eurasian magpie. A teaching comparison of white feather patches and its long graduated tail on the same bird in two full views. Left: complete true-to-life side profile standing on a thin branch, normal short-to-moderate straight black corvid bill, glossy black head and breast, crisp white scapular shoulder patch and flanks, a long narrow black tail with understated iridescent green strongest on its base, individual feather ends aligned as a graduated tail. Right: entirely visible slightly banked flying dorsal three-quarter view from above, long black tail still mostly aligned and black rounded wing edges clearly visible; broad white panels within the primary bases on both expanded wings with black feather tips and black wing leading edges, and natural white scapular patches beside black back. White feathers look like white of this real species, not invented blue bars or a huge white back. Tail still much longer than in a crow and dark. Ensure clear gap and wingtip margins between the two birds."
+}

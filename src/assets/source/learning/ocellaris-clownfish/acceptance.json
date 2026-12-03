@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/ocellaris-clownfish/anemone-shelter.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "484a620f7c87f9cb5f5b449ebf78ae6bc8c7de27e0eca7611231175f5add288c",
+    "bytes": 100050
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-876641af-312e-44d7-bf5b-9bf3a5fe52ea.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "2118980434799e03aed8d8589ab5cfef23d3dd5cd20fba3201443640181a8086",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "OC1",
+      "title": "Australian Museum — Western Clown Anemonefish",
+      "url": "https://australian.museum/learn/animals/fishes/western-clown-anemonefish-amphiprion-ocellaris-cuvier-1830/"
+    },
+    {
+      "id": "OC2",
+      "title": "Animal Diversity Web — Amphiprion ocellaris",
+      "url": "https://animaldiversity.org/accounts/Amphiprion_ocellaris/"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "可见鱼体橙色，眼后、体中和尾鳍前三道白带分别可读。中带向头部伸出，尾鳍为圆形。",
+      "海葵的部分触手遮挡鱼体下方，前后位置清楚。"
+    ],
+    "limitations": [
+      "海葵造型表现遮蔽关系，只凭画出的触手不能鉴定宿主种类或量鱼和宿主比例。",
+      "白带和尾鳍是可见线索，鳍棘、鳍条和体表黏液细节需查标本或研究。"
+    ]
+  },
+  "prompt": "One 1536 × 1024 landscape 3:2 children’s natural-history teaching plate: warm ivory paper, thin scientific pen and restrained natural watercolor, clear gentle museum-book look, substantial unpainted paper margins all around, no writing, numbers, labels, arrows, borders, logo, photorealism, or scene clutter. An adult wild-type common clownfish Amphiprion ocellaris peeks gently out of a small representative host sea anemone Heteractis magnifica. Strict lateral left-facing view of exactly one adult fish, recognizably orange, three anatomically placed broad white vertical bars edged very finely in black, one behind eye at the head, one across midbody with a modest forward-pointing bulge, one on the narrow tail stalk before the rounded orange tail. Modest narrow black edging on orange fins, not thick black bands, not a Picasso morph, not gigantic eyes. Broadly complete recognizably accurate oval fish profile side view. A few long simple tapered bead-tipped or smoothly rounded olive-buff and rose anemone tentacles nestle around the underside of the lower body, showing it can shelter among tentacles. The three white bars on the visible side are all distinct and the tail remains readable behind the few foreground tentacles. Just a few dozen separate soft tube tentacles radiate from one coherent anemone crown, anchored to a tiny suggestion of rock. No bubbles, no predator, no coral crowd, no environmental scene expanding to the edges. Subject occupies only central 72% width, keep all margins wide."
+}

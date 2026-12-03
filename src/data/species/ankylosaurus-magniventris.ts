@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/ankylosaurus-magniventris.js';
 
 const profile = {
   "id": "ankylosaurus-magniventris",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Ankylosaurus magniventris"
   },
   "scientificName": "Ankylosaurus magniventris",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -225,11 +227,12 @@ const profile = {
       "url": "https://api.gbif.org/v1/species/match?name=Ankylosaurus%20magniventris",
       "kind": "taxonomy",
       "accessedAt": "2026-10-22"
-    }
+    },
+    ...learningSources
   ],
   "featured": true,
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

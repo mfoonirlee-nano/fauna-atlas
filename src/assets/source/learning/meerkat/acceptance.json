@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/meerkat/upright-lookout.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6c1fe51e29916ca5a049cd287b72f745d1e27f130ab93f82a2e2a7ea3d47a780",
+    "bytes": 116262
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8ad9b2a7-30b4-43ae-8086-2d0fe3739bae.png",
+    "sha256": "6bbe758b79b6ddb22fad7e4607e3a2fd8d3b67d5393b941d2b0cc466c4e507a3",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Smithsonian’s National Zoo & Conservation Biology Institute: Meerkat",
+      "url": "https://nationalzoo.si.edu/animals/meerkat"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两只后脚踩地，前爪垂在躯干前方，细尾向身后伸并接触地面。",
+      "深色眼斑、背纹及尾尖可辨认。"
+    ],
+    "limitations": [
+      "画面只展示狐獴可以采用的站姿。还需要结合群体中正在发生的事，才能判断它是否在警戒。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history scientific watercolor for a Chinese children's animal encyclopedia, landscape 3:2 1536x1024, fine ink and pencil with transparent color wash on warm pale ivory paper, in a plate style with ample margins, low-contrast sand and subtle grasses. No labels, words, captions, watermarks, humans, borders or inset. Exactly one whole adult wild meerkat Suricata suricatta posing upright on hind legs on a small flat sandy rise, viewed nearly side-on but turned enough that its pointed muzzle, two expressive natural dark eyes and dark fur patches around each eye, round dark ears, and finely grizzled buff-gray back fur can be observed. Pale throat and belly, characteristic dark-tipped slender tapering tail gently touching the ground behind the hindfeet to assist balance, no tuft, no curling squirrel tail. Relaxed small forefeet are held close to lower chest, four-digit slim digging claws only suggested if not clearly visible. Two dark hind feet firmly planted, the body elongated and naturally upright, head forward with attention turned toward a distant point outside the plate, no theatrical military salute. Gentle series of poorly contrasting dark bars across mid-back, ordinary South African ground, no orange savanna views, no other animals or implied predator. Capture its natural animal posture clearly from muzzle through tail, accurate adult body shape, no anthropomorphism. Zoom allows at least seven percent height empty above ears, and intact tail tip separated from background.",
+  "revisions": []
+}

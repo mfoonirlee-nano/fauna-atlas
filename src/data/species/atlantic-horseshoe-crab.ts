@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/atlantic-horseshoe-crab.js';
+
 const profile = {
   "id": "atlantic-horseshoe-crab",
   "slug": "atlantic-horseshoe-crab",
@@ -43,8 +45,8 @@ const profile = {
       "zh": "易危",
       "en": "Vulnerable"
     },
-    "trend": "unknown",
-    "assessor": 'IUCN SSC 鲎类专家组确认全球易危（VU）；SeaLifeBase 转录的评估日期为 2016-02-17，标准 A3bd。原评估细节和全球种群趋势尚未完整核实。'
+    "trend": "decreasing",
+    "assessor": "IUCN 于 2016-02-17 评估全球易危（VU），标准 A3bd，记录的全球种群趋势为下降。"
   },
   "distribution": {
     "realms": [
@@ -83,6 +85,7 @@ const profile = {
   ],
   "summary": '美洲鲎沿北美大西洋和部分墨西哥湾海岸生活，繁殖时到沙滩埋卵，尾剑可帮助翻正身体。',
   "description": '美洲鲎分布于缅因湾至佛罗里达的大西洋海岸，以及墨西哥湾部分海岸和尤卡坦半岛，分布并非连续。前方大背甲拱起，后方有较小的甲片，尾剑从身体后端伸出，能帮助被海浪掀翻的鲎翻正。成体吃海底基质中的小型无脊椎动物，繁殖期雌体到沙滩把卵埋在沙里。幼体在近岸潮间带生活，通过蜕壳长大，刚孵化时尚无长尾剑。它与中华鲎是不同物种。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -118,7 +121,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '留在原处观察',
-      body: '保留产卵沙滩，减少踩踏，遇到活鲎时不要拖拽尾剑。IUCN SSC 鲎类专家组确认全球易危（VU）；SeaLifeBase 转录的评估日期为 2016-02-17，标准 A3bd。原评估细节和全球种群趋势尚未完整核实。',
+      body: '保留产卵沙滩，减少踩踏，遇到活鲎时避免拖拽尾剑。IUCN 于 2016-02-17 评估全球易危（VU），标准 A3bd，记录的全球种群趋势为下降。各海区的种群情况有差异。',
     },
     {
       key: 'discovery-naming',
@@ -156,7 +159,7 @@ const profile = {
       "key": "status",
       "label": "全球保护等级",
       "value": "易危",
-      "note": "IUCN SSC 鲎类专家组确认 VU；SeaLifeBase 转录的评估日期为 2016-02-17，标准 A3bd。原评估页本次未能读取，全球趋势保留 unknown。"
+      "note": "IUCN 2016-02-17 全球评估，标准 A3bd，记录的全球种群趋势为下降。"
     }
   ],
   "media": {
@@ -228,6 +231,12 @@ const profile = {
   "sources": [
     {"title": "SeaLifeBase：IUCN 评估日期与标准转录", "url": "https://www.sealifebase.ca/summary/26", "kind": "conservation", "accessedAt": "2026-10-08"},
     {
+      "title": "IUCN Red List — 美洲鲎全球物种评估",
+      "url": "https://doi.org/10.2305/IUCN.UK.2016-1.RLTS.T11987A80159830.en",
+      "kind": "conservation",
+      "accessedAt": "2026-12-03"
+    },
+    {
       "title": "美国鱼类及野生动物管理局：形态、范围与生活史",
       "url": "https://www.fws.gov/species/atlantic-horseshoe-crab-limulus-polyphemus",
       "kind": "general",
@@ -235,9 +244,9 @@ const profile = {
     },
     {
       "title": "IUCN SSC 鲎类专家组：全球保护等级",
-      "url": "https://iucn.org/our-union/commissions/group/iucn-ssc-horshoe-crab-specialist-group",
+      "url": "https://iucn.org/our-union/commissions/group/iucn-ssc-horseshoe-crab-specialist-group",
       "kind": "conservation",
-      "accessedAt": "2026-10-08"
+      "accessedAt": "2026-12-03"
     },
     {
       title: 'GBIF：Limulus polyphemus 的描述作者与年份',
@@ -248,7 +257,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-08",
-  "updatedAt": "2026-10-08"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

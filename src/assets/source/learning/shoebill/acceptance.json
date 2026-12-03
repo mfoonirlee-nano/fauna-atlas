@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/shoebill/shoe-shaped-bill.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "00918dac082eb0a689cb6c710db5c3816265bbce0610430638ed53e04e39e331",
+    "bytes": 145290
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-431bd272-80b9-49ff-8c8e-2f04bca08d07.png",
+    "sha256": "4493052b0fd58eb9bb9cd49c857a6fb54b65ff66f9a876dde96b0e319bdedac1",
+    "retention": "验收后删除临时转换副本。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "BirdLife International: Shoebills",
+      "url": "https://www.birdlife.org/birds/shoebill/"
+    },
+    {
+      "id": "R2",
+      "title": "AEWA: International Single Species Action Plan for the Shoebill",
+      "url": "https://www.unep-aewa.org/sites/default/files/publication/ts51_ssap_shoebill_0.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料并目视检查源 PNG 和运行 WebP，复核实际解码尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对与目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "完整站姿的两脚有分开的细长脚趾，灰羽与小冠羽清楚。",
+      "全身侧面可辨认厚喙的鞋形轮廓和末端下弯小钩。头部近景显示宽喙正面和一个中央尖端。"
+    ],
+    "limitations": [
+      "左右用不同角度展示喙形。头部特写不按比例，图不供测量。",
+      "独立专业复核和亲子试读尚待开展。"
+    ]
+  },
+  "prompt": "Original bird science teaching plate, age 6–12, natural-history museum illustration. Exact 1536×1024 landscape 3:2 if supported. Smooth light warm ivory paper, restrained accurate watercolor with fine ink, open whitespace around motifs. No text, labels, glyphs, numbers, scale, frames, arrows, brand marks, or photographs. Birds have natural adult proportions, no anthropomorphism. Adult shoebill Balaeniceps rex. LEFT complete standing adult in mostly side view facing right, uniquely huge wide heavy grayish horn bill with subtle darker mottling, shoe-shaped outline, fairly horizontal lower edge tapering to ONE sharply downcurved short hook at the distal tip, no spoonbill beak, no pelican pouch, no stork slim beak. Adult body uniform blue-gray slate with brown-gray bill, broad wings folded, big stocky body, short wispy crown tuft, pale gray-yellow eyes, long delicate dark gray stilt legs properly attached beneath body with TWO feet and LONG thin splayed toes visible and no obviously added or webbed digits. Natural stature and subdued pale wash suggesting shallow ground only. RIGHT a single separated enlarged 3/4 frontal adult HEAD detail showing breadth of bill across both sides, one central blunt upper ridge ending in short central dark downward hook, no divided beak or two hooks, closed mouth, two naturally placed pale yellow-gray eyes, gray feathers. Composition simple and educational with two drawings no landscape. Bill is the focal point, both subjects fit within canvas and show it cleanly. Restrict scale to artistic teaching comparison."
+}

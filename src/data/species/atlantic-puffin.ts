@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/atlantic-puffin.js';
 
 const profile = {
   "id": "species-fratercula-arctica",
@@ -93,6 +94,7 @@ const profile = {
   ],
   "summary": "繁殖期的大西洋海鹦有橙红、黄色和灰色相间的粗喙，黑背、白腹和橙色蹼足也很醒目。幼鸟和冬季成鸟的喙没有这样鲜艳。",
   "description": '大西洋海鹦有黑背、白腹和橙色蹼足。它能飞，也会用翅膀在水下推进身体，潜水寻找小鱼。繁殖时在海岛草坡洞穴或岩缝中筑巢。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'bill',
@@ -271,7 +273,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

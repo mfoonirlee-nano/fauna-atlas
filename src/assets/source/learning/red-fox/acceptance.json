@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/red-fox/ears-and-white-tail-tip.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e74308bcb12bf12feb09d9729eb05b7209197989f5dd2677930e2652060cad9e",
+    "bytes": 224592
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-cddbd501-15bf-4cfd-b695-83282bfbb1bb.png",
+    "sha256": "51ebee84ebf79eb4f85806eadaed5067fa4733e4f98d64acf54b4ab407bdc3e9",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "National Park Service: Red Fox",
+      "url": "https://www.nps.gov/articles/red-fox.htm"
+    },
+    {
+      "id": "P2",
+      "title": "Animal Diversity Web: Vulpes vulpes",
+      "url": "https://animaldiversity.org/accounts/Vulpes_vulpes/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两只尖耳竖起，鼻口收窄，四肢下部颜色深。",
+      "体毛为常见的红褐色，长尾末端浅色明显。"
+    ],
+    "limitations": [
+      "展示常见的红色毛型，其他色型见正文。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Make an original accurate children's natural history teaching plate, landscape 3:2, 1536 by 1024, pale warm ivory paper, life-like fine ink and pencil with restrained transparent watercolor washes and texture; generous safe margin, all focus on described teaching feature, small understated habitat cues only. No lettering, number, title, callout, arrow, inset, logo, border or watermark. No other animals. Exactly one wild adult red fox Vulpes vulpes in typical red morph, full body at a low sideways three-quarter view, standing naturally on quiet faded forest-edge soil and briefly turning its face to the left. Long slender narrow tapered muzzle, two upright large but proportionate triangular ears with dark outside backs, muted rich russet-orange fur, white throat and pale chin, dark near-black stockings visible on lower legs ending in canine paws. Long thick softly tapering naturally curved fluffy tail extending behind to the right and ending in a small distinct creamy white TIP, not a white band in the middle and no full white tail; leave space around the complete tailline. Compact canine features, fine ear fur and tail hair, a little grass or tan leaves along ground, no fairy expression, domestic collar, decorative flowers, black outfit, visible genitalia, wolf fangs or coyote. Focus upright ears plus white tail-tip field marks.",
+  "revisions": []
+}

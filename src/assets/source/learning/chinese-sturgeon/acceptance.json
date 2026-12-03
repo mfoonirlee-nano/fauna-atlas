@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/chinese-sturgeon/barbels-and-scutes.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "43fa8d4881269624b1124f869f11af4b968be7cb5e9843a53cf23790df077ef8",
+    "bytes": 57168
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-786b5f06-8d6d-47d3-9ce1-7584681d02cb.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "142443e10684be83071487901af5fc39fb927c956b987dbe8423538518410eb0",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "CS1",
+      "title": "CITES — Sturgeons and Paddlefishes Identification Guide",
+      "url": "https://cites.org/sites/default/files/vc-files/files/CAN-CITES_Sturgeons_Guide.pdf"
+    },
+    {
+      "id": "CS2",
+      "title": "NOAA Fisheries — Chinese Sturgeon",
+      "url": "https://www.fisheries.noaa.gov/species/chinese-sturgeon"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "嘴位于吻的下方，四根细须短而分开，位于嘴的前方。",
+      "背缘和体侧可见成列的骨板，尾鳍上叶明显长于下叶。"
+    ],
+    "limitations": [
+      "图中只可见靠近观察者的骨板及背线，不能透过图数齐全身各列或据细节鉴定物种。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-05cbe5dc-d1e2-4e93-87b5-5b6d7733734e.png",
+      "sha256": "5f7f594f7098405cdbdcb4b86f02bb7081c7401bc9b8b83141c33eedda4dd93c",
+      "decision": "replaced",
+      "reason": "首稿吻部贴近边缘，口前触须偏长且更靠近吻尖。修订缩短触须、移向嘴前并留出边距。",
+      "prompt": "One unlabelled landscape 3:2 natural-history educational watercolor on warm ivory paper, fine scientific ink outlines, recognizable adult Chinese sturgeon Acipenser sinensis. Full complete animal, comfortably within frame, head left. Side and slightly underslung view so the underside of a long tapering triangular rostrum is visible. EXACTLY FOUR separate slender downward sensory barbels in one transverse row below the rostrum, in front of a separate small low-set protrusible toothless mouth; four are visibly countable, root to tips, with NO additional beard or whiskers anywhere. The separate mouth is under the head (not a big forward-facing mouth) and closed or very slightly open. Tiny lateral eye, armored elongated body with five longitudinal rows of bony scutes (only those natural to this near side visible: back, side and belly outlines), regular prominent side scutes, short broad pectoral fins, single rear-set dorsal fin, pale belly, muted olive gray dorsum, heterocercal tail with visibly larger upper lobe and smaller lower lobe. A single quiet feathered hint of sand below the head is fine, leave wide creamy margins and no pictured prey. No labels, fonts, logos, lines, ruler, decorative frames or mock photo. Do not duplicate the animal. Favor fish anatomy over artistic embellishment and keep the four barbels visually clear of each other."
+    }
+  ],
+  "prompt": "Revise this Chinese sturgeon teaching plate. Preserve the exact single recognizable adult fish, muted olive watercolor and scientific ink on warm ivory with no text. Zoom the composition out to allow 8% blank paper margins at left AND right, keeping full tail and snout. The FOUR clearly separated chin barbels remain visible, but they should be shorter, anchored as a slightly oblique TRANSVERSE row grouped closer to the mouth than to the very tip of the blunt, long flattened snout. The mouth is a small separate ventral opening directly behind their bases; do not add any more barbels. Keep the heterocercal tail and the visible rows of shaped scutes. Paper and media unchanged, 3:2. No text, labels or separate details. Important adult Chinese sturgeon silhouette, full head, body and tail in a quiet layout."
+}

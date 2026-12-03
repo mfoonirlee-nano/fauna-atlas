@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/atlantic-puffin/breeding-bill-and-webbed-feet.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "11b6662dda94819702e71a454f87c60c286526863d23512483fa0e4a69ed56ba",
+    "bytes": 140294
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-4ed03083-ad16-40e2-9b9c-e2569c4c699f.png",
+    "sha256": "59dc88fb4b2f8878da14cb187fa67f33755a6ceaf5a1ebd22aaec270031d2a28",
+    "retention": "验收后删除临时转换副本。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "BirdLife International: Atlantic Puffin",
+      "url": "https://www.birdlife.org/news/2022/04/06/seabird-of-the-month-atlantic-puffin-fratercula-arctica/"
+    },
+    {
+      "id": "R2",
+      "title": "RSPB: Puffin",
+      "url": "https://www.rspb.org.uk/birds-and-wildlife/puffin"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料并目视检查源 PNG 和运行 WebP，复核实际解码尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对与目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身保留黑背白腹和橙色蹼足；头部放大图有清晰白颊。",
+      "繁殖季扁厚的三角形喙可见红橙、浅黄和灰色。两处喙尖都完整。"
+    ],
+    "limitations": [
+      "两处画的是繁殖季成鸟。冬季和较年轻个体的喙色不同，局部不按比例。",
+      "独立专业复核和亲子试读尚待开展。"
+    ]
+  },
+  "prompt": "Original bird science teaching plate, age 6–12, natural-history museum illustration. Exact 1536×1024 landscape 3:2 if supported. Smooth light warm ivory paper, restrained accurate watercolor with fine ink, open whitespace around motifs. No text, labels, glyphs, numbers, scale, frames, arrows, brand marks, or photographs. Birds have natural adult proportions, no anthropomorphism. Adult Atlantic puffin (Fratercula arctica) in breeding season. LEFT one complete side-profile adult on a small faint rocky wash, slightly turned toward right, black upperparts continuing onto neck collar and rounded crown, clean white belly and cheeks, short wings, orange-red webbed feet with both legs naturally attached, large genuinely Atlantic-puffin-shaped tall laterally compressed triangular bill with curved top edge and round tipped end, shade dark bluish-gray at the inner base separated by one pale yellow narrow band from the strong orange-red front, two or three faint physical bill grooves, one small yellow fleshy point at gape, natural reddish eye ring and subtle dark wedge just above brown eye. No horn projections, yellow head tufts, or puffin fish props. RIGHT one separated enlarged side profile of the same adult bird's head and bill, accurate triangular horn-sheath structure, reading the same very large banded colored bill, white cheeks, dark cap and a subtle near triangular blue gray patch just above the eye, no false ears or human smile. Left and right are one whole adult plus one separate head detail, no split-panel, natural shape proportions and subdued ink detail. Only breeding adult, don't depict winter plumage as contrast."
+}

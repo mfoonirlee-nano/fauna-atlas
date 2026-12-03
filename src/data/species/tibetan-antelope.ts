@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/tibetan-antelope.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const TIBETAN_ANTELOPE_SOURCE_DATE = '2026-08-25' as const;
@@ -132,6 +133,7 @@ const profile = {
       aliases: ['藏羚羊', 'Chiru'],
     },
     scientificName: 'Pantholops hodgsonii',
+    learning: learningProfile,
     taxonomy: animalTaxonomy(
       taxon('Chordata', '脊索动物门'),
       taxon('Mammalia', '哺乳纲'),
@@ -365,10 +367,10 @@ const profile = {
         },
       ],
     },
-    sources: TIBETAN_ANTELOPE_SOURCES,
+    sources: [...TIBETAN_ANTELOPE_SOURCES, ...learningSources],
     featured: true,
     publishedAt: TIBETAN_ANTELOPE_CONTENT_DATE,
-    updatedAt: TIBETAN_ANTELOPE_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

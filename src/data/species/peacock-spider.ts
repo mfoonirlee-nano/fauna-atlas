@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/peacock-spider.js';
+
 const profile = {
   "id": "peacock-spider",
   "slug": "peacock-spider",
@@ -79,6 +81,7 @@ const profile = {
   ],
   "summary": '雄孔雀蜘蛛求偶时展开彩色腹部皮瓣、举起第三对足，雌蛛多为灰褐色。这些皮瓣用于展示，不能飞行。',
   "description": '孔雀蜘蛛 Maratus volans 生活在澳大利亚东部的落叶和低矮植被间。求偶时，雄蛛展开腹部两侧彩色皮瓣，举起第三对足；雌蛛通常灰褐色。它属于跳蛛，前方大眼帮助观察和追踪小型猎物。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -241,7 +244,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-23",
-  "updatedAt": "2026-09-23"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

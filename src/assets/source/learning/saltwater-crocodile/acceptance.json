@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/saltwater-crocodile/ridges-along-the-snout.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "22269fd30fe82dbfed9770ad7063fa257f5ab5d91bb534c31310410949787c36",
+    "bytes": 286464
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-627b0ea4-da9c-4e55-959c-1dcf735a2eea.png",
+    "sha256": "bc64b04dcfbb42f026b964ae288cb9e7330a2c03a507b7310da8dcf3ad918663",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Crocodylus porosus — Animal Diversity Web",
+      "url": "https://animaldiversity.org/accounts/Crocodylus_porosus/"
+    },
+    {
+      "id": "REF2",
+      "title": "Estuarine Crocodile — Australian Museum",
+      "url": "https://australian.museum/learn/animals/reptiles/estuarine-crocodile/"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "吻上方两道低凸棱可从眼内侧向鼻尖方向分辨。",
+      "吻前端的一对鼻孔和后方的一对眼睛都保留在画面内。"
+    ],
+    "limitations": [
+      "仅画头部从上向下看的姿势，吻部鳞纹和棱的高度是示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 museum natural-history teaching illustration for children aged 6–12, warm ivory delicately textured paper, realistic fine ink contours and restrained traditional watercolor washes, soft non-directional light, clear negative space, no text or letters, numbers, diagram labels, legend, border, scale bar, logo, vignette frame, extra specimens or photographic effects. Natural-history dorsal TOP view of head and a little neck of an adult saltwater crocodile Crocodylus porosus with mouth closed, long broad-at-base muzzle tapering toward rounded tip pointing left, and clearly show a pair of bony longitudinal ridges beginning near both eyes, running FORWARD along the snout and naturally diminishing by the mid-snout. Show two eyes farther back and two small top nostrils near tip, dark olive-gray, grainy hide, no spikes or exaggerated teeth. All forehead and nose in frame on bare paper; no water, no submerged sections, no whole-body scenery, no drama. The low pair of parallel bumps is the teaching feature, with realistic croc proportions and symmetrical crest placement."
+}

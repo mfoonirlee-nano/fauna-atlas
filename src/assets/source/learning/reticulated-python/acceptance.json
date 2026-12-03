@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/reticulated-python/reticulated-scale-pattern.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4b85a30dc5bc5480d157529683ffd0b59afee3a3e3dd959a3430655490275a86",
+    "bytes": 290108
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-b3f8b1fe-1c18-489b-aabc-ba7ebeaef53e.png",
+    "sha256": "6644eabd25466ee7fc8f49909c3efd5177df03f6dc5f0901eddb48afa4dd8a85",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Reticulated Python — Singapore National Parks Board",
+      "url": "https://biodiversitysg.nparks.gov.sg/our-biodiversity/reptiles/snakes/reticulated-python/"
+    },
+    {
+      "id": "P2",
+      "title": "Malayopython reticulatus — Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Malayopython/reticulatus"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "深色轮廓线相接，围成立体盘绕身体上的不规则网格。身体鳞片、浅色侧斑与盘绕方向独立可辨。",
+      "头和渐窄尾端都可见，主学习点为沿背和体侧观察连续网纹。"
+    ],
+    "limitations": [
+      "示意常见的野生型网纹。光泽、色型、实际尺度和热感窝的细节需另用可核验资料。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one carefully observed natural-history teaching illustration for ages 6–12. Landscape 3:2 composition, warm ivory subtly textured untouched sketch paper, fine realistic naturalist pen contours and restrained transparent watercolors, neutral daylight, clear broad margins and ample clear space, no text, labels, logo, characters, numbers, arrows, border, photo effects or anthropomorphic features. Show ONE real reticulated python, Malayopython reticulatus, from a gently elevated side angle loosely coiled in ONE clear oval loop, restrained shape with head at upper left and complete tapering tail visible at right without tangled multiple loop errors. Dorsal and flank skin sweeping across the center must have a historically accurate native wild-type reticulated python pattern: dark charcoal interconnecting thin irregular angular net of black lines with flattened zigzag diamond-like polygons, warm ochre and subdued gold field inside the net, silvery gray-brown and ivory irregular side patches isolated by dark margins, finely drawn small snake scales. Long head with thin dark central line, more dark lines past the eye, closed mouth, no tongue, no hood, no rattles, no cobra or green tree snake, no wings. Accurate anatomically smooth snake and animal posture, no habitat elements except weak pencil shadow. Show a still coiled snake for a safe study of the repeating net-like pattern, do not depict killing or touching."
+}

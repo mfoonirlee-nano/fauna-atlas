@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/tokay-gecko/broad-toe-pads.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0caba6c1b1d29e987f51a20ac0541a4dd1693606c4ecf0cfde7946c88cc8e239",
+    "bytes": 331502
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f363c895-c7a4-4b86-a9ac-f449c963c23a.png",
+    "sha256": "b0654528e596e90bab87382fe683979270ce2d4db0aa7257a7ccb476668debcd",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "G1",
+      "title": "Tokay gecko — Smithsonian's National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/tokay-gecko"
+    },
+    {
+      "id": "G2",
+      "title": "Gekko gecko — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Gekko/gecko"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "俯视画面中有张开的脚趾，较宽的趾尖贴向树皮。",
+      "趾背连续，趾垫底面的结构自然隐藏在接触面下。蓝灰底色与橙红斑明确可见。"
+    ],
+    "limitations": [
+      "画面是红斑型外观与趾端接触树皮的示意。观察范围为趾垫外轮廓，底面的微细结构没有画出。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Make one realistic original museum natural-history educational plate Landscape 3:2, warm ivory drawing paper, fine ink, subtle realistic muted watercolor. View a wild red-spotted tokay gecko (Gekko gecko) clinging to a pale tree trunk FROM ABOVE, looking directly at its DORSAL SIDE, full animal diagonally from bottom right toward upper left. Show authentic slate blue-gray skin, scattered muted orange spots, large angled gecko head and the curved long tail. Teach how the flat, broad toe tips press flat onto the underlying bark. Clearly show the near forefoot resting naturally and firmly against the bark from ABOVE. The skin on TOP of the five spread flattened digits remains uniformly blue-gray and minutely scaly, broad slightly oval toe pads with a tiny claw emerging at tip, NO white toy suction cups and absolutely no visible lamellar ridges or magnified underside - the pad underside is completely hidden by the bark beneath. Ancillary toes can naturally overlap. One animal only, no lifted foot turned over, no duplication, no cutaway. Quiet full-body posture with head and tail in margin, real wildlife anatomy. No words, labels, insignia, arrows, typography, photo lighting or other scene. The ground is an understated single patch of bark, the rest blank warm paper.",
+  "revisions": [
+    {
+      "rejectedFilename": "exec-77f3df80-0057-4ca7-8447-04f1ede33d52.png",
+      "rejectedSha256": "860b0d2ebaf68fb0ef582d4bf39c47192ec0e1e640a543abcecc600fcec3759b",
+      "prompt": "One realistic natural-history museum teaching plate ages 6–12, landscape 3:2, lightly textured warm ivory paper, fine precise naturalist ink and restrained transparent watercolors, no labels, numbers, text, logo, borders, arrows, inset, stylization, violence or captivity fixtures. One accurately proportioned wild-type tokay gecko Gekko gecko climbing one bark patch viewed in a natural left three-quarter side angle, emphasizing one near lower forefoot visibly splayed and firmly in contact with smooth tree bark. Authentic slate blue-gray skin with scattered natural small irregular orange-red spots rather than stripes, large thick angular head and one amber eye with vertical slit pupil, chunky body and long tapering tail, limbs in natural grounded climbing posture. The near forefoot shows five broad flat rounded expanded adhesive TOEPADS (not ball suction cups), with gradual wider flexible flat pad tips over tiny claws where visible; depict outer/top surface and where it contacts the bark. Far foot naturally hidden behind object or body, no decoupled floating zooms, no animal clinging to blank white space. No open mouth or rows of fangs, no human contact, no erroneous colored toe discs like a frog, no suction cup shapes, no symbolism for molecular mechanisms. Quiet length of bark occupying only part of the page, warm ivory bare margins.",
+      "result": "首稿把本应在趾垫底面的横纹画在了贴住树皮的趾背上。采用重画后的俯视示意，接触面的结构藏在树皮与趾之间。"
+    }
+  ]
+}

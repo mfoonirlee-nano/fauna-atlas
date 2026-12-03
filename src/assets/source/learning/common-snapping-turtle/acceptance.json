@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/common-snapping-turtle/serrated-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fc0ee01bd5ccbf385227741db3d05add2a7cff31a48e9947397c7ee2fda44498",
+    "bytes": 238150
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-39eb70ca-cdd2-47a2-9820-db2170782aea.png",
+    "sha256": "06a74f398086d15cd5d3eab7c7a796d9eebf36279dca309e5b8be275b99c313a",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "Chelydra serpentina — Animal Diversity Web, University of Michigan Museum of Zoology",
+      "url": "https://animaldiversity.org/accounts/Chelydra_serpentina/"
+    },
+    {
+      "id": "S2",
+      "title": "Chelydra serpentina — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Chelydra/serpentina"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "长尾巴从背甲后部下方伸出，尾尖完整可见。",
+      "靠近尾根一段的上方有一排连续低矮的锯齿形鳞，和背甲后缘分开。"
+    ],
+    "limitations": [
+      "用成年个体的一种外形说明长尾上方的突起。弯曲尾巴的长度和比例只供示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one original natural history teaching illustration for ages 6–12. Landscape 3:2, warm ivory subtly textured drawing paper, realistic scientific ink contours with restrained transparent watercolor, soft natural light, museum teaching plate, uncluttered composition and paper margins, no labels, text, characters, digits, logo, scale marks, arrows, border, photo styling or magnified inset. One realistic mature adult common snapping turtle Chelydra serpentina on a low bare muddy bank patch, natural dorsal side view, head left and a conspicuously long curved tail right, fully within frame. Reference accurate mature common snapping turtle: gray-brown broad rough low oval scuted shell with subtle worn texture near center, rear of shell only is slightly serrated, neck and sturdy feet appropriately reptilian. Tail is muscular and tapering, its primary lesson is one clear continuous row of low jagged triangular scales across the TOP midline of the tail; tail base naturally emerges from underneath the rear edge of the shell, tail length a little over half the visible shell length, not coiled or cut off. Camera slightly from above, tail separated from paper by pale gray wash. Mouth is closed and relaxed. Adult shell must not have three tall peaked rows like an alligator snapping turtle. Very lightly suggest wet muddy substrate just beneath it, no extra objects."
+}

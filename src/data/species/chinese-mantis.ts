@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/chinese-mantis.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -272,6 +273,7 @@ const profile = {
       '原生于亚洲、引入北美的大型螳螂，以复眼追踪移动目标，用带刺前足伏击多类节肢动物。',
     description:
       '中华大刀螳是螳科大刀螳属的独立种，绿色或褐色身体隐藏在高草、灌木和河岸植被中。韩国凭证标本的成虫总长为 54.2 至 100.8 毫米，雌雄区间重叠。温带种群把卵留在硬化泡沫卵鞘内越冬，若虫春季孵化并经反复蜕皮成为成虫。它以视觉引导伏击，猎物包含害虫、传粉者、其他捕食者和同类；小型脊椎动物属于机会性记录。IUCN 尚未评估本种，CITES 当前未列入，全球种群趋势未知。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'species-not-subspecies',
@@ -438,7 +440,7 @@ const profile = {
     sources: CHINESE_MANTIS_SOURCES,
     featured: true,
     publishedAt: CHINESE_MANTIS_CONTENT_DATE,
-    updatedAt: CHINESE_MANTIS_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

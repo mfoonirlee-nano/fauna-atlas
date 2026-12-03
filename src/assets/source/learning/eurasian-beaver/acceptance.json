@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/eurasian-beaver/flat-tail-by-water.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "543464372c55ea53ba5354f5e581d3e6fd878faa5a58cc552f03f365f4e521cd",
+    "bytes": 228960
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f0b881ec-e9a2-43e8-bdd4-27758b9c1d7c.png",
+    "sha256": "e0b90e2e30d13a43adc7efe56c19e41726769b7883be7a8c0ee2743af05eb8fa",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "B1",
+      "title": "NatureScot — Eurasian beaver at freshwater banks",
+      "url": "https://www.nature.scot/plants-animals-and-fungi/mammals/land-mammals/eurasian-beaver"
+    },
+    {
+      "id": "B2",
+      "title": "NatureScot Review 86 — Eurasian beaver, section 2.2 (webbed hindfeet, flattened scaly tail)",
+      "url": "https://www.nature.scot/sites/default/files/2025-06/naturescot-review-86.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "棕褐厚毛、圆背和小圆耳可观察。",
+      "尾根与后部皮毛相接，宽扁单尾带有细小鳞纹，尾端完整。",
+      "前足已靠上岸边，后足在浅水里。"
+    ],
+    "limitations": [
+      "用于观察尾巴轮廓、鳞纹和上岸姿势。牙齿、尾部内部结构和没在水中的脚趾细节不在这张图上判读。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original scientific field-guide watercolor for a Chinese children's encyclopedia ages 6–12, landscape 3:2 exact 1536×1024 if possible, pale warm ivory paper, fine pencil and ink plus restrained realistic brown and muted cool water wash. No text, labels, arrows, numbers, branding or border. Exactly one Eurasian beaver Castor fiber at a quiet bank stepping out of shallow freshwater; wide full animal 3/4 side view facing left, one entire body inside generous margins. Dark wet chestnut coat, compact rounded body, flattened muzzle broad yet distinctly tapers toward the nose and long prominent whiskers, small round ears mostly embedded in fur, small dark eyes, relatively high back, short forelimbs with small feet and substantially larger heavily furred hind legs. A single broad flat dark-gray brown tail, distinctly from base at rear and held flat near the ground, extends diagonally behind the right of the animal. Tail is thick only at its furry root then dorsoventrally flattened, flattened top and bottom, broadly elliptical long paddle with rounded end and faint black-gray scale pattern like fine small polygon skin, no feathers, no giant scales, no raised tail. Show tail clearly visible not obscured or merging with the body among subtle water and wet gravel. Far feet may be partly hidden by angle. One rear foot near water can remain naturally half obscured, no demands to count toes. Mouth closed, no floating teeth or open mouth. No beaver dam, branches, rodents, animals or insets. Important distinction from an otter: singular broad flattened hairless paddle tail. Do not depict stiff paddle as external object. Restrained scientific pen and watercolor with ample blank pale surrounds, large central teaching subject.",
+  "revisions": []
+}

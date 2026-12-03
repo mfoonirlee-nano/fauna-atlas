@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/tibetan-antelope/male-and-female-horns.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5f70fc21337efa519d24b42c44712e6d098df3f713d8df30c0d054c007b7ad38",
+    "bytes": 92258
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-7b610aa2-db28-41eb-936a-be2cbacccf99.png",
+    "sha256": "a30c7bf53d97043ef77b8709e583383965afb88a380cfe242e537faed7809a36",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "T1",
+      "title": "University of Michigan Museum of Zoology · Animal Diversity Web — Tibetan antelope, physical description",
+      "url": "https://animaldiversity.org/accounts/Pantholops_hodgsonii/"
+    }
+  ],
+  "review": {
+    "method": "查对所列来源并分别目视检查生成 PNG 和转换后 WebP。",
+    "reviewer": "助手进行资料与图片对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左侧成年雄兽两角细长，各自从头顶上方伸出，基部有横环纹，角端完整。",
+      "右侧雌兽头顶无角，两只耳朵与雄兽的角基部可以区分。",
+      "腹面色调较浅，雄兽面部与前腿有深色标记。完整侧姿支持角与外部轮廓对比。"
+    ],
+    "limitations": [
+      "只作成体角的分布和形态比较。被毛色随季节和个体变化，画面无法用于测量角长、判龄或区分所有个体。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history science plate for children, landscape 3:2 (1536 × 1024), warm pale ivory paper, watercolor and fine ink, carefully observed anatomy, muted natural pigments, calm backdrop, generous clear margins, no lettering, numerals, titles, arrows, watermark or frame. Structures are external and panel scales differ. No photorealistic rendering. Exactly two adult Tibetan antelopes, Pantholops hodgsonii, profile studies with full heads, necks, natural shoulders and normal dark eyes, side by side at consistent scale. At left male chiru with a complete pair of very long slender black vertical horns rising from the upper skull, gently curved backward toward the tips but never curled, evenly spaced ridges near the lower half, subtle left-right perspective separation. Normal ears on the outer sides, relatively short black muzzle and black facial area grading into cream or white around eyes and forehead, pale short winter coat continuous over upper neck. At right the adult female of the same species, hornless, full uninterrupted top of head visible, lighter tan color and pale facial features, large brown dark eyes and normal pointed ears. Keep both heads distinct, anatomy natural, tips and ears not cropped, forbid pronghorn forks, reindeer antlers, curled bighorn sheep horns, or misplaced ears. Sparse muted Tibetan cold steppe at bottom in a thin faded wash.",
+  "revisions": []
+}

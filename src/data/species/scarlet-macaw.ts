@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/scarlet-macaw.js';
 
 const profile = {
   "id": "species-ara-macao",
@@ -45,7 +46,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "decreasing",
-    "assessor": "IUCN；来源与核实范围见保护章节"
+    "assessor": "BirdLife International",
+    "assessedYear": 2022
   },
   "distribution": {
     "realms": [
@@ -96,6 +98,7 @@ const profile = {
   ],
   "summary": "绯红金刚鹦鹉的头和身体多为红色，翅膀有黄色与蓝色羽毛，尾羽细长。弯曲的上喙配合下喙咬开坚果，它也吃果实和种子。",
   "description": '绯红金刚鹦鹉有细长尾羽和弯曲的上喙，脸部有白色裸皮。它能用一只脚抓住食物送到嘴边，另一只脚握住树枝。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'colors',
@@ -240,6 +243,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "Animal Diversity Web — Ara macao 形态与生活",
       "url": "https://animaldiversity.org/accounts/Ara_macao/",
@@ -267,7 +271,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

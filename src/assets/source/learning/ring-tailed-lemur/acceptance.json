@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/ring-tailed-lemur/raised-ringed-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "579005e433767b5995fcbe4fab2a008640aa0c1af4732de3b7f9051774a0e330",
+    "bytes": 102972
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-404352ad-c0de-44d7-a327-61ac76fb7efc.png",
+    "sha256": "92fa024e88802d9ccbb2b406149508a64171d704e464e6f40e71682efa87ee2e",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Duke Lemur Center: Ring-tailed Lemur",
+      "url": "https://lemur.duke.edu/discover/meet-the-lemurs/ring-tailed-lemur/"
+    },
+    {
+      "id": "P2",
+      "title": "Tasmania Department of Natural Resources and Environment: Ring-tailed lemur risk assessment",
+      "url": "https://nre.tas.gov.au/Documents/Ring%20tailed%20lemur%20risk%20assessment.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "狐猴四足着地，尾巴从腰后抬过背部。",
+      "尾部黑白毛环交替，环纹宽度经修订，尾端为黑色。",
+      "浅色脸颊、深色眼斑和深色吻部可辨认。"
+    ],
+    "limitations": [
+      "画面用于辨识环纹和尾巴举起的姿势。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original one-animal museum-quality natural-history illustration for children, 3:2 warm ivory paper landscape 1536x1024 with small bare earth and dry leaves at foot level, fine natural-history ink and transparent restrained watercolor. Exactly one complete adult wild ring-tailed lemur Lemur catta walking on all four legs on light dry ground from right to left, shown in gentle oblique side view. Focus on its extremely distinct long erect tail set as a soft vertical arc, dark black and pale white alternating full transverse rings, a black tip completely in view. Tail begins attached directly at the rear, rises in smooth eased curve without coils, tip not touching top or side of image, tail about as long as or longer than head-body. Keep room between the tail and body outline for visibility, and blank ivory space beyond top. Real ring-tailed lemur medium slender grey-brown body, pale lower limbs and neck, white face contrasted with two black triangular dark eye patches around small amber-orange eyes, gray forehead, black pointed muzzle with closed mouth and small pale tufted triangular ears. No raccoon mask bridging onto nose, no tail held like a squirrel plume, no extra paws, no second animal, larger hands. Four limbs in natural step, feet mostly side view with fingers partly overlapping. Realistic adult proportions, delicate line texture, ample outline clearance, no text, logo, arrow, numbering of rings, graph, inset, pink ears, forest scene, flowers, cartoon expressions or humans.",
+  "revisions": [
+    {
+      "inputFilename": "exec-286a3f2d-c084-4c56-9fd5-d3f54bc50743.png",
+      "inputSha256": "2906ee4e83e019aa6bcd4528fcc2c7e1e4236d76003901dd7bec4ec9c24bdbd3",
+      "reason": "初稿完整尾巴上的环纹偏粗、偏少，减少单圈宽度以接近真实外形。",
+      "prompt": "Edit only the tail rings on this otherwise successful original image. Preserve exact realistic animal, pose, warm ivory paper, ink and watercolor, ground, composition, long upright tail silhouette, no writing or labels. The common ring-tailed lemur has 13 charcoal black rings including black tail tip and 12 alternating creamy-white bands. The original has too few overly wide rings. Preserve length of tail but replace every one of its wide bands with a naturally spaced sequence of many much narrower bands, roughly half previous width, along entire distance from the rump attachment to black tip. Target 13 dark and 12 light alternating markings. Natural soft irregular furry edges and subtle contour from fur. Keep tail connected in same place and pointing same direction, crisp separation of alternating dark charcoal and creamy white. Focus revise only these smaller black and white rings. 1536x1024 landscape.",
+      "result": "采用。修订图保留举尾姿势，尾端为黑色，黑白毛环细密交替。"
+    }
+  ]
+}

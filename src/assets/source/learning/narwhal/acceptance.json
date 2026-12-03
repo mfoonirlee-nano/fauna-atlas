@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/narwhal/tusk-and-low-ridge.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e3c7e9e50ec7d579f574bb8c4414ea6a94c913dd9ee4cdab740fb485698f32e1",
+    "bytes": 87548
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-88c74312-0e97-40cd-9434-eddea2843fec.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e7cc4326caf02564f17a3550b0c2e079367cf3036d0c2842edcdea27e73951b1",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "NW1",
+      "title": "NOAA Fisheries — Narwhal",
+      "url": "https://www.fisheries.noaa.gov/species/narwhal"
+    },
+    {
+      "id": "NW2",
+      "title": "COSEWIC — Narwhal report, species description",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/narwhal/chapter-3.html"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "长牙从圆钝头部的上颌前端伸出，和嘴的轮廓容易区分，牙表有螺旋纹。",
+      "背线上仅有低隆起，没有竖立的背鳍。尾叶和可见胸鳍完整。"
+    ],
+    "limitations": [
+      "长牙的长度、螺旋细节与体表斑纹都只用来观察形态，画面不能用作测量、个体鉴定或判断生理功能。",
+      "牙尖和尾尖靠近图边，原图及网页文件均保留这两端。"
+    ]
+  },
+  "prompt": "Create a single 1536×1024 landscape 3:2 natural history museum teaching illustration for children on plain warm ivory paper, readable fine naturalistic pen linework and restrained soft watercolor washes, ample unpainted margins. Never render any labels, letters, numerals, arrows, text, logo, border, photographic finish or fantastical visual effects. One complete adult male narwhal Monodon monoceros shown anatomically accurately from a high three-quarter LEFT SIDE; head left and rear right. A single slender muted off-white tapering spiral tusk grows nearly straight from the front-left upper lip (it is an elongated tooth), projecting forward in line with the animal, not a forehead horn, not a beak, not from center of forehead or tip of lower jaw. Show precise small eye set back from rounded short forehead, softly stippled adult lead gray-dark back, white-gray mottled flanks, narrow low dorsal ridge only, absolutely no tall dorsal fin. Two compact short pectoral fins in natural position, do not draw any extra pectoral outline, one near fin readable; broad horizontal flukes with two discernible lobes from slightly above. Narwhal shown unhurried, closed mouth, faint watercolor only under body if any, never a shark body or a unicorn forehead. Tusk naturally proportioned about 30% body length for this individual, moderately thin with subtle shallow spiraling grooves. Entire tusk, flukes and animal fit with 7% blank cream margin. Teaching point where the tooth emerges and no tall dorsal fin."
+}

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/saltwater-crocodile.js';
 
 const profile = {
   "id": "saltwater-crocodile",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessedYear": 2019,
+    "assessor": 'IUCN 2019-11-14 完成全球评估，2021 年发布，2025 年刊出勘误版。'
   },
   "distribution": {
     "realms": [
@@ -227,7 +229,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "澳大利亚博物馆：湾鳄",
       "url": "https://australian.museum/learn/animals/reptiles/estuarine-crocodile/",
@@ -249,7 +253,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-18",
-  "updatedAt": "2026-09-18"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

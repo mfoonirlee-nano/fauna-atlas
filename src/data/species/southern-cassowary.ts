@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { assessmentSource, learningProfile } from '../learning/southern-cassowary.js';
 
 const profile = {
   "id": "southern-cassowary",
@@ -46,7 +47,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN；全球等级见来源，独立评估日期与全球趋势未核实"
+    "assessedYear": 2018,
+    "assessor": "BirdLife International 的 IUCN 全球评估于 2018-08-09 完成，同年发布。"
   },
   "distribution": {
     "realms": [
@@ -99,6 +101,7 @@ const profile = {
   ],
   "summary": "双垂鹤鸵头顶长着角盔，蓝色的头颈前垂着两条红色肉垂。它不会飞，用强壮的腿在雨林地面行走。",
   "description": '双垂鹤鸵身上的黑羽像粗毛，蓝色裸露头颈前有两条红色肉垂。每只脚有三根向前的趾，内侧趾爪很长；雌鸟产下绿色卵后，雄鸟负责孵卵和带领幼鸟。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'casque',
@@ -134,7 +137,7 @@ const profile = {
       key: 'conservation',
       label: '生活与认识',
       title: '让雨林连在一起',
-      body: 'BirdLife 列出的全球等级为无危，但澳大利亚部分种群仍面临生境丧失、道路和犬只等压力。保护相连的雨林，开车经过活动区域时留意野生动物。',
+      body: 'BirdLife International 在 2018 年评估为全球无危。澳大利亚部分种群仍面临生境丧失、道路和犬只等压力。保护相连的雨林，开车经过活动区域时留意野生动物。',
     },
     {
       key: 'discovery-naming',
@@ -251,12 +254,7 @@ const profile = {
       "kind": "ecology",
       "accessedAt": "2026-09-14"
     },
-    {
-      "title": "BirdLife Australia：全球保护等级",
-      "url": "https://birdlife.org.au/bird-profiles/southern-cassowary/",
-      "kind": "conservation",
-      "accessedAt": "2026-09-14"
-    },
+    assessmentSource,
     {
       "title": "Australian Museum：角盔、脚趾与繁殖",
       "url": "https://australian.museum/learn/animals/birds/southern-cassowary/",
@@ -284,7 +282,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

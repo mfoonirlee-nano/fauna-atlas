@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/giant-pacific-octopus.js';
+
 const profile = {
   "id": "giant-pacific-octopus",
   "slug": "giant-pacific-octopus",
+  learning: learningProfile,
   "names": {
     "zh": "北太平洋巨型章鱼",
     "en": "Giant Pacific Octopus"
@@ -36,13 +39,14 @@ const profile = {
   },
   "conservation": {
     "system": "IUCN Red List",
-    "code": "NE",
+    "code": "LC",
     "label": {
-      "zh": "未评估",
-      "en": "Not Evaluated"
+      "zh": "无危",
+      "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球保护评估尚未确认；NE（未评估）不等于无危。'
+    "assessedYear": 2014,
+    "assessor": "IUCN 于 2014 年完成全球评估，2018 年发布，目前标为需要更新。"
   },
   "distribution": {
     "realms": [
@@ -116,7 +120,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '观察与保护',
-      body: '全球保护评估尚未确认。岩洞是章鱼藏身、育卵的场所，观察时不伸手探洞，不触碰卵串或拉扯腕。',
+      body: 'IUCN 于 2014 年完成全球评估，将本种列为无危。评估在 2018 年发布，目前标为需要更新。岩洞是章鱼藏身、育卵的场所，观察时不伸手探洞，不触碰卵串或拉扯腕。',
     },
     {
       key: 'discovery-naming',
@@ -151,8 +155,8 @@ const profile = {
     {
       "key": "conservation",
       "label": "保护等级",
-      "value": "未评估",
-      "note": "采用 Enteroctopus dofleini，不将其他大型章鱼的记录混入。图谱沿用八腕目，科采用 Enteroctopodidae；本轮未核实全球 IUCN 等级，NE 为仓库缺省，不代表无危。"
+      "value": "无危",
+      "note": "采用 Enteroctopus dofleini，图谱沿用八腕目、Enteroctopodidae 科。2014 年 IUCN 全球评估于 2018 年发布，当前标为需要更新。"
     }
   ],
   "media": {
@@ -223,6 +227,24 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Enteroctopus dofleini 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T162958A958049.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Oregon Coast Aquarium：北太平洋巨型章鱼的外形与生活史',
+      url: 'https://aquarium.org/animals/giant-pacific-octopus/',
+      kind: 'general',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'NOAA Fisheries：阿拉斯加海域的章鱼渔业调查',
+      url: 'https://www.fisheries.noaa.gov/alaska/science-data/octopus-research-alaska',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "Monterey Bay Aquarium：Giant Pacific octopus",
       "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/giant-pacific-octopus",
       "kind": "ecology",
@@ -255,7 +277,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-24",
-  "updatedAt": "2026-09-24"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

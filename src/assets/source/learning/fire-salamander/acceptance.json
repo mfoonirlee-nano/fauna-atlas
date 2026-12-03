@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/fire-salamander/black-and-yellow-markings.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "44aa94ce1330b09cf0ea964a546fbac1b07bde87a24cff79d7c200b329c9e658",
+    "bytes": 195670
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5fbc9150-e9fb-4318-b3a9-3789b9b35cf4.png",
+    "sha256": "2c27dbd55f0ed38413d6065c4a760bb7525d3f430d31a3a5e49bd7ae78b912be",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Salamandra salamandra — Animal Diversity Web",
+      "url": "https://animaldiversity.org/accounts/Salamandra_salamandra/"
+    },
+    {
+      "id": "REF2",
+      "title": "Salamandra salamandra — Amphibian Species of the World",
+      "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Caudata/Salamandridae/Salamandrinae/Salamandra/Salamandra-salamandra"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头、背、腿和尾的黑色皮肤上可辨认不规则黄斑。",
+      "画面为带四肢和长尾的成体，图中无水生幼体的外鳃。"
+    ],
+    "limitations": [
+      "画面选择了黄斑明显的一种形态，斑块的数量、形状与颜色会随个体而异。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 museum natural-history teaching illustration for children aged 6–12, warm ivory delicately textured paper, realistic fine ink contours and restrained traditional watercolor washes, soft non-directional light, clear negative space, no text or letters, numbers, diagram labels, legend, border, scale bar, logo, vignette frame, extra specimens or photographic effects. One full adult European fire salamander Salamandra salamandra, crawling calmly on a tiny neutral mossy rock patch, dorsal side view slightly above, head left and tapering full tail right. Authentic smooth moist black skin with uneven separate brilliant butter-yellow blotches marking the wide head, black back, legs and tail. Natural irregular rounded blotches, no symmetrical decorative pattern and no orange snake scales or horns. This is one real blotched color form, not a claim all have this pattern. Some far toes can be naturally occluded, no gills on adult, four small bent legs, black eye with dark iris. Emphasize black and yellow contrast and dense salamander body outline, with restrained coloring and no extra vegetation."
+}

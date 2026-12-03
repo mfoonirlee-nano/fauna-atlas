@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/giant-gippsland-earthworm/segments-and-wet-burrow.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 118478,
+    "sha256": "2407b71090d4defd191d09a155a7e5f9128340f5d3b366ce58fb22a18cdf98fa"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-97e78c9d-275d-437c-991d-bd69c7fb8d72.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2578021,
+    "sha256": "3ad4550f142b504d2a1262a27d1f0a24f9c4077e507c5380cd8f34194e0e09ea",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Museums Victoria — Giant Gippsland Earthworm",
+      "url": "https://collections.museumsvictoria.com.au/species/14381",
+      "use": "Alan Yen 的活体照片指导前紫后粉灰的体色和体节，正文支持湿润黏土洞道与伸缩移动。",
+      "visualInput": {
+        "file": "worm_ref.jpg",
+        "sha256": "10e621a2a7bccf037857a2b8e640c7401010d97248b5332ccc99e206535c97ec"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Australian Museum — Australian Earthworms",
+      "url": "https://australian.museum/learn/animals/worms/australian-earthworms/",
+      "use": "核对蚯蚓体节、伸缩和借刚毛锚定的一般机制。"
+    }
+  ],
+  "review": {
+    "method": "对照所列形态资料，目视检查生成 PNG 和转换后的 WebP，核对运行图解码尺寸。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "上方完整示意体节与深紫头端、粉灰后部。",
+      "右下局部土层剖面示意虫体与湿土壁的关系，未画出冒出地面或淹在积水中。",
+      "两处外形用途由图注说明，现场标本照片未作为公开素材。"
+    ],
+    "limitations": [
+      "洞道是示意，不能估算土层深度、体节数或实际身体长度。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original museum natural-history teaching watercolor for children 6–12, landscape 3:2 1536×1024, warm ivory paper, clean fine sepia ink and restrained transparent natural pigments, uncomplicated shapes, ample empty margins, every focal structure inside frame. No lettering, numbers, arrows, labels, diagrams of hidden organs, decorative frames or logos; no photorealism. Use reference only for morphology, draw new composition. Giant Gippsland earthworm Megascolides australis. Two clearly apart vignettes. LEFT/upper: one long thick soft cylindrical ringed worm overall specimen with gently curving S shaped body fully visible from tapering front to tapering tail, resting neutrally against the paper. Front about first fraction dark purplish slate as in museum photo, fading to dusty pink-gray and pale brown on the long pale remainder; subtle natural packed ring segments make the animal recognizably an earthworm. No suckers, legs, eyes, spikes, nematode features, red cartoon smile or hands. RIGHT/lower: small simple shallow sectional soil window with ONE segment of that earthworm curving inside snug continuous moist clay burrow, solid earth russet-grey with a few simple roots on surface at top, clay burrow route curving down and rounded fit around body. No open air pocket as a cave, no water filling or exaggerated surface emerging, no leaf consumption, no water table layers, no excavation marks. The sectional worm view is a small view of underground habitat, not a second exposed whole animal. Use muted, truthful museum illustration; aim for external body segmentation and a moist soil tunnel without imposing a scale, number or exact depth."
+}

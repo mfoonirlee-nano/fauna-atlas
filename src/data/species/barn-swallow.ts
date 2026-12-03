@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/barn-swallow.js';
 
 const profile = {
     "id": "barn-swallow",
@@ -11,7 +12,7 @@ const profile = {
     "scientificName": "Hirundo rustica",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -135,6 +136,7 @@ const profile = {
     ],
     "summary": "家燕在飞行中捕捉昆虫，用衔来的泥团和草茎筑成开口杯状巢，常把巢安在屋檐或横梁上。",
     "description": "家燕背部蓝黑而带光泽，额头和喉部带锈红色，长尾深深分叉，外侧尾羽像两条细带。",
+    "learning": learningProfile,
     "storySections": [
       {
         key: 'identity',

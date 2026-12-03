@@ -1,10 +1,9 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/african-savanna-elephant.js';
 import { CONTENT_DATE, animalTaxonomy, conservation, taxon } from './shared.js';
 
 const AFRICAN_SAVANNA_ELEPHANT_SOURCE_DATE = '2026-08-17' as const;
-
-const AFRICAN_SAVANNA_ELEPHANT_CONTENT_DATE = '2026-08-17' as const;
 
 const AFRICAN_SAVANNA_ELEPHANT_SOURCES = [
   {
@@ -182,6 +181,7 @@ const profile = {
     slug: 'african-savanna-elephant',
     names: { zh: '非洲草原象', en: 'African Savanna Elephant', aliases: [] },
     scientificName: 'Loxodonta africana',
+    learning: learningProfile,
     taxonomy: animalTaxonomy(
       taxon('Chordata', '脊索动物门'),
       taxon('Mammalia', '哺乳纲'),
@@ -400,10 +400,10 @@ const profile = {
         },
       ],
     },
-    sources: AFRICAN_SAVANNA_ELEPHANT_SOURCES,
+    sources: [...AFRICAN_SAVANNA_ELEPHANT_SOURCES, ...learningSources],
     featured: true,
     publishedAt: CONTENT_DATE,
-    updatedAt: AFRICAN_SAVANNA_ELEPHANT_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

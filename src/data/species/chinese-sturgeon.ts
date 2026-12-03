@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/chinese-sturgeon.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const CHINESE_STURGEON_SOURCE_DATE = '2026-08-24' as const;
@@ -264,6 +265,7 @@ const profile = {
       '中华鲟在长江出生，到黄海和东海近岸生长，成熟后返回长江产卵。它晚熟、繁殖间隔长，2017 至 2025 年连续九年未监测到自然繁殖，目前处于极危状态。',
     description:
       '中华鲟的吻宽而扁，嘴朝下，嘴前有四根短须，身体排列着五列大型骨板，尾鳍上叶比下叶长。它用须寻找底层食物，再用无齿、可伸缩的嘴摄取。幼鱼从长江游向近海，成鱼十多年后返江，在秋季急流中的卵石、砾石河床产卵。葛洲坝及上游梯级工程缩短了历史洄游路线，也改变了产卵所需的水温、流量和泥沙条件。人工保种和放流正在延续，但恢复野生种群还需要成鱼成功返河，并留下能够继续繁殖的后代。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'river-sea-river',
@@ -430,7 +432,7 @@ const profile = {
     sources: CHINESE_STURGEON_SOURCES,
     featured: true,
     publishedAt: CHINESE_STURGEON_CONTENT_DATE,
-    updatedAt: CHINESE_STURGEON_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

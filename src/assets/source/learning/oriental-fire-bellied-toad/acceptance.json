@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/oriental-fire-bellied-toad/ventral-color-pattern.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7837ef951e60faa434e3ba5de7fe9e914c01ab2a4f083d95c4c217eb13dc5540",
+    "bytes": 190898
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-4f777eba-48ab-444a-ab89-6a03ff80c498.png",
+    "sha256": "104643f4d60785b55091e0eed2fe9a6afe88f9e565185478dc1742b4f18caa40",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "O1",
+      "title": "Bombina orientalis — Animal Diversity Web, University of Michigan Museum of Zoology",
+      "url": "https://animaldiversity.org/accounts/Bombina_orientalis/"
+    },
+    {
+      "id": "O2",
+      "title": "Fire-Bellied Toad — Seneca Park Zoo",
+      "url": "https://senecaparkzoo.org/fire-bellied-toad/"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "腹面看得到红橙色与深暗斑块交错，从喉部延伸到肚皮与四肢。",
+      "头、四肢与腹部的相对位置在腹面观察角度下清楚。"
+    ],
+    "limitations": [
+      "是腹面观察图，斑纹形状选取一种示例。画面没有描绘警戒动作的具体姿势。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one original natural history teaching illustration for ages 6–12. Landscape 3:2, warm ivory subtly textured drawing paper, realistic scientific ink contours with restrained transparent watercolor, soft natural light, museum teaching plate, uncluttered composition and paper margins, no labels, text, characters, digits, logo, scale marks, arrows, border, photo styling or magnified inset. One adult Oriental fire-bellied toad Bombina orientalis, a clean, accurate ventral anatomical study from directly below, head at top of page and all four limbs shown in gently folded natural resting arrangement, proportionate squat flat-bottomed little amphibian. Draw the full ventral surface with red-orange to vivid vermilion irregular blotches separated by a strongly contrasting dark brown to black winding network, with boundaries uneven and unique, patches on throat, belly and visible lower limbs, no symmetric leopard-dot design or white body. Trace slender four fingers of forefeet, five toes of hindfeet with modest partially visible hind webbing when naturally in frame, no huge frog discs or colored nails. Crisp realistic outline, head lips closed, eyes and olive green dorsal skin only narrow slivers at edges when naturally visible. Single specimen appearance, no props, viewing device, hands, pins, forced pose, shadow of overturned animal, warning signs, or second dorsal view. This is a simple observation drawing of red and dark underside pattern only."
+}

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/satanic-leaf-tailed-gecko.js';
 
 const profile = {
   "id": "satanic-leaf-tailed-gecko",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 LC（无危）；独立评估日期尚未确认。'
+    "assessedYear": 2011,
+    "assessor": 'IUCN 2011-01-28 完成全球评估，采用 2020 年发布的修订条目。'
   },
   "distribution": {
     "realms": [
@@ -220,7 +222,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "史密森尼国家动物园：形态与生活史",
       "url": "https://nationalzoo.si.edu/animals/phantastic-leaf-tailed-gecko",
@@ -242,7 +246,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

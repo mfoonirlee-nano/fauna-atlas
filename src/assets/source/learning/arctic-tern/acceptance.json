@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/arctic-tern/forked-tail-and-short-red-legs.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "96ebe9fff51644b56c570250902c6db22d9be3fdef582035acbc72f423e1f0b9",
+    "bytes": 48756
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f5cd9569-9b56-4a64-9097-2c85154c58c4.png",
+    "sha256": "9f5578865bfc6bc5ade5ea3b14e080fe902b2d790aef7f9a94ebdb46ba9ef354",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Norwegian Polar Institute: Arctic tern",
+      "url": "https://npolar.no/en/species/arctic-tern/"
+    },
+    {
+      "id": "R2",
+      "title": "Cornell Lab of Ornithology: Arctic Tern identification",
+      "url": "https://www.allaboutbirds.org/guide/Arctic_Tern/id"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "站立图采用繁殖季成鸟的黑帽、短红腿和尖红喙，尾羽延伸到折翼之后。",
+      "飞行图有两只长尖翼和向两侧伸出的外尾羽，叉形尾完整留在画面内。"
+    ],
+    "limitations": [
+      "两图描绘繁殖季成鸟的代表性外观。翼和尾的展收程度随姿态变化，图用来辨认形状。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original animal science teaching art for a Chinese children's natural history museum atlas, ages 6–12. Landscape 3:2, exactly 1536x1024 if possible. Pale warm ivory paper, naturalistic restrained watercolor and precise fine pen, quietly elegant layout with margins and whitespace, accurate species-appropriate anatomy, not a cute cartoon. No text, numbers, letters, marks, arrow lines, symbols, frames, logos, watermarks, mock photograph, exhibit labels or printed scale. Adult Arctic tern (Sterna paradisaea) in BREEDING plumage. LEFT a complete perched adult lateral view facing right, continuous neat solid BLACK cap to the nape, soft pearl gray body and pale underparts subtly gray, white cheek, sharp straight deep RED narrow bill without black tip, a pair of VERY SHORT red legs with normal red webbed feet, delicate aerodynamic body, dark gray margins on folded pale wings, very long white outer tail streamers reaching behind the folded wings. It is a small slender tern, not a gull. Plain small rock wash below feet. RIGHT an accurately arranged airborne tern seen from below and slightly behind at an upward glide, BOTH long narrow pointed wings gracefully open and fully in image, one head and two wing tips, small feet folded against body, tail white deeply forked with exactly two elegant outer streamers and only the shorter central feather layers filling the shallow base of the V. It is a single whole bird with natural wings and tail, not several flying birds or a swallow. Show a comparison of the tail in two positions, same species and breeding phase, no map or ocean. Delicate red bill as anatomically visible. Only two birds, well separated, no flying angles outside frame; dominant neutral ivory and gentle creams."
+}

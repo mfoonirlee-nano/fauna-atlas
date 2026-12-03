@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/yellow-seahorse/tail-grasping-seagrass.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a8c00b3e95148a037d699361efa5894fb171f29661b0d4115e8c69d021451802",
+    "bytes": 40320
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-43378a7b-e005-49fd-a9d2-e6d0184accca.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a238ab25baba2ad43149a9538e8dd8e07c16e42ccdc161989d530d5e22abf237",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "YS1",
+      "title": "Animal Diversity Web — Hippocampus kuda",
+      "url": "https://animaldiversity.org/accounts/Hippocampus_kuda/"
+    },
+    {
+      "id": "YS2",
+      "title": "FishBase — Hippocampus kuda",
+      "url": "https://www.fishbase.se/summary/Hippocampus-kuda"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "侧面可找到管状吻、骨环和卷曲的细尾。尾部的环在草叶前后交替，显示抓握的方向。",
+      "鱼体和单根草叶颜色可以区分，卷尾没有与草叶融为一块。"
+    ],
+    "limitations": [
+      "鱼体颜色、凸起和尾环数量不用于单独鉴定物种。",
+      "图中的海草只作支撑物示意，不能使用鱼草比例推算体长。"
+    ]
+  },
+  "prompt": "Create one 1536 × 1024 landscape 3:2 natural-history teaching plate for children in fine naturalist pen and muted watercolor on warm ivory paper only. Maintain room around the whole subject whenever drawn in full. Silent illustration with zero text, labels, arrows, numbers, legend, borders or logo, no drawing-paper shadows or photo look. Anatomically accurate yellow seahorse Hippocampus kuda as one adult yellow-gold individual in clear lateral vertical pose, recognizable bony body rings, long small tubular mouth, short spiny low coronet not an extreme spike crown, small circular eye, gently rounded trunk and slender tail curled smoothly AROUND one narrow vertical blade of muted green seagrass. Show fish’s tail clearly wrapped round the plant blade for support rather than floating next to it. Feet absent, tail continuous from lower trunk; one true small translucent dorsal fin on back midsection if visible, one small side fin just behind eye. Do not add spiky fins along tail. Single seagrass shoot anchored only as small faded vignette, plenty empty paper, no habitat clutter, no pair, no attachment injury. Teaching focus upright profile and gripping tail."
+}

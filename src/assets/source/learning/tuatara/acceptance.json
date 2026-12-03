@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/tuatara/dorsal-crest.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ed7733253a54173a9186e446b8431c9a521d2f10bb0ec0379626a06dd7d40f5c",
+    "bytes": 172192
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-75c3e442-698d-457a-a1b3-f02d2037d4c3.png",
+    "sha256": "3565bb38ebe2cf51ebc64eba405e8dab9c64b5f5f13fc847d35efdc57acddafa",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "T1",
+      "title": "Tuatara — New Zealand Department of Conservation",
+      "url": "https://www.doc.govt.nz/nature/native-animals/reptiles-and-frogs/tuatara/"
+    },
+    {
+      "id": "T2",
+      "title": "Tuatara: Longtime resident — Museum of New Zealand Te Papa Tongarewa",
+      "url": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/science-and-nature/tuatara-longtime-resident"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "浅色小棘从颈后沿背部向后排开，颈部的皮棘较高。",
+      "侧面可看到棕灰色斑纹、短而结实的肢体以及完整的渐窄尾部。头顶无外露眼球。"
+    ],
+    "limitations": [
+      "图示关注成体的背棘与外部轮廓。棘高会因个体与姿势而异，图中的比例和姿势仅供观察。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one carefully observed natural-history teaching illustration for ages 6–12. Landscape 3:2 composition, warm ivory subtly textured untouched sketch paper, fine realistic naturalist pen contours and restrained transparent watercolors, neutral daylight, clear broad margins and ample clear space, no text, labels, logo, characters, numbers, arrows, border, photo effects or anthropomorphic features. Show one native New Zealand tuatara (Sphenodon punctatus) adult, viewed from the left side at a shallow angle slightly above, body and long tapering tail all in frame, realistic squat sturdy legs and natural neutral standing position. Focus on the low ivory triangular crest of flexible spines along neck and back, individually well separated, and the large profile head with blunt broad muzzle, gently arched brown eyebrow, realistic dark eye with narrow vertical pupil, and mottled olive-gray small granular scales. Tuatara has no external ear holes (draw continuous scales behind eye), no lizard dewlaps or iguana bright skin, no 'third eye' marking in an adult. Allow far limbs to be naturally occluded and no exaggerated claws. The moderately short limbs keep it close to the ground. Use a restrained wash shadow below its feet, no décor or scenery. Natural coloration and correct animal proportions. Not a horned iguana, bearded dragon, chameleon or dinosaur."
+}

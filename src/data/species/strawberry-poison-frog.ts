@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/strawberry-poison-frog.js';
 
 const profile = {
   "id": "strawberry-poison-frog",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列来源中的全球等级；未单独核实评估日期"
+    "assessedYear": 2014,
+    "assessor": "IUCN 全球评估于 2014-06-19 完成，2015 年发布，已标记需要更新。"
   },
   "distribution": {
     "realms": [
@@ -132,7 +134,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '保留生活的地方',
-      body: '全球保护等级为无危。保护低地森林及育幼微环境，减少野生捕捉。',
+      body: 'IUCN 于 2014 年评估为全球无危，2015 年发布。这份评估已标记需要更新。保护低地森林及育幼环境，减少野生捕捉。',
     },
     {
       key: 'discovery-naming',
@@ -235,7 +237,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "ADW：草莓箭毒蛙",
       "url": "https://animaldiversity.org/accounts/Oophaga_pumilio/",
@@ -263,7 +267,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-19",
-  "updatedAt": "2026-09-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

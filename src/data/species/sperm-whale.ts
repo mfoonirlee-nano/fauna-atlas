@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/sperm-whale.js';
+
 const profile = {
   "id": "sperm-whale",
   "slug": "sperm-whale",
+  learning: learningProfile,
   "names": {
     "zh": "抹香鲸",
     "en": "Sperm Whale"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料中的全球等级；未单独核实评估日期"
+    "assessedYear": 2025,
+    "assessor": "IUCN 于 2025 年完成并发布全球评估。美国保护制度与区域评估另列。"
   },
   "distribution": {
     "realms": [
@@ -225,7 +229,13 @@ const profile = {
   },
   "sources": [
     {
-      "title": "Sperm Whale：分类与生态资料",
+      title: 'IUCN Red List — Physeter macrocephalus 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2025-2.RLTS.T41755A50382216.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      "title": "NOAA Fisheries：抹香鲸分类、形态与生态",
       "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
       "kind": "taxonomy",
       "accessedAt": "2026-09-16"
@@ -234,12 +244,6 @@ const profile = {
       "title": "Sperm Whale：保护状况",
       "url": "https://iucn-csg.org/red-list-updates-published-for-sperm-whales-and-lahilles-bottlenose-dolphins/",
       "kind": "conservation",
-      "accessedAt": "2026-09-16"
-    },
-    {
-      "title": "抹香鲸：形态与生活习性",
-      "url": "https://www.fisheries.noaa.gov/species/sperm-whale",
-      "kind": "ecology",
       "accessedAt": "2026-09-16"
     },
     {
@@ -269,7 +273,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

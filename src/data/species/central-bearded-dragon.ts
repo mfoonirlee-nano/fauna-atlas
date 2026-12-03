@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/central-bearded-dragon.js';
 
 const profile = {
     "id": "central-bearded-dragon",
@@ -11,7 +12,7 @@ const profile = {
     "scientificName": "Pogona vitticeps",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -46,7 +47,8 @@ const profile = {
         "en": "Least Concern"
       },
       "trend": "unknown",
-      "assessor": "Melville, J. & Wilson, S."
+      "assessedYear": 2017,
+      "assessor": "Melville 与 Wilson 的 IUCN 全球评估于 2017-06-15 完成，2018 年发布。"
     },
     "distribution": {
       "realms": [
@@ -141,7 +143,7 @@ const profile = {
         key: 'conservation',
         label: '野生与圈养',
         title: '保留灌丛和栖息位置',
-        body: 'IUCN 2018 年发布记录将中部鬃狮蜥列为全球无危，评估日期和趋势尚未核实。野生个体需要干旱灌丛及疏林中的日照、倒木和隐蔽处。宠物经选育产生的特殊颜色与野生外形有所不同。',
+        body: 'IUCN 于 2017 年完成中部鬃狮蜥的全球评估，2018 年发布，等级为无危，种群趋势为未知。野生个体需要干旱灌丛及疏林中的日照、倒木和隐蔽处。宠物经选育产生的特殊颜色与野生外形有所不同。',
       },
       {
         key: 'discovery-naming',
@@ -179,6 +181,7 @@ const profile = {
         "value": "喉部展示"
       }
     ],
+    learning: learningProfile,
     "sources": [
       {
         "title": "Animal Diversity Web — 中部鬃狮蜥",
@@ -199,7 +202,7 @@ const profile = {
         "accessedAt": "2026-09-08"
       },
       {
-        "title": "Melville 与 Wilson — IUCN 2018 年发布记录（经文献引用核对）",
+        "title": "Melville 与 Wilson — 中部鬃狮蜥 IUCN 全球评估（2017 年评估、2018 年发布）",
         "url": "https://doi.org/10.2305/IUCN.UK.2018-1.RLTS.T83494364A83494440.en",
         "kind": "conservation",
         "accessedAt": "2026-09-08"

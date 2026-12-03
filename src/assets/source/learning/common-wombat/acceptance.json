@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/common-wombat/bare-nose-and-digging-claws.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d2ea77053d51602af313f7bdb0723fa2556f2f1fe7874bc3f6b88db29c4b0d56",
+    "bytes": 323390
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-12759777-aa5b-41f5-8c3f-50b2a78942f3.png",
+    "sha256": "06c3950aa5c5b751d234a09a59ce8f55ad82b34bb2954a8387612a154eb533e3",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Australian Museum: Bare-nosed Wombat",
+      "url": "https://australian.museum/learn/animals/mammals/bare-nosed-wombat/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "宽鼻尖露出深色皮肤，与周围的粗毛可分辨。",
+      "身体敦实，耳朵短圆，近侧前爪接触地面，部分粗爪凸显。"
+    ],
+    "limitations": [
+      "低角度近景用于观察鼻尖和前爪外形，部分趾在遮挡中。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Make an original accurate children's natural history teaching plate, landscape 3:2, 1536 by 1024, pale warm ivory paper, life-like fine ink and pencil with restrained transparent watercolor washes and texture; generous safe margin, all focus on described teaching feature, small understated habitat cues only. No lettering, number, title, callout, arrow, inset, logo, border or watermark. No other animals. Exactly one adult common bare-nosed wombat Vombatus ursinus in convincing low eye-height 3/4 front-side close view, head left and body to right, ambling on a pale patch of soil. Teaching focus the broad exposed hairless dark slate nose pad, conspicuous rounded rectangle shape, two natural non-flaring nostrils, no hair or fur drawn across the center of the nose; two small rounded fur covered ears, dark widely separated tiny eyes, very short stocky squat broad barrel-shaped body, thick coarse grizzled warm grey-brown fur, no external tail visible. Short powerful foreleg nearest viewer bends naturally onto soil with several thick blunt dark digging claws. Subtle planted far side feet; do not artificially expose all claws or make a diagram of toe count. Quiet few dry grass blades around ground. No pig snout disk, koala ears, beaver tail, long rabbit ears, human smile, visible giant teeth or cutaway burrow.",
+  "revisions": []
+}

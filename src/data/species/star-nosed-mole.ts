@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/star-nosed-mole.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -7,6 +8,12 @@ const STAR_NOSED_MOLE_SOURCE_DATE = '2026-08-30' as const;
 const STAR_NOSED_MOLE_CONTENT_DATE = '2026-08-30' as const;
 
 const STAR_NOSED_MOLE_SOURCES = [
+  {
+    title: 'Animal Diversity Web — 星鼻鼹的身体、湿地洞穴与繁殖',
+    url: 'https://animaldiversity.org/accounts/Condylura_cristata/',
+    kind: 'general',
+    accessedAt: '2026-12-03',
+  },
   {
     title: 'ASM Mammal Diversity Database: Condylura cristata',
     url: 'https://www.mammaldiversity.org/taxon/1004300/',
@@ -106,6 +113,7 @@ const STAR_NOSED_MOLE_SOURCES = [
 ] as const satisfies readonly SpeciesSource[];
 
 const profile = {
+    learning: learningProfile,
     id: 'species-condylura-cristata',
     slug: 'star-nosed-mole',
     names: {
@@ -391,7 +399,7 @@ const profile = {
     sources: STAR_NOSED_MOLE_SOURCES,
     featured: true,
     publishedAt: STAR_NOSED_MOLE_CONTENT_DATE,
-    updatedAt: STAR_NOSED_MOLE_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/giant-manta-ray/cephalic-fins.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a7bb3814a1b836a0145da2cb99c485fc941e754d163a939456830dde832433a8",
+    "bytes": 87520
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-0eb0384d-002f-4244-bce4-0fbcb6f72012.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "edb0f7115a853752554e1c9c9ee376c0853935b7854610fa893e80a49f5f4f54",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "MR1",
+      "title": "NOAA Fisheries — Giant Manta Ray",
+      "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray"
+    },
+    {
+      "id": "MR2",
+      "title": "Bucair et al. 2025 — An integrative taxonomy investigation unravels a cryptic species of Mobula from the Atlantic Ocean",
+      "url": "https://doi.org/10.1007/s10641-025-01727-2"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "斜前视角能看清头两侧的眼、前方宽口及一左一右伸展的头鳍。",
+      "胸鳍呈宽阔的翼状，背部后方可见短小的背鳍，细尾从后方伸出。"
+    ],
+    "limitations": [
+      "口内以淡入暗处的轮廓表现，滤食结构不在画面中。",
+      "白斑和鳍形是示意，不能据图辨认与近缘种相似的个体。两侧胸鳍靠近边缘但轮廓完整。"
+    ]
+  },
+  "prompt": "Create a single 1536×1024 landscape 3:2 natural history museum teaching illustration for children on plain warm ivory paper, readable fine naturalistic pen linework and restrained soft watercolor washes, ample unpainted margins. Never render any labels, letters, numerals, arrows, text, logo, border, photographic finish or fantastical visual effects. One scientifically grounded complete oceanic giant manta ray Mobula birostris swimming gently in a FRONT-THREE-QUARTER slightly upper-view angle, with both very broad swept diamond-like pectoral wings clearly visible and a slim natural-looking whip tail extending behind, contained fully inside the painting. Teach its two external cephalic lobes ONLY: both broad flattened short pale-edged cephalic fins at the front of head clearly on the two sides of a forward-facing wide dark mouth; lobes gently extended and open as if helping funnel water, not twisted giant horns or insect antennae, not connected to each other. Small side-set realistic eyes behind them on either side, natural deep slate dark back with softly painted distinctive pale shoulder patches at most, plain ivory behind. No exposed visible interior anatomy, no exaggerated open cavern, no prey or dots, no external gill marks drawn above, no ventral inset, no second ray. The emphasis is mouth location and broad flap-like extensions, not species diagnosis. Keep fins, outline and tiny tapered tail well inside left and right edges."
+}

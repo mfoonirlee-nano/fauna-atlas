@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/spinosaurus-aegyptiacus.js';
 
 const profile = {
   "id": "spinosaurus-aegyptiacus",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Spinosaurus aegyptiacus"
   },
   "scientificName": "Spinosaurus aegyptiacus",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -237,11 +239,12 @@ const profile = {
       "url": "https://api.gbif.org/v1/species/match?name=Spinosaurus%20aegyptiacus",
       "kind": "taxonomy",
       "accessedAt": "2026-10-21"
-    }
+    },
+    ...learningSources
   ],
   "featured": true,
   "publishedAt": "2026-10-21",
-  "updatedAt": "2026-10-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

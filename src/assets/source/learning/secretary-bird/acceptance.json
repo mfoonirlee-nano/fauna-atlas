@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/secretary-bird/crest-and-long-legs.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d5b868e76e00403e61f91b395b617d07643b3e045b841e159a073c69d1593cda",
+    "bytes": 90230
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-494ef646-4974-4b51-b617-34ee2e541fa6.png",
+    "sha256": "e2ac6d8325f9a6d8b9bb01c36802fbfb9c8b5263ca5f84985ee7d348a7deb598",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "SANBI: Secretarybird",
+      "url": "https://www.sanbi.org/animal-of-the-week/secretarybird/"
+    },
+    {
+      "id": "R2",
+      "title": "San Diego Zoo: Secretary Bird",
+      "url": "https://animals.sandiegozoo.org/animals/secretary-bird"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身图显示长腿、黑色大腿羽、向后伸的长尾和橙色眼周皮肤。",
+      "头部放大显示从后脑向后伸的黑色冠羽与弯喙，轮廓完整。"
+    ],
+    "limitations": [
+      "用于观察体侧及头颈的典型外形，冠羽会随姿势改变，放大图不按比例。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-history museum teaching illustration for ages 6–12, exactly 1536×1024 or equivalent landscape 3:2. Realistic restrained watercolor wash and precise fine pencil/ink on clean warm ivory paper. Plain ivory background and broad clear blank margins at all edges, even feather tips. Composition should be legible at thumbnail reading size. Show only the listed views, without overlays. Absolutely no text, lettering, punctuation, labels, arrows, diagrams with marks, scales, frames or watermark. Sagittarius serpentarius, adult secretarybird. On left a full natural side view striding with accurately placed tall slender light horn-grey legs, well below the body extraordinary long bare tarsi and black feathered thighs, two feet naturally placed with true bird toes. Body proportion adult raptor, a pale cool grey upper neck and back, light grey-white lower body, long mostly pale gray tail with black near tips, two distinct elongated narrow central tail feathers; tail extends backward far and stays entirely inside frame. Orange-red bare facial skin before and surrounding the eye, grey hooked raptor beak, black narrow sparsely arranged elongated quill-like crest feathers sweeping backward from rear grey crown. On right isolated traditional enlarged view of the adult head and upper neck to study the backward quill feathers and orange bare face, fully contained. Scientifically natural tone and shape, no snake or hunting action, no crane beak, no spectacle around eyes and do not make crest an upright fan."
+}

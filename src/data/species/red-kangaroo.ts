@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/red-kangaroo.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -174,6 +175,7 @@ const profile = {
     summary: '红袋鼠生活在澳大利亚内陆，是现生最大的有袋类。它追随雨后长出的绿色草本，慢行时用粗尾推动身体，也能通过暂停胚胎发育来适应难以预测的旱地环境。',
     description:
       '红袋鼠是澳大利亚大陆干旱、半干旱开阔地的特有大型草食者。雄兽通常红褐而体型可达雌兽两倍以上，雌兽多为蓝灰，但地区色差使黑白吻侧斑比毛色更可靠。它在黄昏和夜间选择短绿色草，慢行时尾巴像功能性的第五条腿推进，快速时再以两条后肢同步跳跃。小群成员松散变动；雌兽则可同时照料袋外幼兽、袋内幼兽和休眠胚胎。全球当前仍列 IUCN 无危，但数量随降雨和干旱强烈起伏，商业捕获必须依靠长期航空监测、年度阈值和旱年降额。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'identity-and-dimorphism',
@@ -321,7 +323,7 @@ const profile = {
     sources: RED_KANGAROO_SOURCES,
     featured: true,
     publishedAt: RED_KANGAROO_CONTENT_DATE,
-    updatedAt: RED_KANGAROO_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/kea/olive-back-orange-underwing.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e9235080a6810c0e33a647901b2087c39a3bf483201a1da00fb9a754f47a99e5",
+    "bytes": 114272
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-05af6ca0-f559-4ef5-a351-22f686b527b2.png",
+    "sha256": "b55f078f5b3a259224752bb999433cadc63cd943289c852ffb584c82b6121a5f",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "New Zealand Birds Online: Kea",
+      "url": "https://www.nzbirdsonline.org.nz/species/kea"
+    },
+    {
+      "id": "R2",
+      "title": "新西兰环境保护部：Kea",
+      "url": "https://www.doc.govt.nz/kea"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "收翼图的头身和肩翼以橄榄绿为主，见到深色弯喙。",
+      "飞行图从翼下辨认橙红覆盖羽区，外侧飞羽保留深色，两个翼尖都在画面内。"
+    ],
+    "limitations": [
+      "用于辨认典型成鸟收翼和展开的颜色位置，不依据绘图色相、翅形或飞行角度判定年龄、性别。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-history museum teaching illustration for ages 6–12, exactly 1536×1024 or equivalent landscape 3:2. Realistic restrained watercolor wash and precise fine pencil/ink on clean warm ivory paper. Plain ivory background and broad clear blank margins at all edges, even feather tips. Composition should be legible at thumbnail reading size. Show only the listed views, without overlays. Absolutely no text, lettering, punctuation, labels, arrows, diagrams with marks, scales, frames or watermark. Nestor notabilis wild adult kea from New Zealand. Left a complete accurate whole side view perched on simple gray alpine rock patch, large curved blackish gray upper bill tapering to a hook, subtle scalloped dark edged olive-green feathers across head and body, olive upperwings and a medium long dark olive to blue-green tail; no colorful patches on its perched back. Right a complete natural flight view from just below at a small bank to show one or both underwings, broad rich orange-red panels on underwing coverts and near body under the wing, shorter transition buff or olive, outer flight feathers remain dark and green-black along the distal wing tips, front olive head and gray curved parrot bill, body stays olive. Tail extends dark olive behind, not scarlet. Accurate naturalistic parrots, no orange body or face, no cartoon claws, wings and tail fully inside broad comfortable margins and no interaction between the two views."
+}

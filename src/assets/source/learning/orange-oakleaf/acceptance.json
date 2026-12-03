@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/orange-oakleaf/closed-wings-leaf-mimic.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 147120,
+    "sha256": "537cb0d8d09444dd423dfb6a9a7f78ff7416d19e872fafc06af9c1c566b5017c"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-230c7ad4-c7f0-4ae9-92e5-09c5b06323b4.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2591859,
+    "sha256": "ca41cd2562e973f0eef91a7bd1f3a558728b6ca9d1877e44775b01d210a84a5d",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Wikimedia Commons — Noumenon 的 Kallima inachus2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kallima_inachus2.jpg",
+      "use": "参考 CC BY-SA 4.0 作者 Noumenon 的翅腹面照片，核对锯状外缘和叶脉状纹路。另绘合翅活体停在枝上的场景。",
+      "visualInput": {
+        "file": "butterfly_ref.jpg",
+        "sha256": "2c1a74086ce113feecd89b7bca7adb9b71ec8bc83e5db26541a13cb17aa066a0"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Zoological Research 2024 — 枯叶蛱蝶拟态实验",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39382079/",
+      "use": "核对成蝶合翅时的枯叶拟态，以及小鸡实验提供的识别证据。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查 1536 × 1024 的生成 PNG 和转换 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "一面闭合的翅腹侧朝外，画面同时可见从翅尖到后翅小尾突之间的枯叶状暗纹。",
+      "靠枝条处可见足，头部伸出两根细触角，叶状翅和动物的附肢能够区分。",
+      "未把展翅照片复刻为姿势相同的图。"
+    ],
+    "limitations": [
+      "翅腹面纹路深浅存在个体变化；图只用于识别拟态线索及合翅姿势。",
+      "不能用静态场景推出所有捕食者在野外的反应。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one brand-new original classroom natural history illustration for Chinese children ages 6–12. 3:2 landscape, 1536×1024. Warm ivory matte paper, delicate precise graphite and brown ink contour, soft restrained natural watercolor, clean museum study rather than cartoon, strong legibility, generous breathing room on all sides. Only specimen and subtle environmental context if requested. Absolutely no text, letters, labels, diagram arrows, numbers, branding, frame, watermark or typography. Use the research refs for morphology only, do not reproduce their layout, labels, lighting, or watermarks. Draw a single coherent specimen that looks natural and anatomically plausible. Species Kallima inachus, Indian oakleaf butterfly with wings held completely upright CLOSED together. A strict side profile, upper edge outlines tapered leaf-shaped apex and larger dry leaf-shaped brown underside of near wing, subtly divided forewing and hindwing, broken dry leaf-like speckles and central winding brown vein that visually continues from pointed wingtip to its tiny pointy hindwing tail near the rough twig. Exact silhouette faithfully derived from one half of supplied reference, which shows the full dry leaf underside of the two spread wings, but your image will have wings closed so ONLY a single leaf-shaped side is seen edge-on. A little butterfly head near base with small dark compound eye and EXACTLY two fine clubbed antennae extending out left of the brown wing to establish this is a living insect. A few plausible thin legs hold onto diagonal twig; four visible walking legs is appropriate for this brush-footed butterfly's reduced forelegs. No leaf physically attached to wing and no extra comparison panels. No orange showy upper surface, no flowers. Precisely arranged dry-leaf-like center line and outline, no actual leaf veins imposed on anatomy."
+}

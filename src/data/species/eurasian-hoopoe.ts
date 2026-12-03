@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/eurasian-hoopoe.js';
 
 const profile = {
   "id": "eurasian-hoopoe",
@@ -43,7 +44,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN；全球等级见来源，独立评估日期与全球趋势未核实"
+    "assessor": "BirdLife International",
+    "assessedYear": 2020
   },
   "distribution": {
     "realms": [
@@ -100,6 +102,7 @@ const profile = {
   ],
   "summary": "戴胜头顶的冠羽末端带黑色，展开时像小扇子。它有细长、略向下弯的嘴，飞行时能看见翅膀上的黑白条纹。",
   "description": '戴胜的头和胸部呈棕粉色，常走在果园、短草地和疏林边缘，用长嘴探找土中的昆虫。它在树洞或其他洞穴繁殖，成鸟衔着食物回巢喂养幼鸟。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'crest',
@@ -245,6 +248,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "RSPB：戴胜外形与迁徙",
       "url": "https://www.rspb.org.uk/birds-and-wildlife/hoopoe",
@@ -278,7 +282,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

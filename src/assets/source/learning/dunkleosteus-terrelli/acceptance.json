@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/dunkleosteus-terrelli/head-armor-and-jaw-plates.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "56ce27466cea5341591a5828260a7227339592564afc1f755b8dd69ecb35b40b",
+    "bytes": 291958
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-46a36413-eadd-4aef-8b2c-0097197a0420.png",
+    "sha256": "5738f71aedd55d1cf73e2cc82dbd9de2e3b26503e0e6260268e196da83d02b27",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "F1",
+      "title": "Engelman · Head and body proportions of Dunkleosteus terrelli",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10100833/"
+    },
+    {
+      "id": "F2",
+      "title": "Functional anatomy, jaw mechanisms, and feeding behavior of Dunkleosteus terrelli",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13549283/"
+    }
+  ],
+  "review": {
+    "method": "对照物种描述、化石或标本记录与所列研究，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "侧前视的头和胸前部显示相连的硬骨甲。颌部露出成片的刃状硬边。",
+      "没有添加鲨鱼般成排的独立牙齿。鱼后半身淡出，重点保留证据较多的头部和胸甲。"
+    ],
+    "limitations": [
+      "颌板细部与静态张口是复原示意，不用于读出板片总数、实测咬力或确定身体全长。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history scientific reconstruction for a child reader, high-resolution landscape 3:2 1536 x 1024. Precise fine natural-history inks with muted watercolor on pale warm ivory paper, calm generous margins, anatomically grounded and slightly restrained. No text, letters, numerals, lines or arrows directing attention, watermark, frame, captions, fake specimen photos, charts or people. Do not add unsubstantiated action. Dunkleosteus terrelli extinct Late Devonian arthrodire placoderm, head and armored shoulder area only in slight three-quarter-left side-view close-up, study precisely established structures. Very distinctive large blunt angular armored fish head, natural small eye, bony head shield made of joined robust gray-brown skull plates, neck joint with a separate overlapping thoracic armor plate, no armored scales pattern like shell; posterior body fades into paper before clearly showing tail. Jaws moderately open so UPPER and LOWER paired cutting plates, thick continuous sharply edged pieces of the jaw with a few large angled cusp-like projecting edges, are visible. Absolutely no ridges of rows of individual teeth, no rows of tiny white teeth, no shark jaw or mammal teeth. Four jaw plates make the distinctive straight cutting edges and paired beak-like rims visible, approximate soft tissue in sober earthy wash. Cropped aquatic fish head only and pale gray-blue outlines suggesting water, no prey or open battle, no weapon, no discussion of force or behavior. Nothing resembling an imaginary fossil model. Main focus jointed bony head and continuous jaw cutting edges.",
+  "revisions": []
+}

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/eurasian-magpie.js';
 
 const profile = {
   "id": "eurasian-magpie",
@@ -46,7 +47,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN（由 EEA EUNIS 转引）"
+    "assessor": "BirdLife International",
+    "assessedYear": 2024
   },
   "distribution": {
     "realms": [
@@ -99,6 +101,7 @@ const profile = {
   ],
   "summary": "喜鹊的长尾伸出身体后方，头和胸部黑色，肩部与腹部白色。长尾和白色羽毛是辨认它的线索。",
   "description": '欧亚喜鹊的头和胸黑色，肩部、腹部有白羽，翅尾在合适角度泛蓝绿色光泽。它是杂食鸟类，在草地找食物，常用树枝在树上筑带顶巢。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'tail',
@@ -243,6 +246,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "EEA EUNIS — 喜鹊分类与全球 IUCN 等级",
       "url": "https://eunis.eea.europa.eu/species/Pica%20pica",
@@ -276,7 +280,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-09-10"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

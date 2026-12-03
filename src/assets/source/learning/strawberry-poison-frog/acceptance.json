@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/strawberry-poison-frog/red-body-blue-legs.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d1426521fc6ea469f3c44598dbab553bd0ad0acabd8667a0bb2f885bf6f01a6a",
+    "bytes": 162648
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-743c8432-6a58-4354-9bde-1c13a06cc8d6.png",
+    "sha256": "0a2f10e3bc583e3f3ebb3dcaa94e5121bdbd74dcb4ecc0c07787d992ffaa4840",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "F1",
+      "title": "Oophaga pumilio — Animal Diversity Web, University of Michigan Museum of Zoology",
+      "url": "https://animaldiversity.org/accounts/Oophaga_pumilio/"
+    },
+    {
+      "id": "F2",
+      "title": "Oophaga pumilio — Amphibian Species of the World, American Museum of Natural History",
+      "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Dendrobatoidea/Dendrobatidae/Dendrobatinae/Oophaga/Oophaga-pumilio"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成蛙的头和背部呈红橙色，背部有稀疏的深色小点。",
+      "蓝色在腿的下段和脚上可辨，与红橙色有清楚的边界。"
+    ],
+    "limitations": [
+      "只展示红身体和蓝腿的一种体色组合。斑点密度、腿部颜色边界和姿势随个体而变。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one original natural history teaching illustration for ages 6–12. Landscape 3:2, warm ivory subtly textured drawing paper, realistic scientific ink contours with restrained transparent watercolor, soft natural light, museum teaching plate, uncluttered composition and paper margins, no labels, text, characters, digits, logo, scale marks, arrows, border, photo styling or magnified inset. Show one realistic iconic red-bodied blue-legged color form of adult strawberry poison frog Oophaga pumilio, seen in slight dorsal side view on a plain simple wet green leaf with warm empty page around it. Very small slightly plump tropical terrestrial poison frog with compact good-natured proportion and neither exaggerated warts nor large webbing, red orange head and red back, small natural sparse dark speckles, a glossy small dark eye, vivid deep cobalt lower forelegs and hind legs and dark blue toes, some red to proximal thighs blending at species-appropriate boundary, toes naturally gripping or resting, part of far limbs hidden. Mouth closed. Clear distinct red body and blue legs are the only lesson, no use of the color as geographic ID. Species realism and natural posture. No humans, handled animal, red fluid, scientific procedure, juveniles, froglets, watermarks, or other frog color morph."
+}

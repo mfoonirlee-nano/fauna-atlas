@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/frilled-shark/frilled-gill-collar.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "9e6aa2b5a15ac6a8584d1e8d9a92186737f3c3e22116e95f115b88703f4c1004",
+    "bytes": 32564
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-57c56187-5c9f-4780-8a6e-2ec2746723a2.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "984de44b8c1bc57de7144dbe5518b057dfe144e9d2780ca423e9f438cb26389e",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "FS1",
+      "title": "FishBase — Chlamydoselachus anguineus",
+      "url": "https://www.fishbase.se/summary/Chlamydoselachus-anguineus.html"
+    },
+    {
+      "id": "FS2",
+      "title": "FRDC — Frilled Shark, Chlamydoselachus anguineus",
+      "url": "https://www.fish.gov.au/docs/SharkReport/2023_FRDC_Chlamydoselachus_anguinea_final.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头后与喉部的鳃裂边缘呈细皱状，最前方鳃裂的轮廓较长。",
+      "细长身体和靠后小背鳍完整可见，口部闭合，没有展示捕食。"
+    ],
+    "limitations": [
+      "鳃裂与鳍缘经过简化，图只表现位置和基本外形，鳃裂准确数量以物种资料为准。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-289d9690-de7f-4467-9825-fa9bfa1bc055.png",
+      "sha256": "4a42a8d2b7242aba214d4bab3a2c6c44995bff7225046f64f9d32f83a3bfd644",
+      "decision": "replaced",
+      "reason": "鳃裂初稿外缘过宽且呈显眼的粉色大褶层，修订线条为贴近身体的细边。",
+      "prompt": "Create one 1536 × 1024 landscape 3:2 natural-history teaching plate for children in fine naturalist pen and muted watercolor on warm ivory paper only. Maintain room around the whole subject whenever drawn in full. Silent illustration with zero text, labels, arrows, numbers, legend, borders or logo, no drawing-paper shadows or photo look. One accurate complete adult frilled shark Chlamydoselachus anguineus, long eellike dark cocoa-gray supple body in gentle low lateral slightly 3/4 forequarter view, left facing. Teaching scope the long eel-like shark shape and long soft frilly first gill collar on the side just behind wide blunt flat head. The collar fold curves onto ventral throat naturally but do not render any countable series emphasized: show other subdued overlapping thin frilly slit edges fading without exact count. Small eye, front-opening wide relaxed mouth held gently closed, no teeth, no gape, no prey or gore. One small low dorsal fin very far rearward by pelvic/anal fins and a long low odd caudal fin with prominent upper lobe and little lower lobe, flat tapered snout not a conical great white head. Accurate external outline, abundant blank margins, no quotation, no water, no symbols, no action."
+    }
+  ],
+  "prompt": "Refine the supplied 3:2 ivory-paper historical naturalist watercolor of the frilled shark Chlamydoselachus anguineus while preserving original posture, color, an entire slender body, eyes, fins, abdomen, tail and blank edges. This is a real living shark, its gill openings should be thin gently curved slits in the skin BEHIND the head, not loose frills that protrude like petals of a flower. Repair the overly broad pink folds: render six evenly read thin longer vertical gill slit edges at the side of the near head, all with modest fine softly serrated edges in muted brown and with the first slit longest curving seamlessly underneath toward the ventral throat on the far side. Five subsequent short and gradually smaller thin curved slit edges after it on the neck, ending before the near pectoral fin. The near side around the gills should look like smooth natural brown shark skin between narrow seams, no big rose or white folded skin areas and no opened structures or exposed organs. Use real frilled shark adult body contour and closed mouth no tooth display. Preserve the tall low caudal shape. No labels, numbers, typography, arrows, edge box or logo."
+}

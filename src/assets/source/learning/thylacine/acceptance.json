@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/thylacine/back-stripes-and-tapered-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "72787b105a0d47e98c0fcb0e5c253ee475ba9e17bffc8c19177e602c2de24cb4",
+    "bytes": 146818
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8825d076-863f-4e70-9c4d-7c85fac9a94c.png",
+    "sha256": "60986ca03d291d4c0d5543dca98e09c3ae6969994b5f1405d9e0a2d4ee9ec08b",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Tasmania Parks and Wildlife Service: Tasmanian tiger",
+      "url": "https://parks.tas.gov.au/discovery-and-learning/wildlife/tasmanian-tiger"
+    },
+    {
+      "id": "R2",
+      "title": "Australian Museum: The Thylacine",
+      "url": "https://australian.museum/learn/australia-over-time/extinct-animals/the-thylacine/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身侧面可辨认长吻、圆短耳和细长体形，四肢以稍错开的姿势站立。",
+      "条纹分布在后背到尾根一带，尾部粗根连续而逐步变细。局部图与全身轮廓相符。"
+    ],
+    "limitations": [
+      "毛色、条纹的细部和站姿是科学复原选择。局部放大不按比例，历史照片与标本可在资料链接中查看。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original animal science teaching art for a Chinese children's natural history museum atlas, ages 6–12. Landscape 3:2, exactly 1536x1024 if possible. Pale warm ivory paper, naturalistic restrained watercolor and precise fine pen, quietly elegant layout with margins and whitespace, accurate species-appropriate anatomy, not a cute cartoon. No text, numbers, letters, marks, arrow lines, symbols, frames, logos, watermarks, mock photograph, exhibit labels or printed scale. Historically grounded THYLACINE, Thylacinus cynocephalus, a recently extinct Tasmanian marsupial, one complete adult standing in clear lateral view facing right at center. Use historical Tasmanian Museum, Smithsonian, and preserved film silhouette as morphological baseline. Body slender and rather long, highish back, sandy yellow-brown understated short coat, abdominal line not deep, neck proportioned like a lean marsupial carnivore. Rounded erect moderately small ears, narrow straight elongated muzzle of the correct thylacine toward viewer right, dark nose, dark understated eyes, neutral CLOSED mouth; no exaggerated gape or wolf-like expression. Precisely draw dark narrow transverse stripes ONLY across the lumbar lower back and rump and carried onto thick basal part of tail, fading distally, clean forequarters and face, no full-body tiger stripes. Characteristically stiff long THICK-AT-BASE tapered tail gradually continuous from sloping croup, held low and straight on a slight down angle, not curled, bushy or kangaroo-long. Four naturally attached slender limbs and feet, true lateral slight stagger so far feet partly overlap and no extra legs. Gentle natural flat stance. Below right one quiet enlarged cropped detail of rump and SAME descending tail base, drawn as a separate specimen-less vignette with faded edges and space, not a second complete animal. Graphically clear comparison of the original stripes with enlarged rump. Sparse small gray ground wash under animal only; no grassland, canine props or photos. Colors subdued and descriptive, not claimed exact fur color."
+}

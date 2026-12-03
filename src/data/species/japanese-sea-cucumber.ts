@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/japanese-sea-cucumber.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -214,6 +215,7 @@ const profile = {
       '西北太平洋温带岩石与砾石底的红色海参，以二十枚盾状触手摄食表层沉积物；2017年修订后，绿、黑色型已归入A. armatus。',
     description:
       '仿刺参Apostichopus japonicus是西北太平洋的温带底栖棘皮动物。严格本种对应红色型，背侧体壁退化桌形骨片的盘缘平滑；绿色和黑色型属于近缘A. armatus。它用腹面管足移动，以二十枚盾状触手抓取沉积物中的有机碎屑、微藻和微生物，并在高温季节进入夏眠。IUCN仍把拆分前广义种评为濒危，该评估的物种范围早于 2017 年拆分。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'one-old-name-two-species',
@@ -404,7 +406,7 @@ const profile = {
     ],
     featured: false,
     publishedAt: JAPANESE_SEA_CUCUMBER_CONTENT_DATE,
-    updatedAt: JAPANESE_SEA_CUCUMBER_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

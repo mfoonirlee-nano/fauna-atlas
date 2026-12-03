@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/hippopotamus/eyes-ears-and-nostrils-at-waterline.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6c320ea1d113c5285a21ce846cee72e086cb373ab0aa9e0373f06e08273abf7c",
+    "bytes": 200622
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-cde991c8-5cdd-4a45-ab2a-f68cfca3e74e.png",
+    "sha256": "e7057fdcf77639eedb0d99975231f956eaafd248ab94cb2096ecf18e7c6279ec",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "San Diego Zoo Wildlife Alliance: Hippo",
+      "url": "https://animals.sandiegozoo.org/animals/hippo"
+    },
+    {
+      "id": "P2",
+      "title": "Animal Diversity Web: Hippopotamus amphibius",
+      "url": "https://animaldiversity.org/accounts/Hippopotamus_amphibius/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "宽嘴闭合，鼻孔在吻部上方，小耳和近侧眼睛高于水线。",
+      "躯干大部分没入水下，图中清楚显示水面和头部的关系。"
+    ],
+    "limitations": [
+      "水下四肢被遮挡，画面只供对比呼吸部位和水面。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate animal natural-history teaching illustration for a children's encyclopedia. 1536×1024 wide 3:2 landscape, very pale warm ivory paper, fine pen and graphite with restrained layered watercolor, realistic proportions and subtle natural ground only. Animal isolated, with an ample 8% blank safety margin around relevant features where possible. No letters, labels, arrows, inset, border, brand, decorative vignette or other animals. One adult common hippopotamus Hippopotamus amphibius shown in a calm river at a three-quarter SIDE view near eye level with head turned enough for one full small upright oval ear, a shallow protruding eye and grey-pink nostrils bulging on top of extraordinarily wide blunt hippo muzzle, all distinctly above slightly rising WATERLINE. Mouth completely closed and lower cheek/jaw near water, back only low indistinct curve behind; hide all feet underwater. Characteristic grey almost hairless skin with small pink undertone around cheek, huge front muzzle, little grassy river edge at distance, leave warm negative space, no crocodile snout, elephant features, beard or outward smirk. Scientific teaching point is relative position of eyes, nostrils and ears not complete anatomy. Keep all head structures inside upper 80% and not clipped.",
+  "revisions": []
+}

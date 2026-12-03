@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/american-alligator/rounded-snout.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1e2c31b646445fd9c1242f69c3a26cbc4b4f9141dfcc95f49e5b465a08c17e12",
+    "bytes": 297868
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-d3031b77-217e-471f-b05d-df78f8993f84.png",
+    "sha256": "1c64f4056840a2aa6878be57867f49265afe6b3b6d03c58bec1f2393bb5c58f2",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "A1",
+      "title": "American alligator — Smithsonian's National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/american-alligator"
+    },
+    {
+      "id": "A2",
+      "title": "American Alligator — IUCN SSC Crocodile Specialist Group",
+      "url": "https://iucncsg.org/crocodylians/alligator-mississippiensis/"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "从上方可以辨认宽圆的吻端，闭合的嘴在画面前段保持宽度。",
+      "鼻孔有一对，位于吻端上方。眼睛有一对，位于更靠后的头部。"
+    ],
+    "limitations": [
+      "只呈现成年个体头部的俯视轮廓和特征相对位置。画面比例和鳞片纹理为示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "One realistic natural-history museum teaching plate ages 6–12, landscape 3:2, lightly textured warm ivory paper, fine precise naturalist ink and restrained transparent watercolors, no labels, numbers, text, logo, borders, arrows, inset, stylization, violence or captivity fixtures. One full overhead dorsal view of the head and short neck of an adult American alligator Alligator mississippiensis, pointing LEFT, complete margins. Anatomical teaching focus is broad U-shaped rounded snout as seen from above: visibly wide sides remain nearly parallel before smoothly rounding around tip, NOT long V taper of a typical crocodile or narrow gharial nose. The snout has normal paired small nostrils near the front on top of a modest raised patch, two eyes well separated far behind snout near the top sides of head, narrow taper from rear jaw to upper neck, fine pattern of natural olive dark charcoal gray smooth small scales on snout and several subtly raised scales behind. Lips closed with no external fang focus, no view of underside, no chart labels or dissection. Subtle shading or wash only near neck, one clear unobstructed head silhouette on paper, detailed realistic anatomical museum specimen illustration."
+}

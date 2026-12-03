@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/nile-crocodile/head-at-waterline.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6efe9a195a447e92e79c7f9fa2c12aff05168dddd924419c6f195e50b7d39743",
+    "bytes": 224736
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-b23d0b97-c0b8-46e1-a859-6847bda762a9.png",
+    "sha256": "b1c6e6a1b250dc45e7fde83d8f979562c4186553843f513dc19d96c02ea69930",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "N1",
+      "title": "Nile Crocodile — Smithsonian National Museum of Natural History",
+      "url": "https://qrius.si.edu/browse/object/10025469"
+    },
+    {
+      "id": "N2",
+      "title": "Nile crocodile — IUCN SSC Crocodile Specialist Group",
+      "url": "https://iucncsg.org/crocodylians/crocodylus-niloticus/"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "水线以上清楚可见吻端的一个鼻孔与靠后的眼睛。",
+      "近侧轮廓下，大部分吻和闭合的下颌留在水中。鼻孔和眼睛在水面以上分隔清楚。"
+    ],
+    "limitations": [
+      "侧面近景只展示一个贴近水面的姿势。图中蓝色水线用于比较相对位置，牙齿、远侧和身体其余部位不在本图的观察范围。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one carefully observed natural-history teaching illustration for ages 6–12. Landscape 3:2 composition, warm ivory subtly textured untouched sketch paper, fine realistic naturalist pen contours and restrained transparent watercolors, neutral daylight, clear broad margins and ample clear space, no text, labels, logo, characters, numbers, arrows, border, photo effects or anthropomorphic features. Show one realistic adult Nile crocodile (Crocodylus niloticus) as a side view of the swimming HEAD only from the left, with nose left and eyes farther back to the right. One single perfectly clear straight horizontal surface line crosses the composition immediately below the nostril on the rounded snout tip and below the visible eye on the raised brow: nose nostril and eye above water at the same time, most of the closed jaw and cheek below water. View like a scientific split-level display, pale clear soft slate-blue wash ONLY below waterline, warm ivory above, no glare over the features. Head suited to Nile crocodile, elongated moderately broad rounded tapering muzzle, olive dark scutes, tiny hide-detailed lips, ONE visible proportionate dark eye with vertical pupil. Mouth closed and normal, no prey or gore. No duplicate eyes or nostrils where the far side is hidden, no fins or teeth out of proportion, no dramatic movement, no complicated scenery. Keep nose to neck fully framed, let blue wash fade around the schematic. Accurate upper eye and nostril locations are the entire lesson."
+}

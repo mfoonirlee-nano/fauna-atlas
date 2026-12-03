@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/sperm-whale/block-head-and-lower-jaw.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a6024f4730e9d6d2ac08ef58c8c3b5d0efcad660125e2fa062f5795f016ecb83",
+    "bytes": 57264
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ceca461d-5f65-4003-b4bd-8af5511dfbe2.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f1a7dbbd06512353f207146e75ddd91e54b71065804c2b33a8b37e0ea1429209",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "SW1",
+      "title": "NOAA Fisheries — Sperm Whale",
+      "url": "https://www.fisheries.noaa.gov/species/sperm-whale"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "完整侧身轮廓可见宽圆而近方形的头，眼睛偏后，头下缘露出较窄的下颌。",
+      "近侧短胸鳍和后背低隆起可辨，尾叶近图边仍保留完整。"
+    ],
+    "limitations": [
+      "图重点在头部与下颌，呼吸孔和口内牙列未作精细展示。",
+      "头身比例、外形和皮肤纹样不可用来测量或识别个体。"
+    ]
+  },
+  "prompt": "Create one 1536 × 1024 landscape 3:2 natural-history teaching plate for children in fine naturalist pen and muted watercolor on warm ivory paper only. Maintain room around the whole subject whenever drawn in full. Silent illustration with zero text, labels, arrows, numbers, legend, borders or logo, no drawing-paper shadows or photo look. One complete accurate male sperm whale Physeter macrocephalus in a clear left-facing side view at gentle shallow three-quarter angle. A blunt HUGE rectangular front head occupies about a third of animal length and ends in a slightly rounded near vertical forehead, very narrow small tucked lower jaw beneath the square head, tiny side eye back at base of head, shorter rounded paddle-shaped foreflipper, muted slate gray with a mostly even dark color and gentle natural wrinkling near rear body, no white ecotype patterns. A low rounded or triangular dorsal hump well back from head, followed by modest small knuckles along the rear back ridge, never a tall shark fin. Broad relaxed horizontal tail flukes visible at slight oblique angle, no high vertical fish tail. No squid, violence, teeth, sound arrows, spray, sectional view, or labels. Keep head and entire flukes away from edges. Core teaching scope squared head against slim jaw and low hump."
+}

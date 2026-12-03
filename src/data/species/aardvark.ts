@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/aardvark.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const AARDVARK_SOURCE_DATE = '2026-08-30' as const;
@@ -96,6 +97,12 @@ const AARDVARK_SOURCES = [
     url: 'https://speciesstatus.sanbi.org/assessment/last-assessment/2287/',
     kind: 'conservation',
     accessedAt: AARDVARK_SOURCE_DATE,
+  },
+  {
+    title: 'South African National Biodiversity Institute: Orycteropus afer',
+    url: 'https://www.sanbi.org/animal-of-the-week/orycteropus-afer/',
+    kind: 'general',
+    accessedAt: '2026-12-03',
   },
 ] as const satisfies readonly SpeciesSource[];
 
@@ -245,6 +252,7 @@ const profile = {
       '土豚是管齿目唯一现生种。它夜间用四趾前足挖开蚁巢，再以细长舌头取食；休息洞还为许多脊椎动物提供庇护。IUCN列为无危，但2014年全球评估没有给出种群趋势。',
     description:
       '土豚Orycteropus afer分布于撒哈拉以南非洲，是管齿目、土豚科和土豚属唯一现生成员。它的俗名常把外形联想到猪或食蚁兽，分类上却属于非洲兽类的一条独立谱系。成体头体长约94至142厘米、体重40至65千克，另有44至63厘米的粗尾。四趾前足和五趾后足配合开掘觅食坑与休息洞；成体20枚颊齿由成束牙本质小管组成，没有釉质并持续生长。土豚通常独居、夜间寻找蚂蚁和白蚁，个别地区也记录金龟子蛹和地下果实。它挖出的洞穴缓冲地表温湿度，南非三个样地的相机调查记录27种脊椎动物到访。全球IUCN评估在2014年把本种列为无危，却没有估算成熟个体总数或种群趋势；猎捕、土地利用改变、围栏和极端干旱仍会造成局地压力。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'sole-living-tubulidentate',
@@ -420,7 +428,7 @@ const profile = {
     sources: AARDVARK_SOURCES,
     featured: true,
     publishedAt: AARDVARK_CONTENT_DATE,
-    updatedAt: AARDVARK_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/satanic-leaf-tailed-gecko/dried-leaf-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "52691031ea178b8b3b149c8e40858d5c92e135ec6e7e85e8a76a84852780af06",
+    "bytes": 198268
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-86d40a36-dbb3-48de-bf53-a46d7ed10de6.png",
+    "sha256": "80a65530ee75c33bbc34eb8d68342743b5ef82d08cc79b5720faf3845c0a5f67",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Phantastic leaf-tailed gecko — Smithsonian's National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/phantastic-leaf-tailed-gecko"
+    },
+    {
+      "id": "REF2",
+      "title": "Uroplatus phantasticus — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Uroplatus/phantasticus"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "扁尾在尾根之后变宽，外缘有缺口，末端变尖。",
+      "斑驳的褐色尾面和树枝分得开，尾巴与身体相连的位置清楚。"
+    ],
+    "limitations": [
+      "画面选取尾缘带缺口的个体。深浅斑纹、轮廓和缺口数量存在个体差异。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 museum natural-history teaching illustration for children aged 6–12, warm ivory delicately textured paper, realistic fine ink contours and restrained traditional watercolor washes, soft non-directional light, clear negative space, no text or letters, numbers, diagram labels, legend, border, scale bar, logo, vignette frame, extra specimens or photographic effects. Authentic adult satanic leaf-tailed gecko Uroplatus phantasticus, seen from oblique above, head at upper left and leaf-shaped flattened tail at lower right with clear space separating tail from background. Slender dry-leaf-brown granular mottled body, small hornlike brow points, large dusk-colored gecko eye at the side, realistic toes gently grip one thin dried diagonal forest twig. The one flat tail attaches naturally narrow at base and broadens into pointed leaf-shaped paddle with subtly ragged notched edge, natural color mottles and faint central fold, no green leaves for comparison and no actual botanical veins drawn over tail. Gentle daylight, discreet soft sketch paper shadow, avoid comical demonic features, fantasy horns, bright red eye or over-counted digits, no branch jungle background."
+}

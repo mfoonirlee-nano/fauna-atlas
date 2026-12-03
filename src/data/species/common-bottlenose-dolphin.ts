@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/common-bottlenose-dolphin.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -7,6 +8,12 @@ const BOTTLENOSE_DOLPHIN_SOURCE_DATE = '2026-08-20' as const;
 const BOTTLENOSE_DOLPHIN_CONTENT_DATE = '2026-08-20' as const;
 
 const BOTTLENOSE_DOLPHIN_SOURCES = [
+  {
+    title: 'NOAA Fisheries — 宽吻海豚野外研究、觅食与育幼',
+    url: 'https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin/science',
+    kind: 'ecology',
+    accessedAt: '2026-12-03',
+  },
   {
     title: 'IUCN Red List — Tursiops truncatus (assessed 2018; published with 2019 errata)',
     url: 'https://doi.org/10.2305/IUCN.UK.2019-1.RLTS.T22563A156932432.en',
@@ -106,6 +113,7 @@ const BOTTLENOSE_DOLPHIN_SOURCES = [
 ] as const satisfies readonly SpeciesSource[];
 
 const profile = {
+    learning: learningProfile,
     id: 'species-tursiops-truncatus',
     slug: 'common-bottlenose-dolphin',
     names: {
@@ -334,7 +342,7 @@ const profile = {
     sources: BOTTLENOSE_DOLPHIN_SOURCES,
     featured: true,
     publishedAt: BOTTLENOSE_DOLPHIN_CONTENT_DATE,
-    updatedAt: BOTTLENOSE_DOLPHIN_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

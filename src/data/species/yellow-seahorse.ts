@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/yellow-seahorse.js';
+
 const profile = {
   "id": "species-hippocampus-kuda",
   "slug": "yellow-seahorse",
+  learning: learningProfile,
   "names": {
     "zh": "黄海马",
     "en": "Yellow Seahorse",
@@ -43,7 +46,7 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": "IUCN（等级见所列保护来源）",
+    "assessor": "IUCN 于 2012 年完成全球评估，2014 年发布，目前标为需要更新。",
     "assessedYear": 2012,
     "criteria": "A2cd+3cd+4cd"
   },
@@ -184,6 +187,12 @@ const profile = {
   ],
   "sources": [
     {
+      title: 'IUCN Red List — Hippocampus kuda 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2014-3.RLTS.T10075A16664386.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "Eschmeyer 鱼类名录 — 黄海马名称与修订分布",
       "url": "https://researcharchive.calacademy.org/research/ichthyology/catalog/fishcatget.asp?genus=Hippocampus&tbl=species",
       "kind": "taxonomy",
@@ -282,7 +291,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

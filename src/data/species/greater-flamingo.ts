@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/greater-flamingo.js';
 
 const profile = {
     "id": "species-phoenicopterus-roseus",
@@ -11,7 +12,7 @@ const profile = {
     "scientificName": "Phoenicopterus roseus",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -110,6 +111,7 @@ const profile = {
     ],
     "summary": "大红鹳幼鸟的绒羽呈灰白色。长大后，食物中的类胡萝卜素参与形成粉色羽毛；它的成鸟通常比美洲红鹳淡得多。",
     "description": "修长的颈和腿、向下弯折的喙、淡粉白色身体，是大红鹳的主要外形特征。展开翅膀时，还能看到黑色飞羽。",
+    "learning": learningProfile,
     "storySections": [
       {
         key: 'identity',
@@ -182,6 +184,7 @@ const profile = {
       }
     ],
     "sources": [
+      ...learningSources,
       {
         "title": "IOC World Bird List — 鸊鷉与红鹳分类",
         "url": "https://www.worldbirdnames.org/bow/grebes/",

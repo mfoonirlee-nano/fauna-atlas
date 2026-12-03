@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/reticulated-giraffe/angular-coat-patches.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 98108,
+    "sha256": "63f1242e4ef4150edf62617ab273b1597707aa72574459631a994b48c50ab78a"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-426ab12a-69cd-4130-95f8-dd15421e2784.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5c14a7895270586493e4cc0d90c24d326562446088e127c92b23d52aabd8c369",
+    "retention": "验收后删除临时转换副本，生成原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "title": "Giraffe Conservation Foundation — reticulated giraffe coat",
+      "url": "https://giraffeconservation.org/giraffe-species/reticulated-giraffe/"
+    }
+  ],
+  "review": {
+    "method": "对照所列参考并分别目视检查原始 PNG 与解码后的 WebP。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "整段颈皮呈有角的红褐色斑块，连续浅色线条将它们分隔。",
+      "头顶两根短角突与双耳可见，近景不遮住需观察的颈部。"
+    ],
+    "limitations": [
+      "仅供观察斑块边缘与浅线，高度、个体花纹与角突大小未按实测还原。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate for a children's animal encyclopedia. Landscape 3:2 1536x1024. Restrained natural watercolor and fine scientific graphite/ink on pale warm ivory paper, subtle paper texture, uncluttered visual hierarchy. No lettering, typography, numbers, arrows, labels, watermark, or border. Species Giraffa reticulata, East African reticulated giraffe, with anatomically recognizable adult head, shoulders and long neck shown in an accurate three-quarter side portrait, pale background fading below chest. Focus exclusively on the rich reddish brown LARGE angular polygon coat patches, sharply separated by continuous narrow creamy white lines, especially midway down the neck. Pattern follows the curves of the skin and stays natural, no equally sized tile grid, no square shapes, no fuzzy irregular Maasai blotches. A small long-eared head with two distinct short hair-tipped ossicones, relaxed dark eyes; throat and neck not comically thick. Give the head and horns blank clearance. No other animals, no scale. Crosscheck visual species source Giraffe Conservation Foundation reticulated giraffe.",
+  "revisions": []
+}

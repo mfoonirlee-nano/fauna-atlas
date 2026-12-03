@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/plateau-pika.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -249,6 +250,7 @@ const profile = {
       '高原鼠兔生活在青藏高原高寒草地，挖掘洞系，也是多种捕食者的食物。它对土壤和局部生境的影响随密度与草地状况变化；大范围投毒还可能影响其他物种和当地土壤的渗水能力。',
     description:
       '高原鼠兔体形圆短，耳小而圆，鼻端和唇部常呈黑色，体长约 14.0 至 19.2 厘米，典型体重约 150 克。它在海拔约 3,000 至 5,000 米的高寒草甸、草原和荒漠活动，以草本植物为主要食物，白天在洞口之间取食和警戒，冬季也不冬眠。家庭群通常共享一套洞系，但群体大小和社会配偶制度并不固定。多项研究把它视为高原生态系统的关键成员：洞穴供小型鸟类和蜥蜴利用，它也是藏狐、鼬类和猛禽的重要猎物，掘穴还会改变局地植物微生境与点位土壤入渗。种群密度、草地类型和放牧压力会改变这些作用，管理需要依据当地种群密度、植被和土壤调查。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'black-lipped-field-marks',
@@ -402,7 +404,7 @@ const profile = {
     sources: PLATEAU_PIKA_SOURCES,
     featured: true,
     publishedAt: PLATEAU_PIKA_CONTENT_DATE,
-    updatedAt: PLATEAU_PIKA_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

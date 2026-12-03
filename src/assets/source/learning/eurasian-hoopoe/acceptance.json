@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/eurasian-hoopoe/crest-raised-and-folded.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6b9d78f4f08788db2e517c679d6c9b7f79620b434fbae80ffab9dbe0cb6a04d6",
+    "bytes": 105956
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5d9d7231-9fce-4fed-aa84-dfb96c9f2777.png",
+    "sha256": "8ddd58c90bad0e4fb960e48337d31003f8717c26d182fa01a4a90b08ee95b91e",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "RSPB：戴胜外形",
+      "url": "https://www.rspb.org.uk/birds-and-wildlife/hoopoe"
+    },
+    {
+      "id": "R2",
+      "title": "Cornell Lab: Common Hoopoe 2.1",
+      "url": "https://doi.org/10.2173/bow.hoopoe.02.1"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两个示意均有向下弯的细长喙和黑白翼纹。",
+      "竖冠羽呈扇形且末端明显较深，另一只的冠羽向后收拢。"
+    ],
+    "limitations": [
+      "比较典型羽冠姿势，不以羽尖数量、展开角度或姿势推断年龄、性别和行为原因。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-history museum teaching illustration for ages 6–12, exactly 1536×1024 or equivalent landscape 3:2. Realistic restrained watercolor wash and precise fine pencil/ink on clean warm ivory paper. Plain ivory background and broad clear blank margins at all edges, even feather tips. Composition should be legible at thumbnail reading size. Show only the listed views, without overlays. Absolutely no text, lettering, punctuation, labels, arrows, diagrams with marks, scales, frames or watermark. Upupa epops adult Eurasian hoopoe, use two realistic matching complete side profiles facing right on two faint pale ground patches. Left crest erect, showing an olive-orange to cinnamon fan of separate elongated tapering feathers with dark black ends. Right crest fully folded naturally backward along head, keeping the same slim long downward-curved dark bill. In both, body buff pink-cinnamon with real crisp broad black and white stripes across folded wings and tail, short naturally positioned feet. Erect crest's feathers fan directly out of crown in one shape, never a comb of green peacock eyes or an extra head appendage. On folded head the orange tapered crest runs behind the eye and angles backward, not completely absent. Scientific illustrated comparison of a feather crown that opens and closes, same species/size in both poses, feet and full tail completely within broad blank margins. No background scenery or shadows other than nearly faded floor wash."
+}

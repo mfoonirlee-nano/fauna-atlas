@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/eastern-honey-bee.js';
+
 const profile = {
   "id": "eastern-honey-bee",
   "slug": "eastern-honey-bee",
@@ -98,6 +100,7 @@ const profile = {
   ],
   "summary": "东方蜜蜂的工蜂回巢后会跳摆尾舞，把食物所在的方向和距离传给同伴。跟舞的工蜂还会接触舞者，获取与花源有关的气味。",
   "description": '东方蜜蜂在树洞等空腔中筑造多片蜡脾，也能住进人工蜂箱。它与西方蜜蜂是不同物种；东方蜜蜂内部还有多个亚种，各地外形和习性存在差异。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'identity',
@@ -193,6 +196,12 @@ const profile = {
       "url": "https://www.dcceew.gov.au/environment/invasive-species/insects-and-other-invertebrates/invasive-bees",
       "kind": "general",
       "accessedAt": "2026-09-08"
+    },
+    {
+      "title": "Biology of Thai Honeybees — 东方蜜蜂工蜂花粉篮与蜂群生活",
+      "url": "https://labs.biology.ucsd.edu/nieh/papers/ThaiHoneybeesPageProofs.pdf",
+      "kind": "general",
+      "accessedAt": "2026-12-03"
     }
   ],
   "media": {
@@ -263,7 +272,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

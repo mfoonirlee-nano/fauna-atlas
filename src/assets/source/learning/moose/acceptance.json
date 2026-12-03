@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/moose/antlers-and-long-legs.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "97607b0d48a984d2830e6acfd027e8e630bd3cf516ba8e7ceda0a4faee58b63d",
+    "bytes": 148612
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-7cdda5ec-fef9-4fa3-b687-dab5f576b55c.png",
+    "sha256": "0d27143c859471292e877f36f525eb002140194d9088455f1d3d0fb508b81357",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Animal Diversity Web: Alces alces",
+      "url": "https://animaldiversity.org/accounts/Alces_alces/"
+    },
+    {
+      "id": "P2",
+      "title": "Mammal Diversity Database: Alces alces",
+      "url": "https://www.mammaldiversity.org/taxon/1006285/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成熟雄鹿的一对角均可见，宽阔的掌状部分和外缘突出的角枝可分辨。",
+      "长腿清晰，四蹄立在浅水中，躯干保持在水面上方。"
+    ],
+    "limitations": [
+      "画面示范一种宽掌状的成年雄鹿角，角的形状随地区、个体和年龄变化。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Make an original accurate children's natural history teaching plate, landscape 3:2, 1536 by 1024, pale warm ivory paper, life-like fine ink and pencil with restrained transparent watercolor washes and texture; generous safe margin, all focus on described teaching feature, small understated habitat cues only. No lettering, number, title, callout, arrow, inset, logo, border or watermark. No other animals. Precisely one adult male moose (Alces alces as broad North American representation) shown full body on very shallow clear water at a northern forest pond edge, side-front three-quarter view. On its left and right distinctly separated rough symmetrical bony pale tan antlers form broad PALM-LIKE flat plates centered above ears with multiple separated but connected short dark-tipped projecting tines along top and outer margins. These are mature late-summer or fall antlers, not bark, no velvet, no unnaturally identical branches. Broad quite long drooping overhanging muzzle and small dark eye; short neck, slightly humped shoulder, small hanging dewlap, dark brown shag and very long slender lighter gray-brown legs naturally set in shallow water, shallow waterline around hooves only. All four leg attachments anatomically coherent; let the far side partly overlap behind the nearer legs but no fifth leg. Small lacy warm grass suggestions and no background scene behind antlers. Leave FULL margin over antlers and not clipped. The natural contrast between broad palmate antlers and very tall skinny legs is the teaching focus. Avoid elk's narrow tree-branched antlers, reindeer silhouette, human expression.",
+  "revisions": []
+}

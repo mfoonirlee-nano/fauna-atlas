@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/dilophosaurus-wetherilli.js';
 
 const profile = {
   "id": "dilophosaurus-wetherilli",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Dilophosaurus wetherilli"
   },
   "scientificName": "Dilophosaurus wetherilli",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -231,7 +233,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-21",
-  "updatedAt": "2026-10-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

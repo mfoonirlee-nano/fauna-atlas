@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/frilled-shark.js';
+
 const profile = {
   "id": "frilled-shark",
   "slug": "frilled-shark",
+  learning: learningProfile,
   "names": {
     "zh": "皱鳃鲨",
     "en": "Frilled Shark"
@@ -43,7 +46,7 @@ const profile = {
     },
     "trend": "unknown",
     "assessedYear": 2023,
-    "assessor": '全球等级为 LC（无危），评估日期 2023-05-04，依据 FishBase 记录；澳大利亚报告也列全球 LC。当前种群趋势尚未确认。'
+    "assessor": "IUCN 于 2023 年完成全球评估，2024 年发布。"
   },
   "distribution": {
     "realms": [
@@ -122,7 +125,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '先找图中可见的特点',
-      body: '全球保护等级为 LC（无危），评估日期为 2023-05-04，依据 FishBase 记录；澳大利亚报告也列全球 LC，种群趋势尚未确认。共读可观察鳃裂、鳍和口部，精确计数与测量需要真实资料。',
+      body: 'IUCN 于 2023 年 5 月 4 日完成全球评估，列为无危，评估于 2024 年发布。共读可观察鳃裂、鳍和口部，精确计数与测量需要真实资料。',
     },
     {
       key: 'discovery-naming',
@@ -218,6 +221,12 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List — Chlamydoselachus anguineus 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2024-1.RLTS.T41794A124416882.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "FishBase：形态、分类与卵黄营养的生殖资料",
       "url": "https://www.fishbase.se/summary/Chlamydoselachus-anguineus.html",
       "kind": "taxonomy",
@@ -238,7 +247,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/stellers-sea-cow/short-forelimbs-and-broad-fluke.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ce9f831f0cf3f13ab8e8fc6b71adbe234b4b29a105806914ee1ea64e178c7cee",
+    "bytes": 326850
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ae5d8b9c-ccc2-418d-845a-7481a5ddb9e2.png",
+    "sha256": "cbb4627b9b7b0341835b826474439c504ff503ac3b101209815c9cc1000435dc",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "H1",
+      "title": "University of Michigan Museum of Zoology · Animal Diversity Web, Hydrodamalis gigas external structure",
+      "url": "https://animaldiversity.org/accounts/Hydrodamalis_gigas/"
+    },
+    {
+      "id": "H2",
+      "title": "Natural History Museum · Steller’s sea cow historical accounts and remains",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html"
+    }
+  ],
+  "review": {
+    "method": "对照来源正文、化石研究或历史资料，分别检查生成 PNG 与转换后的 WebP。",
+    "reviewer": "助手资料与图像对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "小头与粗壮身体相连，体前下侧能看到短而略弯的前肢。",
+      "斜侧身体图与独立俯视圆框共同显示横向伸展的两叶尾鳍，存在中间浅缺刻。",
+      "圆框示意尾鳍外形，画面没有绘制推测性的内部结构或牙列。"
+    ],
+    "limitations": [
+      "早期记述和骨骼支撑体形说明。颜色、皮肤纹理、精确尾鳍角度与水下姿态属于复原选择。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Carefully researched original natural-history museum educational reconstruction, pale warm ivory paper with restrained watercolor and fine ink. Landscape 3:2, all easily legible, no lettering, numbers, arrows, border, logo or watermark. Main illustration on left 70%: one whole Steller's sea cow Hydrodamalis gigas in genuine side view from slightly above, swimming quietly toward left against subtle pale blue-gray water wash beside muted kelp in the shallow Commander Islands. Very large dark gray brown fusiform barrel body tapering gradually behind, rough subtly wrinkled barklike skin, much smaller head continuous with trunk, tiny eye, small blunt muzzle bent down a little. Exactly two genuinely SHORT blunt curved forelimbs under its anterior body. The visible near little limb emerges at the underside, curves backward toward belly like a compact blunt elbow hook, no fingers or visible hand, ends behind shoulder and must not hang more than about one sixth body depth below belly, NOT a broad long manatee paddle. Far limb almost hidden by body, no massive broad far paddle or rear limbs. Tail base is not sharply twisted. Tail fluke softly tapered and flat, with two lobes spreading toward the left and right sides along the animal's own horizontal plane, visually show some top surface; no prominent upright dorsal-fin-like projection or vertical fluke, no shark dorsal fin, no gills. On right add a clean circular DORSAL close-up of the broad horizontal tail fluke only, as though viewed down from above: tapered thick tail peduncle starts at BOTTOM center and opens into exactly two horizontally stretched fluke lobes, left and right mirror one another, center notch on TOP rear edge, all within margin. The inset shows external tail silhouette only; no whole duplicate animal, no cutaway, no magnified mouth details. It should be clear why it looks similar to a whale's horizontal fluke. Rich ink but natural restraint, anatomically informative external reconstruction.",
+  "revisions": [
+    {
+      "reason": "初图中前肢较宽长，尾鳍的斜视投影容易看成上下排列；重新生成更短的前肢，并加上尾鳍俯视局部供辨认。",
+      "rejectedFilename": "exec-0c86ad79-678c-43dc-bff6-ae6a8d8bcd6a.png",
+      "rejectedSha256": "c6523caebc2d59969b2b20ce3a94dc9b1ce82a670d532a82b6b83b6ffcd6fc77",
+      "rejectedPrompt": "Original carefully researched traditional museum natural-history reconstruction illustration for children, precise fine ink with quiet warm sepia watercolor on pale warm ivory paper, landscape 3:2 (1536 × 1024), ample neutral margins, watercolor paper visible, subtle natural colors, no labels, words, numbers, marks, border, logo, arrow or watermark. This is explicitly an artistic reconstruction, no fabricated photographic fossils. Draw biologically restrained naturalistic anatomy, avoid exaggerated fantasy shapes. Steller's sea cow Hydrodamalis gigas, extinct Commander Islands marine sirenian. Draw exactly one anatomically credible complete swimming adult viewed from above-side at mild oblique angle, moving left in shallow cold North Pacific kelp forest. Overall very robust barrel-shaped spindle body tapering gradually along rear trunk, very small round head with no external ears, broad short blunt and slightly downcast sea cow muzzle, tiny eye, thick dark gray-brown rough subtly wrinkled skin, only sparse fine marks. Paired short broad blunt forelimbs under the front of its body, naturally bent downward and rearward, both tucked close, no fingers, claws or rear legs. Tail ends in broad outward spreading WHALE-LIKE horizontally flattened tail fluke, two lobes with a modest visible center notch; use mild elevated view so the gently pointed paired fluke lobes can be seen fully, never vertical mermaid fish tail and never rounded manatee paddle. All silhouettes inside margin and visible, no scales, gills, blowhole, yellow fur, teeth, exaggerated dolphin mouth or tusks. A few restrained seaweed fronds nearby, no life stages or mixed species, no anatomy cutaway. Keep core outline and visible short forelimb readable against pale desaturated blue green ink-wash water. Natural history evidence reconstruction only, no reconstructed digestive or dental details.",
+      "result": "exec-ae5d8b9c-ccc2-418d-845a-7481a5ddb9e2.png"
+    }
+  ]
+}

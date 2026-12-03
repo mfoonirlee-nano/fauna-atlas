@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/woolly-rhinoceros/two-horns-and-wool.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "f1261c1b746cb6df386c5652f4a57c56cc33982cd5ead9875c474436f7e25495",
+    "bytes": 239350
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-41052849-4c9a-486e-ac1a-f7b7e9e028e0.png",
+    "sha256": "5f3033608a6addba4798bb5343975f5d99feb59ed7e360aeab9a3d80e363d0ae",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "American Museum of Natural History · Rhinocerotidae, woolly rhinoceros fur and cold-adapted morphology",
+      "url": "https://research.amnh.org/paleontology/perissodactyl/evolution/groups/rhinocerotidae"
+    },
+    {
+      "id": "R2",
+      "title": "Boeskorov et al. · Woolly rhinoceros from the lower Kolyma River, figure 3 nasal and frontal horns",
+      "url": "https://av-sher.narod.ru/Biblio/16_boescorov_woolly_rhino.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照来源正文、化石研究或历史资料，分别检查生成 PNG 与转换后的 WebP。",
+    "reviewer": "助手资料与图像对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身低头、肩颈高、身体披厚毛，头上两角与耳朵轮廓分得开。",
+      "两角沿鼻梁前后排列，前角更长，后角较短。局部画面分别保留两只角的完整轮廓。",
+      "不绘制假造的冻土标本或未经证实的铲雪行为。"
+    ],
+    "limitations": [
+      "毛被颜色、角的弧度和长度与实际个体有差异。角的扁形可查标本图或断面，本图主要呈现前后位置和长度差别。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original carefully researched traditional museum natural-history reconstruction illustration for children, precise fine ink with quiet warm sepia watercolor on pale warm ivory paper, landscape 3:2 (1536 × 1024), ample neutral margins, watercolor paper visible, subtle natural colors, no labels, words, numbers, marks, border, logo, arrow or watermark. This is explicitly an artistic reconstruction, no fabricated photographic fossils. Draw biologically restrained naturalistic anatomy, avoid exaggerated fantasy shapes. One woolly rhinoceros Coelodonta antiquitatis in clean full-body side profile, walking left in sparse cold dry steppe on pale ivory. Short massive legs with 3-toed rhino feet where visible, rounded stocky torso, robust raised shoulder and low bowed elongated woolly muzzle, small furry ears, short tail, layered shaggy red-brown coat. EXACTLY two complete horns in tandem along the midline, rising from the bridge of the upper muzzle and forehead: much longer front nasal horn flattened side-to-side, long narrow blade gently sweeps up and back toward the animal's head, worn blunted tip; much shorter but clear blunt rear horn, somewhat upward-pointed. Do not draw elephant tusks, bison horns, a third horn, heavy hanging mane or fur obscuring the nose. A separate large softly edged ivory oval inset on right shows ONLY the two separate horn shapes as a simple anatomical comparison, each attached to the side profile of the top of the same furry head and muzzle, large curved first and smaller second, no detached floating elements, no raw fossil tactility. Keep the outlines and complete horns easy to compare. Background a hint of grass and wind-softened low snowy slope. Warm gray-brown tones; ear and face anatomy consistent with compact woolly rhinoceros.",
+  "revisions": []
+}

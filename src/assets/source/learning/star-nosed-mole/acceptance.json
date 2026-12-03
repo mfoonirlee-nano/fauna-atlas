@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/star-nosed-mole/broad-digging-foot.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 264894,
+    "sha256": "3f0a426051bce01b561b7e590c9d9133d7a3189b0acb59d11675ecd2191bca73"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-601a4b74-0f9f-440a-ac45-c084ee07ad0f.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6d3bd09df2ddebdf411406534a4669abb9bb51e4a2731031f567d9ae263284be",
+    "retention": "验收后删除临时转换副本，生成原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "title": "Animal Diversity Web — Condylura cristata external forelimbs and star",
+      "url": "https://animaldiversity.org/accounts/Condylura_cristata/"
+    },
+    {
+      "title": "Grand、Gould 与 Montali — 星鼻鼹鼻端构造",
+      "url": "https://doi.org/10.2307/1382980"
+    }
+  ],
+  "review": {
+    "method": "对照所列参考并分别目视检查原始 PNG 与解码后的 WebP。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "一只宽前脚位于前景，张开的脚趾和末端的爪完整可见。",
+      "斜侧视角下，鼻尖触条部分重叠，前足与鼻端没有混为一处。"
+    ],
+    "limitations": [
+      "仅供观察前脚的宽度和爪的位置。观察完整鼻端时用正文链接的鼻星近景。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate for a children's animal encyclopedia. Landscape 3:2 1536x1024. Restrained natural watercolor and fine scientific graphite/ink on pale warm ivory paper, subtle paper texture, uncluttered visual hierarchy. No lettering, typography, numbers, arrows, labels, watermark, or border. Species Condylura cristata star-nosed mole. A portrait of an adult from a low three-quarter side view on wet soft ground. Teaching focus is a single broad front digging foot in sharp foreground, pink flattened manus splayed out from shoulder under dark fur, five distinct claw-tipped digits and absolutely no sixth digit; the other forepaw is naturally partly obscured. Show the mammal's low tubular silhouette, small eyes, dense black-brown plush fur and head with recognizable small pink nasal star of slender staggered rays on both sides, not a flower on the forehead. The nasal star is foreshortened, not separated or drawn as a diagram; any invisible rays naturally overlap, no exaggerated counts or protruding ear flaps. Realistic damp riverbank textures very subtle beneath feet, no cutaway, no soil mound obscuring the visible forepaw, no other animals.",
+  "revisions": []
+}

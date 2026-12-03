@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/red-eyed-tree-frog.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -428,7 +429,9 @@ const profile = {
         },
       ],
     },
+    learning: learningProfile,
     sources: [
+      ...learningSources,
       ...RED_EYED_TREE_FROG_SOURCES,
       {
         title: 'GBIF: Agalychnis callidryas (Cope, 1862) nomenclatural record',
@@ -439,7 +442,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: RED_EYED_TREE_FROG_CONTENT_DATE,
-    updatedAt: RED_EYED_TREE_FROG_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

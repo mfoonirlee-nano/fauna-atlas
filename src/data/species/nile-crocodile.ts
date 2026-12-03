@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/nile-crocodile.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const NILE_CROCODILE_SOURCE_DATE = '2026-08-27' as const;
@@ -375,6 +376,7 @@ const profile = {
     },
     sources: [
       ...NILE_CROCODILE_SOURCES,
+      ...learningSources,
       {
         title: 'GBIF: Crocodylus niloticus Laurenti, 1768 nomenclatural record',
         url: 'https://www.gbif.org/species/2441341',
@@ -382,9 +384,10 @@ const profile = {
         accessedAt: '2026-10-11',
       },
     ],
+    learning: learningProfile,
     featured: true,
     publishedAt: NILE_CROCODILE_CONTENT_DATE,
-    updatedAt: NILE_CROCODILE_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

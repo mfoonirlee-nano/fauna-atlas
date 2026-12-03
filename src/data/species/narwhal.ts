@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/narwhal.js';
+
 const profile = {
   "id": "narwhal",
   "slug": "narwhal",
+  learning: learningProfile,
   "names": {
     "zh": "独角鲸",
     "en": "Narwhal"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN；等级来源与适用范围见来源记录"
+    "assessedYear": 2017,
+    "assessor": "IUCN 于 2017 年完成并公布全球评估。各地种群另有评估和调查。"
   },
   "distribution": {
     "realms": [
@@ -242,6 +246,24 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List — Monodon monoceros 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2017-3.RLTS.T13704A50367651.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: '加拿大 COSEWIC — 独角鲸形态与长牙',
+      url: 'https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/narwhal/chapter-3.html',
+      kind: 'general',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Koblitz 等 — 独角鲸的回声定位记录',
+      url: 'https://doi.org/10.1371/journal.pone.0162069',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "ASM Mammal Diversity Database — 分类与名称",
       "url": "https://www.mammaldiversity.org/taxon/1006445/",
       "kind": "taxonomy",
@@ -254,12 +276,6 @@ const profile = {
       "accessedAt": "2026-09-13"
     },
     {
-      "title": "IUCN — 全球保护等级（ASM MDD 转引）",
-      "url": "https://www.mammaldiversity.org/taxon/1006445/",
-      "kind": "conservation",
-      "accessedAt": "2026-09-13"
-    },
-    {
       title: 'GBIF：Monodon monoceros 的命名作者与年份',
       url: 'https://www.gbif.org/species/5220008',
       kind: 'taxonomy',
@@ -268,7 +284,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-13",
-  "updatedAt": "2026-09-13"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

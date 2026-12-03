@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/yangtze-finless-porpoise/finless-back-and-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a66ca05f7738c37c7d9f649308bbc61119dbcd07a9f48a30dcaeff37941c40e7",
+    "bytes": 44508
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-6e5cd6bc-63d1-4151-9eba-e4eb76ebf735.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "926fa75dc246861b63818d8d66c4c4ed28aad574a41b2c30cf456c64d3908aba",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "YP1",
+      "title": "Gao & Zhou 1995 — Geographic variation of external measurements and three finless porpoise subspecies",
+      "url": "https://www.mammal.cn/CN/Y1995/V15/I2/81"
+    },
+    {
+      "id": "YP2",
+      "title": "Jefferson 2002 — Preliminary Analysis of Geographic Variation in Finless Porpoise Cranial Morphometrics",
+      "url": "https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/10/2020/12/s10rbz003-014.pdf"
+    },
+    {
+      "id": "YP3",
+      "title": "IUCN Red List — Yangtze Finless Porpoise, assessed 2012",
+      "url": "https://doi.org/10.2305/IUCN.UK.2013-1.RLTS.T43205774A45893487.en"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "圆钝前额没有细长的吻，背线上仅有一条窄而低的微凸背脊，没有突出的三角形背鳍。",
+      "斜上视角可见水平尾部的两片尾叶，以及左右各一只胸鳍。"
+    ],
+    "limitations": [
+      "图只呈现外部形状，不能从绘制的背脊突点判断年龄、种群或数量。",
+      "尾叶使用斜视投影，图示不提供体长和各部位相对比例的测量依据。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-0ac7b897-adb8-4c8c-b1d6-1f58535b5f07.png",
+      "sha256": "23eedd3c0dbb4f7673ca6803861af32ce52e158871d9e4f88740fdf76c5bf79e",
+      "decision": "replaced",
+      "reason": "首稿背脊突点过大，尾叶角度近似于鱼类垂直尾，调整上方视角与背脊。",
+      "prompt": "One 1536×1024 landscape 3:2 natural-history educational watercolor plate for children on warm ivory paper, fine scientific ink contour, limited blue-gray neutral watercolor, no two-panel clutter or labels. Depict one complete adult Yangtze finless porpoise (freshwater population/subspecies Neophocaena asiaeorientalis asiaeorientalis) in natural horizontal swimming posture, head left, tail right. Show a short low rounded head with no elongated dolphin rostrum, subtle small eye, softly smiling only natural level mouth line, sleek compact slate-gray marine-mammal trunk, small pointed paired flippers, and horizontal two-lobed fluke readable in oblique perspective. MOST IMPORTANT: smooth rounded back has no projecting dorsal fin. A very LOW narrow raised strip with tiny rounded bumps lies along the center of the back and is only barely raised. View from slightly above in three-quarter side angle so the subtle ridge is legible as a small ridge but the silhouette stays rounded; never put a tall fin, sharp serration, teeth, armored scales, or exaggerated dorsal bumps. Use a very restrained pale yellow-brown freshwater watercolor wash behind the porpoise, fading out to warm blank ivory paper. Subject is full body in ample margins. No boat, vegetation, captive setting, frame border, bold neon, text, arrows, numbers, logos, signature, underwater photo mimicry, other animals or humans."
+    },
+    {
+      "generatorFilename": "exec-d8deeff5-c631-4be2-9951-b95d9505fa58.png",
+      "sha256": "3be2cd39f86a6286ac2bf01a5073408eb2293b7cf3d7be74111d3c1f49ee9bf1",
+      "decision": "replaced",
+      "reason": "第二稿的背脊和尾叶可辨，胸部多画一片桨形轮廓，需修正。",
+      "prompt": "Refine this warm-ivory natural history teaching painting of a single adult freshwater Yangtze finless porpoise. Maintain gray color, rounded beakless head, broad smooth body and frontal pectoral flippers. Zoom out to leave 8% clean paper at left and right. Shift camera to a higher three-quarter top-and-side angle, looking clearly down at its back. The tail is a single typically cetacean HORIZONTAL flat two-sided fluke, view it FROM ABOVE: both flattened left and right lobes in the same plane with an obvious central notch along their trailing edge. Do not orient the upper visible lobe like a shark tail fin. The dorsal ridge is a narrow low uninterrupted line of many tiny shallow even tubercles, essentially flush in silhouette along the middle of the back; remove the three oversized blister-like bumps. The smooth back has NO dorsal fin or triangular hump. Keep a diffuse barely visible warm-gray water wash and much blank warm ivory paper; no labels, logos, words, arrows, border or figures. One intact porpoise in a scientifically calm hovering swimmer pose, strongly recognizable by its round snout and unbroken smooth back."
+    }
+  ],
+  "prompt": "Local correction to the supplied scientific watercolor of the Yangtze finless porpoise. Keep its paper, body silhouette, rounded head, eye, subtle narrow low back ridge, and the two normal lateral tail lobes EXACTLY as in the painting. Keep the prominent near-side pectoral flipper below and behind the eye, and keep the small far-side pectoral flipper visible above and behind the head. ERASE ONLY the third undesired small extra gray paddle directly underneath the cheek and just to the left of the large foreground flipper. The paper under the cheek where that small extra flipper was should be the same plain blank warm ivory watercolor paper as around it. Give the animal exactly two pectoral flippers and no dorsal fin. The top left small silhouette is the other pectoral flipper on the far side seen from above behind the head. Do not edit the tail, other flippers, shading, body, ridge, background, camera or general composition. Landscape 3:2; same visual style and intact margins. No text, no labels, no symbols."
+}

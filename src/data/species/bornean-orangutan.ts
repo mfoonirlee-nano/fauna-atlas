@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/bornean-orangutan.js';
+
 const profile = {
   "id": "bornean-orangutan",
   "slug": "bornean-orangutan",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Critically Endangered"
     },
     "trend": "unknown",
-    "assessor": "IUCN；等级来源与适用范围见来源记录"
+    "assessedYear": 2016,
+    "assessor": "IUCN 全球评估于 2016 年完成，2024 年发布修订版。"
   },
   "distribution": {
     "realms": [
@@ -94,6 +97,7 @@ const profile = {
   ],
   "summary": "婆罗洲猩猩用长臂和能抓握的脚趾在树上活动，寻找果实并搭建枝叶巢。它们身披红褐色长毛，部分成年雄性长有宽大的颊垫。",
   "description": '婆罗洲猩猩的雌性没有成年雄性那样宽大的颊垫，部分成年雄性也尚未发育出颊垫。幼仔长期依靠母亲，跟随她学习寻找食物、抓握树枝和搭建休息巢。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'arms',
@@ -259,21 +263,27 @@ const profile = {
       "accessedAt": "2026-09-14"
     },
     {
-      "title": "ASM MDD 转引 IUCN：极危等级",
-      "url": "https://www.mammaldiversity.org/taxon/1000722/",
-      "kind": "conservation",
-      "accessedAt": "2026-09-14"
-    },
-    {
       title: 'GBIF：Pongo pygmaeus 的命名作者与年份',
       url: 'https://www.gbif.org/species/5219532',
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2024: Pongo pygmaeus (amended global assessment)',
+      url: 'https://doi.org/10.2305/IUCN.UK.2024-1.RLTS.T17975A259043172.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Tarszisz et al. 2018: An ecophysiologically informed model of seed dispersal by orangutans',
+      url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6007347/',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

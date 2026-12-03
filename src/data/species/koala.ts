@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/koala.js';
+
 const profile = {
   "id": "species-phascolarctos-cinereus",
   "slug": "koala",
@@ -102,6 +104,7 @@ const profile = {
   ],
   "summary": "考拉用手脚抓住树皮，在树上吃叶子、休息。它是有袋类哺乳动物，幼仔先在母亲的育儿袋中成长。",
   "description": '考拉有灰色厚毛、浅色胸部、圆圆的毛耳朵和黑色鼻子。弯曲的爪帮助它抓住树皮，树杈支撑着它休息时的身体。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'grip',
@@ -276,7 +279,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

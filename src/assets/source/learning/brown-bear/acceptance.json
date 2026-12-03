@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/brown-bear/shoulder-hump-and-foreclaws.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "94955a8bb90b2098b2babf362b688d6a2118f3ef9890ad4b6fc15a5d00a18313",
+    "bytes": 232788
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-aa1378dd-28cb-4944-b196-e55b90a9886e.png",
+    "sha256": "f8b464daae0c3ce80249d4b77f9e0cc6107706cf9059350bf5b64bee6467f6b8",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "U.S. National Park Service: Brown Bears",
+      "url": "https://www.nps.gov/subjects/bears/brown-bears.htm"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "侧面肩部隆起，后背轮廓明显较低。",
+      "短圆耳、前掌外露长爪和厚实前肢清楚可辨。"
+    ],
+    "limitations": [
+      "画面用于辨认外形与爪，脚趾互有遮挡。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate animal natural-history teaching illustration for a children's encyclopedia. 1536×1024 wide 3:2 landscape, very pale warm ivory paper, fine pen and graphite with restrained layered watercolor, realistic proportions and subtle natural ground only. Animal isolated, with an ample 8% blank safety margin around relevant features where possible. No letters, labels, arrows, inset, border, brand, decorative vignette or other animals. A single adult brown bear Ursus arctos walking in a natural side-front 3/4 view, slightly leftward on sparse gravel near a northern forest creek (no flowing creek needed, very quiet faint ground). Obvious high thick muscular hump directly over shoulder, descending to substantially flatter hindquarters, realistically large broad head with short ROUND furry ears and mildly concave/ dished profile that is often visible in a brown bear. Long visible dull tan moderately curved claws at one broad planted forepaw, natural foot foreshortening, no toe count diagram. Thick grizzled russet-brown fur partly lighter at shoulders, short tail scarcely visible, can see one body exactly four legs naturally distributed, no extra limb. Emphasize silhouette of shoulder and forepaw; leave margin over complete back. Avoid black-bear narrow convex face and overlarge ears, no teeth or claws used against anything.",
+  "revisions": []
+}

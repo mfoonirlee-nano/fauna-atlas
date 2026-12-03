@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/sea-lamprey.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const SEA_LAMPREY_SOURCE_DATE = '2026-08-27' as const;
@@ -244,6 +245,7 @@ const profile = {
       '一种跨越淡水与海洋的无颌脊椎动物，幼体埋沙滤食，变态后以齿盘附着鱼类；原生河流保护它，上游五大湖则持续控制它。',
     description:
       '海七鳃鳗没有上下颌、鳞片和成对鳍，圆形口盘、角质齿、锉状舌与每侧七个鳃孔构成成体外形。幼体在淡水软底中埋栖滤食数年，变态后进入海洋或大湖寄生摄食，随后停止进食并溯河完成一次繁殖。迁徙个体利用幼体气味寻找适生河流，通常没有鲑鱼式出生河归巢。IUCN 2022 年全球评估为无危、趋势稳定，OSPAR 和 HELCOM 仍记录欧洲区域衰退。大西洋原生种群需要河流连通和生境保护；Lake Erie、Michigan、Huron 与 Superior 的外来种群接受美加联合控制，Lake Ontario 等湖泊的起源不能写成定论。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'jawless-vertebrate',
@@ -421,7 +423,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: SEA_LAMPREY_CONTENT_DATE,
-    updatedAt: SEA_LAMPREY_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

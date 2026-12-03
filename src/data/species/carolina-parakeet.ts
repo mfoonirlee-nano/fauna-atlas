@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/carolina-parakeet.js';
 
 const profile = {
   "id": "carolina-parakeet",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Carolina Parakeet"
   },
   "scientificName": "Conuropsis carolinensis",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -240,7 +242,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

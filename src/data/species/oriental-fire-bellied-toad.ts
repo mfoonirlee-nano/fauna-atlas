@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/oriental-fire-bellied-toad.js';
 
 const profile = {
     "id": "oriental-fire-bellied-toad",
@@ -11,7 +12,7 @@ const profile = {
     "scientificName": "Bombina orientalis",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -46,7 +47,8 @@ const profile = {
         "en": "Least Concern"
       },
       "trend": "unknown",
-      "assessor": "IUCN Red List（Seneca Park Zoo 引用记录）"
+      "assessedYear": 2019,
+      "assessor": "IUCN 全球评估于 2019-06-20 完成，2020 年发布。"
     },
     "distribution": {
       "realms": [
@@ -137,7 +139,7 @@ const profile = {
         key: 'conservation',
         label: '留下湿地',
         title: '池塘和周边林地一起保护',
-        body: '本种的全球 IUCN 状态为无危。局部湿地退化、水体污染和捕捉仍会影响种群，保留繁殖水体及相连的湿润岸带有助于它完成生活史。',
+        body: 'IUCN 于 2019 年完成全球评估，2020 年发布，等级为无危。局部湿地退化、水体污染和捕捉仍会影响种群，保留繁殖水体及相连的湿润岸带有助于它完成生活史。',
       },
       {
         key: 'discovery-naming',
@@ -173,7 +175,9 @@ const profile = {
         "value": "林地池塘与溪流边缘"
       }
     ],
+    learning: learningProfile,
     "sources": [
+      ...learningSources,
       {
         "title": "ADW — 东方铃蟾生活史",
         "url": "https://animaldiversity.org/accounts/Bombina_orientalis/",

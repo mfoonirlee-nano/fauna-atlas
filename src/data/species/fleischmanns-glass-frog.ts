@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/fleischmanns-glass-frog.js';
 
 const profile = {
   "id": "fleischmanns-glass-frog",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 LC（无危）；独立评估日期与种群趋势尚未确认。'
+    "assessedYear": 2019,
+    "assessor": 'IUCN 2019-09-04 完成全球评估，2020 年发布。该评估采用拆分前较宽的分类口径。'
   },
   "distribution": {
     "realms": [
@@ -228,7 +230,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "美国自然历史博物馆 ASW：接受学名和拆分后的分布",
       "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Centrolenidae/Hyalinobatrachinae/Hyalinobatrachium/Hyalinobatrachium-fleischmanni",
@@ -256,7 +260,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-21",
-  "updatedAt": "2026-09-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

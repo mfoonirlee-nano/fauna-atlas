@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/quokka/short-tail-and-hind-feet.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ac403563f6d0d422abcc33b779111db225485db320d1a8350dd3e8afaf4b6816",
+    "bytes": 219152
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-d1a73728-c0f5-4d3e-85dd-b6d0587214fa.png",
+    "sha256": "a8dfe27bdd34766eeed064bba701236ab2a107bd7fdd8998db080346aba82c51",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Australian Museum: Quokka",
+      "url": "https://australian.museum/learn/animals/mammals/quokka/"
+    },
+    {
+      "id": "P2",
+      "title": "Perth Zoo: Quokka",
+      "url": "https://perthzoo.wa.gov.au/data/animals/quokka"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "短圆的耳廓、灰褐色被毛、敦实躯干可见。",
+      "较小的前脚、较长的后脚和末端收细的尾巴轮廓可辨。"
+    ],
+    "limitations": [
+      "足趾部分落在毛和身体之后，不能用于数足趾。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate animal natural-history teaching illustration for a children's encyclopedia. 1536×1024 wide 3:2 landscape, very pale warm ivory paper, fine pen and graphite with restrained layered watercolor, realistic proportions and subtle natural ground only. Animal isolated, with an ample 8% blank safety margin around relevant features where possible. No letters, labels, arrows, inset, border, brand, decorative vignette or other animals. One adult quokka Setonix brachyurus, Australian small stocky brown-gray macropod, natural side-front 3/4 full-body resting on forelimbs and significantly larger and longer hind feet, soft rounded ears, small head with a tapered short muzzle, wide round body, tail narrow, gently tapering, brown sparsely furred tail in open profile curving on ground naturally behind, no giant kangaroo tail. Four limbs anatomically plausible, forepaws small and bent, feet bare toes unobtrusive and partly under fur, no need to expose or count digits. Natural neutral mouth, no human grin or smile, no friendly anthropomorphic posed selfie, no visible pouch or extra animal. Few subtle brown heath twigs at end of ground, no dry desert background. Teaching focus body comparison forelimbs/hind feet and relatively short slim tail.",
+  "revisions": []
+}

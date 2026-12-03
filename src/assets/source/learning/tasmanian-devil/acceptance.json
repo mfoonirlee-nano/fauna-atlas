@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/tasmanian-devil/broad-head-and-white-chest-mark.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6db8a72625673eacadf026ab298cdf86e8c4b12224a85ba40e43485aedb58906",
+    "bytes": 196634
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-9c46b200-a2f0-4552-b558-8d0779ad0d5e.png",
+    "sha256": "66c31ee95e0390bd89b8c2afdc4e422ae4359ff4439be43dd1b50d74ddae9dc4",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Parks & Wildlife Service Tasmania: Tasmanian Devil",
+      "url": "https://parks.tas.gov.au/discovery-and-learning/wildlife/tasmanian-devil"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "粗黑毛、较宽的头部、短圆耳与浅胸斑均能辨认。",
+      "四肢承托轮廓低而敦实的身体，尾巴从后方伸出。"
+    ],
+    "limitations": [
+      "浅斑样式可随个体变化，画面只展示一只示意个体。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate animal natural-history teaching illustration for a children's encyclopedia. 1536×1024 wide 3:2 landscape, very pale warm ivory paper, fine pen and graphite with restrained layered watercolor, realistic proportions and subtle natural ground only. Animal isolated, with an ample 8% blank safety margin around relevant features where possible. No letters, labels, arrows, inset, border, brand, decorative vignette or other animals. Exactly one adult Tasmanian devil Sarcophilus harrisii, real short stocky muscular marsupial carnivore, standing on faint dry leaf ground low three-quarter frontage facing gently left, body framed with margin. Short broad blackish head with strong cheek muscles and blunt muzzle, closed mouth, small round-tipped relatively bare ears with soft warm pinkish edging, coarse black coat with a short irregular whitish chest marking clearly visible from diagonal front, no two-tone skunk broad dorsal stripes. Reasonably short legs with correct foot shape, modest tapering tail thick at base rests behind, not a rat or black bear. No prey bones, blood, open mouth, depicted disease, visible aggression, fangs or anthropomorphism. Focus visible broad head and the white patch on dark chest, simple dried eucalyptus leaf litter.",
+  "revisions": []
+}

@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/luna-moth.js';
+
 const profile = {
   "id": "luna-moth",
   "slug": "luna-moth",
@@ -79,6 +81,7 @@ const profile = {
   ],
   "summary": '月蛾在北美落叶林生活，绿色后翅各有一条长尾；幼虫吃树叶，成蛾不进食。',
   "description": '月蛾原生于加拿大南部和美国东部的林地。成蛾翅膀绿色，前后翅都有眼斑，两片后翅各有一条细长尾状延伸。雄蛾的羽状触角比雌蛾宽，能感受雌蛾释放的气味信号。成蛾多在夜间活动，口器退化，不再进食。绿色幼虫吃寄主树叶，成熟后吐丝结茧，在茧内化蛹；不同地区利用的寄主有差别。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -239,11 +242,17 @@ const profile = {
       "url": "https://www.butterfliesandmoths.org/species/Actias-luna",
       "kind": "general",
       "accessedAt": "2026-10-07"
+    },
+    {
+      "title": "PNAS — 月蛾后翅长尾干扰大棕蝠捕食的实验",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4352808/",
+      "kind": "ecology",
+      "accessedAt": "2026-12-03"
     }
   ],
   "featured": true,
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-10-07"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

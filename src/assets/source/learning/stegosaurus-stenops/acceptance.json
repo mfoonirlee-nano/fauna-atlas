@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/stegosaurus-stenops/back-plates-and-tail-spikes.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "dae845a66dd88c1056c45adf1c4edacd9cb05014a25563c4e3eb45056fc66776",
+    "bytes": 167644
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f74c3f2e-9f5c-4038-a64e-da2fb1c63818.png",
+    "sha256": "0c256999c6f55e54b782b1cc3d8eaf9f2af0e0a5e12f229faf0e6f3037792a7a",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "Natural History Museum · Stegosaurus brought to life",
+      "url": "https://www.nhm.ac.uk/discover/stegosaurus-brought-to-life.html"
+    },
+    {
+      "id": "S2",
+      "title": "Maidment et al. · Postcranial skeleton of the exceptionally complete Stegosaurus stenops specimen",
+      "url": "https://doi.org/10.1371/journal.pone.0138352"
+    }
+  ],
+  "review": {
+    "method": "对照来源正文、化石研究或历史资料，分别检查生成 PNG 与转换后的 WebP。",
+    "reviewer": "助手资料与图像对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身图头小而低，前肢明显比后肢短。背板宽、较扁，沿背部交错向后延伸。",
+      "放大检查尾部四个分开的长刺轮廓，均在尾巴末段。长刺与宽扁骨板容易区分。",
+      "尾端、头和可见的足均未截断，画面中只有一种动物。"
+    ],
+    "limitations": [
+      "侧视投影不用于比较每根刺的空间方向，也不用于数全身骨板。皮肤色调、姿态和板的部分轮廓含复原选择。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original carefully researched traditional museum natural-history reconstruction illustration for children, precise fine ink with quiet warm sepia watercolor on pale warm ivory paper, landscape 3:2 (1536 × 1024), ample neutral margins, watercolor paper visible, subtle natural colors, no labels, words, numbers, marks, border, logo, arrow or watermark. This is explicitly an artistic reconstruction, no fabricated photographic fossils. Draw biologically restrained naturalistic anatomy, avoid exaggerated fantasy shapes. Stegosaurus stenops, the species represented by Sophie at London's Natural History Museum. Draw a single full-body specimen in a natural standing side profile facing left, with a very small, narrow low head and slim short front limbs, taller robust hindlimbs and high hip, arching broad trunk, long tapering tail carried clear of the ground. Two offset rows of erect thin broad pentagonal to round-tipped bony plates just to either side of the spine from neck to base of tail; depict the staggered pattern, moderate main plates larger above hips, very small at neck and gradually smaller toward the tail, plates have broad anchored bases, NO long narrow spikes on back or spines on legs. Near the tail tip ONLY, show the complete four narrow pointed spikes in two opposed pairs pointing outward and somewhat backward, with a slightly above-facing tail end angle that distinguishes four spikes without multiplying them. Tail end, head and feet fully inside the crop, leave a clear silhouette and ivory space above. Forest floor just a few subtle dried fern leaves. Colors muted ochre and gray-green, no speculative colored markings. Illustrate positions of plates and tail spikes rather than measuring plate counts.",
+  "revisions": []
+}

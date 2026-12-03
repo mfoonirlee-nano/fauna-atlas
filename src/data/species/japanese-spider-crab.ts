@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/japanese-spider-crab.js';
+
 const profile = {
   "id": "japanese-spider-crab",
   "slug": "japanese-spider-crab",
@@ -81,6 +83,7 @@ const profile = {
   ],
   "summary": '甘氏巨螯蟹在日本附近海底用螯拾取食物，八条细长步足支撑身体。关节帮助长腿越过不平海底。',
   "description": '甘氏巨螯蟹在日本附近较深的沙泥和岩石海底生活，用一对螯拾取食物和动物残骸。八条细长步足支撑身体，各段关节弯曲时能越过不平海底。粗糙背甲上有突起，眼睛长在短柄上。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -249,7 +252,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-23",
-  "updatedAt": "2026-09-23"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

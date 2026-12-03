@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/zebra-shark.js';
+
 const profile = {
   "id": "zebra-shark",
   "slug": "zebra-shark",
+  learning: learningProfile,
   "names": {
     "zh": "豹纹鲨",
     "en": "Zebra Shark"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": "依据所列来源中的全球等级；未单独核实评估日期"
+    "assessedYear": 2023,
+    "assessor": "IUCN 于 2023 年完成全球评估，2024 年发布。"
   },
   "distribution": {
     "realms": [
@@ -230,6 +234,12 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Stegostoma tigrinum 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2024-1.RLTS.T41878A124425292.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "Florida Museum：现行学名",
       "url": "https://www.floridamuseum.ufl.edu/science/scientists-look-to-shark-dna-for-the-genetic-signature-of-time/",
       "kind": "taxonomy",
@@ -250,7 +260,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

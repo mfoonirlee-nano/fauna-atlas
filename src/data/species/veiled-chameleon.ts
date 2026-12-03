@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/veiled-chameleon.js';
 
 const profile = {
     "id": "veiled-chameleon",
@@ -11,7 +12,7 @@ const profile = {
     "scientificName": "Chamaeleo calyptratus",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -176,7 +177,9 @@ const profile = {
         "note": "包含尾部，非成年平均值"
       }
     ],
+    learning: learningProfile,
     "sources": [
+      ...learningSources,
       {
         "title": "ADW — 高冠变色龙",
         "url": "https://animaldiversity.org/accounts/Chamaeleo_calyptratus/",

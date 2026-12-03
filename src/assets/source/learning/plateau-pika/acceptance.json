@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/plateau-pika/round-ears-dark-lips.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "8a6461104238d70de53e760a1dc043bc149f44edc08f43c883c09111f1be6bfe",
+    "bytes": 184646
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e6b0f254-699b-4cfa-b4bd-9423e3db71b0.png",
+    "sha256": "3dd4d73725108224c18d3a5ca8942e3f5f1289d56637bbf3aa734c9b75e7d838",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Handbook of the Mammals of the World — Plateau Pika, descriptive notes",
+      "url": "https://doi.org/10.5281/zenodo.6617943"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "轮廓圆实，尾巴没有伸出，背毛为浅棕褐，腹面较淡。",
+      "两只耳朵短而圆，近侧耳缘细毛较浅，圆框显示耳廓。",
+      "鼻尖和唇缘的深色与周围浅色被毛可分辨。"
+    ],
+    "limitations": [
+      "局部框只用来观察耳廓颜色和形状，未按统一比例绘制。毛色、角度和季节都会影响辨认。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original realistic natural history educational plate of exactly one Plateau pika Ochotona curzoniae, landscape 3:2 1536×1024, warm pale ivory paper, delicate pencil and ink watercolor with truthful ochre and gray tones. Clear one whole adult on a small pale patch of very short alpine meadow plants near a tiny hint of exposed soil, generous blank margin, no lettering, scale bars, logo, tags, border or other animals. View the whole pika at a low slightly angled side profile with head turned a little toward viewer so nose, lip and both ears can be seen. Think compact rabbit relative: short rounded body crouched on all fours, muted pale sandy-ocher brown on top, yellowish gray belly, compact head and short blunt muzzle, deep dark eyes and long fine natural whiskers, subtle dark gray-black skin at nose tip and around the lip margins without an oversized black moustache, front legs short and inconspicuous, soft dense fur. One pair of modest upright round soft gray ears with a fine convincingly light rim, small relative to head and rounded like shell edges, ear openings shallow warm gray; no pointed tips, no large mouse ears. Hindfeet modest slightly longer and planted in grass, no large exposed nails; tail not visibly protruding. No tail like a mouse, orange red fox colors, long rabbit ears, fancy white face, grinning expressions or anthropomorphism. Leave a quiet pale near-empty environment with short plant leaf blades, no big boulders, no hay piles, no clinical setting. A single gentle circular surface-detail inset in upper right showing contrast between an anatomically accurate round ear outline with fine pale rim and gray ear center, no labels, natural fur. Main teaching focus the distinctive short round ears and dark lip edges. The inset is secondary and must not make a second animal.",
+  "revisions": []
+}

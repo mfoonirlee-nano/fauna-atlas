@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/alligator-snapping-turtle/three-carapace-ridges.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a308397b4d4816dd5a70b9b1e14bb5cd6f13466bff55ed99c1f9ff2c3eaef377",
+    "bytes": 220504
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-4407ac06-32df-4a98-af24-e830568c4630.png",
+    "sha256": "8d42ec36c65fc5f30a5d0f238cbc5508be80b97106dd01f64c794d6e99fd3bc4",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "A1",
+      "title": "Alligator snapping turtle — U.S. Fish and Wildlife Service",
+      "url": "https://www.fws.gov/species/alligator-snapping-turtle-macrochelys-temminckii"
+    },
+    {
+      "id": "A2",
+      "title": "Macrochelys temminckii — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Macrochelys/temminckii"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "背甲前方至后方的中央隆起连续可辨。",
+      "和中央隆起平行的两列分别位于左右侧，可以分别追踪，后缘透过空白纸面可辨。"
+    ],
+    "limitations": [
+      "俯视姿势用来辨认三道背甲凸棱。壳上各片甲片的比例和轮廓为示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one original natural history teaching illustration for ages 6–12. Landscape 3:2, warm ivory subtly textured drawing paper, realistic scientific ink contours with restrained transparent watercolor, soft natural light, museum teaching plate, uncluttered composition and paper margins, no labels, text, characters, digits, logo, scale marks, arrows, border, photo styling or magnified inset. One subadult alligator snapping turtle Macrochelys temminckii in a near-symmetrical dorsal TOP view, awake but motionless, with head pointed to top left, a little dark olive tail extending at rear, and all shell in frame. Display the species’ rough dark olive brown shell as the main lesson, THREE clearly traceable longitudinal keels of raised plates, one midline and one on each side, star-shaped radiating details restrained, each row peaks subtly at individual scutes and runs front toward back, like three rows of small hills. Outside those keels are additional regular flatter scutes, and posterior margin is artfully serrated. Realistic flattened triangular oversized head with a hooked upper beak and contemporary alligator snapping turtle proportions, mouth closed and no bait scene. Rare or unnatural shell spikes, overcounted rows, repeated heads, decorative contour lines, gore and high-contrast backdrop must all be avoided. Keep the whole rear margin in frame with clear negative space."
+}

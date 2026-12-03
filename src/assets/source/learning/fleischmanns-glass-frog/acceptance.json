@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/fleischmanns-glass-frog/translucent-belly-edges.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "560b29bf95be6d077721ea1a85961648e25bc50fd3cdac9efe84985709d0c507",
+    "bytes": 133684
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-7da026ec-0ee8-4903-aea7-d8cd08e1038b.png",
+    "sha256": "f576465e349976adb124575df36364db160af1d426ec1d8a1ce138655bbc7401",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Mendoza-Henao et al. — The identity of the glassfrog Hyalinobatrachium fleischmanni",
+      "url": "https://www.joetownsendlab.org/uploads/2/0/1/8/20180767/2020_mendozaetal_fleischmanni-revision_final.pdf"
+    },
+    {
+      "id": "REF2",
+      "title": "Hyalinobatrachium fleischmanni — Amphibian Species of the World",
+      "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Centrolenidae/Hyalinobatrachinae/Hyalinobatrachium/Hyalinobatrachium-fleischmanni"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "从腹面角度能区分较透明的淡绿边缘和浅白色的中心区域。",
+      "前趾与叶缘接触，腹部保持完整，组织层没有被画成剖开。"
+    ],
+    "limitations": [
+      "光线与肤色仅示意透明程度的差别；画面省略器官细节及未露出的后趾。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 museum natural-history teaching illustration for children aged 6–12, warm ivory delicately textured paper, realistic fine ink contours and restrained traditional watercolor washes, soft non-directional light, clear negative space, no text or letters, numbers, diagram labels, legend, border, scale bar, logo, vignette frame, extra specimens or photographic effects. Anatomical close study of single adult Fleischmann’s glass frog Hyalinobatrachium fleischmanni in natural clinging pose, seen from underneath on a thin plain green leaf edge, relatively small pale yellow-green translucent margins under lower belly and the upper inner thighs; pale white opaque patch across much of central chest and abdominal lining, natural tiny folds and skin integrity. Keep all skin intact, no red heart, no visible exposed blood, ribs or other cutaway organs, no transparency through the ENTIRE body or solid glass effects. Short rounded snout at upper left, ventral third of head and narrow outline of eye where naturally visible, delicate translucent toe discs modestly shown, some toes hidden by leaf, natural pale muted colors and uncomplicated outline. The one focus is pale translucent skin near edges versus softly opaque center, not an organ diagram. No glass plate, no second view, no human handling, no lab props."
+}

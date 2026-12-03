@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/greater-flamingo/downturned-bill.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "476c7e0475fa813c05bdd93bc13c088e2594e75e3e544b96fe83e98f3afd1c8e",
+    "bytes": 46686
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-9e0620ab-842c-463f-bd19-33c85a3e0c20.png",
+    "sha256": "18b1e1b3146c2f145aedb7a876f426cecf47051c994c05a768160c42427f5b09",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "法国国家自然历史博物馆：大红鹳",
+      "url": "https://www.mnhn.fr/en/the-greater-flamingo"
+    },
+    {
+      "id": "R2",
+      "title": "WWF：大红鹳的形态识别",
+      "url": "https://wwfes.awsassets.panda.org/downloads/guia_biodiversidad_ingles_1.pdf#page=11"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身可见浅粉白色羽毛、淡粉色长腿、脚趾间的蹼和背后未展开的翅。",
+      "头部放大和全身图的喙都在中段向下折弯，喙基浅粉、尖端为黑色。"
+    ],
+    "limitations": [
+      "只用于成鸟外形，头部不按比例。喙闭合，图无法展示喙内薄片或过滤的水流。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-history museum teaching illustration for ages 6–12, exactly 1536×1024 or equivalent landscape 3:2. Realistic restrained watercolor wash and precise fine pencil/ink on clean warm ivory paper. Plain ivory background and broad clear blank margins at all edges, even feather tips. Composition should be legible at thumbnail reading size. Show only the listed views, without overlays. Absolutely no text, lettering, punctuation, labels, arrows, diagrams with marks, scales, frames or watermark. Phoenicopterus roseus, adult greater flamingo, specifically NOT American flamingo or Chilean flamingo. On left a complete side profile adult standing on two extremely long slender rose-pink legs with webbed pink feet in mere pale watercolor of shallow water, pale whitish blush plumage with a restrained pink wash, white to very pale blush neck in a natural S curve, small pale eye. The bill is distinctly down-angled around its middle, with a pale coral-pink basal part and deep black restricted mostly to distal tip, not a mostly black bill. On right an isolated enlarged side view of head and pale upper neck, in natural upright head orientation with bill projecting horizontally at base and angling sharply downward toward black tip. Closed bills in both views. Greatly larger head detail at right but no connective mark. Keep natural flamingo eye, no design swept crest, no entire vibrant red bird. Every body and both foot tips comfortably inside the margins."
+}

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/dunkleosteus-terrelli.js';
 
 const profile = {
   "id": "dunkleosteus-terrelli",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Dunkleosteus"
   },
   "scientificName": "Dunkleosteus terrelli",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -230,7 +232,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

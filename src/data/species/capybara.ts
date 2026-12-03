@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/capybara.js';
+
 const profile = {
   "id": "species-hydrochoerus-hydrochaeris",
   "slug": "capybara",
@@ -123,6 +125,7 @@ const profile = {
   ],
   "summary": "水豚是现生体型最大的啮齿动物，会在河岸行走，也会下水游泳。它的眼睛、耳朵和鼻孔位置较高，游泳时可以露出水面。",
   "description": '水豚有粗糙的棕色毛、粗壮身体和短腿，没有明显外露的尾巴。它常结群活动，幼仔出生时已有毛、眼睛睁开，很快便能跟随母亲。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'face',
@@ -217,6 +220,12 @@ const profile = {
       "url": "https://zoo.sandiegozoo.org/animals/capybara",
       "kind": "general",
       "accessedAt": "2026-09-09"
+    },
+    {
+      "title": "IUCN Red List 2016: Hydrochoerus hydrochaeris",
+      "url": "https://doi.org/10.2305/IUCN.UK.2016-2.RLTS.T10300A22190005.en",
+      "kind": "conservation",
+      "accessedAt": "2026-12-03"
     }
   ],
   "media": {
@@ -287,7 +296,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

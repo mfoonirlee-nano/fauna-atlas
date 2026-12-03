@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/sharksucker.js';
+
 const profile = {
   "id": "sharksucker",
   "slug": "sharksucker",
+  learning: learningProfile,
   "names": {
     "zh": "印头鱼",
     "en": "Live Sharksucker"
@@ -36,13 +39,14 @@ const profile = {
   },
   "conservation": {
     "system": "IUCN Red List",
-    "code": "NE",
+    "code": "LC",
     "label": {
-      "zh": "未评估",
-      "en": "Not Evaluated"
+      "zh": "无危",
+      "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球保护评估尚未确认；NE（未评估）不等于无危。'
+    "assessedYear": 2012,
+    "assessor": "IUCN 于 2012 年完成全球评估，2015 年发布、2017 年勘误，目前标为需要更新。"
   },
   "distribution": {
     "realms": [
@@ -117,7 +121,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '观察与保护',
-      body: '全球保护评估尚未确认，NE（未评估）不等于无危。观察附着关系时不追逐海龟或大鱼，也不拉扯印头鱼。',
+      body: 'IUCN 于 2012 年完成全球评估，列为无危。评估于 2015 年发布、2017 年勘误，目前标为需要更新。观察附着关系时不追逐海龟或大鱼，也不拉扯印头鱼。',
     },
     {
       key: 'discovery-naming',
@@ -152,8 +156,8 @@ const profile = {
     {
       "key": "conservation",
       "label": "保护等级",
-      "value": "未评估",
-      "note": "采用佛罗里达博物馆的鲈形目口径，与仓库现有图谱一致。本轮未核实全球 IUCN 等级，沿用仓库 NE 缺省并注明证据缺口，不解释为无危。"
+      "value": "无危",
+      "note": "沿用佛罗里达博物馆的鲈形目分类口径。IUCN 2012 年全球评估在 2015 年发布、2017 年勘误，目前标为需要更新。"
     }
   ],
   "media": {
@@ -224,6 +228,18 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List — Echeneis naucrates 全球评估',
+      url: 'https://www.iucnredlist.org/species/190393/115317934',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Kenaley 等 — 鮣科鱼类的吸盘结构与附着',
+      url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7671162/',
+      kind: 'general',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "Florida Museum：Sharksucker",
       "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/sharksucker/",
       "kind": "general",
@@ -238,7 +254,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-23",
-  "updatedAt": "2026-09-23"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

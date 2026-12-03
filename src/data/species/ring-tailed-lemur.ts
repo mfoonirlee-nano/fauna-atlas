@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/ring-tailed-lemur.js';
+
 const profile = {
     "id": "species-lemur-catta",
     "slug": "ring-tailed-lemur",
@@ -11,7 +13,7 @@ const profile = {
     "scientificName": "Lemur catta",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -114,6 +116,7 @@ const profile = {
     ],
     "summary": "雄性环尾狐猴把腺体分泌物擦到长尾上，再朝对手挥尾。黑白相间的尾巴既能让同伴看见，也能传递气味信息。",
     "description": "灰褐色身体、白脸和眼周黑斑之外，最醒目的是长长的黑白环纹尾。它会爬树，也花很多时间在地面行走。",
+    "learning": learningProfile,
     "storySections": [
       {
         key: 'identity',

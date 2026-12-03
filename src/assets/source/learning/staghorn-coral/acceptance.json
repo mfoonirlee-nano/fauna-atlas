@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/staghorn-coral/branches-and-polyps.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6c567c486b0117d84b3667a75e23b40decfdd9254e32cf2bda6082623ae643c3",
+    "bytes": 261024
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-a6861263-4d27-44c3-b208-66bdff14fd22.png",
+    "sha256": "25075d37e663415541c7988a573de3ecfcc3cb3ef8e09900f911b04f9cd099b5",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "C1",
+      "title": "NOAA Fisheries — Staghorn Coral, appearance and polyp colony",
+      "url": "https://www.fisheries.noaa.gov/species/staghorn-coral"
+    },
+    {
+      "id": "C2",
+      "title": "NOAA Fisheries — Recovery Plan for Elkhorn and Staghorn Corals",
+      "url": "https://repository.library.noaa.gov/view/noaa/8950/noaa_8950_DS1.pdf"
+    }
+  ],
+  "review": {
+    "method": "查对所列来源并分别目视检查生成 PNG 和转换后 WebP。",
+    "reviewer": "助手进行资料与图片对照。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "珊瑚主画面显示直径较细、近圆柱形的上扬枝条，与宽扁的麋角状枝不同。",
+      "扩大的枝条上方有一个顶端杯状结构，侧面分布多个小杯，少数小杯旁可见细短触手。",
+      "淡色集中在部分枝尖，褐色活组织沿其他枝段分布。无剖切内部构造。"
+    ],
+    "limitations": [
+      "小杯、触手和枝条放大比例不一致。本图供观察结构位置，珊瑚虫数、触手数、组织大小和白化程度需要现场记录。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history science plate for children, landscape 3:2 (1536 × 1024), warm pale ivory paper, watercolor and fine ink, carefully observed anatomy, muted natural pigments, calm backdrop, generous clear margins, no lettering, numerals, titles, arrows, watermark or frame. Structures are external and panel scales differ. No photorealistic rendering. Main study on left: healthy Caribbean staghorn coral Acropora cervicornis from shallow western Atlantic reef, a compact true branching colony of tall slim smooth cylindrical tapering 3D branches, pale tawny brown with slightly paler growing tips and tiny radial surface cups, open structure resembling a stag’s antlers with tapered fingers, never elkhorn’s flat blades; growing tips pale only at the very ends, living brown tissue on branches. Subtle restrained blue-green water wash with hard marine rocky substrate, no fish or floating ornaments. Separate softly edged circular zoom on right shows one length of the same cylindrical branch with tiny crowded raised external cup-shaped corallites on the side and a few distinct delicate tiny tan live coral polyps extending short clear slender external tentacles naturally from separate side cups, some other cups retracted. Include one growing branch tip and its singular axial cup if visible, but do not invent any internal anatomy cutaway, sheetlike tissues, label lines, bright necklace beads or huge anemone tentacles. Polyps much smaller than a branch cross section; cleaner simple printed field-guide detail, underwater colors, clearly readable contrast on ivory.",
+  "revisions": []
+}

@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/golden-snub-nosed-monkey.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -220,6 +221,7 @@ const profile = {
       '川金丝猴只生活在中国中西部山地森林，鼻孔上仰、眼周蓝灰，成年雄性长有金橙色长毛。多个一雄多雌的小单元会组成更大的群体。',
     description:
       '川金丝猴的鼻梁极短，鼻孔朝前，浅蓝至紫灰色的眼周裸皮与宽阔浅色口鼻构成醒目的面部。成年雄性比雌性大，深色冠背外披金橙长毛；长尾帮助它在粗枝、林冠和地面之间保持平衡，却不能像蛛猴尾巴那样卷缠承重。猴群在四川、甘肃、秦岭和神农架三片隔离山地中生活，季节性取食叶、果、地衣、树皮和芽。全国调查记录到种群数量恢复，并给出潜在适生地估算；正式 IUCN 评估仍为濒危，区域性生境收缩、道路切割和气候变化仍会削弱彼此隔离的种群。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'face-and-coat',
@@ -374,7 +376,7 @@ const profile = {
     sources: GOLDEN_SNUB_NOSED_MONKEY_SOURCES,
     featured: true,
     publishedAt: GOLDEN_SNUB_NOSED_MONKEY_CONTENT_DATE,
-    updatedAt: GOLDEN_SNUB_NOSED_MONKEY_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

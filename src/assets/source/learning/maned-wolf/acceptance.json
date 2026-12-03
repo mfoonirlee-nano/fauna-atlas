@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/maned-wolf/long-dark-legs-and-mane.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0abbcfcc8f1d36c84fa8cb1f3e6570e4eb552d7a40b3ce07a501eefbdf082449",
+    "bytes": 126574
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-987f3d9a-ec75-4427-8ced-14a801afdb1e.png",
+    "sha256": "41319a836a26798cea5a09ce10f6ac37763b89219d8f23c81c8c61af975d093e",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Smithsonian’s National Zoo: Maned Wolf",
+      "url": "https://nationalzoo.si.edu/animals/maned-wolf"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "可辨认竖耳、红褐身躯、颈背深色鬃毛。",
+      "四条长腿的下段为深色，脚落在短草上。"
+    ],
+    "limitations": [
+      "选用矮草背景让长腿清楚可见，不能凭示意图判断腿的精确比例。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original accurate animal natural-history teaching illustration for a children's encyclopedia. 1536×1024 wide 3:2 landscape, very pale warm ivory paper, fine pen and graphite with restrained layered watercolor, realistic proportions and subtle natural ground only. Animal isolated, with an ample 8% blank safety margin around relevant features where possible. No letters, labels, arrows, inset, border, brand, decorative vignette or other animals. One true adult South American maned wolf Chrysocyon brachyurus, adult full body resting standing in profile and head in three-quarter left view. Distinct exceptionally LONG lean black-stocking legs with plausible canine joint structure, not deer hooves or kangaroo body, long triangular upright dark-tipped ears, narrow long muzzle, subdued foxlike russet orange coat, black short dorsal mane from shoulder up neck, white throat, shortish relaxed bushy tail with a small pale tip. Nearly 1/2 of shoulder height is leg, aesthetic proportion realistic. A very small quiet patch of dry tan savanna grass under feet kept low enough that feet and entire leg length visible, no acacia trees or African scene. No glow or action. Focus dark legs and mane silhouette, not gray wolf or red fox body.",
+  "revisions": []
+}

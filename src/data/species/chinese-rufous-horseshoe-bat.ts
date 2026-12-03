@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/chinese-rufous-horseshoe-bat.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const CHINESE_RUFOUS_HORSESHOE_BAT_SOURCE_DATE = '2026-08-24' as const;
@@ -102,6 +103,7 @@ const profile = {
       aliases: ['Chinese Horseshoe Bat', 'Little Nepalese Horseshoe Bat', '鲁氏菊头蝠（旧称）'],
     },
     scientificName: 'Rhinolophus sinicus',
+    learning: learningProfile,
     taxonomy: animalTaxonomy(
       taxon('Chordata', '脊索动物门'),
       taxon('Mammalia', '哺乳纲'),
@@ -360,7 +362,7 @@ const profile = {
     sources: CHINESE_RUFOUS_HORSESHOE_BAT_SOURCES,
     featured: true,
     publishedAt: CHINESE_RUFOUS_HORSESHOE_BAT_CONTENT_DATE,
-    updatedAt: CHINESE_RUFOUS_HORSESHOE_BAT_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

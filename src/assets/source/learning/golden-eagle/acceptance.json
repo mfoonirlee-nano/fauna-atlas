@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/golden-eagle/golden-crown-and-nape.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "72eb2de408f56a4e82f8663888cb9ad445d9caf65276d524e3cfa1e5615fb101",
+    "bytes": 107826
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-6d30b355-9351-4e8e-bc17-bdfdd0731972.png",
+    "sha256": "1115bb3ab7060f9fb32d3d389ce5d43698af579a2176ddfa6876583db9261118",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Cornell Lab: Golden Eagle Identification",
+      "url": "https://www.allaboutbirds.org/guide/Golden_Eagle/id"
+    },
+    {
+      "id": "R2",
+      "title": "Washington Department of Fish & Wildlife: Golden Eagle",
+      "url": "https://wdfw.wa.gov/species-habitats/species/aquila-chrysaetos"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两处成鸟头部均能辨认眼后至后颈较浅、偏金褐的羽毛，面颊与身体较深，灰色钩喙轮廓清楚。",
+      "修订后的全身图，跗跖部被羽毛覆盖至趾基部，裸露的趾与爪保持站立位置。"
+    ],
+    "limitations": [
+      "示意成鸟羽色分布，不作为体长、喙部比例或个体龄期测量。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-history museum teaching illustration for ages 6–12, exactly 1536×1024 or equivalent landscape 3:2. Realistic restrained watercolor wash and precise fine pencil/ink on clean warm ivory paper. Plain ivory background and broad clear blank margins at all edges, even feather tips. Composition should be legible at thumbnail reading size. Show only the listed views, without overlays. Absolutely no text, lettering, punctuation, labels, arrows, diagrams with marks, scales, frames or watermark. Aquila chrysaetos adult golden eagle. On left and center show one entire large rich chocolate-brown adult bird resting side-on on a simple small rock with grey wash: highly realistic raptor with well-proportioned folded wings and a dark moderately long tail, powerful feet correctly placed, warm golden-tawny feathers mainly sweeping the rear crown and nape and onto the back of the neck, dark brown face and body. On right show an isolated enlarged consistent head side view of this same full adult facing right, so the golden feathers behind the eye and from crown down the nape are very distinct against the brown cheek. Bill strong and hooked with muted yellow cere, gray horny hook has a dark tip. Amber brown eye, brow ridge naturally raptor-like. No white head, no white tail, no flared feather crown, no large dark circle around the eye. Render realistic comparative colors without making the bird mostly tan. All elements fully inside margins.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-87059efa-b142-4bc7-9a5f-17c0b1fd95af.png",
+      "sha256": "cfd8d8218bee14bad91cdeb4ad220f0f3e567f5602dbe8d84e5eeacf6cd68302",
+      "decision": "初稿的腿下段留有大块裸露的黄鳞。局部修订将腿羽延伸至趾基部，保留裸趾、钩爪与姿势。",
+      "prompt": "Perform a localized anatomical edit to the attached teaching illustration of one golden eagle in full and head detail. Only edit the left eagle’s two lower legs. In a real Aquila chrysaetos the normally visible lower tarsus is entirely feathered almost down to the base of the toes. Replace all exposed yellow scaly vertical shins with close layered tawny dark brown tarsal feathers, a bit lighter near the very bottom, continuing downward over the fronts and sides of each leg all the way to the toe bases, like an actual booted eagle. The toes and the curving black claws should remain bare and exactly where they stand on the stone. Leg lengths, angles, toes and same rock position remain unchanged. Keep both illustrated forms, upper bodies, dark chocolate color, highlighted golden nape, the detailed head at right and plain warm ivory watercolor paper exactly in the source composition. Do not invent new bird features, do not move its legs/head or add another animal, words, symbols, label or watermark. Horizontal 3:2 format."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/common-thresher-shark/elongated-upper-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d1c7a7f8c8c0fe5a4794dcd53d74ebb7b870c412f51f75e8664095cce1fbfef8",
+    "bytes": 36160
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-3f9e2f93-fd59-4406-a03e-1ded9a108629.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b9ab39a6e27252c0cbb00f1f487ea0f568f1aa0901a4d12d264af8c308db8597",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "CT1",
+      "title": "Fishes of Australia — Thresher Shark, Alopias vulpinus",
+      "url": "https://fishesofaustralia.net.au/home/species/1850"
+    },
+    {
+      "id": "CT2",
+      "title": "Florida Museum — Thresher Shark",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/thresher-shark/"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "画面可见尾鳍从同一个基部向上下分开，向上后方延伸的一片长而弯曲，下叶明显短。",
+      "眼、胸鳍和较早出现的背鳍与尾部分开，头尾留在图幅内。"
+    ],
+    "limitations": [
+      "图只用来比较上下尾叶的位置和大致长短，不提供形态测量或物种鉴定所需的全部细部。"
+    ]
+  },
+  "prompt": "Create one 1536 × 1024 landscape 3:2 natural-history teaching plate for children in fine naturalist pen and muted watercolor on warm ivory paper only. Maintain room around the whole subject whenever drawn in full. Silent illustration with zero text, labels, arrows, numbers, legend, borders or logo, no drawing-paper shadows or photo look. One complete common thresher shark Alopias vulpinus in natural open water swimming side profile leftward. Crucial teaching point EXTREMELY elongated UPPER LOBE OF THE CAUDAL FIN, scythe-shaped, reaching from narrow caudal peduncle forward or up like a single long crescent blade taller and dramatically longer than the very much shorter pointed lower lobe, approximately as long as the snout-to-tail-base distance along its curve. Show taper from base and distinct short lower lobe, dorsal fin remains far earlier on middle back and is moderate, never confuse tail with dorsal or eel body extension. Accurate small eyes, curved pointed snout, gray brown to slate blue back and pale underside with pale patch toward pectoral origin, broad-to-narrow long pectoral, classic slim streamlined taper. Keep intact blank margins to include whole enormous upper-tail lobe. No prey, action, violent hunt or fins in grid. Teaching just relative tail lobe forms, no precise ratio markings."
+}

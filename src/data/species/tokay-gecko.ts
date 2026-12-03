@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/tokay-gecko.js';
 
 const profile = {
   "id": "tokay-gecko",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '采用 Gekko gecko 的红斑型范围，不把 Gekko reevesii 的黑斑种群全并入。文献确认全球 LC；独立评估日期与种群趋势尚未确认。'
+    "assessor": 'IUCN 2017 年评估，2019 年发布。此物种页采用 Gekko gecko 红斑型范围，种群趋势维持未明确。',
+    "assessedYear": 2017
   },
   "distribution": {
     "realms": [
@@ -226,7 +228,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "爬行动物数据库：蛤蚧名称与物种范围",
       "url": "https://reptile-database.reptarium.cz/Gekko/gecko",
@@ -254,7 +258,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-21",
-  "updatedAt": "2026-09-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

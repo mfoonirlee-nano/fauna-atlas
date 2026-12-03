@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/north-island-brown-kiwi/bill-tip-nostrils.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3752faae9165bcaba9c6cd1b384e6f83b9a7e74235ba7ba2c07c96a943c547e5",
+    "bytes": 103170
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-b3fac195-391a-4e9e-a083-8ab4091f5862.png",
+    "sha256": "a9cae4bec86fa09ec313df5245d027fb36c9fe57a0c5c762bbada14976deb835",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "新西兰环境保护部：北岛褐几维",
+      "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/brown-kiwi"
+    },
+    {
+      "id": "R2",
+      "title": "新西兰环境保护部：几维的身体特征",
+      "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/facts"
+    },
+    {
+      "id": "R3",
+      "title": "New Zealand Birds Online: North Island brown kiwi",
+      "url": "https://www.nzbirdsonline.org.nz/species/north-island-brown-kiwi"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左侧全身图显示粗毛状的褐色羽、粗腿和细长的喙。",
+      "头部放大图中，深色的鼻孔清楚显示在喙尖附近。喙根的深斑已减淡为羽毛纹理。"
+    ],
+    "limitations": [
+      "放大图不按比例，用于识别靠近喙尖的鼻孔。喙根与周围须毛交界的浅色小纹为绘画细节。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create an original scientifically accurate museum field-guide teaching plate for children 6–12. Landscape 3:2 at exactly 1536×1024 if supported. Matte light ivory paper, restrained naturalistic watercolor with fine ink and soft natural hue, no photorealism, no words, logos, letters, glyphs, symbols, scale or border. Lots of ivory-space separation and minimum 65 px clear margins for every structure. North Island brown kiwi (Apteryx mantelli) in a children's natural history anatomical comparison, emphasize beak nostrils unusually near the very tip. LEFT full adult brown kiwi low stance in side view, facing to right, long slender pale slightly downcurved elongated bill, brown coarse long shaggy hairlike feathers, small head tiny dark eye, pear-shaped body, no obvious wings or tail externally, sturdy gray legs properly attached and two normal feet with naturally staggered toes. New Zealand ground fern only as faint wash if any. RIGHT a distinct small enlarged THREE-QUARTER side view of same adult beak and head tapering to point, with a tiny visible nostril just proximal to distal tip, not mid bill or the base, appropriate natural tiny puncture near tip not huge front opening. Pale thin slightly curved bill extends well into paper and clearly visible end. Tip anatomy is essential and must be biologically correct, no oval hole close to face. No underground internal anatomy or map or ruler. Adult only, no egg or chick. The wing and tail remain hidden, muted warm brown and sepia.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-d44378ea-1e3c-462d-9c9d-6fa0d53b6650.png",
+      "sha256": "49b196719b3dfce8a3f5f507b5e1d8683270afab7a6847642a52c2824cd6025b",
+      "decision": "初稿喙根存在可能误认为鼻孔的深斑。修订版显著减淡该处，保留喙尖深色鼻孔，作为发布版。",
+      "prompt": "Make one precise anatomical correction to supplied New Zealand North Island brown kiwi teaching illustration, keep composition and matte ivory museum watercolor exactly. In the separate enlarged head upper right, the visible near side of the long slim cream bill incorrectly has a DARK ELONGATED OVAL NEAR ITS BASE, about one quarter down the bill from the eye. DELETE this false nostril completely. Replace the marked area with uniform continuous fine-texture cream tan bill surface and natural horizontal mouth seam only. Carefully preserve ONE tiny natural nostril directly NEAR THE TIP (at distal 5–7% of bill length), dark oval that's already present there to the right and low in the inset. The head, visible eye, whisker-like facial feathers, shape of whole bill, body and its feet all stay as illustrated. No holes, dark ovals or spots at base or middle of beak in either panel. It is well-established science that the external nostril is close to bill tip. Never invent any extra openings. Exact same 1536×1024 illustration, no lettering or new structural motif."
+    },
+    {
+      "generatorFilename": "exec-69b292aa-0f2e-4b98-b823-62193f56b5f1.png",
+      "sha256": "4621a7608158f3a20522b0973f1c0c1dbc05b395f57bcb70dce2f568a1ef958a",
+      "decision": "继续尝试减淡喙根羽毛纹理，差别不明显，采用前一版本。",
+      "prompt": "Make a very small scientific accuracy edit only to the upper-right enlarged Kiwi head. At the feather-to-bill transition around x1108 y282 there is a distinct tiny O-shaped ring made of concentric brown lines, directly below the fan of facial bristles and far to the left of the bill tip. Paint OVER this entire ring with three or four simple directional tufts of brown feather matching the adjacent head plumage, completely hiding the outline inherited from the previous image. Continue the fan of long fine facial bristles naturally above this location, and continue the straight pale cream bill edge from underneath the tufts. That transition should have only smooth watercolor and tiny continuous linear feather strokes. Do not paint a dot, circle, outlined loop, pore, slit, line junction, hole, emblem or interruption of the feather strokes at that location. The genuine small dark nostril near the bill TIP, to the far right around x1447 y559, must stay dark and exactly where it is. Keep the full left animal, beige background, palette, proportions, main silhouette, two compositions and framing exactly in the source, preserve 1536x1024 aspect, and add no marks or words."
+    },
+    {
+      "generatorFilename": "exec-51387044-4193-4811-906d-c139299c02d4.png",
+      "sha256": "85122739c27b8c28e9f2a935a9a08914a353a2e5d3e34292ae156dbb83d5327c",
+      "decision": "重画尝试以孤立的喙尖代替整头放大，主图却出现明显的喙根深斑。该尝试未采用。",
+      "prompt": "Create a brand new original horizontal 3:2, 1536x1024 natural history teaching watercolor and fine pen drawing of an adult North Island brown kiwi, scientific name Apteryx mantelli. Warm, washed ivory paper and subtly detailed naturalistic educational ink, generous margins, lifelike and quiet. Entire gallery image has NO words, letters, numbers, logos, rules, arrows, scale or frames. Main subject left and center: one fully visible realistic adult brown kiwi in side profile, brown shaggy hair-like feather coat, no external exposed wing or tail, proportionate long off-white bill pointed slightly down, strong normally articulated bird legs and toes resting on a very sparse wash of pale forest leaf litter. Tiny brown pupil and thin tapering facial bristles; from the feathered cheeks its pale smooth bill begins continuous and unmarked. Place the second illustrated element on open ivory below and to the right, separated by plenty of whitespace. It is a highly magnified partial cross-view of ONLY the distal tip of a kiwi’s bill: a small diagonal elongated pale tapered extremity, with its left proximal side smoothly fading into the warm ivory paper and its right distal pointed end clearly defined. Show a single tiny shallow DARK OVAL nasal opening close to this actual pointed end, and the subtly thin edge between the closed upper and lower beak. No face in this magnified detail, no feather, no eye, no cheek, only the visible last one-fifth of a pale ivory curved beak. The teaching point is that the only visible nostril on the illustrated side occurs beside the pointed distal tip, unlike most birds. Do not draw any seeming dark hole on the face or near the feather-to-bill junction. Proper original museum style without decorations or text."
+    }
+  ]
+}

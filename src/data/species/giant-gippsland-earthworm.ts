@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/giant-gippsland-earthworm.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -219,6 +220,7 @@ const profile = {
       '巨蚯蚓终生藏在维多利亚州吉普斯兰的湿润黏土洞道里，成体平均约80厘米长。它每个大型卵茧只发育一个胚胎，孵化至少需要一年；狭小破碎的栖息地和极低扩散能力使局地水文改变格外危险。',
     description:
       '巨蚯蚓Megascolides australis是澳大利亚维多利亚州南部和西部吉普斯兰特有的巨蚓科环节动物。前部约三分之一呈深紫色，后部为粉灰色，成体平均约80厘米长、200克重。它不在落叶表面游走，而是在终年湿润、又不积水的深层黏土里维护可达约1至1.5米深的永久洞道；身体伸缩推动洞内水和空气时，地面有时能听到咕噜声。它吞食含根材料和有机质的土壤，并把蚓粪留在地下。雌雄同体的两个个体交换精子，产茧活动集中在南半球春夏；它们在洞道侧室产下大型琥珀色卵茧，每茧只有一个胚胎，孵化至少需要12个月，性成熟可能再等约4至5年。传统范围约40,000公顷，实际占用却由许多不足10平方米的湿润黏土斑块组成。排水、道路和住宅土方、压实、农药、失当密植与气候干燥都可能破坏洞道和水分。IUCN列为濒危，澳大利亚EPBC Act列为易危，维州FFG Act列为濒危。保护应先在原地避让洞道、维持整个补水单元，并与私人土地所有者共同管理。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'reliable-giant',
@@ -410,7 +412,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: GIANT_GIPPSLAND_EARTHWORM_CONTENT_DATE,
-    updatedAt: GIANT_GIPPSLAND_EARTHWORM_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

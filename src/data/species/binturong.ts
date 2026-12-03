@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/binturong.js';
+
 const profile = {
   "id": "binturong",
   "slug": "binturong",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 VU（易危）；独立评估日期与种群趋势尚未确认。'
+    "assessedYear": 2016,
+    "assessor": "IUCN 全球评估于 2016 年完成并发布。"
   },
   "distribution": {
     "realms": [
@@ -87,6 +90,7 @@ const profile = {
   ],
   "summary": '熊狸用能抓握的长尾在树上稳住身体。它主要吃果实，也吃小动物，常在黄昏和夜间活动。',
   "description": '熊狸生活在南亚和东南亚的热带森林，常在黄昏、夜间活动，白天伏在树枝上休息。它的长尾能卷住枝条，帮助粗壮的身体保持稳定。黑褐粗毛之间，脸旁伸出浅色长胡须，耳缘有毛簇。它常吃果实，也吃小动物，并能把吃下的果实种子带到别处。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -243,10 +247,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2016: Arctictis binturong (global assessment)',
+      url: 'https://www.iucnredlist.org/species/41690/45217088',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-21",
-  "updatedAt": "2026-09-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/ocean-sunfish.js';
+
 const profile = {
   "id": "ocean-sunfish",
   "slug": "ocean-sunfish",
+  learning: learningProfile,
   "names": {
     "zh": "翻车鱼",
     "en": "Ocean Sunfish",
@@ -45,7 +48,8 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": "全球等级核验范围见保护章节；未确认独立评估日期和全球趋势"
+    "assessedYear": 2011,
+    "assessor": "IUCN 于 2011 年完成全球评估，2015 年发布、2016 年勘误。当前标为需要更新，评估早于翻车鲀属近亲的部分分类修订。"
   },
   "distribution": {
     "realms": [
@@ -236,13 +240,25 @@ const profile = {
       "accessedAt": "2026-09-14"
     },
     {
-      "title": "Monterey Bay Aquarium：翻车鱼全球易危",
-      "url": "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/ocean-sunfish",
+      "title": "IUCN Red List：Mola mola 全球评估（2016 年勘误版）",
+      "url": "https://www.iucnredlist.org/species/190422/97667070",
       "kind": "conservation",
-      "accessedAt": "2026-09-14"
+      "accessedAt": "2026-12-03"
     },
     {
-      "title": "Marine Biology：翻车鱼海面行为与清洁互动",
+      "title": "Sawai 等：区分近缘翻车鱼并指定 Mola mola 新模式标本",
+      "url": "https://doi.org/10.1007/s10228-017-0603-6",
+      "kind": "taxonomy",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "title": "NOAA Alaska Fisheries Science Center：Mola mola 早期生活史记录",
+      "url": "https://apps-afsc.fisheries.noaa.gov/ichthyo/LHDataELH.php?GSID=Mola%21mola",
+      "kind": "general",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "title": "Abe、Sekiguchi：翻车鱼海面行为与清洁互动",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3460849/",
       "kind": "ecology",
       "accessedAt": "2026-09-14"
@@ -256,7 +272,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

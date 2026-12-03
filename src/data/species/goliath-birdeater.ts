@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/goliath-birdeater.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -244,6 +245,7 @@ const profile = {
       '巨人捕鸟蛛生活在南美洲北部湿润雨林的土穴中，夜间伏击无脊椎动物，也会取食小型脊椎动物。受压时，它可扬起腹部刚毛、摩擦发声或咬击。',
     description:
       '巨人捕鸟蛛是捕鸟蛛科巨人捕鸟蛛属的模式种，分布核心位于圭亚那地盾和北亚马孙湿润低地森林。它身体可达约 12 厘米、腿展约 28 厘米；常被引用的 170 克来自 Guinness 正文记录的一只两岁圈养个体，不能代表野外常态。个体多在衬丝土穴内外夜间伏击无脊椎动物，也会机会性取食蛙和小蛇；已知捕鸟记录涉及先被雾网困住的鸟。受压时，它可用触肢与前足的特化刚毛摩擦发声，并以后足扬起另一套腹部带倒刺防御刚毛，而不是把毛射出。毒液在离体实验中具有神经活性，但没有物种级临床证据支持“致命剧毒”。IUCN 尚未评估本种，CITES 当期附录也未收录，全球种群趋势仍未知。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'mass-record-boundary',
@@ -398,7 +400,7 @@ const profile = {
     sources: GOLIATH_BIRDEATER_SOURCES,
     featured: true,
     publishedAt: GOLIATH_BIRDEATER_CONTENT_DATE,
-    updatedAt: GOLIATH_BIRDEATER_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

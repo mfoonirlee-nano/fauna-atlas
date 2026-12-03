@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/haasts-eagle.js';
 
 const profile = {
   "id": "haasts-eagle",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Haast’s Eagle"
   },
   "scientificName": "Aquila moorei",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -217,7 +219,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

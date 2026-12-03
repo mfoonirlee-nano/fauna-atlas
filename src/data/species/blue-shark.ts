@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/blue-shark.js';
+
 const profile = {
   "id": "blue-shark",
   "slug": "blue-shark",
+  learning: learningProfile,
   "names": {
     "zh": "蓝鲨",
     "en": "Blue Shark"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Near Threatened"
     },
     "trend": "unknown",
-    "assessor": "依据所列来源中的全球等级；未单独核实评估日期"
+    "assessedYear": 2018,
+    "assessor": "IUCN 于 2018 年完成全球评估，2019 年发布。地中海地区评估另列。"
   },
   "distribution": {
     "realms": [
@@ -226,7 +230,13 @@ const profile = {
   },
   "sources": [
     {
-      "title": "Florida Museum：蓝鲨分类与形态",
+      title: 'IUCN Red List — Prionace glauca 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T39381A2915850.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      "title": "Florida Museum：蓝鲨分类、形态与生态",
       "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blue-shark/",
       "kind": "taxonomy",
       "accessedAt": "2026-09-20"
@@ -236,17 +246,11 @@ const profile = {
       "url": "https://www.cms.int/species/prionace-glauca",
       "kind": "conservation",
       "accessedAt": "2026-09-20"
-    },
-    {
-      "title": "Florida Museum：蓝鲨生态",
-      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blue-shark/",
-      "kind": "ecology",
-      "accessedAt": "2026-09-20"
     }
   ],
   "featured": true,
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

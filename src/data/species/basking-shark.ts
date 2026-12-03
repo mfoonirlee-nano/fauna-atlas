@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/basking-shark.js';
+
 const profile = {
   "id": "basking-shark",
   "slug": "basking-shark",
+  learning: learningProfile,
   "names": {
     "zh": "姥鲨",
     "en": "Basking Shark"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": "依据所列来源中的全球等级；未单独核实评估日期"
+    "assessedYear": 2018,
+    "assessor": "IUCN 于 2018 年完成全球评估，2019 年发布，2021 年发布修订版。"
   },
   "distribution": {
     "realms": [
@@ -243,6 +247,12 @@ const profile = {
       "accessedAt": "2026-09-20"
     },
     {
+      "title": "IUCN Red List：Cetorhinus maximus 全球评估（2021 年修订版）",
+      "url": "https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T4292A194720078.en",
+      "kind": "conservation",
+      "accessedAt": "2026-12-03"
+    },
+    {
       "title": "WHOI：姥鲨深水迁移",
       "url": "https://www.whoi.edu/press-room/news-release/basking-migration/",
       "kind": "distribution",
@@ -257,7 +267,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

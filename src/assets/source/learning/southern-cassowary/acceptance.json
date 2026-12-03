@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/southern-cassowary/casque-and-two-wattles.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3e5526e237e0c75e21e152657eecc66206c4d21da9ccc34fec41be20b0c56a78",
+    "bytes": 129294
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-870a7271-6ab1-4b30-aef2-60d28590c8bc.png",
+    "sha256": "8539aaaf316cdfa45befee3fbf3cb919591abc1d44fc6a6b42a850c914e6aad4",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "澳大利亚博物馆：双垂鹤鸵外形",
+      "url": "https://australian.museum/learn/animals/birds/southern-cassowary/"
+    },
+    {
+      "id": "R2",
+      "title": "BirdLife Australia: Southern Cassowary",
+      "url": "https://birdlife.org.au/bird-profiles/southern-cassowary/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成年鸟完整侧面和头颈放大均显示头顶角盔、蓝色裸皮和两条红肉垂。",
+      "全身图中两个脚各有三根前向脚趾，身体羽毛呈黑色并有粗毛状纹理。"
+    ],
+    "limitations": [
+      "角盔外形、肉垂长度和颈部色调随个体而异。放大图不按比例，也不解释角盔功能。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create an original scientifically accurate museum field-guide teaching plate for children 6–12. Landscape 3:2 at exactly 1536×1024 if supported. Matte light ivory paper, restrained naturalistic watercolor with fine ink and soft natural hue, no photorealism, no words, logos, letters, glyphs, symbols, scale or border. Lots of ivory-space separation and minimum 65 px clear margins for every structure. Southern cassowary Casuarius casuarius, carefully correct adult true side profile walking/standing with exact anatomy, and a separate head enlarged inset, no feet close-up. LEFT full tall adult facing right, broad shaggy BLACK body feathers loose as long bristles, tiny almost hidden wings no flight feathers visible, robust gray scaly legs with TWO naturally attached feet each bearing THREE forward toes and NO back toe, proper inner toe claw moderately longer without emphasis; no ostrich two toes, no bird of prey toes. Colorful blue bare skin on head and upper neck transitioning to deep red on rear lower neck, exactly TWO hanging narrow red pendant wattles beneath front throat at natural paired attachment, one seen partially through proper perspective and not colorful feathers. Dark brown keratin casque sits on top of head, laterally flattened smooth triangular-edged soft ridge with no horns or sharp unicorn spike. Strong blackish curved beak. RIGHT small isolated side/three-quarter enlargement of head AND neck showing casque, blue skin and both slim red pendants separate. Casque shape fossil not assumed, natural adult, no destructive behavior or people. Both motifs entirely within margin, subtly mottled muted palette."
+}

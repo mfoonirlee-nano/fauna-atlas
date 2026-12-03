@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/superb-lyrebird/lyre-shaped-tail-feathers.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "c3fd39bc84cbb7f5a786988720e14cdc9654fe0fd158b680a3c3edc3784c2bb3",
+    "bytes": 164014
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-b514b0a1-99da-4d7c-bda2-b888c2f0c628.png",
+    "sha256": "c2a3717b0f5e9fb5c04cbb06437aa64a3aadf73c2b74efa1a3811ec6d54ded96",
+    "retention": "验收后删除临时转换副本。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "The Australian Museum: Superb Lyrebird",
+      "url": "https://australian.museum/learn/animals/birds/superb-lyrebird/"
+    },
+    {
+      "id": "R2",
+      "title": "BirdLife Australia HANZAB: Superb Lyrebird",
+      "url": "https://hanzab.birdlife.org.au/species/superb-lyrebird/"
+    },
+    {
+      "id": "R3",
+      "title": "Smith: Structural changes in the lyrate feathers",
+      "url": "https://doi.org/10.1071/MU01020"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料并目视检查源 PNG 和运行 WebP，复核实际解码尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对与目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左图完整呈现成雄的站姿、灰褐身体与自然垂下的长尾。",
+      "右图能辨认一对宽弯的外侧琴形羽、中央较窄的羽轴，以及较多细丝状羽毛。"
+    ],
+    "limitations": [
+      "右图单独展示尾羽排列，用于观察羽形，不供数羽或测量。展示动作与角度参见正文和图集。",
+      "独立专业复核和亲子试读尚待开展。"
+    ]
+  },
+  "prompt": "Original bird science teaching plate, age 6–12, natural-history museum illustration. Exact 1536×1024 landscape 3:2 if supported. Smooth light warm ivory paper, restrained accurate watercolor with fine ink, open whitespace around motifs. No text, labels, glyphs, numbers, scale, frames, arrows, brand marks, or photographs. Birds have natural adult proportions, no anthropomorphism. Adult MALE superb lyrebird Menura novaehollandiae, Australian passerine. Make a TWO-PART plate with LEFT a single full adult male standing in neutral true SIDE PROFILE facing right, brown upper body, gray throat and breast, delicate grounded legs, lower tail naturally trailing and with dramatic long graduated shaft silhouette, a tiny neutral leaf-litter wash. RIGHT separate feather arrangement as an ink teaching inset of the adult male DISPLAYED TAIL ONLY from a frontal slightly below angle, not another animal. Correct full fan held as a curved lyre shape: exactly TWO outermost broad elongated ribbonlike lyrates, crescent/S shapes gently curling outward at tips, each soft silvery edge and natural tawny/dark banded spotting mainly toward underside. Each side has ONLY ONE broad ornamental outer lyre feather. Between them is a loose veil of LONG FINE filamentous feathers, feather branches fine airy warm gray, not flat peacock feathers, not colored feather eyes, and two slimmer plain central tail feathers if visible. Lower ends of all tail feathers converge to a single attachment base, no bird head hidden in inset. Tail is feather geometry not a musical instrument. Natural realistic patterns, no color show or stripes across the body, not pheasant or bird-of-paradise. Widespread open margins; petal delicate, long tail completely inside picture."
+}

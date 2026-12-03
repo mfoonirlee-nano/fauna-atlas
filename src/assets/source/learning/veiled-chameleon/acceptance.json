@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/veiled-chameleon/adult-head-casque.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0d68b797f0bf8c6506f3dc10b16420879540504b03ec21ed33901f6b97555b09",
+    "bytes": 205876
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-9099e24f-3c19-4255-93bd-d2d2d425aea0.png",
+    "sha256": "8a7c508edd036b9a30215c59b68bbd96ff705d142a830e8d688bee726cca5428",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "C1",
+      "title": "Chamaeleo calyptratus — Animal Diversity Web, University of Michigan Museum of Zoology",
+      "url": "https://animaldiversity.org/accounts/Chamaeleo_calyptratus/"
+    },
+    {
+      "id": "C2",
+      "title": "Florida's Introduced Reptiles: Veiled, Oustalet’s and Panther Chameleons — University of Florida IFAS",
+      "url": "https://ask.ifas.ufl.edu/publication/UW501"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头顶高冠呈向上凸起的三角形，从眼睛上方向后上方伸展。",
+      "高冠、眼的圆形隆起和卷曲尾巴分别可见，轮廓与纸面分开。"
+    ],
+    "limitations": [
+      "画面为成年雄性的一种外形和姿势，重点是头冠。脚趾部分被枝条或身体遮挡。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "One realistic natural-history museum teaching plate ages 6–12, landscape 3:2, lightly textured warm ivory paper, fine precise naturalist ink and restrained transparent watercolors, no labels, numbers, text, logo, borders, arrows, inset, stylization, violence or captivity fixtures. A natural adult male veiled chameleon (Chamaeleo calyptratus) perched in profile facing LEFT on one plain sloping thin brown branch under the feet. Show accurately that the prominent tall single casque is a backward slanting broad peaked triangular helmet-like projection continuous with the head, with a tall flat-looking side; head front blunt low around nostril and mouth, one visible bulging eye cone with tiny dark pupil, NO horns or frill. Temperate leaf green adult male with restrained diffuse light gold and teal vertical bands on torso and slightly less strong on curled prehensile tail, no over-saturated rainbow. Strongly laterally flattened body, slim arched neck, and tall casque all fit with ample margins; near legs use mitten-like two opposing groups of fused-looking digits gripping the branch and far legs can be partly hidden by branch/body. Tail curls inward and is completely visible. Natural resting posture, no exposed tongue, no insect, no open mouth or crest collar. The exact teaching focus is the large casque, not toe counts or color meanings. Warm ivory background all around."
+}

@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/two-spotted-cricket.js';
+
 const profile = {
   "id": "two-spotted-cricket",
   "slug": "two-spotted-cricket",
@@ -100,6 +102,7 @@ const profile = {
   ],
   "summary": "雄性双斑蟋蟀用前翅相互摩擦发声，接收声音的鼓膜器官却长在前腿胫节上。名字里的“双斑”指前翅基部附近的一对浅色斑。",
   "description": "双斑蟋蟀有深色身体、细长触角和发达的后腿，常在隐蔽处鸣叫。雄虫的鸣声用于求偶和同类交流；听见声音时，未必能从草丛里找到发声者。",
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'identity',
@@ -202,6 +205,12 @@ const profile = {
       "accessedAt": "2026-09-08"
     },
     {
+      "title": "Orthoptera & Allied Insects — 双斑蟋蟀的食性与栖息地",
+      "url": "https://orthoptera.org.uk/species/gryllus-bimaculatus",
+      "kind": "general",
+      "accessedAt": "2026-12-03"
+    },
+    {
       title: 'GBIF：Gryllus bimaculatus 的命名作者与年份',
       url: 'https://www.gbif.org/species/1713034',
       kind: 'taxonomy',
@@ -276,7 +285,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/brown-bear.js';
+
 const profile = {
   "id": "brown-bear",
   "slug": "brown-bear",
@@ -46,7 +48,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN（由 Animal Diversity Web 转引）"
+    "assessedYear": 2016,
+    "assessor": "IUCN 全球评估于 2016 年完成，2017 年发布修订版。"
   },
   "distribution": {
     "realms": [
@@ -102,6 +105,7 @@ const profile = {
   ],
   "summary": "棕熊有圆耳朵、宽大脚掌和短尾巴，肩部肌肉隆起。毛色有深有浅，辨认时还要结合爪的长度和脸部轮廓。",
   "description": '棕熊是杂食动物，食物随地点和季节变化。许多个体冬天进入洞穴，靠积累的脂肪度过食物少的季节；幼崽由母熊照顾，逐渐学习找食物。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'body',
@@ -272,10 +276,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2017: Ursus arctos (global assessment)',
+      url: 'https://doi.org/10.2305/IUCN.UK.2017-3.RLTS.T41688A121229971.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-09-10"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

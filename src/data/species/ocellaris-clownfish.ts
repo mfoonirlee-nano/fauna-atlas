@@ -1,5 +1,6 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/ocellaris-clownfish.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const profile = {
@@ -7,6 +8,7 @@ const profile = {
     slug: 'ocellaris-clownfish',
     names: { zh: '眼斑双锯鱼', en: 'Ocellaris Clownfish', aliases: ['小丑鱼', '公子小丑', '眼斑海葵鱼', 'Common Clownfish'] },
     scientificName: 'Amphiprion ocellaris',
+    learning: learningProfile,
     taxonomy: animalTaxonomy(
       taxon('Chordata', '脊索动物门'),
       taxon('Actinopterygii', '辐鳍鱼纲'),
@@ -67,7 +69,7 @@ const profile = {
         key: 'conservation',
         label: '栖地与保护',
         title: '保留海葵，也保留小鱼的住处',
-        body: 'FishBase列出本种2021年2月3日的IUCN全球评估为无危，现有资料未核实全球种群趋势。无危不代表各地数量都稳定：印度尼西亚的实地研究把观赏鱼采集压力与当地鱼群体型、遗传多样性变化联系起来。保护礁区和宿主海葵、减少野外采集，才能保留这些共生群体。',
+        body: 'IUCN 于 2021 年 2 月 3 日完成全球评估，列为无危。评估于 2022 年发布，种群趋势为未知。印度尼西亚的实地研究把观赏鱼采集压力与当地鱼群体型、遗传多样性变化联系起来。保护礁区和宿主海葵、减少野外采集，有助于保留这些共生群体。',
       },
       {
         key: 'discovery-naming',
@@ -108,6 +110,7 @@ const profile = {
       { title: 'Australian Museum — Western Clown Anemonefish（分类与外形）', url: 'https://australian.museum/learn/animals/fishes/western-clown-anemonefish-amphiprion-ocellaris-cuvier-1830/', kind: 'taxonomy', accessedAt: '2026-09-07' },
       { title: '台湾鱼类资料库 — 眼斑双锯鱼', url: 'https://fishdb.sinica.edu.tw/taxon/382320-fishdb', kind: 'general', accessedAt: '2026-09-07' },
       { title: 'FishBase — Amphiprion ocellaris（分布、最大全长与2021年IUCN评估）', url: 'https://www.fishbase.org/summary/Amphiprion-ocellaris.html', kind: 'conservation', accessedAt: '2026-09-07' },
+      { title: 'IUCN Red List — Amphiprion ocellaris 全球评估', url: 'https://doi.org/10.2305/IUCN.UK.2022-2.RLTS.T188321A1857718.en', kind: 'conservation', accessedAt: '2026-12-03' },
       { title: 'Animal Diversity Web — Amphiprion ocellaris（食性与生态）', url: 'https://animaldiversity.org/accounts/Amphiprion_ocellaris/', kind: 'ecology', accessedAt: '2026-09-07' },
       { title: 'BMC Biology 2025 — Anemonefish use sialic acid metabolism to avoid stinging', url: 'https://doi.org/10.1186/s12915-025-02144-8', kind: 'ecology', accessedAt: '2026-09-07' },
       { title: 'CMFRI — Sex change of hatchery produced Amphiprion ocellaris', url: 'https://eprints.cmfri.org.in/5834/', kind: 'ecology', accessedAt: '2026-09-07' },
@@ -123,7 +126,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: '2026-09-07',
-    updatedAt: '2026-09-07',
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

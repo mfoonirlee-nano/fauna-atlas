@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/mandarin-duck/breeding-sails-and-female-eye-stripe.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4c62e1d7c84bccdeb56300b4922d10ae502925fe0791458a4fd76005ef265d08",
+    "bytes": 108550
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-d996fdfd-7a97-4935-a64a-831f59b2e8ee.png",
+    "sha256": "59ef0d711d44c3d6f9b388fd78ba34fb2baee539f352e1aa54fb7e351af59acf",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "RSPB：鸳鸯成鸟外形与羽色",
+      "url": "https://www.rspb.org.uk/birds-and-wildlife/mandarin-duck"
+    },
+    {
+      "id": "R2",
+      "title": "University of Michigan Museum of Zoology: Aix galericulata",
+      "url": "https://animaldiversity.org/accounts/Aix_galericulata/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左侧繁殖羽雄鸟有红喙、脸侧橙色羽毛和竖起的橙色帆状羽，右侧雌鸟为灰褐色，白眼圈向后延长。",
+      "两只鸟的外形保留在画面内，与水面反光分开。"
+    ],
+    "limitations": [
+      "图绘典型成鸟羽色。雄鸟的非繁殖羽会改变，水面以下的脚未画出。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create an original scientifically accurate museum field-guide teaching plate for children 6–12. Landscape 3:2 at exactly 1536×1024 if supported. Matte light ivory paper, restrained naturalistic watercolor with fine ink and soft natural hue, no photorealism, no words, logos, letters, glyphs, symbols, scale or border. Lots of ivory-space separation and minimum 65 px clear margins for every structure. Aix galericulata, Mandarin Duck, same species adults in two widely separated areas left and right, full side views on a low light wash of shallow water where bodies float. Two adult birds same natural body size, facing right. Left is adult MALE in breeding plumage: plumey reddish brown/orange cheek whiskers, white crescent from forehead past the eye toward rear, band of darker aubergine crown, red slender duck bill with pale tip, warm tawny flanks, an iconic pair of raised ginger-orange SAIL feather tufts above the lower back, each small near posterior folded wing area, outer front one conspicuous from side and far one mostly occluded. Sails are just two curved fans of modified inner tertial wing feathers rising like small rounded sails, NOT bare tails, extra wings, innumerable feather spikes, or roof-sized. White and black stripes flank purple breast. An astonishing but real chestnut/bluish olive color pattern, anatomical field guide. Right is adult FEMALE gray warm brown, white line from pale white eye ring behind eye, gray bill, paler belly and white-spotted flanks, no raised orange sail feathers. Both crested slightly but male crest longer, no exaggerated bird faces or aquatic plants, no juveniles. Feather tones reasonably muted. No more than two birds, complete bodies and bills in frame and clear spacing. Plate shows common adult sex differences with breeding male, not seasonal color guarantee or sex-specific behavior."
+}

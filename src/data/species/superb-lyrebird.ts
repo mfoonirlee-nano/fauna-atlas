@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/superb-lyrebird.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const SUPERB_LYREBIRD_SOURCE_DATE = '2026-09-03' as const;
@@ -280,6 +281,7 @@ const profile = {
       '华丽琴鸟生活在澳大利亚东南部森林，白天用强足翻开落叶寻找小动物，夜间上树休息。雄鸟能模仿其他鸟声，并配合长尾和舞步求偶；雌鸟独自筑巢和育幼。',
     description:
       '华丽琴鸟是大型地栖鸣禽，主要在湿润森林的枯落层和浅土中取食无脊椎动物。成年雄鸟有 16 枚特殊尾羽，展示时向前翻过背部和头部，并把不同歌声与腿、翼和尾部动作配合。雄雌都能仿声，雌鸟护巢时还会增加警戒类声音。它原生于澳大利亚东部和东南部大陆，塔斯马尼亚南部种群来自人为引入。森林退化、外来捕食者和严重火灾仍需要关注。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'mainland-and-tasmania',
@@ -454,7 +456,7 @@ const profile = {
     sources: SUPERB_LYREBIRD_SOURCES,
     featured: true,
     publishedAt: SUPERB_LYREBIRD_CONTENT_DATE,
-    updatedAt: SUPERB_LYREBIRD_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

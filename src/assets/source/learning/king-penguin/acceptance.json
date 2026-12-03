@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/king-penguin/adult-and-brown-chick.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "2cebb15d5d5dd8416305ffe160f43b0e05dd893bdb30dd61993691f271c6a694",
+    "bytes": 96688
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f63036da-1587-4f3c-bb7f-d8fc2d348515.png",
+    "sha256": "cd7017a8a5ee9ac69f024d3394788ef879191014279d7e9057912b3d44471b4a",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Australian Antarctic Program: King Penguin",
+      "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/king-penguin/"
+    },
+    {
+      "id": "R2",
+      "title": "BirdLife DataZone：王企鹅栖息与繁殖",
+      "url": "https://datazone.birdlife.org/species/factsheet/king-penguin-aptenodytes-patagonicus"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成鸟耳颈斑橙黄、背灰腹白，黑色长喙侧面有一条橙色。",
+      "成长中的雏鸟全身覆棕色绒羽，头部没有橙色斑。两只脚和鳍状翅轮廓都可观察。"
+    ],
+    "limitations": [
+      "示意成鸟和已有较厚绒羽的雏鸟，不按比例，也不表示个体每年换羽的固定日期。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-history museum teaching illustration for ages 6–12, exactly 1536×1024 or equivalent landscape 3:2. Realistic restrained watercolor wash and precise fine pencil/ink on clean warm ivory paper. Plain ivory background and broad clear blank margins at all edges, even feather tips. Composition should be legible at thumbnail reading size. Show only the listed views, without overlays. Absolutely no text, lettering, punctuation, labels, arrows, diagrams with marks, scales, frames or watermark. Aptenodytes patagonicus, adult king penguin specifically, not emperor penguin, show the adult at original proportions. On left complete regal adult three-quarter side view standing on two black webbed feet. Slim, upright adult with a sleek charcoal black head, very distinctive elongated sunset orange teardrop shaped patch well behind eye on each cheek bordering the nape, orange blending toward a muted yellow bib on white upper chest, a long straight slender mostly black beak with a clear orangish stripe along lower mandible, sleek dark silvery gray back and long closed flippers, white belly. No orange crest or yellow feathers above eye. On right one complete fluffy well-grown king penguin chick in uniformly thick dark chocolate-brown down, blackish flipper tips, short dark bill and dark feet, no orange ear markings, realistic rounded chick stance, drawn a little shorter than adult for comparison. Feather textures distinctly different. No egg, snow, labels or other birds. Entire outlines within margins."
+}

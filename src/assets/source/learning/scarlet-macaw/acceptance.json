@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/scarlet-macaw/wing-colors-and-bare-cheek.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "dcc3e535cb817115fb456cd7f6ab5847adc4c58a2eab84b8aa292743f18bd507",
+    "bytes": 80530
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-621e6b42-ad48-4483-bfee-b98b0415750a.png",
+    "sha256": "3de356a351e0df8d82df0cd0251e05de2f63cbbd739090015c87d09aa8531cac",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "University of Michigan Museum of Zoology: Ara macao",
+      "url": "https://animaldiversity.org/accounts/Ara_macao/"
+    },
+    {
+      "id": "R2",
+      "title": "Rainforest Alliance: Scarlet Macaw",
+      "url": "https://www.rainforest-alliance.org/species/macaw/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "红色体羽、黄色翼带和外侧蓝色长羽分区清楚，白色面部与浅色上喙、深色下喙对比明显。",
+      "全身、枝条和长尾都在画面内，尾尖与纸边留出可辨认的距离。"
+    ],
+    "limitations": [
+      "画的是典型成鸟外观，羽色比例及绿色过渡随种群而异。头部不按比例，不用来观察趾数。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Original natural-history museum teaching illustration for ages 6–12, exactly 1536×1024 or equivalent landscape 3:2. Realistic restrained watercolor wash and precise fine pencil/ink on clean warm ivory paper. Plain ivory background and broad clear blank margins at all edges, even feather tips. Composition should be legible at thumbnail reading size. Show only the listed views, without overlays. Absolutely no text, lettering, punctuation, labels, arrows, diagrams with marks, scales, frames or watermark. Ara macao, adult scarlet macaw. Show a complete natural side view on the left perched with both claws correctly around a short clean branch. Scarlet red head and body with clearly distinct yellow band across its folded wing between scarlet shoulder and deep cobalt blue long outer feathers, with at most a very small green transition. Tail very long pointed red with some blue outer accents, entire tail inside wide margin. The recognizable facial skin is near-white around eye and in front of cheek, mostly bare with very few faint feather lines, not strong thick red streaks. Upper hooked bill warm pale ivory with a restrained dark edge near base, lower mandible dark charcoal. On the right one enlarged isolated adult head and short neck in profile, same white cheek and light upper versus dark lower beak, accurately realistic psittacine form. Do not use green-winged macaw colors, do not add scarlet streak decoration to the white face, avoid oversized cartoon eye or tropical-lifestyle scene. Limit rest to clean pale watercolor ivory.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-246b518f-c808-4518-aa0e-57b0af9a4285.png",
+      "sha256": "ad772384b6e6e8121f971421a5f3daf254fdaa3b0be41a2a5b4f6771f39d0502",
+      "decision": "初稿尾尖几乎碰到画面底边。同比缩小停栖全身图并略调整尾尖，使完整轮廓与纸边分开。",
+      "prompt": "Improve only the spacing and proportions of the left scarlet macaw in the attached scientific watercolor plate. Keep two separate views, with the enlarged illustration of the bare white cheek and the pale top/dark lower bill on the right untouched. Slightly reduce the overall left complete bird AND its branch as a single geometrically proportional unit to about 90 percent of the visible size and shift it slightly up from the bottom edge. Curtail only the overly long red central tail feather tips by about 10 percent from their old length, keeping realistic long graduated red tail feathers next to the blue feathers. Aim for at least 55 pixels of uninterrupted ivory page between the complete pointed lowest red tail feathers and the bottom edge, and at least 40 pixels between its head and the top. Tail remains about the length from vent through body to the crown of the head. The tail tips must NOT be cut, hidden or painted white. Maintain the complete red blue and yellow wing feather pattern and bare warm ivory cheek, original dark lower and pale upper bill, realistic fine-ink museum art on warm ivory paper. No new marks, text, logo, frames, background objects, numbers or extra bird. Maintain landscape 3:2."
+    }
+  ]
+}

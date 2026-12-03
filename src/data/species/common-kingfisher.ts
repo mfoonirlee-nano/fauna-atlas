@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/common-kingfisher.js';
 
 const profile = {
     "id": "common-kingfisher",
@@ -11,7 +12,7 @@ const profile = {
     "scientificName": "Alcedo atthis",
     "featured": true,
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-03",
     "taxonomy": {
       "kingdom": {
         "scientificName": "Animalia",
@@ -120,6 +121,7 @@ const profile = {
     ],
     "summary": "普通翠鸟从枝头俯冲入水捕鱼，瞬膜像一层透明护目镜，保护眼睛。",
     "description": "蓝绿色背羽、橙色腹部和笔直长喙让它在水边很醒目，停下来时还能看见短尾与橙红色小脚。",
+    "learning": learningProfile,
     "storySections": [
       {
         key: 'identity',

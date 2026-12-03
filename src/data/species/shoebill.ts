@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/shoebill.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const SHOEBILL_SOURCE_DATE = '2026-09-04' as const;
@@ -244,6 +245,7 @@ const profile = {
       '鲸头鹳栖居非洲热带淡水沼泽，常在浅水中静立等候鱼类，再用鞋形巨喙前倾出击。湿地改造、繁殖干扰和捕猎使小而分散的种群继续下降。',
     description:
       '鲸头鹳站立高约 110 至 140 厘米，有灰色羽毛、蓬松小冠羽和宽厚带钩的巨喙。长趾帮助它站在湿软或漂浮植被上，张开的双翼则在捕食时帮助平衡。它主要吃鱼，包括肺鱼、多鳍鱼、鲶鱼和罗非鱼，也吃两栖类与水蛇。巢搭在接近水面的植被平台或小岛上，亲鸟会运水给雏鸟降温。2018 年评估列为易危，种群估计仍沿用 2003 年资料。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'wetland-mosaic-range',
@@ -437,7 +439,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: SHOEBILL_CONTENT_DATE,
-    updatedAt: SHOEBILL_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

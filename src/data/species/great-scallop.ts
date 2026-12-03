@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/great-scallop.js';
+
 const profile = {
   "id": "great-scallop",
   "slug": "great-scallop",
@@ -88,6 +90,7 @@ const profile = {
   ],
   "summary": '大扇贝用双壳滤食，也能快速合壳排水、短距离游动。它两片壳一平一鼓，张壳时可见许多小眼睛。',
   "description": '大扇贝生活在东北大西洋欧洲沿岸及邻近岛屿的沙砾海底。成体常卧在浅凹处，较平的左壳朝上，较鼓的右壳朝下。张壳时，壳边可见许多小眼睛和触手；遇到威胁，它能快速合壳排水，短距离游动。它从海水中滤取浮游植物和悬浮有机颗粒。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -247,7 +250,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

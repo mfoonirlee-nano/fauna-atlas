@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/american-lobster/crusher-and-cutter-claws.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 144288,
+    "sha256": "8dd182f67afc0e2f8528ac8b0ac7a8759a7ebc0962bf43e529936c1523e83ab4"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8f1fbebd-13d6-4832-a8fd-f6e027405fe6.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2591454,
+    "sha256": "e9b912a34a99fb3dc6cc40eed5f004525885afb3620625a3e2738dd8b67b793a",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "NOAA Fisheries — American Lobster",
+      "url": "https://www.fisheries.noaa.gov/species/american-lobster",
+      "use": "参照 NOAA Fisheries 的活体照片及螯形说明，核对两只螯的粗细、夹面和躯干色泽。",
+      "visualInput": {
+        "file": "lobster_ref.jpg",
+        "sha256": "b686c5b27522d37b05ccedf5e0f7d8fa0f5dbad4c3973dd1e16dbafe91de7204"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "University of Michigan Animal Diversity Web — Homarus americanus",
+      "url": "https://animaldiversity.org/accounts/Homarus_americanus/",
+      "use": "核对一只压碎螯和一只切割螯的用途，以及前部大螯和触角的区分。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查 1536 × 1024 的生成 PNG 和转换 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "完整两只前螯均可见。一只圆厚，内缘有钝圆齿；另一只窄长，夹面有一列小齿。",
+      "两只螯各有一对相向的夹指，分别连到身体的两侧。长触角与大螯结构可以区分。",
+      "活体深色斑驳，氛围来自插画而非水下照片复制。"
+    ],
+    "limitations": [
+      "螯的左右位置只对应画中个体，不能用来判断同一物种所有个体的大螯朝向。",
+      "细部和比例有简化，被身体遮挡的步足不用于计数。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one brand-new original classroom natural history illustration for Chinese children ages 6–12. 3:2 landscape, 1536×1024. Warm ivory matte paper, delicate precise graphite and brown ink contour, soft restrained natural watercolor, clean museum study rather than cartoon, strong legibility, generous breathing room on all sides. Only specimen and subtle environmental context if requested. Absolutely no text, letters, labels, diagram arrows, numbers, branding, frame, watermark or typography. Use the research refs for morphology only, do not reproduce their layout, labels, lighting, or watermarks. Draw a single coherent specimen that looks natural and anatomically plausible. Species Homarus americanus, an uncooked living American lobster. Carefully rendered one olive-brown, navy and muted amber-black mottled lobster seen three-quarter dorsal, front half dominant with tail behind, both pincers separated side by side so their forms are clear. Match the diagnostic appendage forms seen in attached NOAA reference. One greatly thicker rounded crusher claw has short blunt round bumps along facing edges, the other elongated narrower cutter has slender fingers and a series of fine smaller pointed serrations along the facing edges; both slightly open enough to see teeth. Each pincer has ONE fixed finger and ONE opposing hinged finger, never a triprong or separate limb. One claw on each side emerging from correct jointed first pair of legs; later walking legs can tuck under thorax. Only two long rust-dark slender antennae, avoid crossing over diagnostic claw detail if possible. Dark small eyes and curved shell. Five pairs of legs total counting clawed pair, visibility based on perspective, far legs may hide behind closer ones. Leave both diagnostic pincers completely on the page with abundant ivory margin. A faint sand shadow only. No statement about which side is always larger, no attacking pose."
+}

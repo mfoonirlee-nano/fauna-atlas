@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/humpback-whale.js';
+
 const profile = {
   "id": "humpback-whale",
   "slug": "humpback-whale",
+  learning: learningProfile,
   "names": {
     "zh": "座头鲸",
     "en": "Humpback Whale"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN；等级来源与适用范围见来源记录"
+    "assessedYear": 2018,
+    "assessor": "IUCN 于 2018 年完成全球评估。各地种群的保护等级另列。"
   },
   "distribution": {
     "realms": [
@@ -252,10 +256,16 @@ const profile = {
       "accessedAt": "2026-09-13"
     },
     {
-      "title": "IUCN — 全球保护等级（ASM MDD 转引）",
-      "url": "https://www.mammaldiversity.org/taxon/1006405/",
+      "title": "The Marine Mammal Center — 座头鲸外形与鲸歌",
+      "url": "https://www.marinemammalcenter.org/animal-care/learn-about-marine-mammals/cetaceans/humpback-whale",
+      "kind": "general",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "title": "IUCN Red List — Megaptera novaeangliae 全球评估",
+      "url": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T13006A50362794.en",
       "kind": "conservation",
-      "accessedAt": "2026-09-13"
+      "accessedAt": "2026-12-03"
     },
     {
       title: 'GBIF：Megaptera novaeangliae 的命名作者与年份',
@@ -266,7 +276,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-13",
-  "updatedAt": "2026-09-13"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

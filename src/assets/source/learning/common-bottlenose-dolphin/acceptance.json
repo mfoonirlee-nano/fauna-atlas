@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/common-bottlenose-dolphin/single-blowhole-at-surface.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 165344,
+    "sha256": "4c83bc6e336492a23331e41a8896bc9d441bf17d22b4d14bcf143b02c7722c34"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ded01504-a5e2-444d-80f1-0e65ebe63acf.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "182a33c4a377921078761f4c5f7e6c77821fafbeaa8ffba1d87952ce372fb2e1",
+    "retention": "验收后删除临时转换副本，生成原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "title": "NOAA Fisheries — 普通宽吻海豚物种识别与行为",
+      "url": "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin"
+    },
+    {
+      "title": "FAO — Tursiops truncatus 识别资料",
+      "url": "https://www.fao.org/4/t0725e/t0725e23.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照所列参考并分别目视检查原始 PNG 与解码后的 WebP。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头顶正中靠上是一个可辨认的呼吸孔，位于短吻和背鳍之间。",
+      "水线位于图示呼吸孔下方，吻、眼和背鳍均可分辨。"
+    ],
+    "limitations": [
+      "单帧示意用于找呼吸孔，不能据此判断换气持续时间或决定背鳍和身体的精确比例。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate for a children's animal encyclopedia. Landscape 3:2 1536x1024. Restrained natural watercolor and fine scientific graphite/ink on pale warm ivory paper, subtle paper texture, uncluttered visual hierarchy. No lettering, typography, numbers, arrows, labels, watermark, or border. Tursiops truncatus common bottlenose dolphin. Accurate fine-ink side view of the upper head and back of a single adult arriving at the sea surface to inhale. The top of the dark gray forehead/melon is above calm water and shows exactly ONE small paired-lip crescent blowhole at the top of the cranial midline just behind the forehead around the eye level axis, not on the forehead or snout. The head faces left and slightly toward viewer so a short robust projecting bottle-shaped rostrum, mouth line and a dark eye are seen laterally, almost touching the waterline. Body extends right into water and fades; one distant clearly single curved dorsal fin behind the head. Waterline clean and accurate, flowing across side of body, do not paint a column of water, mist, jet or fountain. No open mouth, teeth, extra holes, nostrils on snout or head. Aim to show exposed blowhole via an unobstructed upper three-quarter perspective, while most of the body remains submerged, rendered as subtly transparent blue.",
+  "revisions": []
+}

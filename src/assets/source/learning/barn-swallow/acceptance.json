@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/barn-swallow/deeply-forked-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4cb5804b3801200e97c93338f2ba3dc2cfa267b446d4bd9859decdbe0eb0d366",
+    "bytes": 34992
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-0436dc35-c7d9-4e19-8a9a-bc1780e965c4.png",
+    "sha256": "6283beb76bf34adaea7e181a18c7d45c11ba87e261990f08450de80dfce97aba",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Cornell Lab of Ornithology: Barn Swallow Life History",
+      "url": "https://www.allaboutbirds.org/guide/Barn_Swallow/lifehistory"
+    },
+    {
+      "id": "R2",
+      "title": "University of Michigan Museum of Zoology: Hirundo rustica",
+      "url": "https://animaldiversity.org/accounts/Hirundo_rustica/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "停栖和飞行两种姿势都显示外侧两根尾羽较长，飞行图中央的短尾羽与外侧长尾羽之间形成深叉。",
+      "两只鸟的翅尖、尾尖和枝条都留在图内，红褐色喉部与偏深的胸带可区分。"
+    ],
+    "limitations": [
+      "只用于比较停栖与飞行轮廓。成鸟、幼鸟及不同地理群体的尾羽长度和腹部羽色存在差异。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create an original scientifically accurate museum field-guide teaching plate for children 6–12. Landscape 3:2 at exactly 1536×1024 if supported. Matte light ivory paper, restrained naturalistic watercolor with fine ink and soft natural hue, no photorealism, no words, logos, letters, glyphs, symbols, scale or border. Lots of ivory-space separation and minimum 65 px clear margins for every structure. Barn swallow Hirundo rustica adult, demonstrate deeply forked tail with two long narrow outer streamers. LEFT complete true profile perched naturally on a tiny pale twig facing right, glossy steel-blueish black back and crown, deep chestnut forehead and throat, distinctly slender blackish breast band separating chestnut throat from pale warm buff breast, short triangular black bill, tiny legs and claws gripping, long narrow folded wings and long tail extending left behind wing. Use typical Eurasian adult, no white rump, no adult male/female label. RIGHT separate entire adult viewed from BELOW while in level shallow glide, alert head and two arms with wings naturally spread narrow and pointed, natural bird-body proportions. Tail fans lightly, shows a deep fork with TWO dramatically longer fine outer tail feathers, shorter inner feathers smoothly between them and faint white subterminal spots across inner feathers if natural. Main focus tail silhouette, avoid more than two streamers, no extra wings, allow enough margin. This is not an Asian house martin or swift. Both images full, complementary, and no building, no insects, no typographic artwork. Two adult birds only with perfect crop clearance.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-c04b683d-0a28-4368-84fc-d4ea9b197f05.png",
+      "sha256": "150b4789979bd7ed3f23c4e0e90eae3985e055849152cfb0e1eed44f4d1f79e6",
+      "decision": "初稿翅尖与尾尖靠近画面边缘。已扩大留白，便于在正文尺寸下观察整个轮廓。",
+      "prompt": "Make a precise composition-only repair to the supplied barn swallow field-guide teaching diagram. Keep same matte warm-ivory paper, exact same 1536×1024 canvas, 3:2 landscape, muted fine ink and watercolor. Entire two-bird scene needs more side margins. Shrink BOTH bird motifs and twig together by about 12 percent and center them together on SAME canvas, preserve morphology, detail, hues, poses and spatial relationship. Then check BOTH thin perched tail streamers at left and wingtip of flying bird at right are at least 75px in from left/right margins with empty ivory paper between structure and physical edge. Preserve the short dark bill, red forehead and throat with distinct dark neck band, two wings, two long tail streamers in each perspective. No merge figures, no letters/text, no figure added, no anatomy change. Exact style and empty margins."
+    }
+  ]
+}

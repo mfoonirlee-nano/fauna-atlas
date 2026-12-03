@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/emperor-dragonfly.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -292,6 +293,7 @@ const profile = {
       '横跨非洲、欧洲和亚洲的大型蜓科捕食者，幼虫生活在植被丰富的淡水中，雄虫常以蓝腹绿胸在池面巡逻。',
     description:
       '皇帝蜻蜓是蜓科伟蜓属的大型蜻蜓，典型成虫体长约 78 毫米，英国识别资料记录翅展约 10.5 厘米。成熟雄虫常见苹果绿色胸部、蓝色腹部和连续深色背线，雌虫多为绿色或蓝绿色，但颜色存在重叠。雌虫把卵插入水生植物组织，水生幼虫用可伸出的捕捉面罩猎取多种无脊椎动物，末龄幼虫爬上挺水植物后直接羽化，没有蛹期。成虫在空中捕食飞虫，雄虫可巡逻池面，雌虫会进入周边陆地和池塘网络。本种分布于非洲、欧洲、阿拉伯半岛、西南亚、中亚和印度部分地区；全球 IUCN 评估为无危且趋势稳定，欧洲区域种群正在增加。局地水体破坏、污染和一次性清除全部水草仍会损害繁殖地。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'name-and-four-wings',
@@ -463,7 +465,7 @@ const profile = {
     sources: EMPEROR_DRAGONFLY_SOURCES,
     featured: true,
     publishedAt: EMPEROR_DRAGONFLY_CONTENT_DATE,
-    updatedAt: EMPEROR_DRAGONFLY_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

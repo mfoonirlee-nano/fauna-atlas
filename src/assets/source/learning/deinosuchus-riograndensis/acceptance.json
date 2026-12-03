@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/deinosuchus-riograndensis/robust-snout-and-back-armor.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "41e73d9a0538c96ba28f11d98b6b2fea652115e408e8facf7e4edb6cb5507bab",
+    "bytes": 274802
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-308f29d3-b042-4e7f-a957-9ad116288940.png",
+    "sha256": "192cef1a00eba08ee5aa7663482a23021175f55e75261b149f5ccd9975b4bff9",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "C1",
+      "title": "A new phylogeny elucidates Deinosuchus relationships, crocodylian osmoregulation and body-size evolution",
+      "url": "https://www.nature.com/articles/s42003-025-07653-4"
+    },
+    {
+      "id": "C2",
+      "title": "Systematics of Deinosuchus, including D. riograndensis cranial material",
+      "url": "https://doi.org/10.1080/02724634.2020.1767638"
+    }
+  ],
+  "review": {
+    "method": "对照物种描述、化石或标本记录与所列研究，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "上斜侧角度表现吻部长而宽厚、颌边部分粗牙和背上成行的骨甲。",
+      "前半身后缘淡出，避免用整身图固定尚有估算误差的长度。"
+    ],
+    "limitations": [
+      "皮肤颜色、软组织和骨甲的完整排列有复原选择。不据此断定全身尺寸、栖水方式或饮食。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history scientific reconstruction for a child reader, high-resolution landscape 3:2 1536 x 1024. Precise fine natural-history inks with muted watercolor on pale warm ivory paper, calm generous margins, anatomically grounded and slightly restrained. No text, letters, numerals, lines or arrows directing attention, watermark, frame, captions, fake specimen photos, charts or people. Do not add unsubstantiated action. Deinosuchus riograndensis, extinct giant North American Late Cretaceous crocodile relative. Single external head and forebody anatomical study from slight upper left three-quarter profile. Focus a very broad robust and deep slightly expanded snout with smoothly rounded blunt front but elongated dinosaur-age crocodile proportions, low-set skull, raised small eyes above cheeks. Mouth very slightly open at side to show only several short thick conical teeth spaced naturally in jaw, many inside the mouth out of view, no rows of overlong thin white swords or excessively widened gape. Large and clearly textured oval rectangular and keeled bony scutes in orderly lines along upper visible neck and back, no serrated dinosaur spines. Not modern alligator stock profile photo or gharial narrow muzzle, show strong head broadness skull structure but no unsupported rostral openings (only subtle natural standard nostrils at muzzle tip), do not overdetail exact skin pattern or color. Shallow neutral river trace in strong pale margins. No other animal, no bite, prey, huge size comparison or habitat hunting narrative. Posterior body fades naturally into paper so no invented limb/size.",
+  "revisions": []
+}

@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/wandering-albatross.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const WANDERING_ALBATROSS_SOURCE_DATE = '2026-08-20' as const;
@@ -159,6 +160,7 @@ const profile = {
     summary: '漂泊信天翁是南大洋的大型海鸟，用极长而窄的翅膀利用不同高度的风速差飞行。它只在少数亚南极岛屿繁殖，繁殖速度缓慢。',
     description:
       '漂泊信天翁现行英文名为 Snowy Albatross，以接近三米以上的翼展和动态翱翔穿行南大洋；狭义 Diomedea exulans 只在南乔治亚、爱德华王子、克罗泽、凯尔盖朗和麦夸里等岛群繁殖。它每次通常只产一枚卵，完整育幼超过一年，往往约十岁才首次繁殖。正因为成鸟长寿而繁殖缓慢，延绳钓造成的额外死亡足以推动长期下降。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'identity',
@@ -317,7 +319,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: WANDERING_ALBATROSS_CONTENT_DATE,
-    updatedAt: WANDERING_ALBATROSS_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/american-bison/shoulder-hump-and-horns.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7134a15b67ac1c1d816ea0ddcae287fa639798f0f4711a21d190078402ae3f28",
+    "bytes": 214946
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-45de2cf0-c3f4-4dcd-85fe-50c72ad4b9ce.png",
+    "sha256": "d3b8bed82dcd6545280a1d96776ce9c3c581d870442cf0eb6ad69b1629e2cb8c",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "National Park Service: Basic Facts — Bison",
+      "url": "https://www.nps.gov/subjects/bison/bison-facts.htm"
+    },
+    {
+      "id": "P2",
+      "title": "National Park Service: Bison Ecology — Yellowstone National Park",
+      "url": "https://www.nps.gov/yell/learn/nature/bison.htm"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成年美洲野牛有明显隆起的肩背，背线向后变低。",
+      "头部两侧有向上弯的短角，前半身与下巴有深色长毛。"
+    ],
+    "limitations": [
+      "静态示意可观察身体轮廓和短角，扫雪动作见正文的另一幅情景图。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Make an original accurate children's natural history teaching plate, landscape 3:2, 1536 by 1024, pale warm ivory paper, life-like fine ink and pencil with restrained transparent watercolor washes and texture; generous safe margin, all focus on described teaching feature, small understated habitat cues only. No lettering, number, title, callout, arrow, inset, logo, border or watermark. No other animals. Exactly one adult American plains bison (Bison bison, North American true bison, not European wisent or Cape buffalo), full body low eye-height slight three-quarter side view, facing left and standing naturally on dry pale winter prairie grass poking out of a light snow dusting. Most important clear silhouette of a prominent rounded HIGH shoulder hump above and partly behind broad low-hung hairy head, followed by a gently sloping much lower hindquarters, front half visibly heavier and coat noticeably longer than hindquarters. Dense dark umber shag over forehead, lower jaw hanging natural beard, shoulders and upper forelegs, shorter medium brown rear torso and bare hoof shapes. One pair of short stout dark gently upcurved true horns arising at upper sides of head with tips separated naturally, not branching or sweeping wide. A narrow small hanging tail with dark tuft; anatomically correct four legs attached at correct joints, relaxed stance, two near side legs and subtly occluded far side pair, cloven hoof not pedantic. Do not vary silhouette into long-horned cow, buffalo or moose; no mountain props.",
+  "revisions": []
+}

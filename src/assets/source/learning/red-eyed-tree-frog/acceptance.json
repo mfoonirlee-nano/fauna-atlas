@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/red-eyed-tree-frog/red-eye-and-toe-pads.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "91bd03d30fe084f747d9452a0037ccef94a4e98e2a126643bbba26e47a0c9a4e",
+    "bytes": 188720
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-554f9c00-1d1e-4e5d-8626-6085929f4dac.png",
+    "sha256": "4bd194d905491494055120cc1549e27b6b569cf6cfc5d51ff8375c4a08c91ead",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "F1",
+      "title": "New at the Zoo: Red-Eyed Tree Frogs — Smithsonian's National Zoo",
+      "url": "https://nationalzoo.si.edu/animals/news/new-zoo-red-eyed-tree-frogs"
+    },
+    {
+      "id": "F2",
+      "title": "Genetic isolation by distance underlies colour pattern divergence in red-eyed treefrogs — Molecular Ecology",
+      "url": "https://doi.org/10.1111/mec.16350"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "眼睛呈红色，有深色的竖瞳，辨认清楚。",
+      "趾尖宽于趾的中间部分，多个圆垫与叶子接触，绿色背部和蓝黄侧纹分别可见。"
+    ],
+    "limitations": [
+      "画面选取一种成蛙体色。部分趾藏在肢体和叶面之后，重点是红眼和趾垫的外形。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "One realistic natural-history museum teaching plate ages 6–12, landscape 3:2, lightly textured warm ivory paper, fine precise naturalist ink and restrained transparent watercolors, no labels, numbers, text, logo, borders, arrows, inset, stylization, violence or captivity fixtures. One adult red-eyed tree frog Agalychnis callidryas in natural sideways perch on a broad rich green leaf (single clean leaf with its front edge visible), head facing LEFT. Realistic slender small green Central American arboreal frog, one prominent true deep red eye with a very narrow vertical black pupil and delicate softer natural shaded edges, one dark line only for the pupil, no red around face other than eye. Nightfrog bright spring green smooth back, visible side shows several naturally vertical cobalt blue and soft cream stripes, visible feet orange-red with small round contact discs at tips. Near forefoot hangs just over the edge and wraps against leaf surface. Some toes naturally cover each other; no anatomical count required, do not show any extra pads, detached frog parts, wide gecko pads, or oversized fingers. Keep abdomen and folded limbs proper frog proportions, no tail. Clear silhouette and clean margin against ivory with no forest background, no anthropomorphic pose, teach eye color and toe discs, no inferred predator effect."
+}

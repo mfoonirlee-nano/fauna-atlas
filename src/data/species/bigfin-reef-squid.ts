@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/bigfin-reef-squid.js';
+
 const profile = {
   "id": "bigfin-reef-squid",
   "slug": "bigfin-reef-squid",
@@ -42,7 +44,7 @@ const profile = {
       "en": "Data Deficient"
     },
     "trend": "unknown",
-    "assessor": "SeaLifeBase 引用 IUCN 全球 2025-2 名录，评估日期 2014-07-02，类别 DD。",
+    "assessor": "IUCN 于 2014-07-02 评估全球数据缺乏（DD），2019 年发布，全球种群趋势未知。",
     "assessedYear": 2014
   },
   "distribution": {
@@ -84,6 +86,7 @@ const profile = {
   ],
   "summary": '莱氏拟乌贼有宽鳍、八条腕和两条捕食触腕，捕食小鱼与甲壳动物。皮肤色素细胞能改变深浅和花纹。',
   "description": "莱氏拟乌贼的宽鳍沿外套膜两侧伸展，游动时可调整姿态。它有八条腕和两条捕食触腕，皮肤上的色素细胞可以改变体色外观。 这个学名下存在尚待厘清的物种复合体，图片只呈现通用外形，不用于区分隐存谱系。",
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -240,6 +243,12 @@ const profile = {
       "accessedAt": "2026-09-22"
     },
     {
+      "title": "IUCN Red List — 莱氏拟乌贼全球评估",
+      "url": "https://doi.org/10.2305/IUCN.UK.2019-2.RLTS.T163376A1003553.en",
+      "kind": "conservation",
+      "accessedAt": "2026-12-03"
+    },
+    {
       title: 'GBIF：莱氏拟乌贼的科学命名记录',
       url: 'https://www.gbif.org/species/8920970',
       kind: 'taxonomy',
@@ -248,7 +257,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

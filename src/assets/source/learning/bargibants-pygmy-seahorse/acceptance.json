@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/bargibants-pygmy-seahorse/tubercles-and-sea-fan.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "bf1571497d97fffb3aec84ff0f8ca7e24627b3d0f77fa008816f937b98213b41",
+    "bytes": 86652
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ce47122f-84ef-442f-ae53-268f7c01f696.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "97ded7a5ff3de11e3b74fe6919ac98b1ee74867a672379e6e7382622d0b18613",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "PS1",
+      "title": "Australian Museum — Pygmy Seahorse, Hippocampus bargibanti",
+      "url": "https://australian.museum/learn/animals/fishes/pygmy-seahorse-hippocampus-bargibanti-whitley-1970/"
+    },
+    {
+      "id": "PS2",
+      "title": "Fishes of Australia — Hippocampus bargibanti",
+      "url": "https://fishesofaustralia.net.au/home/species/1540"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "粉灰色鱼体的短吻、小眼、圆突起和卷尾可辨，尾端在一条海扇枝前方绕过。",
+      "鱼身圆突起与枝条上的珊瑚虫有相近色调，但轮廓彼此有区别。"
+    ],
+    "limitations": [
+      "图为放大局部，没有真实比例尺。色调、珊瑚虫的简化形态和海马圆突起均不供精细鉴定。"
+    ]
+  },
+  "prompt": "Create one 1536 × 1024 landscape 3:2 natural-history teaching plate for children in fine naturalist pen and muted watercolor on warm ivory paper only. Maintain room around the whole subject whenever drawn in full. Silent illustration with zero text, labels, arrows, numbers, legend, borders or logo, no drawing-paper shadows or photo look. One tiny accurate Bargibant pygmy seahorse Hippocampus bargibanti half hidden against a branch of a Muricella sea fan. A small plump short-bodied pink-lavender seahorse with very short blunt snout and distinctive soft pink-to-red ROUND tubercles as part of its skin, low head profile, tiny dark eye and curved tail curled around one slender branch. Some round red or pink knobs on the animal and similar softly rounded pink sea-fan polyps along nearby branches, branching sparse shape and separate patterns to help child trace fish silhouette. The seahorse stays quietly upright, natural profile, not cute cartoon horse or elongated big Hippocampus kuda snout. Small coral branch behind tails and in front of a fraction of body, but to make shape readable show eye, forehead, rounded belly and grip, no extra animals. No ruler or dots, body fills only middle 45% canvas, one watercolor vignette, no external habitat scale."
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/whites-tree-frog/fold-above-the-ear.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "c01dec99c69a8c1f3674b9b98dbcb8bd5a92330cd68dd2ce723626ac9d44a295",
+    "bytes": 170912
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-892aefee-d027-4e4d-b18d-b5fc7ceae0da.png",
+    "sha256": "049c653be5953d6caf97387b37be0572cf2b5a4f9c8c29bed505fcf9b4f7c469",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Green Tree Frog — Australian Museum",
+      "url": "https://australian.museum/learn/animals/frogs/green-tree-frog/"
+    },
+    {
+      "id": "REF2",
+      "title": "Green Tree Frog — Perth Zoo",
+      "url": "https://perthzoo.wa.gov.au/animal/green-tree-frog"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "眼后可见圆形耳区，上方皮褶向肩部下方弯曲。",
+      "在枝条上可看到部分圆形趾端，体色呈蓝绿色。"
+    ],
+    "limitations": [
+      "图画选取一只成体的体色与侧面轮廓，重点为头侧皮褶与耳区的相对位置。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 museum natural-history teaching illustration for children aged 6–12, warm ivory delicately textured paper, realistic fine ink contours and restrained traditional watercolor washes, soft non-directional light, clear negative space, no text or letters, numbers, diagram labels, legend, border, scale bar, logo, vignette frame, extra specimens or photographic effects. One naturally proportioned adult White's tree frog, Pelodryas caerulea, sitting quietly on a small curved branch, oblique side view, adult round broad face, ample softly rounded blue-green body, pale gray throat, rusty bronze eye with dark horizontal oval pupil. Show the natural prominent smooth rounded fold of skin arching from above the ear toward the shoulder (supratympanic fold), with the small circumscribed tympanic disc under that fold. One broad near front foot gripping the branch with natural modest round sticky toe discs, far foot naturally hidden. Subtly differentiate ear and skin fold without any large flaps, no eyelash, no dramatic webbing, small uncontrived branch, understated watercolor. Avoid counting fingers as the main topic. Comfortable distance around the head."
+}

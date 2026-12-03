@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/european-stag-beetle.js';
+
 const profile = {
   "id": "european-stag-beetle",
   "slug": "european-stag-beetle",
@@ -85,6 +87,7 @@ const profile = {
   ],
   "summary": "雄性欧洲锹甲有一对分枝的大颚，形似鹿角；雌虫的大颚短得多。大颚是口器，头上另有触角。",
   "description": '欧洲锹甲的头胸部黑色，鞘翅深褐，鞘翅下面盖着薄后翅。雄虫用大颚夹起对手，争夺交配机会；乳白色幼虫则在腐木里取食、发育多年。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'mandibles',
@@ -237,10 +240,10 @@ const profile = {
       "accessedAt": "2026-09-14"
     },
     {
-      "title": "Natural History Museum：欧洲区域近危评估及栖息地威胁",
-      "url": "https://www.nhm.ac.uk/discover/stag-beetles.html",
+      "title": "IUCN 2018 欧洲腐木甲虫红色名录附表",
+      "url": "https://portals.iucn.org/library/sites/library/files/documents/RL-4-023-Suppl.pdf",
       "kind": "conservation",
-      "accessedAt": "2026-09-14"
+      "accessedAt": "2026-12-03"
     },
     {
       title: 'GBIF：Lucanus cervus 的命名作者与年份',
@@ -251,7 +254,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

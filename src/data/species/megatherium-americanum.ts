@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/megatherium-americanum.js';
 
 const profile = {
   "id": "megatherium-americanum",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Megatherium americanum"
   },
   "scientificName": "Megatherium americanum",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -237,7 +239,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

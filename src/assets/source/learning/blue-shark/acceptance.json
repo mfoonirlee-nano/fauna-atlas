@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/blue-shark/long-pectoral-fin.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "2b54ce3a8fe9387e708c35944c71fc699f6deb2cd8197b454f90ed97c94a028a",
+    "bytes": 52434
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8fb39333-9e36-4a5f-9d71-ad056d3054ad.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5d4723b8f284786fa7ffdca51fb08d3bc6dc824fa1bb7ec5f0137cce60e683af",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "BS1",
+      "title": "Florida Museum — Blue Shark",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blue-shark/"
+    },
+    {
+      "id": "BS2",
+      "title": "IUCN Red List — Prionace glauca",
+      "url": "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T39381A2915850.en"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "吻部收尖，鱼身细长，背部蓝灰而腹部较浅。近侧细长胸鳍从鳃后伸出。",
+      "近侧胸鳍与身体上方的背鳍、末端尾鳍轮廓分开。"
+    ],
+    "limitations": [
+      "颜色与鳍长为展示外形用，同侧鳃裂和远侧各鳍没有作为计数或测量题。"
+    ]
+  },
+  "prompt": "Create one 1536 × 1024 landscape 3:2 natural-history teaching plate for children in fine naturalist pen and muted watercolor on warm ivory paper only. Maintain room around the whole subject whenever drawn in full. Silent illustration with zero text, labels, arrows, numbers, legend, borders or logo, no drawing-paper shadows or photo look. One complete anatomically reliable adult blue shark Prionace glauca, strict swimming side view with a very slight three-quarter roll to show one conspicuously LONG narrow swept sickle-shaped pectoral fin extending down-right and far fin either hidden or only one faint tip. Blue-gray distinctive muted marine blue upper back and white cream belly transition, slim sleek narrow body rather than robust great white body, pointed unflattened snout with modest black round eye, mouth closed, dorsal fin set far back about midway between pectoral bases and pelvic fins, a small second dorsal near rear if visible, asymmetrically forked caudal fin taller upper lobe. Several thin gill slits on visible side only, no need to exaggerate/count. Body fills at most 82 percent width; no foreground water clutter, no prey, no menace, no cutaway. Teach elongated pectoral and slender smooth body."
+}

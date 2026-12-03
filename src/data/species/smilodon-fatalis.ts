@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/smilodon-fatalis.js';
 
 const profile = {
   "id": "smilodon-fatalis",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Smilodon fatalis"
   },
   "scientificName": "Smilodon fatalis",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -240,11 +242,12 @@ const profile = {
       "url": "https://api.gbif.org/v1/species/match?name=Smilodon%20fatalis",
       "kind": "taxonomy",
       "accessedAt": "2026-10-22"
-    }
+    },
+    ...learningSources
   ],
   "featured": true,
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

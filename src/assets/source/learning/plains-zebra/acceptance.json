@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/plains-zebra/branching-shoulder-stripes.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "a557404af88c17c7429f085e8a966eb838b4fd897e3ea9e44fc68ff66738c962",
+    "bytes": 215872
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f62824f7-84c9-448a-a157-77cf06bf555b.png",
+    "sha256": "ec4b9b767242a8d069d9962b6a2760d61e3cdf14de9981b440d04153042c0af9",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "San Diego Zoo Wildlife Alliance: Zebra",
+      "url": "https://animals.sandiegozoo.org/animals/zebra"
+    },
+    {
+      "id": "P2",
+      "title": "Caro et al. 2019: Benefits of zebra stripes",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "完整头部及直立短鬃在画内，肩部和侧胸可分辨深浅条纹。",
+      "肩侧至少一处自然分叉清楚，其他带状条纹沿着体表弯曲。"
+    ],
+    "limitations": [
+      "近景展示条纹走向和分叉。花纹属于生成示意，不能用来识别真实野生个体。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Make an original accurate children's natural history teaching plate, landscape 3:2, 1536 by 1024, pale warm ivory paper, life-like fine ink and pencil with restrained transparent watercolor washes and texture; generous safe margin, all focus on described teaching feature, small understated habitat cues only. No lettering, number, title, callout, arrow, inset, logo, border or watermark. No other animals. Exactly one adult East African plains zebra Equus quagga, side portrait from complete head through visible upper torso and full shoulder to mid barrel, facing left. Upper neck in natural upright gently curving pose, short straight erect stiff striped mane tracing neck, broad dark muzzle and small rounder equine ears. Most important show a credible sharp close-range pattern on shoulder to torso: naturally alternating bold BLACK and off-white medium-wide bands with at least one clearly visible irregular fork into two smaller bands, flowing stripe direction following contours. Neck stripes slightly angled, torso stripes predominantly vertical. Markings wrap around skin volume, no stylized barcode or mirror patterns, no spots and no extremely thin dense Grevy stripe pattern. More of neck and body than head alone, intentional cropped lower torso, do not imply full-body image or compare species. Soft faint straw tones only at bottom, no African poster symbols, no diagram boxes.",
+  "revisions": []
+}

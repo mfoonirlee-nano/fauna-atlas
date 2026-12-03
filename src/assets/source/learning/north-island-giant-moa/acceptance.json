@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/north-island-giant-moa/adult-female-and-male.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "74244f8c5732fcb1b5dc022b6b440456c98a64ad85d9e131a660e66b66e1c105",
+    "bytes": 166358
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f6a47c8b-4693-453d-80cb-67d9b0ac91bc.png",
+    "sha256": "1fab68d965187aba3fd6f42119cc72c225187ef4901bd4975095e101c7fe462f",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "M1",
+      "title": "New Zealand Birds Online · North Island giant moa morphology, skeletal size and sex differences",
+      "url": "https://www.nzbirdsonline.org.nz/species/north-island-giant-moa"
+    }
+  ],
+  "review": {
+    "method": "对照物种描述、化石或标本记录与所列研究，分别目视检查生成 PNG 和转换后的 WebP。",
+    "reviewer": "助手对照资料与图片检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两只独立的成年比较形象有体形差，左侧雌鸟较高大、右侧雄鸟较小。",
+      "两只均呈小头、长颈、壮腿和无外露翅膀的轮廓，没有画出不受骨骼支持的翼。"
+    ],
+    "limitations": [
+      "两只用于雌雄成年体形对照。比例、颜色、姿态与羽被细节属于示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history scientific reconstruction for a child reader, high-resolution landscape 3:2 1536 x 1024. Precise fine natural-history inks with muted watercolor on pale warm ivory paper, calm generous margins, anatomically grounded and slightly restrained. No text, letters, numerals, lines or arrows directing attention, watermark, frame, captions, fake specimen photos, charts or people. Do not add unsubstantiated action. Dinornis novaezealandiae, extinct North Island giant moa. Separate two full side silhouettes adult female LEFT (noticeably larger) and adult male RIGHT (around two thirds of the female height), both on a common baseline and matching scale, neither overlapping. Both robust round-ended terrestrial birds, long neck held in natural gently curved partly horizontal posture with relatively small head and short broad slightly down-curved bill, torso covered in wispy soft coarse brown and muted gray-brown hairlike moa feathers, long sturdy legs and toes adapted to walking, no bare ostrich thighs, no cassowary helmet, no kiwi long bill. Absolutely NO visible wings or wing-shaped feather panels on either body. Write nothing and add no measurements or ruler. Bodies distinct with different sizes but same species, no mating, chick, pair bonding or flock behavior implied. Exact plumage and relative heights are illustrative, no obvious tail fan just a gently rounded feathered rear, no third animal. Complete feet on pale ground wash.",
+  "revisions": []
+}

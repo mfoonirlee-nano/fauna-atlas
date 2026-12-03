@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/ringed-caecilian/pale-annuli-and-blunt-head.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "dff58ccae8598192b0a3aa654c54f99e9c3fe69c0332af6148b4a050d02084dc",
+    "bytes": 178624
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e37a81ba-42b8-4a14-9401-06368d20363b.png",
+    "sha256": "5e369be962e04cebcf938fd1f4a1e05d29a5495481cd7a7eb314cace0c15b413",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Siphonops annulatus — Amphibian Species of the World",
+      "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Gymnophiona/Siphonopidae/Siphonops/Siphonops-annulatus"
+    },
+    {
+      "id": "REF2",
+      "title": "Head and posterior skin glands in Siphonops annulatus — Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-018-22005-5"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "浅色沟纹围着无足的圆柱状躯体，顺着弯曲体形延伸。",
+      "近侧钝圆头部外形和小眼可辨，后端短而钝。"
+    ],
+    "limitations": [
+      "画面用于观察环沟和两端的轮廓。环数、躯体长度和泥土表面姿势仅供示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original landscape 3:2 museum natural-history teaching illustration for children aged 6–12, warm ivory delicately textured paper, realistic fine ink contours and restrained traditional watercolor washes, soft non-directional light, clear negative space, no text or letters, numbers, diagram labels, legend, border, scale bar, logo, vignette frame, extra specimens or photographic effects. A single ringed caecilian Siphonops annulatus, a legless South American amphibian, relaxed extended S shape lying on one spare patch of moist matte soil against ivory blank paper. Cylindrical stout charcoal blue gray body, regular slender silver-pale annular grooves encircle the body at intervals following its three dimensional curve; grooves continue around rather than spots or broad bands, no visible scales. Blunt rounded low streamlined head at left with extremely small subtle dark eye placed realistically to the side and clean closed tiny mouth; rounded blunt tail end on the right with NO overlong taper, earthworm saddle or snake tongue. Proportionate dark living animal, no limbs, fins, gills, jewelry or red highlights, no second animal, cross section or visible internal anatomy. Primary lesson is external rings, not counts."
+}

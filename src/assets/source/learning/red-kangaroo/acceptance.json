@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/red-kangaroo/hind-legs-and-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "350837542e858b87b34f768f6852480fc990aa76d2fbf842b4fa8eae3933621f",
+    "bytes": 140156
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-2e2d1f81-e83a-4096-a0f1-c59e53b28587.png",
+    "sha256": "04d4fe6f4ffaaec47af5033fcbfe046c818ee6c43ac61714d70ce1e9ee2d092f",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "K1",
+      "title": "Australian Museum — Red Kangaroo coloration and species overview",
+      "url": "https://australian.museum/learn/animals/mammals/red-kangaroo/"
+    },
+    {
+      "id": "K2",
+      "title": "O’Connor et al. — The kangaroo’s tail propels and powers pentapedal locomotion",
+      "url": "https://doi.org/10.1098/rsbl.2014.0381"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "可见一个完整侧身红袋鼠，橙褐毛和浅色腹胸，耳和尾尖都在画面内。",
+      "前肢较短并收于胸前，强壮大腿与伸向前方的长后脚可辨。",
+      "粗尾从臀后连接，逐渐变细，后段靠在地面。"
+    ],
+    "limitations": [
+      "描绘停站姿势，用来比较四肢和尾巴的外形。慢步和跳跃的推力需要实测。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original scientific natural-history watercolor for Chinese encyclopedia children ages 6–12, landscape three to two 1536×1024, warm ivory watercolor paper, restrained sepia ink lines and realistic desert rust tones, ample margins, no lettering, numbers, guide lines, logo or border. One whole anatomically accurate mature male red kangaroo, Osphranter rufus, in side view facing left, balanced low in a common natural resting-upright posture on both hind feet with the thick base of its tail lightly on the pale earth. Full body and tail, close enough to see all proportions. Reddish orange-brown short fur with paler ventral chest and belly, narrow head with dark eye, small dark nose, dark-and-pale cheek markings and short whitish side stripe from mouth toward cheek, two tall upright narrow pointed ears each exactly once, no white fur patch around eye. Very short forearms hanging quietly bent in front of chest with small natural paws held relaxed with fingers naturally curling and no visible claws; long strong muscular thighs, hocks and very elongated simple hind feet extending forward in a natural low resting posture, no huge shoe-shaped paddles. One very thick muscular tapering long tail curves back over the ground from the rump, more length than any limb and full pointed tip inside image, no scales or clipping. Slight rust and ochre sparse grass ground only with subtle pale hatch shadows and clean contrast, no environment distracting from functional anatomy. Do not depict airborne phases, use as photometric evidence, or any extra species. Important reads from side: long muscular hind limbs and long tapering tail, much shorter forearms. Natural adult male red kangaroo, not wallaby, hare, rat, anthropomorphic face, boxing stance, cartoon paws or loose tail.",
+  "revisions": []
+}

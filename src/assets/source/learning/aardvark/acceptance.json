@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/aardvark/ears-and-tubular-snout.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "9e56a418cc0fd3659d3d1a6c3ef1b2caa2b2ce7307e0ccdd5f53772de441cfc6",
+    "bytes": 168434
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-945a4386-52c9-41be-9a9b-601975dcdfa2.png",
+    "sha256": "2842028aa11609972157dd8df1828e575c7355b9a58fb8ad0ac3267853bea36b",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "South African National Biodiversity Institute: Orycteropus afer",
+      "url": "https://www.sanbi.org/animal-of-the-week/orycteropus-afer/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，分别在原分辨率目视检查生成 PNG 和解码后的 WebP。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两只长耳朵从头顶伸出，鼻口向前伸成长吻。",
+      "背部拱起，尾巴从粗根部向后逐渐变细，前爪靠近地面。"
+    ],
+    "limitations": [
+      "画面聚焦外形轮廓和头部，脚趾互有遮挡，不能用来数趾。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original zoological illustration in the style of a careful museum watercolor field-guide plate for a Chinese children's encyclopedia, landscape 3:2 1536×1024, pale warm ivory paper with precise fine ink and translucent earth-gray washes. No words, logo, number, labels, inset or borders. Exactly one complete adult aardvark Orycteropus afer walking slowly on a very simple pale patch of sandy ground. Entire animal in a wide three-quarter side view facing left with generous margins all around; focus on two tall upright tubular ears and a long rounded tubular muzzle. Aardvark body: heavy but not pig-fat barrel shape, shoulders slightly lower than rounded hump over rear, hind legs taller than front legs, gray-brown tough wrinkled skin with very thin, sparse pale bristles. Long straight narrow tapering snout ends in a naturally rounded dusky nostril-bearing tip; slightly flared but no oversized pink pig disk, mouth closed, no visible teeth or tongue. Two long upright ears with flattened oval spoon shape and dusky interior, their ends soft and rounded, avoid hare ears lined bright pink. Eyes are small black, side of head. Four coherent strong short legs and robust digging foreclaws mostly overlapped by side perspective or soft loose soil as appropriate, no exact digits required. Tail is long and muscular with broad base that gradually tapers, continuous from rear and clean in the composition; no hard armored plates, pronounced canine snout, elephant trunk, mouse tail, mane, open mouth, anteater black bands, burrow cross section or ants. Plain minimal dusty ground and a little yellow-green grass. Natural body proportions and tasteful pencil outlines, full silhouette and broad external features with authentic skin texture.",
+  "revisions": []
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/zebra-shark/adult-spots-and-long-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "c2aad2751aed508997244f6dcfdb66b50fdeddcd6e8ac4a26201c26564d7b454",
+    "bytes": 58406
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8fbd999f-dfdd-4a86-a126-6b29647b3de5.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "730e609d0859c91fa9840119e51ff0bb658265a5747657076fb979e942702039",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "ZS1",
+      "title": "Florida Museum — Zebra Shark（外部形态）",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/zebra-shark/"
+    },
+    {
+      "id": "ZS2",
+      "title": "National Aquarium — Zebra Shark",
+      "url": "https://aqua.org/explore/animals/zebra-shark"
+    },
+    {
+      "id": "ZS3",
+      "title": "IUCN Red List — Stegostoma tigrinum",
+      "url": "https://doi.org/10.2305/IUCN.UK.2024-1.RLTS.T41878A124425292.en"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成鲨侧身贴近沙底，浅褐色身体遍布小暗斑，吻钝且嘴靠下。",
+      "长尾沿身体轴大致向后拖出，上方轮廓延伸成细尖尾端。头尾贴近边缘但未裁掉。"
+    ],
+    "limitations": [
+      "画面表现成年常见斑点和长尾，鳃裂和部分鱼鳍的边界经过简化，不能据图计数或作鳍长比例测量。",
+      "斑点可帮助和幼鲨条纹比较，不用于鉴定个体年龄或区分体色型。"
+    ]
+  },
+  "prompt": "Create a single 1536×1024 landscape 3:2 natural history museum teaching illustration for children on plain warm ivory paper, readable fine naturalistic pen linework and restrained soft watercolor washes, ample unpainted margins. Never render any labels, letters, numerals, arrows, text, logo, border, photographic finish or fantastical visual effects. One complete adult zebra shark Stegostoma tigrinum (leopard-spotted mature coloring) resting calmly just above a suggestion of sand line, true elongated body of this tropical carpet shark, warm muted tan back with individually separated small dark-brown round spots, light belly, little blunt rounded head that is broad and flattened with small eye and indented jaw under snout; low longitudinal ridge along flank if subtly visible. Tail important: whole extraordinarily long compressed caudal fin with upper lobe almost as long as the body, gently tapering behind practically horizontally from middle to right of painting, small to near absent lower lobe, no typical crescent fork and no tall thresher-like vertical ribbon. Paired wide low pectoral fins, two low dorsal fins farther back than on many sharks, side view enough to read intact full adult tail, do not depict juvenile stripes, orange and black catlike spots, remora or coral. Fish head at left, broad body and narrowing long tail at right. Quiet natural pose, actual whole specimen within center 85% of canvas, do not cut off tail, muted natural watercolor and delicate line work. Teaching point adult spots and extraordinarily long low tail."
+}

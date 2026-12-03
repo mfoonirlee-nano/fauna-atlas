@@ -1,6 +1,8 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/giant-golden-orb-weaver.js';
 
 const profile = {
+  learning: learningProfile,
   "id": "giant-golden-orb-weaver",
   "slug": "giant-golden-orb-weaver",
   "names": {
@@ -221,6 +223,30 @@ const profile = {
   },
   "sources": [
     {
+      title: 'Tso 等 — 人面金蛛圆网结构与蛛丝研究',
+      url: 'https://doi.org/10.1111/j.1439-0310.2007.01318.x',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Australian Museum — 蜘蛛卵囊、孵化、蜕皮与扩散',
+      url: 'https://australian.museum/learn/animals/spiders/egg-sacs-spiderlings-and-dispersal/',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'James Cook University — 人面金蛛雌蛛体形、花纹和织网位置',
+      url: 'https://www.jcu.edu.au/discover-nature-at-jcu/animals/miscellaneous-fauna/nephila-spp.',
+      kind: 'general',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Singapore NParks — 新加坡蜘蛛名录与当地保护等级',
+      url: 'https://www.nparks.gov.sg/nature/species-list/arachnida-spiders',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "World Spider Catalog：Nephila pilipes",
       "url": "https://wsc.nmbe.ch/spec-data/29076",
       "kind": "taxonomy",
@@ -247,7 +273,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-23",
-  "updatedAt": "2026-09-23"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

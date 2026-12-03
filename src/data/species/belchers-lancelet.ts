@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/belchers-lancelet.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const BELCHERS_LANCELET_SOURCE_DATE = '2026-08-27' as const;
@@ -224,6 +225,7 @@ const profile = {
       '一种半透明的海洋头索动物，靠贯穿身体的背索和人字形肌节运动，常半埋在洁净砂底滤食；中国将野外种群列为国家二级保护动物。',
     description:
       '厦门文昌鱼属于头索动物，不是鱼类或脊椎动物。它没有真正头颅、脊柱、颌、鳞片、鳃盖和成对鳍，终生保留的背索延伸到吻端，约 64 个人字形肌节透过半透明体壁可见。口笠触手挡住大颗粒，内部轮器协助水流，咽鳃裂形成滤水通路，内柱黏液捕获微藻、微生物和碎屑，肝盲囊参与胞外与胞内消化。成体多埋在低有机质砂底，只露前端滤食；配子在海水中体外受精，浮游幼体变态后转为底栖。厦门文昌鱼与青岛、日本旧资料中的 B. japonicum 必须分开鉴定。IUCN 尚无全球评估；中国 2021 年名录将其列为国家二级保护野生动物，仅限野外种群。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'notochord-not-vertebrae',
@@ -386,6 +388,12 @@ const profile = {
     sources: [
       ...BELCHERS_LANCELET_SOURCES,
       {
+        title: 'SeaLifeBase — Branchiostoma belcheri (assessment listing)',
+        url: 'https://www.sealifebase.se/summary/Branchiostoma-belcheri',
+        kind: 'conservation',
+        accessedAt: '2026-12-03',
+      },
+      {
         title: 'GBIF: Branchiostoma belcheri (Gray, 1847) nomenclatural record',
         url: 'https://www.gbif.org/species/5227667',
         kind: 'taxonomy',
@@ -394,7 +402,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: BELCHERS_LANCELET_CONTENT_DATE,
-    updatedAt: BELCHERS_LANCELET_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

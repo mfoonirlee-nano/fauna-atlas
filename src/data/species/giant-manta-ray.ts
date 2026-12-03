@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/giant-manta-ray.js';
+
 const profile = {
   "id": "giant-manta-ray",
   "slug": "giant-manta-ray",
+  learning: learningProfile,
   "names": {
     "zh": "双吻前口蝠鲼",
     "en": "Giant Manta Ray"
@@ -42,7 +45,7 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": "加州科学院与 FishBase 记录 IUCN EN；FishBase 列评估日期 2019-11-12。",
+    "assessor": "IUCN 于 2019 年完成全球评估，2020 年发布，2022 年修订。评估早于大西洋蝠鲼 Mobula yarae 的正式命名。",
     "assessedYear": 2019
   },
   "distribution": {
@@ -218,6 +221,24 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Mobula birostris 全球评估（2022 年修订版）',
+      url: 'https://doi.org/10.2305/IUCN.UK.2022-1.RLTS.T198921A214397182.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Bucair 等：大西洋近缘蝠鲼 Mobula yarae 的分类描述',
+      url: 'https://doi.org/10.1007/s10641-025-01727-2',
+      kind: 'taxonomy',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'NOAA Fisheries：双吻前口蝠鲼恢复状态审查',
+      url: 'https://www.fisheries.noaa.gov/s3/2024-10/Recovery-Status-Review-for-Giant-Manta-Ray_508.pdf',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "NOAA：双吻前口蝠鲼自然史与保护压力",
       "url": "https://www.fisheries.noaa.gov/species/giant-manta-ray",
       "kind": "ecology",
@@ -250,7 +271,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

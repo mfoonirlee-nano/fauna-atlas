@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/hoatzin/crest-and-blue-facial-skin.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ffc16aadf574d6b18178ea923060b7a2db81d36e56d7bfc7811c8e7c5633d0dd",
+    "bytes": 115790
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ff5c1558-c1de-403c-8019-8ee55cf8c543.png",
+    "sha256": "0287035f15a5b1403b0683003e9860e55761ff4e0f528e49cc22f610d99777c5",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "WWF 圭亚那野生动物识别指南：麝雉成鸟",
+      "url": "https://wwflac.awsassets.panda.org/downloads/wildlife_guidelines_2023.pdf#page=163"
+    },
+    {
+      "id": "R2",
+      "title": "University of Michigan Museum of Zoology: Opisthocomus hoazin",
+      "url": "https://animaldiversity.org/accounts/Opisthocomus_hoazin/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两处头部均可辨认红褐色羽冠、眼周红眼与蓝色露皮，冠羽向上和向后。",
+      "修订后的喙短、基部较宽，尖端弯曲幅度较轻。全身图保留长尾与浅色尾端。"
+    ],
+    "limitations": [
+      "图为成鸟外部形态示意。实际羽冠会随姿态改变，局部不按比例。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original animal science teaching art for a Chinese children's natural history museum atlas, ages 6–12. Landscape 3:2, exactly 1536x1024 if possible. Pale warm ivory paper, naturalistic restrained watercolor and precise fine pen, quietly elegant layout with margins and whitespace, accurate species-appropriate anatomy, not a cute cartoon. No text, numbers, letters, marks, arrow lines, symbols, frames, logos, watermarks, mock photograph, exhibit labels or printed scale. Adult hoatzin (Opisthocomus hoazin) from South America. LEFT complete side profile of an adult on a narrow faint branch wash. Long loose RAKE-LIKE crest of many thin rusty ochre feathers sweeps up and slightly back, clear patch of naturally cobalt-blue bare facial skin surrounding its eye, crimson iris, small stout dark beak with a gentle curve, pale cream buff lower neck and chest streaks, rusty deeper belly and undertail, muted olive-brown dark patterned back and wings with subtle cream tips, very long broad dark brown graduated tail with buff ends. Two normal naturally attached gray feet holding single branch, perched long and rather slim horizontal adult torso, precise posture. No infant, no wing claws, no hands. RIGHT one enlarged adult head and upper neck close-up, same rusty comb crest, blue cheek patch and red iris, accurate feather and bare skin interface; pale horizontal neck only, no modern chicken features like comb skin or ear lobe. Only the head inset and one complete individual, all extremities within frame and generous blank spaces between them, no sky, no forest scene, no fake photography.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-470dff48-91f7-40ad-a9b9-0e8c09322bcc.png",
+      "sha256": "b95efc1929d7570a87bb7285dae75ea094750dfbaafe0175f556f3cb8d5c3731",
+      "decision": "初稿羽冠比例夸张、喙钩过长，未公开。修订缩短冠羽与喙钩，保留可辨识的裸露蓝色面皮。",
+      "prompt": "Edit this specific adult hoatzin bird plate to improve match to real Opisthocomus hoazin references. Keep the same horizontal 3:2 warm ivory museum watercolor and fine-ink style, one whole adult on the left and one isolated head close-up on the right, same positions, no labels or graphic marks. The generated crests are exaggerated as extremely long ornamental ribbons. Shorten the rusty orange crest feathers by about one third of their visible length in BOTH adult views. Arrange a somewhat messy set of mostly straight rusty quills projecting naturally upward and backward, similar to a sparse rounded brush, with modest lengths and a less formal fan, not a tall carnival plume. The existing disproportionately long hooked hawk-like beak tip is also wrong. Shorten the dark beak in both views and make it stout, seed-cracker-like, broad triangular at its base with a modest downward curve at the small tip, substantially reduce the long hook, not raptor, not chicken yellow. Preserve the exposed cobalt-blue face around the red eye, feathered underside, buff and brown patterned wings and the broad long tail with pale yellow ends. Keep exactly two natural legs and no chick, no wing claws. Aim for a mature adult hoatzin honestly comparable to field photos. Natural low saturation and ample ivory edges. No words, lines, frames, numbers, titles or watermark."
+    }
+  ]
+}

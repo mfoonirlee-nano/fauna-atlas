@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/archaeopteryx-lithographica/bony-tail-and-feather-rows.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fad3b4b12d1d8b5f9cb18afba3c8ee8a696bb123f6e5bae62a74acf0d8f1ad36",
+    "bytes": 124470
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-3ea02666-d1e3-40c0-a54f-c7ff59e57df3.png",
+    "sha256": "0b459913902aa845d82012c37c688a7abf8aaaf14d0f695d9e29d91773a22c68",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Natural History Museum: Fossil bird collection and London Archaeopteryx",
+      "url": "https://www.nhm.ac.uk/our-science/services/collections/palaeontology/fossil-birds.html"
+    },
+    {
+      "id": "R2",
+      "title": "University of Texas: Archaeopteryx lithographica",
+      "url": "https://www2.geo.utexas.edu/specimens/Archaeopteryx_lithographica/"
+    },
+    {
+      "id": "R3",
+      "title": "Field Museum: Meet the Chicago Archaeopteryx",
+      "url": "https://www.fieldmuseum.org/exhibition/halls-and-galleries/meet-the-chicago-archaeopteryx"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身图显示带羽翼和伸出的长尾。尾羽沿尾部两侧排列，尾尖完整保留。",
+      "右侧结构示意以相连的尾椎和两侧羽毛解释位置关系，羽毛实际长在骨外软组织中。"
+    ],
+    "limitations": [
+      "姿势、毛羽颜色和软组织为复原选择。图中尾椎与尾羽的数量和比例只供理解排列，展翼姿势无法说明飞行方式。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original animal science teaching art for a Chinese children's natural history museum atlas, ages 6–12. Landscape 3:2, exactly 1536x1024 if possible. Pale warm ivory paper, naturalistic restrained watercolor and precise fine pen, quietly elegant layout with margins and whitespace, accurate species-appropriate anatomy, not a cute cartoon. No text, numbers, letters, marks, arrow lines, symbols, frames, logos, watermarks, mock photograph, exhibit labels or printed scale. Scientific teaching plate of Archaeopteryx lithographica, Late Jurassic; fossil-based explanation of a LONG bony tail with feathers in orderly matching pairs to both sides. LEFT a single complete small Archaeopteryx reconstruction from oblique dorsal/lateral pose perched naturally or lightly braced on faint rock, head and trunk compact, modest long sharp narrow primitive toothed-looking jaws CLOSED (no visible teeth required), forelimbs with recognizable feathered wings held gently spread/bent, two normal legs with natural restrained feet, soft muted pale sepia-gray feathers illustrative only, no iridescence or definitive color claim, birdlike contour with nonavian proportions. Crucial long slender straight tail continues from posterior torso, has MANY faint successive feather insertions with long vaned feathers to both sides down the length, tapering overall, NO short modern pygostyle or round fan at end. Tail entirely in frame. RIGHT use a completely isolated clean enlarged LINE DIAGRAM (not a pretend slab impression or image of a real fossil) of a small series of tail vertebrae in ONE continuous central chain, slender evenly spaced elongated oval faint bone shapes connected end to end, with pairs of vaned feathers drawn at their sides in a narrow elongated herringbone orientation, bases touch the tail axis, tip direction diagonal backward. Keep axis orientation simple and prolong roughly 10–12 vertebral outline marks with separate translucent feather vanes, illustrating layout only, not real vertebra count or scale. No other bones or toes in inset. Two drawings well separated on empty smooth ivory, warm neutral inks, no narrative skies or active powered flight. No text or scale."
+}

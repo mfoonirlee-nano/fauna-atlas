@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/sea-lamprey/oral-disc-closeup.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "bebf4445e304c76c7a852f7ff5957ed8ab70a1967d7f958f47e0751da5d0e2b0",
+    "bytes": 132136
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-dedcae67-ed82-474c-86ed-3aa42c0e7573.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4ddedd70014ef3203923754796eada6943745e00ba73c74903c632df5c5c8956",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "SL1",
+      "title": "U.S. Fish & Wildlife Service — Sea Lamprey (Petromyzon marinus)",
+      "url": "https://www.fws.gov/species/sea-lamprey-petromyzon-marinus"
+    },
+    {
+      "id": "SL2",
+      "title": "Great Lakes Fishery Commission — The Sea Lamprey Lifecycle",
+      "url": "https://www.glfc.org/sea-lamprey-lifecycle.php"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "一幅口盘正面放大图。口盘边缘围住中部开口，浅色角质齿围着中央而且容易与边缘区分。",
+      "画面聚焦外部口盘。旁边没有另一个动物，没有取食或附着场景。"
+    ],
+    "limitations": [
+      "图只用于观察角质齿所在位置和口盘形状；齿的形状和排列是简化示意，不能据此计数或鉴定物种。",
+      "鳃孔在头后两侧，此图只显示口盘的正面。鳃孔的位置和数量由正文解释。",
+      "口盘上、下缘靠近纸边，源图和网页文件保留完整轮廓。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-92045bde-ebc4-4028-a586-f5e05fe1043b.png",
+      "sha256": "cb0ad32001297ea2cdf009a7eee653039e9422b2759b7276b1e1249e6da7fc09",
+      "decision": "replaced",
+      "reason": "尾部薄膜轮廓不够清楚，首尾靠近边缘。",
+      "prompt": "One 1536×1024 landscape 3:2 child-friendly museum teaching plate for sea lamprey Petromyzon marinus, careful fine ink outlines and muted olive-brown watercolor on warm ivory paper. Show one complete natural sea lamprey mostly in side profile with head left and rear body flowing gently right, with the mouth end slightly angled toward the viewer, allowing a visible round suction-disc rim and one eye on the visible side. EXACTLY SEVEN spaced small separate round dark gill OPENINGS on that same visible side in a single row immediately behind its eye (round tiny pores, not shark slits or segmented markings; seven countable from front to back). A narrow long cylindrical eel-like streamlining and tapering tail, two natural dorsal fins toward the back and a subtle single caudal contour, mottled olive-gray and brown patches, no scales than can be seen, and no paired fins. The round oral disc is at the front, slightly open and calm; keep detail of small pale rasping structures unobtrusive (no giant sharp teeth, blood, injury or another animal). Scale modestly and fully contained with blank ivory margins all around. One teaching animal only. Absolutely no text, numbering, labels, annotations, diagrams of attack or fish hosts, borders, logos or photography. Natural restrained watercolor color and precise biology."
+    },
+    {
+      "generatorFilename": "exec-9bfab0a4-7e8a-481d-b6e3-fe36c5d67d27.png",
+      "sha256": "d9171642873cffe265853ebc495978e7cfc92322597c5343f24b3da11dd1582c",
+      "decision": "replaced",
+      "reason": "尾鳍和留白更清楚，但第七个鳃孔后方有一个易混淆的浅色斑点，尝试移除。",
+      "prompt": "Make a careful 3:2 educational artwork revision of this very same one sea lamprey on warm ivory paper. Zoom out 10% to leave air on both sides. Preserve the oral suction disc, eye, natural brown colors and EXACTLY the SEVEN existing distinguishable round lateral gill openings; they must stay unchanged and countable in a single line behind the eye. Redraw ONLY the very right tip to finish in a single small but visible low blunt SPADE-SHAPED tail fin continuous with the eel-like hindbody outline, a modest continuous fin membrane around the end above and below, rather than the existing upward plain tapering tip. Two separate dorsal fins remain toward rear, NO paired pectoral/pelvic fins. No labels, diagrams or text. Keep original fine-ink watercolor, no blood, wounds or host. Retain all seven round dots exactly as in source."
+    },
+    {
+      "generatorFilename": "exec-f1c07135-7d25-4cba-a293-fe19449dad21.png",
+      "sha256": "0181b152f98224b8840590867efa0e77407c1434d7c4448ca5d7ea28179fbdfd",
+      "decision": "replaced",
+      "reason": "移除了后方斑点的深色部分，浅色圆环仍可能被误读为鳃孔。改为只展示口盘正面的放大图。",
+      "prompt": "On this 3:2 ivory-paper scientific illustration, please make only one very small local accuracy correction. The seven dark, circular openings in a line behind the eye are the seven gill pores; keep all of those seven as painted. Immediately to the right of the seventh (rightmost) black round hole there is one faint small tan-olive oval false mark lined up behind it. Remove this faint accidental oval, brush its tiny location seamlessly with smooth tan skin with no small dark spot or outlines. The row of seven clearly countable black gill holes ends at the hole just before that faint mark. Count the seven dark holes and preserve all seven. The dark black eye is separate and to the left of the row, do not change the eye. Keep the mouth, fins, body shape, original watercolor and fine naturalistic ink on ivory paper and all composition identical. No extra gill pores, no edits elsewhere, no text or labels."
+    }
+  ],
+  "prompt": "Make a NEW one-image 3:2 horizontal, warm pale ivory watercolor paper natural-history museum vignette for children. Scientifically grounded extreme close view of the circular oral disc of a mature sea lamprey Petromyzon marinus; the focus is the disc alone. Front-on view, optical axis directly along the oral opening. Isolate ONE intact organic circular sucker in the middle of the page from directly in front like a scientific macro drawing. The minutely scalloped flexible tan lip surrounds a gently recessed pink-tan interior with many small blunt cream keratinous toothlets curved gently inward around a small dark central opening, grouped in rows. Shade delicately so the light neutral toothlets and small central opening can be distinguished. No teeth like a shark, no concentric gore, no blood, no host, no action, no horror. The disc should taper out into a faint soft natural shaded front edge behind it, as a close crop of the living animal rather than a severed structure. A little paper whitespace for a solo circular composition. Do not show the body, side of head, eyes, gill openings or tail. Exactly one frontal oral disc as a detail alone. Fine naturalist ink and muted natural watercolors, no text, no letters, no numerals, no labels, no numbers, no arrows, no borders, no decorative objects and no photo imitation."
+}

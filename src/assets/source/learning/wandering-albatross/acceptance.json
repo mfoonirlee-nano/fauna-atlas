@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/wandering-albatross/long-wings-and-hooked-bill.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3ba50cb6730dc0f1ec53cee5d9406c3571a8bf4957cca74b1f72cdc1641dcab5",
+    "bytes": 38034
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-268f34fa-032c-4305-b2cb-9611f0f66820.png",
+    "sha256": "5512f3b3af8940c33775f9e605deb5784279b2d92cddf2db5425f3c0aa23d307",
+    "retention": "验收后删除临时转换副本。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Australian Antarctic Program: Wandering Albatross",
+      "url": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/wandering-albatross/"
+    },
+    {
+      "id": "R2",
+      "title": "The Australian Museum: Wandering Albatross",
+      "url": "https://australian.museum/learn/animals/birds/wandering-albatross/"
+    },
+    {
+      "id": "R3",
+      "title": "Sachs et al.: Experimental verification of dynamic soaring in albatrosses",
+      "url": "https://doi.org/10.1242/jeb.085209"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料并目视检查源 PNG 和运行 WebP，复核实际解码尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对与目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "飞行图的两侧长而窄的翼从翼根连到深色翼尖，翅膀完整留在画面内。",
+      "成鸟主要为白羽，喙淡粉且喙端下弯。局部放大与全身图分开。"
+    ],
+    "limitations": [
+      "用示意看成鸟伸翼和喙形，不按比例。不同年龄和个体的羽色会有差异。",
+      "独立专业复核和亲子试读尚待开展。"
+    ]
+  },
+  "prompt": "Original bird science teaching plate, age 6–12, natural-history museum illustration. Exact 1536×1024 landscape 3:2 if supported. Smooth light warm ivory paper, restrained accurate watercolor with fine ink, open whitespace around motifs. No text, labels, glyphs, numbers, scale, frames, arrows, brand marks, or photographs. Birds have natural adult proportions, no anthropomorphism. Adult Wandering Albatross or Snowy Albatross, Diomedea exulans, mature adult pale plumage. LEFT one whole adult in controlled GLIDING flight, three-quarter shallow front-from-below angle with BOTH wings fully outstretched in total canonical huge span and narrow shape, especially long slender outer wings and evenly tapered wingtips; body a compact white sea bird, smooth large head, relatively short wedge tail, closed massive pale pink bill ending in separate downturned hook with no pink on chest, black extreme upper wing tips and dark thin outer margins under-wing with predominantly white inner underwing, legs folded. Both wing tips and tail fully inside the canvas and continuous from body to wing tip, no extra wings. Right-lower inset shows ONE separate restrained enlarged 3/4 profile of same adult head with slightly hooked pale pink bill, lateral tubular nostril visible near upper side, smoothly rounded white head dark brown eye and natural pale shading; not Great Black-backed Gull, black-browed albatross, royal albatross or sea eagle. Adults show very pale mature morphology with dark at outer wing rather than entire black underside. Tiny faint blue-gray air/water wash optional far below but paper background seamless. No perched feet or comments on maximum wingspan, just wing shape and bill.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-035d9371-0382-4f78-813e-91c1c5162869.png",
+      "sha256": "abeb83dfccffad828364302678c8e0e53f5406df96df181f5cb1c7b1b8299dd9",
+      "decision": "初稿的两侧翼尖完整，但靠近页边。修订扩大留白并复核翼形和喙部，公开采用修订稿。",
+      "prompt": "Edit this existing museum watercolor plate for frame clearance, leaving the science, species, proportions and textures unchanged. Keep the exact 1536×1024 composition size, wide 3:2 and warm ivory blank paper. Rescale the whole gliding Wandering Albatross bird drawing slightly to 88% of its current overall drawing size and recenter it in the upper 2/3 of the composition. Both black wing tips must be visibly intact and sit at least 75 pixels from any side (about 5% of the width) with plain ivory paper between wing and frame. No clipping. Keep both long narrow wings and preserve head, body, natural bend, dark wing tips and exact feather texture. Keep the separate enlarged head and pink hooked bill in the lower right below the gliding figure, shrink modestly only as needed for overall margins. No new animal or other elements, letters and symbols absent. This is a spacing-only repair, retain the original restrained illustration design."
+    }
+  ]
+}

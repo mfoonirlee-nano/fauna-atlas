@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/golden-eagle.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -252,6 +253,7 @@ const profile = {
       '金雕分布在北美、欧洲、北非和亚洲的开阔地带，成鸟深褐，后头和后颈呈金褐色。部分高纬种群远距离迁徙，许多中低纬个体留居。',
     description:
       '金雕利用草原、山地、荒漠灌丛、苔原和疏林边缘寻找地面猎物，并借助热气流和山脊升力作低成本滑翔。成鸟以深褐色为主，金褐色集中在后头和后颈；幼鸟常有白色尾基和初级飞羽基部白斑。一对金雕可在繁殖领域内维护多个备用巢，巢址包括崖台、大树和少数人工结构。2021 年 IUCN/BirdLife 全球评估为 LC、趋势稳定，成熟个体估算为 85,000 至 160,000，但资料质量低且来自推断；中国 2020 红色名录则列为 VU。触电、碰撞、射杀、中毒、能源设施选址和开放生境变化仍需区域性管理。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'golden-nape-and-age',
@@ -409,6 +411,7 @@ const profile = {
       ],
     },
     sources: [
+      ...learningSources,
       ...GOLDEN_EAGLE_SOURCES,
       {
         title: 'GBIF: Aquila chrysaetos (Linnaeus, 1758) nomenclatural record',
@@ -419,7 +422,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: GOLDEN_EAGLE_CONTENT_DATE,
-    updatedAt: GOLDEN_EAGLE_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

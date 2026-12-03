@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/arctic-tern.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const ARCTIC_TERN_SOURCE_DATE = '2026-08-26' as const;
@@ -212,6 +213,7 @@ const profile = {
       '北极燕鸥是在环北极和亚北极繁殖、远迁至南大洋和南极浮冰缘的完整迁徙型海鸟。11 只格陵兰和冰岛追踪样本的年度路线平均 70,900 千米，但个体、群落和研究方法之间差异很大。',
     description:
       '北极燕鸥的学名是 Sterna paradisaea，现行分类不划分亚种。繁殖成鸟有完整黑帽、红色喙、红色短腿、长尖翼和长而深分叉的尾；近似种鉴定仍要结合羽色、翼纹、比例、年龄和光线。它在北半球高纬繁殖，随后越洋进入南大洋，是完整迁徙型物种。Egevang 等取得 11 只格陵兰和冰岛繁殖鸟的迁徙追踪资料，平均 70,900 千米，个体范围 59,500 至 81,600 千米；北返约 40 天，南下约 93 天，这组数据不能代表全种、所有个体或固定航程。每窝通常一至两枚卵，偶尔三枚，孵化期约21至22天。IUCN/BirdLife 2018 全球评估为 LC（无危）、趋势下降；LC 不代表种群稳定或各地安全，部分繁殖地已有群落下降、繁殖失败或弃巢记录。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'two-polar-summers',
@@ -378,7 +380,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: ARCTIC_TERN_CONTENT_DATE,
-    updatedAt: ARCTIC_TERN_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

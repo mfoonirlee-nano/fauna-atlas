@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/stellers-sea-cow.js';
 
 const profile = {
   "id": "stellers-sea-cow",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Steller’s sea cow"
   },
   "scientificName": "Hydrodamalis gigas",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -231,7 +233,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

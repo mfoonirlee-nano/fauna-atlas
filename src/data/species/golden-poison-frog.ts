@@ -1,10 +1,9 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile, learningSources } from '../learning/golden-poison-frog.js';
 import { CONTENT_DATE, animalTaxonomy, conservation, taxon } from './shared.js';
 
 const GOLDEN_POISON_FROG_SOURCE_DATE = '2026-08-16' as const;
-
-const GOLDEN_POISON_FROG_CONTENT_DATE = '2026-08-16' as const;
 
 const GOLDEN_POISON_FROG_SOURCES = [
   {
@@ -308,6 +307,7 @@ const profile = {
     },
     sources: [
       ...GOLDEN_POISON_FROG_SOURCES,
+      ...learningSources,
       {
         title: '金色箭毒蛙：描述与命名记录',
         url: 'https://www.amnh.org/explore/news-blogs/golden-poison-frog-discovery',
@@ -315,9 +315,10 @@ const profile = {
         accessedAt: '2026-10-11',
       },
     ],
+    learning: learningProfile,
     featured: true,
     publishedAt: CONTENT_DATE,
-    updatedAt: GOLDEN_POISON_FROG_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

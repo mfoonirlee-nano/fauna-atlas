@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/whites-tree-frog.js';
 
 const profile = {
   "id": "whites-tree-frog",
@@ -47,7 +48,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN；全球等级见来源，独立评估日期与全球趋势未核实"
+    "assessedYear": 2021,
+    "assessor": 'IUCN 以 Litoria caerulea 名义于 2021-04-22 完成全球评估，2022 年发布。'
   },
   "distribution": {
     "realms": [
@@ -246,7 +248,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "AMNH Amphibian Species of the World：现行属名与科级归属",
       "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Pelodryadidae/Pelodryas/Pelodryas-caerulea",
@@ -274,7 +278,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;
