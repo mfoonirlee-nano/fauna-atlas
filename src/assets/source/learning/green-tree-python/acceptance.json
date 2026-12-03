@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/green-tree-python/resting-drape-over-a-branch.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "b2eb96b8a3f0449b96b25958df81cc547960f46d5b60c1676440ca85bc99c15a",
+    "bytes": 189268
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-098e7c49-eefd-4696-a49b-64b11a1c0b23.png",
+    "sha256": "475a6ddfce828ee485811e250773b74dace87fe6aecba01c6c654d80a55174ca",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Morelia viridis — Animal Diversity Web",
+      "url": "https://animaldiversity.org/accounts/Morelia_viridis/"
+    },
+    {
+      "id": "REF2",
+      "title": "Morelia viridis — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Morelia/viridis"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "横枝与两侧垂下的主要弯圈边缘清楚。",
+      "绿色成体的一个头位于中部；部分背部浅色鳞随体形弯曲。"
+    ],
+    "limitations": [
+      "图中盘绕为一种姿势，遮挡的尾段不在轮廓观察范围。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 original museum natural history teaching plate for ages 6–12. Warm ivory lightly textured paper, fine realistic scientific ink contours and gentle transparent watercolors, restrained color, calm natural lighting, generous negative margins, no lettering or text, numerals, logo, captions, frames, border, arrows, inset, scale or photographic effects. One realistic adult green tree python Morelia viridis quietly resting in a natural tree-branch drape, front three-quarter view with two major overlapping loops of its single continuous winding green body crossing the same horizontal brown branch; both lateral loops hang over either side and the adult triangular snake head settles across the front at the central saddle toward the viewer slightly left, no dangling strike. Fine emerald green scales with tiny scattered ivory dorsal dots and a pale yellow-green belly section only where underside naturally visible. No other snake, no detached coils, no duplicated head, no overcounted twists or artificial perfect knot, no tongue, no open mouth. Short plain branch and large bare paper margins; the teaching topic is the resting drape with head placed between the loops, one green adult appearance."
+}

@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/thorny-devil.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -375,6 +376,7 @@ const profile = {
         },
       ],
     },
+    learning: learningProfile,
     sources: [
       ...THORNY_DEVIL_SOURCES,
       {
@@ -386,7 +388,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: THORNY_DEVIL_CONTENT_DATE,
-    updatedAt: THORNY_DEVIL_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/blue-and-yellow-macaw.js';
 
 const profile = {
   "id": "blue-and-yellow-macaw",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessor": "BirdLife International",
+    "assessedYear": 2018
   },
   "distribution": {
     "realms": [
@@ -94,6 +96,7 @@ const profile = {
   ],
   "summary": "蓝黄金刚鹦鹉背部和翅膀以蓝色为主，胸腹金黄，额头绿色。弯曲的大嘴和细长尾羽也很醒目。",
   "description": '蓝黄金刚鹦鹉的白色脸颊上有深色细纹。它们常成对或成群活动，用脚抓住食物，再以大喙啄食；枯树洞穴提供巢址，周围林地也是活动位置。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -238,6 +241,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "World Parrot Trust：蓝黄金刚鹦鹉生态与全球等级",
       "url": "https://parrots.org/encyclopedia/blue-and-yellow-macaw/",
@@ -251,12 +255,6 @@ const profile = {
       "accessedAt": "2026-09-16"
     },
     {
-      "title": "ADW：蓝黄金刚鹦鹉分类",
-      "url": "https://animaldiversity.org/accounts/Ara_ararauna/",
-      "kind": "taxonomy",
-      "accessedAt": "2026-09-16"
-    },
-    {
       title: 'GBIF：Ara ararauna 的命名作者与年份',
       url: 'https://www.gbif.org/species/5959231',
       kind: 'taxonomy',
@@ -265,7 +263,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

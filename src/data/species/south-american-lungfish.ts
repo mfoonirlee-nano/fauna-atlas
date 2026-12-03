@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/south-american-lungfish.js';
+
 const profile = {
   "id": "south-american-lungfish",
   "slug": "south-american-lungfish",
+  learning: learningProfile,
   "names": {
     "zh": "南美肺鱼",
     "en": "South American Lungfish"
@@ -43,7 +46,7 @@ const profile = {
     },
     "trend": "unknown",
     "assessedYear": 2020,
-    "assessor": 'FishBase 转引 IUCN 全球评估，评估日期 2020-10-21；全球种群趋势尚未确认。'
+    "assessor": "IUCN 于 2020 年完成全球评估，2022 年发布。"
   },
   "distribution": {
     "realms": [
@@ -223,6 +226,12 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Lepidosiren paradoxa 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2022-2.RLTS.T49830702A159889457.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "FishBase：现代分类、繁殖资料限制及评估日期",
       "url": "https://www.fishbase.se/summary/Lepidosiren-paradoxa",
       "kind": "general",
@@ -249,7 +258,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

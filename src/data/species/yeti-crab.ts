@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/yeti-crab.js';
+
 const profile = {
   "id": "species-kiwa-hirsuta",
   "slug": "yeti-crab",
@@ -85,6 +87,7 @@ const profile = {
   ],
   "summary": "雪人蟹用两只细长的前螯探向深海热液附近，螯臂和步足上长着浅色羽状刚毛。研究者在二〇〇五年发现并描述了这个物种。",
   "description": "浅色背甲前有小额角，眼部退化且没有色素。前螯细长、近乎对称，螯臂与步足覆盖细长刚毛；螯指本身不长这些毛。外形和蟹相似，但它属于异尾类，腹部向身体下方折曲，末对步足很小。",
+  "learning": learningProfile,
   "storySections": [
     {
       "key": "claws",
@@ -258,7 +261,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-23",
-  "updatedAt": "2026-10-23"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

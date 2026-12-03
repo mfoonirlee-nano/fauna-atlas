@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/velociraptor-mongoliensis/feathered-forearm.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "133a9856c01cd862df7445604f72bf46d4b08ec2088e526d16ca858300832059",
+    "bytes": 146454
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-a270f837-4d77-4841-be71-7367ec2fb8bd.png",
+    "sha256": "84e54f0b40bc307c13b72c10e8a8361a4bb85b6f0abdd727ee208accfe01b258",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "V1",
+      "title": "American Museum of Natural History · evidence of feather attachment on fossil ulna",
+      "url": "https://www.amnh.org/explore/news-blogs/velociraptor-feather-evidence"
+    },
+    {
+      "id": "V2",
+      "title": "Natural History Museum · Velociraptor facts and fossil evidence",
+      "url": "https://www.nhm.ac.uk/discover/velociraptor-facts.html"
+    }
+  ],
+  "review": {
+    "method": "对照所列历史记录、标本、化石或研究，分别目视确认原 PNG 和 WebP 的教学观察点。",
+    "reviewer": "助手对照资料与图像检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "能辨认窄长吻和沿前臂排开的长羽毛，画面集中在前躯。",
+      "前肢静止靠近躯干，手部细节部分被羽毛覆盖，没有画成飞起或追捕。"
+    ],
+    "limitations": [
+      "羽毛的着生证据来自前臂骨。颜色、羽毛末端轮廓和手部姿势有复原成分，后脚与尾部不在这份局部里。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original historically and paleontologically grounded natural-history teaching plate, precise fine ink and quiet watercolor wash on warm pale ivory paper, landscape 3:2 (1536 × 1024), ample pale margins to see key features, no text, letters, numbers, arrows, frames, logo, watermark, exhibit photography or people. Use realistic restrained contrasting forms and subject-specific anatomy; no predatory action or cinematic exaggeration. Velociraptor mongoliensis, narrowly focused reconstruction of the forebody and feathered forelimb of one small Mongolian dromaeosaur, front half only. Show complete narrow low elongated head facing LEFT, natural small eye, closed mouth, feathered neck and shoulder leading to one prominently visible forelimb folded down and slightly inward at the elbow, with long overlapping grounded gray-brown pennaceous feathers following ulna and forearm. Visible near hand kept gently curled palm inward anatomically, fingers partly obscured by feather tips, no single bird wing protruding behind back and no splayed front palms in prone mammal posture. Body fades naturally after trunk, no feet or enlarged claws required in this teaching plate. Plain pale earth watercolored neutral background. No flight, roaring, attack, giant Jurassic Park version, toothy conspicuous lips, crest or wing membranes. Approximate plumage colors not exact, observe how feather series grows along forearm, not a wing active in flight.",
+  "revisions": []
+}

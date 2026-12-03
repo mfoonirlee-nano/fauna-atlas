@@ -304,6 +304,27 @@ test('retains assessment years except for explicitly documented missing evidence
     ['secretary-bird', [2020, 'https://www.iucnredlist.org/species/22696221/173647556']],
     ['great-white-pelican', [2020, 'https://www.iucnredlist.org/species/22697590/177120498']],
     ['kea', [2017, 'https://www.iucnredlist.org/species/22684831/119243358']],
+    ['arctic-fox', [2014, 'https://www.iucnredlist.org/species/899/57549321']],
+    ['jaguar', [2016, 'https://www.iucnredlist.org/species/15953/123791436']],
+    ['mandrill', [2016, 'https://www.iucnredlist.org/species/12754/17952325']],
+    ['numbat', [2015, 'https://www.iucnredlist.org/species/14222/21949380']],
+    ['chinese-tree-frog', [2004, 'https://doi.org/10.2305/IUCN.UK.2004.RLTS.T55445A11312541.en']],
+    ['green-tree-python', [2017, 'https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T177524A21649845.en']],
+    ['sulcata-tortoise', [2020, 'https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T163423A1006958.en']],
+    ['ball-python', [2020, 'https://doi.org/10.2305/IUCN.UK.2022-2.RLTS.T177562A220378972.en']],
+    ['green-anole', [2015, 'https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T64188A18972474.en']],
+    ['common-coqui', [2020, 'https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T56522A3041672.en']],
+    ['giant-frogfish', [2021, 'https://doi.org/10.2305/IUCN.UK.2022-2.RLTS.T67968507A67970897.en']],
+    ['longhorn-cowfish', [2023, 'https://doi.org/10.2305/IUCN.UK.2024-1.RLTS.T193635A2250846.en']],
+    ['goblin-shark', [2017, 'https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T44565A2994832.en']],
+    ['harbor-seal', [2016, 'https://doi.org/10.2305/IUCN.UK.2016-1.RLTS.T17013A45229114.en']],
+    ['little-blue-penguin', [2020, 'https://www.iucnredlist.org/species/22697805/202126091']],
+    ['white-stork', [2025, 'https://www.iucnredlist.org/species/22697691/281839847']],
+    ['african-grey-parrot', [2020, 'https://www.iucnredlist.org/species/22724813/154428817']],
+    ['blue-and-yellow-macaw', [2018, 'https://www.iucnredlist.org/species/22685539/131917270']],
+    ['laughing-kookaburra', [2024, 'https://www.iucnredlist.org/species/22683189/253968941']],
+    ['bald-eagle', [2024, 'https://www.iucnredlist.org/species/22695144/264598530']],
+    ['california-sea-lion', [2025, 'https://www.iucnredlist.org/species/41666/294651011']],
   ]);
   for (const profile of species) {
     const verified = verifiedAssessments.get(profile.slug);
@@ -363,7 +384,7 @@ test('retains assessment years except for explicitly documented missing evidence
       assert.equal(profile.conservation.code, 'LC');
       assert.equal(profile.conservation.assessedYear, undefined);
       assert.ok(profile.featuredStats.some((stat) => stat.note?.includes('评估年份未核实')));
-    } else if (['northern-grass-lizard', 'black-spotted-pond-frog', 'asian-bluetail', 'scarlet-skimmer', 'common-scarlet', 'wandering-glider', 'little-grebe', 'great-cormorant', 'eurasian-coot', 'common-moorhen', 'chinese-pond-heron', 'spotted-salamander', 'striated-frogfish', 'oriental-flying-gurnard', 'wallaces-flying-frog', 'surinam-horned-frog', 'desert-rain-frog', 'african-bullfrog', 'armadillo-girdled-lizard', 'emerald-tree-boa', 'tentacled-snake', 'diamondback-terrapin', 'common-tailorbird', 'red-eyed-crocodile-skink', 'green-anole', 'eastern-blue-tongued-skink', 'shingleback', 'long-tailed-widowbird', 'andean-cock-of-the-rock', 'red-billed-streamertail', 'rainbow-lorikeet', 'black-skimmer', 'great-crested-grebe', 'victoria-crowned-pigeon', 'lilac-breasted-roller', 'northern-carmine-bee-eater', 'great-tit', 'long-tailed-tit', 'eurasian-nuthatch', 'northern-lapwing', 'eurasian-oystercatcher', 'rock-hyrax', 'markhor', 'hooded-seal', 'common-blackbird', 'spotted-dove', 'long-eared-jerboa', 'hazel-dormouse', 'north-american-porcupine', 'black-tailed-prairie-dog', 'crested-porcupine', 'southern-tamandua', 'giant-armadillo', 'silky-anteater', 'lowland-streaked-tenrec', 'short-eared-sengi', 'spotted-linsang', 'eastern-spotted-skunk', 'sand-cat', 'hoffmanns-two-toed-sloth', 'kinkajou', 'bat-eared-fox', 'eurasian-tree-sparrow', 'light-vented-bulbul', 'sugar-glider', 'indian-flying-fox', 'tropical-two-wing-flyingfish', 'south-african-springhare', 'gerenuk', 'common-basilisk', 'giant-frogfish', 'muskox', 'magnificent-bird-of-paradise', 'matschies-tree-kangaroo', 'cape-porcupine', 'greater-roadrunner', 'sunbittern', 'yellow-lipped-sea-krait', 'flying-gurnard', 'chinese-trumpetfish', 'numbat', 'burrowing-owl', 'golden-lion-tamarin', 'village-weaver', 'satin-bowerbird', 'amazon-mata-mata', 'three-toed-amphiuma', 'mantled-guereza', 'wattled-jacana', 'spiny-leaf-insect', 'lar-gibbon', 'magnificent-frigatebird', 'sandfish-skink', 'great-hammerhead', 'proboscis-monkey', 'mandrill', 'blue-footed-booby', 'alpine-newt', 'fossa', 'black-winged-stilt', 'pied-avocet', 'common-midwife-toad', 'giant-anteater', 'eurasian-spoonbill', 'pig-nosed-turtle', 'tomato-frog', 'chinese-windmill', 'african-clawed-frog', 'panther-chameleon', 'common-frog', 'dyeing-poison-frog', 'sulcata-tortoise', 'hermanns-tortoise', 'hawksbill-turtle', 'loggerhead-turtle', 'ball-python', 'veiled-chameleon', 'great-white-shark', 'two-spotted-cricket', 'european-rabbit', 'eurasian-red-squirrel', 'mallard', 'golden-hamster', 'koala', 'capybara', 'european-hedgehog', 'little-blue-penguin', 'great-spotted-woodpecker', 'walrus', 'harbor-seal', 'beluga-whale', 'killer-whale', 'atlantic-puffin', 'malayan-tapir', 'long-tailed-chinchilla', 'reindeer', 'california-sea-lion', 'saiga', 'chimpanzee', 'cockatiel', 'mute-swan', 'indian-peafowl', 'sulphur-crested-cockatoo', 'eurasian-eagle-owl', 'white-stork', 'pond-slider', 'frilled-lizard', 'corn-snake', 'oriental-fire-bellied-newt', 'largetooth-sawfish', 'striped-skunk', 'caracal', 'leopard', 'chinese-tree-frog', 'american-bullfrog', 'green-tree-python', 'arctic-fox', 'american-black-bear', 'sun-bear', 'jaguar', 'puma', 'serval', 'gray-wolf', 'african-wild-dog', 'spotted-hyena', 'honey-badger', 'wolverine', 'european-badger', 'south-american-coati', 'pygmy-hippopotamus', 'black-rhinoceros', 'adelie-penguin', 'gentoo-penguin', 'african-penguin', 'emu', 'greater-rhea', 'african-grey-parrot', 'blue-and-yellow-macaw', 'rosy-faced-lovebird', 'laughing-kookaburra', 'european-bee-eater', 'toucan-barbet', 'common-raven', 'european-robin', 'blue-tit', 'bald-eagle', 'black-swan', 'spectacled-caiman', 'leopard-tortoise'].includes(profile.slug)) {
+    } else if (['northern-grass-lizard', 'black-spotted-pond-frog', 'asian-bluetail', 'scarlet-skimmer', 'common-scarlet', 'wandering-glider', 'little-grebe', 'great-cormorant', 'eurasian-coot', 'common-moorhen', 'chinese-pond-heron', 'spotted-salamander', 'striated-frogfish', 'oriental-flying-gurnard', 'wallaces-flying-frog', 'surinam-horned-frog', 'desert-rain-frog', 'african-bullfrog', 'armadillo-girdled-lizard', 'emerald-tree-boa', 'tentacled-snake', 'diamondback-terrapin', 'common-tailorbird', 'red-eyed-crocodile-skink', 'eastern-blue-tongued-skink', 'shingleback', 'long-tailed-widowbird', 'andean-cock-of-the-rock', 'red-billed-streamertail', 'rainbow-lorikeet', 'black-skimmer', 'great-crested-grebe', 'victoria-crowned-pigeon', 'lilac-breasted-roller', 'northern-carmine-bee-eater', 'great-tit', 'long-tailed-tit', 'eurasian-nuthatch', 'northern-lapwing', 'eurasian-oystercatcher', 'rock-hyrax', 'markhor', 'hooded-seal', 'common-blackbird', 'spotted-dove', 'long-eared-jerboa', 'hazel-dormouse', 'north-american-porcupine', 'black-tailed-prairie-dog', 'crested-porcupine', 'southern-tamandua', 'giant-armadillo', 'silky-anteater', 'lowland-streaked-tenrec', 'short-eared-sengi', 'spotted-linsang', 'eastern-spotted-skunk', 'sand-cat', 'hoffmanns-two-toed-sloth', 'kinkajou', 'bat-eared-fox', 'eurasian-tree-sparrow', 'light-vented-bulbul', 'sugar-glider', 'indian-flying-fox', 'tropical-two-wing-flyingfish', 'south-african-springhare', 'gerenuk', 'common-basilisk', 'muskox', 'magnificent-bird-of-paradise', 'matschies-tree-kangaroo', 'cape-porcupine', 'greater-roadrunner', 'sunbittern', 'yellow-lipped-sea-krait', 'flying-gurnard', 'chinese-trumpetfish', 'burrowing-owl', 'golden-lion-tamarin', 'village-weaver', 'satin-bowerbird', 'amazon-mata-mata', 'three-toed-amphiuma', 'mantled-guereza', 'wattled-jacana', 'spiny-leaf-insect', 'lar-gibbon', 'magnificent-frigatebird', 'sandfish-skink', 'great-hammerhead', 'proboscis-monkey', 'blue-footed-booby', 'alpine-newt', 'fossa', 'black-winged-stilt', 'pied-avocet', 'common-midwife-toad', 'giant-anteater', 'eurasian-spoonbill', 'pig-nosed-turtle', 'tomato-frog', 'chinese-windmill', 'african-clawed-frog', 'panther-chameleon', 'common-frog', 'dyeing-poison-frog', 'hermanns-tortoise', 'hawksbill-turtle', 'loggerhead-turtle', 'veiled-chameleon', 'great-white-shark', 'two-spotted-cricket', 'european-rabbit', 'eurasian-red-squirrel', 'mallard', 'golden-hamster', 'koala', 'capybara', 'european-hedgehog', 'great-spotted-woodpecker', 'walrus', 'beluga-whale', 'killer-whale', 'atlantic-puffin', 'malayan-tapir', 'long-tailed-chinchilla', 'reindeer', 'saiga', 'chimpanzee', 'cockatiel', 'mute-swan', 'indian-peafowl', 'sulphur-crested-cockatoo', 'eurasian-eagle-owl', 'pond-slider', 'frilled-lizard', 'corn-snake', 'oriental-fire-bellied-newt', 'largetooth-sawfish', 'striped-skunk', 'caracal', 'leopard', 'american-bullfrog', 'american-black-bear', 'sun-bear', 'puma', 'serval', 'gray-wolf', 'african-wild-dog', 'spotted-hyena', 'honey-badger', 'wolverine', 'european-badger', 'south-american-coati', 'pygmy-hippopotamus', 'black-rhinoceros', 'adelie-penguin', 'gentoo-penguin', 'african-penguin', 'emu', 'greater-rhea', 'rosy-faced-lovebird', 'european-bee-eater', 'toucan-barbet', 'common-raven', 'european-robin', 'blue-tit', 'black-swan', 'spectacled-caiman', 'leopard-tortoise'].includes(profile.slug)) {
       // The linked status citations confirm category, but not an independent assessment date.
       // Evidence scope is recorded in each species image-set README.
       assert.equal(profile.conservation.assessedYear, undefined);
@@ -992,7 +1013,7 @@ test('registers the Bowed Fiddler Crab as a complete Tubuca arcuata profile', ()
   assert.ok(fiddlerCrab.sources.every(({ accessedAt }) => accessedAt === '2026-08-21' || accessedAt === '2026-10-11'));
   assert.equal(fiddlerCrab.featured, true);
   assert.equal(fiddlerCrab.publishedAt, '2026-08-21');
-  assert.equal(fiddlerCrab.updatedAt, '2026-08-21');
+  assert.equal(fiddlerCrab.updatedAt, '2026-12-03');
 });
 
 test('registers the Chinese Pangolin as a complete Manis pentadactyla profile', () => {
@@ -4634,7 +4655,7 @@ test('registers the Green Peafowl as a complete Pavo muticus profile', async () 
 
   assert.equal(greenPeafowl.featured, true);
   assert.equal(greenPeafowl.publishedAt, '2026-08-26');
-  assert.equal(greenPeafowl.updatedAt, '2026-08-26');
+  assert.equal(greenPeafowl.updatedAt, '2026-12-03');
 });
 
 test('registers the Arctic Tern as a complete Sterna paradisaea profile', async () => {
@@ -13563,7 +13584,7 @@ test('registers the Crown-of-thorns Starfish as a complete Acanthaster planci pr
 
   assert.equal(crownOfThorns.featured, true);
   assert.equal(crownOfThorns.publishedAt, '2026-08-29');
-  assert.equal(crownOfThorns.updatedAt, '2026-08-29');
+  assert.equal(crownOfThorns.updatedAt, '2026-12-03');
 });
 
 test('registers the Japanese Sea Cucumber with the post-2017 species boundary', async () => {
@@ -16291,7 +16312,7 @@ test('registers the Australian Lungfish as a complete Neoceratodus forsteri prof
 
   assert.equal(profile.featured, true);
   assert.equal(profile.publishedAt, '2026-08-31');
-  assert.equal(profile.updatedAt, '2026-08-31');
+  assert.equal(profile.updatedAt, '2026-12-03');
 });
 
 test('registers the Atlantic Pyrosome as a complete Pyrosoma atlanticum profile', async () => {
@@ -19894,7 +19915,7 @@ test('registers the Lion as a bounded Panthera leo profile', async () => {
 
   assert.equal(profile.featured, true);
   assert.equal(profile.publishedAt, '2026-09-01');
-  assert.equal(profile.updatedAt, '2026-09-01');
+  assert.equal(profile.updatedAt, '2026-12-03');
 });
 
 test('registers the Gumboot Chiton as a bounded Cryptochiton stelleri profile', async () => {
@@ -20802,7 +20823,7 @@ test('registers the Common Brittlestar as a bounded Ophiothrix fragilis profile'
 
   assert.equal(profile.featured, true);
   assert.equal(profile.publishedAt, '2026-09-01');
-  assert.equal(profile.updatedAt, '2026-09-01');
+  assert.equal(profile.updatedAt, '2026-12-03');
 });
 
 test('registers the Rosy Feather-star as a bounded Antedon bifida profile', async () => {
@@ -21018,7 +21039,7 @@ test('registers the Rosy Feather-star as a bounded Antedon bifida profile', asyn
 
   assert.equal(profile.featured, true);
   assert.equal(profile.publishedAt, '2026-09-02');
-  assert.equal(profile.updatedAt, '2026-09-02');
+  assert.equal(profile.updatedAt, '2026-12-03');
 });
 
 test('registers the Aye-aye as a bounded Daubentonia madagascariensis profile', async () => {
@@ -22109,7 +22130,7 @@ test('registers the Common Naked Mole-rat as a split-bounded Heterocephalus glab
 
   assert.equal(profile.featured, true);
   assert.equal(profile.publishedAt, '2026-09-02');
-  assert.equal(profile.updatedAt, '2026-09-02');
+  assert.equal(profile.updatedAt, '2026-12-03');
 
   await assertGeneratedImageSet({
     profile,
@@ -22958,7 +22979,7 @@ test('registers the Great Hornbill as a complete evidence-bounded Buceros bicorn
 
   assert.equal(profile.featured, true);
   assert.equal(profile.publishedAt, '2026-09-03');
-  assert.equal(profile.updatedAt, '2026-09-03');
+  assert.equal(profile.updatedAt, '2026-12-03');
   assert.deepEqual(profile.media.focalPoint, { x: 0.751, y: 0.417 });
   assert.match(
     profile.media.alt,
@@ -24028,7 +24049,7 @@ test('registers the Thorny Devil as a complete evidence-bounded Moloch horridus 
 
   assert.equal(profile.featured, true);
   assert.equal(profile.publishedAt, '2026-09-04');
-  assert.equal(profile.updatedAt, '2026-09-04');
+  assert.equal(profile.updatedAt, '2026-12-03');
   assert.deepEqual(profile.media.focalPoint, { x: 0.872, y: 0.301 });
   assert.match(
     profile.media.alt,
@@ -25841,7 +25862,7 @@ test('five bird profiles from sulphur-crested cockatoo to white stork retain ide
     ['eurasian-hoopoe', 'Upupa epops', 'Bucerotiformes', 'Upupidae', 2020],
     ['southern-cassowary', 'Casuarius casuarius', 'Casuariiformes', 'Casuariidae', 2018],
     ['eurasian-eagle-owl', 'Bubo bubo', 'Strigiformes', 'Strigidae'],
-    ['white-stork', 'Ciconia ciconia', 'Ciconiiformes', 'Ciconiidae'],
+    ['white-stork', 'Ciconia ciconia', 'Ciconiiformes', 'Ciconiidae', 2025],
   ];
   for (const [slug, scientificName, order, family, assessedYear] of cases) {
     const profile = findSpecies(slug);
@@ -26028,20 +26049,20 @@ test('black-bear-to-serval profiles preserve species scope and six accepted imag
   const cases = [
     ['american-black-bear', 'Ursus americanus', 'Ursidae', 'Ursus', 'LC'],
     ['sun-bear', 'Helarctos malayanus', 'Ursidae', 'Helarctos', 'VU'],
-    ['jaguar', 'Panthera onca', 'Felidae', 'Panthera', 'NT'],
+    ['jaguar', 'Panthera onca', 'Felidae', 'Panthera', 'NT', 2016],
     ['puma', 'Puma concolor', 'Felidae', 'Puma', 'LC'],
     ['serval', 'Leptailurus serval', 'Felidae', 'Leptailurus', 'LC'],
   ];
   const tree = buildTaxonomyTree(species);
   const todo = await readFile(new URL('../docs/research/todo-completed-2026-09-23.md', import.meta.url), 'utf8');
-  for (const [slug, name, family, genus, code] of cases) {
+  for (const [slug, name, family, genus, code, assessedYear] of cases) {
     const profile = findSpecies(slug);
     assert.equal(profile.scientificName, name);
     assert.equal(profile.taxonomy.family.scientificName, family);
     assert.equal(profile.taxonomy.genus.scientificName, genus);
     assert.ok(findTaxon(tree, 'genus', genus).children.some(({ species: leaf }) => leaf.id === profile.id));
     assert.equal(profile.conservation.code, code);
-    assert.equal(profile.conservation.assessedYear, undefined);
+    assert.equal(profile.conservation.assessedYear, assessedYear);
     assert.ok(!todo.includes(`- [ ] ${profile.names.zh} *${name}*`), 'published species must not remain pending');
     await assertGeneratedImageSet({ profile, slug,
       basenames: ['01-cover', '02-observation', '03-observation', '04-observation', '05-observation', '06-observation'],
@@ -26056,11 +26077,11 @@ test('black-bear-to-serval profiles preserve species scope and six accepted imag
 
 test('tree-frog-to-arctic-fox profiles preserve species scope and six accepted images', async () => {
   const cases = [
-    ['chinese-tree-frog', 'Hyla chinensis', 'Hylidae', 'Hyla', 'LC'],
+    ['chinese-tree-frog', 'Hyla chinensis', 'Hylidae', 'Hyla', 'LC', 2004],
     ['american-bullfrog', 'Lithobates catesbeianus', 'Ranidae', 'Lithobates', 'LC'],
     ['atlantic-salmon', 'Salmo salar', 'Salmonidae', 'Salmo', 'NT', 2022],
-    ['green-tree-python', 'Morelia viridis', 'Pythonidae', 'Morelia', 'LC'],
-    ['arctic-fox', 'Vulpes lagopus', 'Canidae', 'Vulpes', 'LC'],
+    ['green-tree-python', 'Morelia viridis', 'Pythonidae', 'Morelia', 'LC', 2017],
+    ['arctic-fox', 'Vulpes lagopus', 'Canidae', 'Vulpes', 'LC', 2014],
   ];
   const tree = buildTaxonomyTree(species);
   const todo = await readFile(new URL('../docs/research/todo-completed-2026-09-23.md', import.meta.url), 'utf8');
@@ -26152,13 +26173,13 @@ test('emu-to-lovebird profiles retain taxonomic scope and six accepted images', 
   const cases = [
     ['emu', 'Dromaius novaehollandiae', 'Casuariiformes', 'Casuariidae', 'Dromaius', 'LC'],
     ['greater-rhea', 'Rhea americana', 'Rheiformes', 'Rheidae', 'Rhea', 'NT'],
-    ['african-grey-parrot', 'Psittacus erithacus', 'Psittaciformes', 'Psittacidae', 'Psittacus', 'EN'],
-    ['blue-and-yellow-macaw', 'Ara ararauna', 'Psittaciformes', 'Psittacidae', 'Ara', 'LC'],
+    ['african-grey-parrot', 'Psittacus erithacus', 'Psittaciformes', 'Psittacidae', 'Psittacus', 'EN', 2020],
+    ['blue-and-yellow-macaw', 'Ara ararauna', 'Psittaciformes', 'Psittacidae', 'Ara', 'LC', 2018],
     ['rosy-faced-lovebird', 'Agapornis roseicollis', 'Psittaciformes', 'Psittaculidae', 'Agapornis', 'LC'],
   ];
   const tree = buildTaxonomyTree(species);
   const todo = await readFile(new URL('../docs/research/todo-completed-2026-09-23.md', import.meta.url), 'utf8');
-  for (const [slug, name, order, family, genus, code] of cases) {
+  for (const [slug, name, order, family, genus, code, assessedYear] of cases) {
     const profile = findSpecies(slug);
     assert.equal(profile.scientificName, name);
     assert.equal(profile.taxonomy.order.scientificName, order);
@@ -26166,7 +26187,7 @@ test('emu-to-lovebird profiles retain taxonomic scope and six accepted images', 
     assert.equal(profile.taxonomy.genus.scientificName, genus);
     assert.ok(findTaxon(tree, 'genus', genus).children.some(({ species: leaf }) => leaf.id === profile.id));
     assert.equal(profile.conservation.code, code);
-    assert.equal(profile.conservation.assessedYear, undefined);
+    assert.equal(profile.conservation.assessedYear, assessedYear);
     // Completed historical batches may be archived when the todo list is refreshed.
     assert.ok(!todo.includes(`- [ ] ${profile.names.zh} *${name}*`));
     await assertGeneratedImageSet({ profile, slug,
@@ -26183,9 +26204,9 @@ test('emu-to-lovebird profiles retain taxonomic scope and six accepted images', 
 });
 
 test('kookaburra-to-robin profiles retain taxonomy, evidence and six accepted images', async () => {
-  const cases = [["laughing-kookaburra", "Dacelo novaeguineae", "Coraciiformes", "Alcedinidae", "Dacelo", "LC"], ["european-bee-eater", "Merops apiaster", "Coraciiformes", "Meropidae", "Merops", "LC"], ["toucan-barbet", "Semnornis ramphastinus", "Piciformes", "Semnornithidae", "Semnornis", "NT"], ["common-raven", "Corvus corax", "Passeriformes", "Corvidae", "Corvus", "LC"], ["european-robin", "Erithacus rubecula", "Passeriformes", "Muscicapidae", "Erithacus", "LC"]];
+  const cases = [["laughing-kookaburra", "Dacelo novaeguineae", "Coraciiformes", "Alcedinidae", "Dacelo", "LC", 2024], ["european-bee-eater", "Merops apiaster", "Coraciiformes", "Meropidae", "Merops", "LC"], ["toucan-barbet", "Semnornis ramphastinus", "Piciformes", "Semnornithidae", "Semnornis", "NT"], ["common-raven", "Corvus corax", "Passeriformes", "Corvidae", "Corvus", "LC"], ["european-robin", "Erithacus rubecula", "Passeriformes", "Muscicapidae", "Erithacus", "LC"]];
   const tree = buildTaxonomyTree(species);
-  for (const [slug, name, order, family, genus, code] of cases) {
+  for (const [slug, name, order, family, genus, code, assessedYear] of cases) {
     const profile = findSpecies(slug);
     assert.equal(profile.scientificName, name);
     assert.equal(profile.taxonomy.order.scientificName, order);
@@ -26193,7 +26214,7 @@ test('kookaburra-to-robin profiles retain taxonomy, evidence and six accepted im
     assert.equal(profile.taxonomy.genus.scientificName, genus);
     assert.ok(findTaxon(tree, 'genus', genus).children.some(({ species: leaf }) => leaf.id === profile.id));
     assert.equal(profile.conservation.code, code);
-    assert.equal(profile.conservation.assessedYear, undefined);
+    assert.equal(profile.conservation.assessedYear, assessedYear);
     await assertGeneratedImageSet({ profile, slug,
       basenames: ['01-cover', '02-observation', '03-observation', '04-observation', '05-observation', '06-observation'],
       verifyAcceptedHashes: true });

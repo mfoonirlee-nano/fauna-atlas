@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/eurasian-otter.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const EURASIAN_OTTER_SOURCE_DATE = '2026-08-19' as const;
@@ -230,6 +231,7 @@ const profile = {
     tags: ['半水栖鼬科', '淡水捕食者', '全球 IUCN 近危', '中国红色名录濒危', 'CITES 附录 I', '国家二级重点保护野生动物'],
     summary: '水獭是分布于欧亚大陆水系的半水栖鼬科动物。它靠长尾、蹼足和防水被毛在水中活动，也需要岸边的休息和育幼场所。',
     description: '水獭身体修长，用蹼足在河流中游动，粗长、末端渐细的尾巴帮助平衡和转向。它也频繁上岸休息、育幼、梳理被毛和交流。小耳、潜水时可关闭的耳孔与鼻孔、敏锐胡须和密实双层被毛使它适应水下捕食；虽然分布广，各地种群的状况差异很大：欧洲一些种群在污染管制和法律保护后恢复，亚洲许多地区的种群仍在衰退或缺乏可靠监测。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'amphibious-body',
@@ -374,7 +376,7 @@ const profile = {
     sources: EURASIAN_OTTER_SOURCES,
     featured: true,
     publishedAt: EURASIAN_OTTER_CONTENT_DATE,
-    updatedAt: EURASIAN_OTTER_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

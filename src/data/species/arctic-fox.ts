@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/arctic-fox.js';
+
 const profile = {
   "id": "arctic-fox",
   "slug": "arctic-fox",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "stable",
-    "assessor": "依据所列资料中的全球等级；未单独核实评估日期"
+    "assessedYear": 2014,
+    "assessor": "IUCN 全球评估于 2014-06-20 完成并发布，已标记需要更新。"
   },
   "distribution": {
     "realms": [
@@ -86,6 +89,7 @@ const profile = {
   ],
   "summary": "白色型北极狐冬毛多为白色，夏季背部转为灰褐色；蓝色型则常年较深。短圆耳朵和蓬松尾巴也是辨认线索。",
   "description": '北极狐的短圆耳朵周围有厚毛，休息时能蜷起身体，把蓬松尾巴围在身旁。它在苔原和海岸寻找小动物、腐肉及浆果，在地下洞穴育幼。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -240,21 +244,21 @@ const profile = {
       "accessedAt": "2026-09-14"
     },
     {
-      "title": "Animal Diversity Web：北极狐全球等级",
-      "url": "https://animaldiversity.org/accounts/Vulpes_lagopus/",
-      "kind": "conservation",
-      "accessedAt": "2026-09-14"
-    },
-    {
       title: 'GBIF：Vulpes lagopus 的命名作者与年份',
       url: 'https://www.gbif.org/species/5219303',
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2014: Vulpes lagopus (global assessment)',
+      url: 'https://www.iucnredlist.org/species/899/57549321',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

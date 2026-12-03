@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/fennec-fox.js';
+
 const profile = {
   "id": "species-vulpes-zerda",
   "slug": "fennec-fox",
@@ -101,6 +103,7 @@ const profile = {
   ],
   "summary": "耳廓狐借助大耳朵散热，也靠听觉寻找猎物。它的毛色浅，能融入沙地背景，蓬松尾巴的末端颜色较深。",
   "description": '耳廓狐有浅色毛皮、蓬松尾巴和深色尾尖，脚底也长毛。它白天躲在沙洞中避热，夜间寻找昆虫、小动物和植物性食物。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'ears',
@@ -281,7 +284,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

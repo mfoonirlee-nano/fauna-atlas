@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/rainbow-trout/pink-stripe-and-adipose-fin.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "df907845ca89fe21281ea3ae7d7b3237a7fbcc433c3734a11415d61165ae1b1c",
+    "bytes": 128694
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-d24869bd-013c-4038-a858-66b582221328.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "8a7168b2e2095a485a556e934c58e44ad2d6ce0cd4ee0e95d408e35a47142feb",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "fishbase",
+      "title": "FishBase：虹鳟的外形与体色",
+      "url": "https://www.fishbase.se/summary/239"
+    },
+    {
+      "id": "us-fws",
+      "title": "U.S. Fish and Wildlife Service：虹鳟物种档案",
+      "url": "https://www.fws.gov/species/rainbow-trout-oncorhynchus-mykiss"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "粉红色带横过鱼体侧面，鱼体和尾鳍上的深色小斑点可辨。",
+      "在大背鳍和尾鳍之间能找到较小的脂鳍。",
+      "解码后色带、斑点和脂鳍轮廓保持清晰。"
+    ],
+    "limitations": [
+      "选择较常见的淡水成鱼外观，色泽随生活环境、季节和个体变化。",
+      "斑点位置和鳍条仅为示意。"
+    ]
+  },
+  "prompt": "One 1536 by 1024 landscape 3:2 children’s natural-history teaching plate, warm ivory paper, very fine naturalist ink with restrained transparent watercolor, coherent single figure, comfortable unpainted margins around important features. No text, numbers, labels, arrows, borders, logo, or photographic finish. One mature wild rainbow trout Oncorhynchus mykiss non-spawning stream resident in a clear complete strict left-facing profile just above a few tiny stream cobbles. Recognizable short straight jaw, natural narrow torpedo-like silver olive body, a softly rose-colored lateral stripe through mid-flank from behind cheek to near tail, many small dark spots across upper sides, and black spots clearly across the relatively square gently forked caudal fin and main dorsal fin. True dorsal fin triangular at midbody, exact second small lobed rayless adipose fin between the large triangular dorsal and the tail, placed before slender caudal peduncle. Natural subtle pectoral, pelvic, anal fins only. Pastel muted trout green/silver with restrained pale pink wash, no rainbow spectrum, no orange cutthroat throat slash. Focus pink stripe, clustered dark spots and small adipose location. No gravel beyond understated natural accent, neither eggs nor fry, ample end margins."
+}

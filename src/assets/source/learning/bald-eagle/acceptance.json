@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/bald-eagle/white-headed-adult-and-brown-juvenile.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3052adba0974ec9130c457c8294d3b15a87f307692d57cc698b7981c292a0594",
+    "bytes": 143498
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-4817d124-bc41-4045-8221-3c851f11cd3c.png",
+    "sha256": "31e993d28787993df5695fb833b561c4be284de7cbe454ed21201fea46641629",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Cornell Lab: Bald Eagle Identification",
+      "url": "https://www.allaboutbirds.org/guide/bald_eagle/id"
+    },
+    {
+      "id": "R2",
+      "title": "U.S. Fish & Wildlife Service: Bald Eagle",
+      "url": "https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成鸟呈白色头和尾、深褐色体羽和黄色喙，另一只头尾以褐色为主、喙显著较暗。",
+      "两只保留宽翼收拢时的体形，浅色爪部以上可见裸露部分，头和尾均完整。"
+    ],
+    "limitations": [
+      "右侧表示较年轻个体的一种外观。幼鸟及未成年鸟羽色随换羽和个体变化，不用于精确推断年龄。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original visual science teaching art for ages 6–12, 1536×1024 horizontal 3:2. Natural-history museum watercolor on plain ivory paper, genuine bird anatomy and detailed fine ink, realistic proportions, muted paper and natural plumage, no scenery other than the minimum described wash. Generous whitespace separating subjects and at least 55 pixel outer margin before ANY feather, head, foot or beak. No written letters, numerals, marks, labels, arrows, border, logo, photographic effects or watermark. Haliaeetus leucocephalus bald eagle mature adult and a typical first-year immature bird, side by side perched with natural strong feet on small separate unobtrusive branches or rocks. On left an adult with unmistakably pure white fully feathered head and entire tail, deep rich chocolate-brown body and wings, strong warm yellow hooked bill and yellow feet. Pale yellow eye, black claws, correctly BARe YELLOW adult tarsi rather than densely fully feathered to toes like Aquila. On right a similar-sized first-year individual with dark brown feathers on head and tail (mottled lighter brown flecks and subtle irregular pale cream limited to belly/underwing coverts, no expansive pale patches or golden nape), a slate-black hook bill and dark eye, similarly bare yellow toes, robust bulky sea-eagle head shape and tucked wings. Sizes illustrative, otherwise matching bird anatomy. Adult has visible white tail at rear well beyond the end of wings, immature has dark tail. Entire subjects clear of the edges, and do not turn juvenile into golden eagle."
+}

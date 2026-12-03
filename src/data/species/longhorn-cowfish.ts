@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/longhorn-cowfish.js';
+
 const profile = {
   "id": "longhorn-cowfish",
   "slug": "longhorn-cowfish",
+  learning: learningProfile,
   "names": {
     "zh": "角箱鲀",
     "en": "Longhorn Cowfish"
@@ -36,13 +39,14 @@ const profile = {
   },
   "conservation": {
     "system": "IUCN Red List",
-    "code": "NE",
+    "code": "LC",
     "label": {
-      "zh": "未评估",
-      "en": "Not Evaluated"
+      "zh": "无危",
+      "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球保护评估尚未确认；NE（未评估）不等于无危。'
+    "assessedYear": 2023,
+    "assessor": "IUCN 于 2023 年完成全球评估，2024 年发布。"
   },
   "distribution": {
     "realms": [
@@ -114,7 +118,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '观察与保护',
-      body: '全球保护评估尚未确认。观察时不抓握长棘，不触碰或移动鱼，保留礁边沙底和海草生境。',
+      body: 'IUCN 于 2023 年完成全球评估，列为无危，评估于 2024 年发布。观察时不抓握长棘，不触碰或移动鱼，保留礁边沙底和海草生境。',
     },
     {
       key: 'discovery-naming',
@@ -149,8 +153,8 @@ const profile = {
     {
       "key": "conservation",
       "label": "保护等级",
-      "value": "未评估",
-      "note": "采用 Lactoria cornuta，不能与粒突箱鲀混同。形态与取食资料采用 Fishes of Australia；本轮全球 IUCN 等级待核实，NE 沿用仓库缺省，不代表无危。"
+      "value": "无危",
+      "note": "采用 Lactoria cornuta，不能与粒突箱鲀混同。IUCN 于 2023 年完成全球评估，2024 年发布。"
     }
   ],
   "media": {
@@ -221,6 +225,18 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Lactoria cornuta 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2024-1.RLTS.T193635A2250846.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'FishBase：角箱鲀食物、生境与幼鱼活动',
+      url: 'https://www.fishbase.se/summary/Lactoria-cornuta.html',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "Fishes of Australia：Lactoria cornuta",
       "url": "https://fishesofaustralia.net.au/home/species/837",
       "kind": "general",
@@ -241,7 +257,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-24",
-  "updatedAt": "2026-09-24"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

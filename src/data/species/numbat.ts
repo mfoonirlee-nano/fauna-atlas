@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/numbat.js';
+
 const profile = {
   "id": "numbat",
   "slug": "numbat",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 EN（濒危）；独立评估日期尚未确认。'
+    "assessedYear": 2015,
+    "assessor": "IUCN 全球评估于 2015-06-15 完成，2016 年发布，已标记需要更新。"
   },
   "distribution": {
     "realms": [
@@ -83,6 +86,7 @@ const profile = {
   ],
   "summary": '袋食蚁兽白天在地面寻找白蚁，用细长舌头取食。背后有白色横纹，炎热时躲进树洞或洞穴。',
   "description": "袋食蚁兽是白天活动的有袋哺乳动物。它有尖尖的嘴、蓬松的长尾巴，身体后半部横着几道白纹，主要在林地地面寻找白蚁。",
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -246,10 +250,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2016: Myrmecobius fasciatus (2015 global assessment)',
+      url: 'https://www.iucnredlist.org/species/14222/21949380',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

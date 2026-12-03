@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/regal-jumping-spider/forward-facing-large-eyes.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 222866,
+    "sha256": "9df416b9e485b707c394d366d4372057e305bd69526218f1c848891fbcfa0d5b"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ed165b5c-2850-454f-8df2-b8285e2d07a2.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2998593,
+    "sha256": "f6cebc938066306d76e95aec51d7cdaa4d97655e33d6dd9b86433f9fb5232659",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Wikimedia Commons — Phidippus regius male.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Phidippus_regius_male.jpg",
+      "use": "参照 Wenzel Sylvester 拍摄的雄蛛正面照片核对中央两大眼、侧眼与蓝绿螯肢。另绘安静蹲在枝条上的单一正面肖像。",
+      "visualInput": {
+        "file": "spider.jpg",
+        "sha256": "8115f770e1f4c9a5728bdd73038eaa64c405980492f72e7401e9892576193cd2"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "UF/IFAS Extension — Regal Jumping Spider",
+      "url": "https://ask.ifas.ufl.edu/publication/IN309",
+      "use": "核对本种眼部与螯肢的位置关系，以及雄蛛的外观特征。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查生成 PNG 和转换后的 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "重新生成单只雄蛛的正面图，未保留初稿额外的框线和局部特写。",
+      "正面中央两眼较大，两侧较小，眼下的蓝绿色螯肢和淡色触肢位置可区分。"
+    ],
+    "limitations": [
+      "图只表示正面可见的眼睛，其他眼睛和远侧附肢有部分遮挡，不作完整计数。",
+      "色泽为一个雄蛛示意，不能作为辨认雌雄所有色型或鉴定近缘种的图。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original SINGLE subject SINGLE view natural history watercolor illustration of one adult male Regal Jumping Spider Phidippus regius, one macro frontal portrait centered and low in landscape, neutral warm ivory natural history paper as in existing plate suite, 1536×1024 3:2, fine realistic ink line and restrained watercolor detail. One spider stands on a very small quiet brown twig. The head-thorax should show two large round dark central eyes safely FRONT-FACING, left and right of those are single noticeably smaller dark side-facing eyes. Tame tiny reflected dots in the eyes illuminate their round surface, no comic iris or pupil. Beneath central eyes paint two small jewel-like deep green-blue short cheliceral bases; furry short pale pedipalps to either side. Black-and-ivory body per the genuine photo reference, fine natural hair, a bit of natural orange-brown watercolor soft shadow. A few black and white jointed walking legs visible at edges of spider posture; farther limbs partially obscured naturally, all legs anatomically attach below sides of cephalothorax. Scope focus only on much larger middle eyes and smaller side eyes, unadorned illustration. Only ONE spider and one simple branch. DO NOT add any borders, circular details, magnification insets, callouts, second views, bubbles, arrows, connecting lines, legends, text, branding or letters. Leave blank paper all around, not even a painted frame. Show calm slightly downward head angle so focus eye locations and realistic size distinction. Use reference solely for accuracy, create new composition."
+}

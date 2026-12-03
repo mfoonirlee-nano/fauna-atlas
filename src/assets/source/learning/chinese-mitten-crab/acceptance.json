@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/chinese-mitten-crab/hairy-claws-and-bare-tips.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 233486,
+    "sha256": "1993f75d64e0c9e02c620a33f191fdd89c964dfd5994d4466fe08ea7c257ffab"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-adce4389-984e-4c46-849f-b5de69728c0e.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3048629,
+    "sha256": "c464c98db546c32b8f7634374d3a54f4f96162309c4e55a9911ba72d902dabaf",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Animal Diversity Web — Eriocheir sinensis",
+      "url": "https://animaldiversity.org/accounts/Eriocheir_sinensis/",
+      "use": "参照 Grzimek 无脊椎馆藏配图及本种说明，核对刚毛区域、螯指末端和横宽背甲，另画正面局部。",
+      "visualInput": {
+        "file": "mitten.jpg",
+        "sha256": "ee4f83b4a51d1186b1a088c5f353c79a10dac3acab36d56a76fc24e8fd1655f5"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "GBIF — Eriocheir sinensis",
+      "url": "https://www.gbif.org/species/2225776",
+      "use": "核对物种身份，绘制中华绒螯蟹而非其他绒螯蟹。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查生成 PNG 和转换后的 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "采用重新生成的局部正面图。两只螯在身体前方向两侧各自连接，深色短刚毛覆在螯的宽处，前端两只浅色螯指露出。",
+      "两侧步足若有出现则弱化，视觉焦点保持在刚毛、螯指和背甲前缘。"
+    ],
+    "limitations": [
+      "局部不用于计清所有步足、区分性别或量取刚毛长度。",
+      "该个体的硬壳和刚毛颜色作教学示意，不能推广到所有个体。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "An original fresh 1536×1024 single panel horizontal natural history teaching watercolor illustration of adult Chinese mitten crab Eriocheir sinensis. Fine natural professional ink and restrained watercolor, calm warm ivory museum paper, sparse tiny wet sand suggestion. Zoomed CLOSE FRONT view of BODY FRONT and TWO characteristic CLAWS, do not show whole walking legs. Shell just partly visible above the claws. Shape of olive-brown partly visible carapace, and short low eyes above; only hints of a couple of jointed walking legs behind and visible near edges, the rest of the body and limbs safely hidden behind the close subject, no legs sticking up overhead or splayed backward like a chart. Focus on two naturally jointed similar sturdy front chelipeds projecting downward in front of the shell, left and right. Each has a clearly separate thick layer of dense brown velvety SETAE covering the broad claw palm and continuing onto bases of fingers, but absolutely no hair on the cream-colored smooth hard pincer tips, recognizable, each one mildly parted. True to original species's dark short furry 'mittens' and unclothed lighter brown tapered fingertips. A clear texture contrast and visible claw hinges, both claws independently attached by individual short jointed extensions. No human hand shape, rubber gloves or fur paws. The foreground damp limbs carry anatomical proportion; some margins left all around subject; keep only important shell rim + two eyes + two claws and barely-visible foot hints. No arrows, text, inset, panels, border, new animal, or patterns for decoration. Use research photo if present just for actual shell and claw shape; no recreation of camera orientation or original copyright elements."
+}

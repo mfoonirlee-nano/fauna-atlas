@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/ball-python.js';
 
 const profile = {
   "id": "ball-python",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Near Threatened"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessedYear": 2020,
+    "assessor": 'IUCN 2020-04-20 完成全球评估，当前为 2022 年发布的修订版。'
   },
   "distribution": {
     "realms": [
@@ -220,7 +222,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "ADW：球蟒",
       "url": "https://animaldiversity.org/accounts/Python_regius/",
@@ -242,7 +246,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-19",
-  "updatedAt": "2026-09-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/chinese-tree-frog/round-toe-pads-on-a-stem.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "af2863d0ecf87c427c640ed49b4c483add51d5dcdff38ad3faeb4339e7d66a52",
+    "bytes": 108658
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-1f8c8502-e3ae-4dfa-88be-d8b0af9f929b.png",
+    "sha256": "7e88d4e92c2af78a87f389b906b825ce790958e7818237b89449058a89cad7b2",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "中国雨蛙 — AmphibiaChina",
+      "url": "https://amphibiachina.org/species/306"
+    },
+    {
+      "id": "REF2",
+      "title": "Hyla chinensis — Amphibian Species of the World",
+      "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Hylidae/Hyla/Hyla-chinensis"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "可见的指、趾末端宽而圆，沿细茎接触的部分清楚。",
+      "绿背、浅色腹面和眼侧的棕色细带分别可见。"
+    ],
+    "limitations": [
+      "画面用来辨认趾垫位置，部分趾端自然被细茎和身体遮挡。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 original museum natural history teaching plate for ages 6–12. Warm ivory lightly textured paper, fine realistic scientific ink contours and gentle transparent watercolors, restrained color, calm natural lighting, generous negative margins, no lettering or text, numerals, logo, captions, frames, border, arrows, inset, scale or photographic effects. One realistic adult Chinese tree frog Hyla chinensis in oblique side view on a single slender green petiole or small smooth twig, body lime yellow-green and light cream underside with a faint real lateral boundary, golden dark eye, several round toe pads clearly attached to the petiole, small compact body. Narrow reddish brown to dark stripe if visible runs from nostril past eye toward tympanum only, with upper sides light yellow or green naturally, no artificial strong white ridge, no red-eyed tree frog red eyes, vivid blue flanks or orange feet. One near forefoot and one near hindfoot naturally seen gripping, distant feet partly hidden, no unnatural stretching or feet-count focus. One leaf hint no lush scenery. Main feature small rounded ends of light yellow green toes contacting petiole. No front-on face, no cartoon."
+}

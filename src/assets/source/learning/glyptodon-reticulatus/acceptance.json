@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/glyptodon-reticulatus/domed-armor-and-ringed-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "c4d99512e32d1e7af8d3e7abab86c7298768504e24e41602139da4c4ee695294",
+    "bytes": 235742
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-d4ac4eae-15d1-47bf-beff-e9cc2b52a6a0.png",
+    "sha256": "2408fae64ebdf8396db264fe60a6a108ecf3e96700aaa498afc9805e0b36671b",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "G1",
+      "title": "CONICET/CECOAL · Glyptodon reticulatus reconstruction and revision",
+      "url": "https://cecoal.conicet.gov.ar/una-misma-especie-para-los-gliptodontes-sudamericanos/"
+    },
+    {
+      "id": "G2",
+      "title": "Journal of Vertebrate Paleontology · South American Glyptodon species and osteoderm evidence",
+      "url": "https://doi.org/10.1080/02724634.2018.1525390"
+    }
+  ],
+  "review": {
+    "method": "对照所列历史记录、标本、化石或研究，分别目视确认原 PNG 和 WebP 的教学观察点。",
+    "reviewer": "助手对照资料与图像检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "靠短腿支撑的身体有高拱且连续的背甲，表面由很多小骨甲形状连成一片。",
+      "尾部像向后收窄的环列，末端完整，未加其他雕齿兽类的尾锤。"
+    ],
+    "limitations": [
+      "甲片的完整排列、颜色和身体姿势有复原选择。图仅用于识别大背甲与分环尾部，不能用来测量甲片厚度。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original historically and paleontologically grounded natural-history teaching plate, precise fine ink and quiet watercolor wash on warm pale ivory paper, landscape 3:2 (1536 × 1024), ample pale margins to see key features, no text, letters, numbers, arrows, frames, logo, watermark, exhibit photography or people. Use realistic restrained contrasting forms and subject-specific anatomy; no predatory action or cinematic exaggeration. Glyptodon reticulatus extinct South American armored cingulate, one robust four-footed individual neutral mid-side view facing left, broad very substantial dome-shaped carapace like tightly joined polygonal bony armor tiles with low central rosette depressions, carapace is single high fixed curved shield (NO flexible armadillo transverse armor bands across the back, no shell rim like turtle). Short stocky broad clawed legs support heavy body under dome, low short armored mammal head peeking out in front, small natural eyes and low broad muzzle, slightly tapered heavy tail goes behind from right lower side, clearly wrapped in several distinct rings of bony armor, ending in thin rounded tapered tail tip WITHOUT club, bulb, spikes or rigid unsegmented giant bat. No excavating, food or other animal. Some tiny rust and olive variation in matte earthen armor colors. Show complete domed shield, each near limb and unobscured tail terminal geometry. Not a dinosaur, snapping turtle or generic armadillo.",
+  "revisions": []
+}

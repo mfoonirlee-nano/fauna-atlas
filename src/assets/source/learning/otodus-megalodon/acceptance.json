@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/otodus-megalodon/serrated-tooth-edge.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "73393f497ded33a1acd58e3acd53a48a1b03052290684fe8a92d1ea9cd186f2f",
+    "bytes": 123618
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-53557a04-13a9-4f1b-a9c7-fa62117eda84.png",
+    "sha256": "ea1dd00325b572bc59bad50a7320644e7ca67cf24b1591f29ea52353a0e09d3f",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "T1",
+      "title": "Natural History Museum · Megalodon tooth fossil morphology and replacement",
+      "url": "https://www.nhm.ac.uk/discover/is-megalodon-still-alive.html"
+    },
+    {
+      "id": "T2",
+      "title": "Palaeontologia Electronica · Biology and reconstruction of Otodus megalodon",
+      "url": "https://palaeo-electronica.org/content/2025/5450-biology-of-otodus-megalodon"
+    }
+  ],
+  "review": {
+    "method": "对照所列历史记录、标本、化石或研究，分别目视确认原 PNG 和 WebP 的教学观察点。",
+    "reviewer": "助手对照资料与图像检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "单牙的宽三角冠与较宽的两叶牙根清楚分开。",
+      "冠缘有细小锯齿；独立放大框帮助辨认牙缘形状。没有将牙的尺寸换算成整鱼体长。"
+    ],
+    "limitations": [
+      "放大部分仅解释形态，和整枚牙不是同一比例。不据图推算锯齿数或单个个体的尺寸。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original historically and paleontologically grounded natural-history teaching plate, precise fine ink and quiet watercolor wash on warm pale ivory paper, landscape 3:2 (1536 × 1024), ample pale margins to see key features, no text, letters, numbers, arrows, frames, logo, watermark, exhibit photography or people. Use realistic restrained contrasting forms and subject-specific anatomy; no predatory action or cinematic exaggeration. Single isolated scientific comparative shape study of one fossil tooth of Otodus megalodon, extinct megatooth shark, oriented tip UP and tooth root down, as drawn in precise natural-history ink with muted ochre charcoal-gray watercolor. Main tooth in front-plane view large and centered-left: broad nearly symmetrical triangular dark charcoal-gray crown, slightly convex sides, long central tip and edges with many very small evenly spaced low triangular serrations, root wide bilobed lighter gray-brown mottled porous root material with two gently rounded corners and shallow V indentation at bottom, faint lighter chevron crown-root boundary (bourlette), no side cusplets, no other tooth. On right independent small softly edged CIRCLE with an enlarged portion of the SAME crown edge, solid dark slate edge with a few clearly visible tiny tapering adjacent saw-edged points along sloping edge, not drawn giant sharp weapon. No exact tooth measurement, no body, jaw or whale or comparison species. A carefully illustrated scientific shape, not an actual museum specimen. Blank space around every main border.",
+  "revisions": []
+}

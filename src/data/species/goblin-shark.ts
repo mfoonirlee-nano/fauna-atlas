@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/goblin-shark.js';
+
 const profile = {
   "id": "goblin-shark",
   "slug": "goblin-shark",
+  learning: learningProfile,
   "names": {
     "zh": "欧氏尖吻鲨",
     "en": "Goblin Shark"
@@ -36,13 +39,14 @@ const profile = {
   },
   "conservation": {
     "system": "IUCN Red List",
-    "code": "NE",
+    "code": "LC",
     "label": {
-      "zh": "未评估",
-      "en": "Not Evaluated"
+      "zh": "无危",
+      "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球保护等级及评估年份尚未确认；NE 表示资料不完整，不表示本种安全或实际未受评估。全球种群趋势尚未确认。'
+    "assessedYear": 2017,
+    "assessor": "IUCN 于 2017 年完成全球评估，2018 年发布。"
   },
   "distribution": {
     "realms": [
@@ -121,7 +125,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '先找图中可见的特点',
-      body: '保留深水海域，减少对罕见鲨鱼的干扰。长吻、收颌与伸颌姿态可结合图比较，摄食动作和速度需看原始研究影像。',
+      body: 'IUCN 于 2017 年完成全球评估，列为无危，评估于 2018 年发布。长吻、收颌与伸颌姿态可结合图比较，摄食动作和速度需看原始研究影像。',
     },
     {
       key: 'discovery-naming',
@@ -218,6 +222,12 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Mitsukurina owstoni 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T44565A2994832.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "佛罗里达博物馆：分类、形态、分布及繁殖资料限制",
       "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/goblin-shark/",
       "kind": "general",
@@ -238,7 +248,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

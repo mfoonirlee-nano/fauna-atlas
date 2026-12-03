@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/african-grey-parrot/grey-plumage-red-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1721c7ecceec36dd3645f15ff8c35639cfe8ab7c9d57d94bb9d8487e54a9df34",
+    "bytes": 153426
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-34dc941b-a040-4f0e-a358-a7b9e7209dc1.png",
+    "sha256": "5703b803c5bdf80ec74db7ea28b09bad0d486a868b512cbb4ff2658a76362c29",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "World Parrot Trust: Grey Parrot",
+      "url": "https://parrots.org/encyclopedia/grey-parrot/"
+    },
+    {
+      "id": "R2",
+      "title": "World Land Trust: Grey Parrot",
+      "url": "https://www.worldlandtrust.org/species/grey-parrot/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "停栖成鸟以灰羽为主，尾端露出清楚的短红尾，腿和脚落在树枝上。",
+      "头部放大保留浅色眼周、灰色羽缘和深色弯喙。"
+    ],
+    "limitations": [
+      "示意灰鹦鹉成年外部羽色及相对位置。眼色和灰羽色阶受年龄、个体和照明影响，头部局部不按比例。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original visual science teaching art for ages 6–12, 1536×1024 horizontal 3:2. Natural-history museum watercolor on plain ivory paper, genuine bird anatomy and detailed fine ink, realistic proportions, muted paper and natural plumage, no scenery other than the minimum described wash. Generous whitespace separating subjects and at least 55 pixel outer margin before ANY feather, head, foot or beak. No written letters, numerals, marks, labels, arrows, border, logo, photographic effects or watermark. Adult African grey parrot Psittacus erithacus (Congo African grey and not the Timneh species). Left full adult in naturally poised side view on one slender branch, clearly visible bright vivid RED short compact tail with red feather fan directed behind and downward, dark grey somewhat scalloped wings, mixed medium and pale ash grey head/chest plumage, pale thin scalloped edges, pale ivory bare facial patch around a small naturally pale yellow iris and black pupil, black thick hooked beak, two natural zygodactyl feet on branch. Right an isolated enlarged adult HEAD and upper throat view with the same pale bare patch, pale eye and black hooked bill, compare head markings with grey feathers. Very subdued light and warm ash tones; keep tail true bright crimson, not dark maroon/red body; no white cockatoo crest, no molt plume, no muzzle like a macaw. Respect natural realistic bird face and don't obscure left red tail; both bodies have broad margins."
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/eurasian-otter/streamlined-body-and-tapered-tail.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fb2cf2be3745799da0bc743dd1678d8450d0d9f5209108416ea8d664f9b8ec29",
+    "bytes": 102038
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-6e856f99-6c17-4083-bd28-37c8c7cc4c4d.png",
+    "sha256": "d96fcaa9aee7ac4f12d4a0b6ad1cc202d9129fc211713ec6ef0086e461ac1677",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Hung & Law 2016: Lutra lutra (Carnivora: Mustelidae)",
+      "url": "https://doi.org/10.1093/mspecies/sew011"
+    },
+    {
+      "id": "P2",
+      "title": "IUCN SSC Otter Specialist Group: Lutra lutra",
+      "url": "https://www.otterspecialistgroup.org/otter-species/lutra-lutra/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "可辨认细长的侧面躯干、低圆耳朵和朝后的较短四肢。",
+      "长尾从较粗的尾根逐渐收细，尾尖完整收入画面。"
+    ],
+    "limitations": [
+      "图主要用于看水中的外形和尾巴轮廓，蹼在划水中张合的过程需要录像。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate, stand-alone children's encyclopedia artwork. 1536×1024 landscape 3:2 with lots of soft pale warm ivory paper, fine precise pencil and natural-history ink plus restrained watercolor washes. Realistic species anatomy, an unobtrusive habitat suggestion only; entire teaching feature in frame with margin and able to see it at mobile sizes. No text, logotype, scales, label, pointer, arrows, border, decorative boxes or other animals unless prey explicitly specified. One adult Eurasian otter Lutra lutra gracefully moving to left in very clear shallow natural freshwater, seen side-on showing full body and whole tapered tail. Show the warm slaty brown streamlined elongated torso, low small rounded ears, short broad head with muted pale chin and fine whiskers, short limbs partly tucked then one small distinct rear paw angled backward, and a long thick-based single tail narrowing steadily toward the tip, not a flat beaver paddle or a long thin rat's tail. Some near-transparent pale cool gray-green water hues can partly veil the far limbs while preserving clear silhouette, with tiny river cobbles below and unobtrusive organic lines; no fish, no transformation, no anatomical cross-section or giant splay of digits. Mature Eurasian otter, not sea otter, tail naturally straightish gently curved, natural quadrupedal anatomy. Eye-level angle, completely aquatic side view, no upper air-bubble cartoon and no hunting.",
+  "revisions": [
+    {
+      "inputFilename": "exec-ce662f38-8d70-4738-a185-0072e7fe9a01.png",
+      "inputSha256": "284b4cef1e40117c7fdebba46fe2b011de8ee4807465a49312edb4075f449fd0",
+      "reason": "初稿带有外框，鼻口和尾尖靠近画面边缘，需要保留伸展的游姿和足够留白。",
+      "prompt": "Edit the existing original natural-history illustration of a Eurasian otter Lutra lutra. Remove ALL straight frame/border outlines on all four sides and their associated shadow or dark edge. The result is completely unframed fine graphite, ink and watercolor on pale warm ivory paper 1536×1024 landscape (3:2). Keep the identifiable sleek otter, extended side view, dark wet brown fur, pale lower jaw, fine whiskers, small rounded ear, tucked short forelimbs with rear feet behind, and thick-based continuously tapering long tail. Preserve natural swimming anatomy, no film of water filling entire page: instead a low soft island of washed-out pale blue-green water and pebbles with freely dissolving watercolor brush edges toward plain ivory paper. Enlarge pale negative space around ALL ends of the otter by backing away from the current camera a little, so there is broad empty pale paper nearest the left edge at muzzle and right edge at thin tail tip. Do not cut tail or add limbs. Preserve whole shape. No linear margin, line, chart, outer framing, captions, labels, darker corner, fish, offset outlines or brands.",
+      "result": "采用。去除外框，头、短腿和尾尖都在画面内。"
+    }
+  ]
+}

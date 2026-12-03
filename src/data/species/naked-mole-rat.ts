@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/naked-mole-rat.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const NAKED_MOLE_RAT_SOURCE_DATE = '2026-09-02' as const;
@@ -208,6 +209,7 @@ const profile = {
       '裸鼹鼠在非洲之角的干旱地区地下生活，用伸在嘴唇前的门齿掘洞，吃块根和鳞茎。群体成员共同挖洞、育幼和防御，繁殖通常集中在一只雌性和少数雄性。',
     description:
       '裸鼹鼠是小型啮齿动物，皮肤松弛，被毛稀疏，吻部和尾部保留触毛，帮助它在狭窄洞道中前进和倒退。地下植物提供食物和主要水分，雨水软化土壤后，群落更容易扩建觅食洞。未繁殖的雌性受到社会环境抑制，离群或繁殖雌性消失后可以恢复繁殖。2025 年的分类研究把 Heterocephalus phillipsi 从广义裸鼹鼠中拆出，2016 年的无危评估则仍对应拆分前的范围。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'one-family-now-two-species',
@@ -378,7 +380,7 @@ const profile = {
     sources: NAKED_MOLE_RAT_SOURCES,
     featured: true,
     publishedAt: NAKED_MOLE_RAT_CONTENT_DATE,
-    updatedAt: NAKED_MOLE_RAT_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

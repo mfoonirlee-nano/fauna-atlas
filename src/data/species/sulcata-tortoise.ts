@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/sulcata-tortoise.js';
 
 const profile = {
   "id": "sulcata-tortoise",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessedYear": 2020,
+    "assessor": 'IUCN 2020-08-29 完成全球评估，2021 年发布。'
   },
   "distribution": {
     "realms": [
@@ -221,7 +223,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "圣迭戈动物园：苏卡达陆龟",
       "url": "https://animals.sandiegozoo.org/animals/african-spurred-tortoise",
@@ -243,7 +247,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-19",
-  "updatedAt": "2026-09-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

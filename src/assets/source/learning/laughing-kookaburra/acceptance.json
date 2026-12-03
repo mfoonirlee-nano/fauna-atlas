@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/laughing-kookaburra/heavy-bill-and-eye-stripe.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fa8a0a3eca1bd338dc6b5a3ef0996eab978fc612ac403e12b60f2a7eba42e516",
+    "bytes": 117212
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-d6cb23ef-0842-402f-8b02-6d979f230e74.png",
+    "sha256": "192ddddfb747557f8e28c0380811b0dffe3193028ed03ce211b1087125592f84",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "Australian Museum: Laughing Kookaburra",
+      "url": "https://australian.museum/learn/animals/birds/laughing-kookaburra/"
+    },
+    {
+      "id": "R2",
+      "title": "BirdLife Australia: Laughing Kookaburra",
+      "url": "https://birdlife.org.au/bird-profiles/laughing-kookaburra/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身与头部放大都显示明显的深褐色眼纹延伸向眼后，眼纹上、下为浅色羽毛。",
+      "粗长喙呈上深下浅，尖端收窄，保留条纹尾巴与褐翼的完整外形。"
+    ],
+    "limitations": [
+      "用于观察眼纹、嘴和停栖姿势，头部放大不按比例。翼羽、喙和尾羽的颜色细节会随个体而异。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original visual science teaching art for ages 6–12, 1536×1024 horizontal 3:2. Natural-history museum watercolor on plain ivory paper, genuine bird anatomy and detailed fine ink, realistic proportions, muted paper and natural plumage, no scenery other than the minimum described wash. Generous whitespace separating subjects and at least 55 pixel outer margin before ANY feather, head, foot or beak. No written letters, numerals, marks, labels, arrows, border, logo, photographic effects or watermark. Adult laughing kookaburra Dacelo novaeguineae. Two views on plain warm ivory natural-history plate. Left complete quiet adult perched naturally side-on on one short gum twig with a white/cream broad head and underparts, familiar large head, robust long straight pointed bill, upper mandible dark and underside pale cream-grey, a distinct broad dark brown eye stripe running through and behind eye; brown patterned wings hint small subdued blue near outer coverts, medium rufous-brown tail with subtle black barred bands and pale terminal mark. Pale lower body, no bright blue crown or flaming chest. On right isolated enlarged head & neck in side view reinforces cream crown, broad soft-edged dark brown eye stripe with a real small dark eye amidst it, and large two-tone straight thick bill. No oversized parrot hook, no kingfisher fish, no food, keep body, beak, head and tail wholly inside frame."
+}

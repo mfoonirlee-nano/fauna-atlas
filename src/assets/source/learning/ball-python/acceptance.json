@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/ball-python/head-tucked-in-a-coil.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "087c6cd58d32b23457290774259ea405c1a382c2e34a5be723d448ba4d7f5de2",
+    "bytes": 281300
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-41ddb9e5-d0db-43fb-9777-8b7ffa61f03f.png",
+    "sha256": "349c7e01993ef49b867254b34d574a0a73f5ea8a32ad08f380cf5abd337cea5d",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Python regius — Animal Diversity Web",
+      "url": "https://animaldiversity.org/accounts/Python_regius/"
+    },
+    {
+      "id": "REF2",
+      "title": "Python regius — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Python/regius"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "一条粗壮的蛇体收成紧凑的圆团，浅色斑纹随体形弯曲。",
+      "头部藏在身体内部，尾端露在一边，外轮廓与背景分明。"
+    ],
+    "limitations": [
+      "画面示意球蟒藏头的一种盘身姿势，深浅斑纹的形状和数量会随个体而变。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 original museum natural history teaching plate for ages 6–12. Warm ivory lightly textured paper, fine realistic scientific ink contours and gentle transparent watercolors, restrained color, calm natural lighting, generous negative margins, no lettering or text, numerals, logo, captions, frames, border, arrows, inset, scale or photographic effects. One realistically proportioned adult ball python Python regius at rest on a tiny lightly shaded pale sandy substrate, natural dorsal three-quarter view. Form a compact rounded defensive coil with one continuous stout brown and ochre mottled body and small visible tail tip against the side, slight irregular overlapping layers, the head safely tucked inside central loops out of view. No second snake, no duplicated heads, no eyes on the coils, no knots, no mouths, no dramatic posture or people. Genuine wild-type dark-brown base color with cream ochre bean-shaped contrasting flank patches and dark central blotches, not a colorful captive morph. Main teaching shape is compact body protecting the hidden head, clean silhouette separated from empty paper."
+}

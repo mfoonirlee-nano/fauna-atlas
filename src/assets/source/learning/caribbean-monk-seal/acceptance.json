@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/caribbean-monk-seal/profile-and-flippers.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3b8abb597c21ce84ec1d4fead7e9fbb1c13156536270a328fad270b5a0928729",
+    "bytes": 91770
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-60ac3b6b-5f43-46b8-aced-6bfecdf4c7ed.png",
+    "sha256": "1ea880816b1f469ba3de509d5791ecff1760ff6e162eb5235743571124126749",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "S1",
+      "title": "NOAA · Caribbean monk seal status review, form and historical photographs",
+      "url": "https://repository.library.noaa.gov/view/noaa/17045/noaa_17045_DS1.pdf"
+    },
+    {
+      "id": "S2",
+      "title": "Federal Register · Caribbean monk seal evidence summary and nomenclature",
+      "url": "https://www.federalregister.gov/documents/2008/10/28/E8-25704/endangered-and-threatened-species-final-rule-to-remove-the-caribbean-monk-seal-from-the-federal-list"
+    }
+  ],
+  "review": {
+    "method": "对照所列历史记录、标本、化石或研究，分别目视确认原 PNG 和 WebP 的教学观察点。",
+    "reviewer": "助手对照资料与图像检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "成年外形的圆头、宽吻和胡须可辨。头两侧未画凸出的外耳廓。",
+      "肩侧的前鳍较短，后端可见两片分开的后鳍，浅腹和深背的毛色过渡可辨。"
+    ],
+    "limitations": [
+      "岸边姿态、光线和深浅毛色均含复原选择。图用于认外形，不用于推断活动路线、具体年龄或声音。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original historically and paleontologically grounded natural-history teaching plate, precise fine ink and quiet watercolor wash on warm pale ivory paper, landscape 3:2 (1536 × 1024), ample pale margins to see key features, no text, letters, numbers, arrows, frames, logo, watermark, exhibit photography or people. Use realistic restrained contrasting forms and subject-specific anatomy; no predatory action or cinematic exaggeration. One adult extinct Caribbean monk seal, Neomonachus tropicalis, whole body in calm horizontal side view resting on a faint suggestion of smooth pale sand, head left. Anatomically correct true seal: rounded thick head without any protruding outer ear flaps, short thick muzzle with modest tactile whiskers, narrow opening only if subtle, small natural eyes, smooth plump torpedo-shaped body, continuous cream-tan light belly and variably dark gray-brown back. At front lower side show one short flat weight-relaxed foreflipper with other mostly concealed, and at the rear end one distinct PAIR of short broad hind flippers that point behind in a shallow split, NOT a cetacean horizontal single fluke, no sea lion standing on flippers, no external sea-lion pinnae, no teeth. Full view broadly visible with restrained light texture. Clearly teach head profile, limited foreflipper length, and deep back vs lighter belly. No young, no shark, no exaggerated shiny coat or invented historical event.",
+  "revisions": []
+}

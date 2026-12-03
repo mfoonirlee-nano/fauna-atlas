@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/mandrill/red-nose-and-blue-ridges.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "2990277740b451dfe6d4e6c2a08d51e6419f8242255e70a54a300aae9921d705",
+    "bytes": 214576
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ba2673ac-b8da-43f9-a130-136b8ff09494.png",
+    "sha256": "67d8da27ebb4c94fd60f8d6d7456a573c674ca20d046c0809266d645b802db14",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "San Diego Zoo Wildlife Alliance: Mandrill",
+      "url": "https://animals.sandiegozoo.org/animals/mandrill"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "红色皮肤在鼻梁中央到鼻尖形成长条。",
+      "蓝色鼻侧区域成对可辨，画有从中线向两旁展开的皮肤隆起。"
+    ],
+    "limitations": [
+      "展示带明显面部颜色的成年雄性，实际颜色的深浅和皮肤外观因个体而异。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate, stand-alone children's encyclopedia artwork. 1536×1024 landscape 3:2 with lots of soft pale warm ivory paper, fine precise pencil and natural-history ink plus restrained watercolor washes. Realistic species anatomy, an unobtrusive habitat suggestion only; entire teaching feature in frame with margin and able to see it at mobile sizes. No text, logotype, scales, label, pointer, arrows, border, decorative boxes or other animals unless prey explicitly specified. One mature adult male Mandrillus sphinx from West-Central African forest, calm chest-up 3/4 front-facing portrait with both sides of face visible and natural singular head, shoulder and a little olive fur torso so image instructional, no hands. Long canine-like muzzle, narrow bright natural red ridge down the middle of nasal bridge to tip, bilateral furrowed muted powder blue skin flanking red bridge in several parallel short rounded ridges, nostrils naturally near tip of long snout, close-set dark eyes above, small mostly dark lips closed, pale golden beard under chin and dark olive hair around. Shape high accuracy: real adult male face long not round clown mask, no blue skin over entire face or glowing red makeup, no green mane, no cheek-pad orangutan shapes and no excessive saturated color. Leave ample space around crown and ears and highlight the red and blue areas in natural tissue.",
+  "revisions": []
+}

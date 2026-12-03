@@ -1,6 +1,8 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/california-sea-lion.js';
 
 const profile = {
+  learning: learningProfile,
   "id": "california-sea-lion",
   "slug": "california-sea-lion",
   "names": {
@@ -45,7 +47,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN（由 ASM Mammal Diversity Database 转引）"
+    "assessedYear": 2025,
+    "assessor": "IUCN 全球评估于 2025-12-07 完成，2026 年发布。"
   },
   "distribution": {
     "realms": [
@@ -129,7 +132,7 @@ const profile = {
       key: 'conservation',
       label: '生活与认识',
       title: '收好钓线，留出休息空间',
-      body: '加州海狮的全球 IUCN 等级为无危，仍会受到渔具缠绕、有害藻华毒素和人为伤害影响。收走废弃钓线、远离上岸休息的海狮，可以减少可避免的伤害。',
+      body: 'IUCN 于 2025 年完成全球评估、2026 年发布，加州海狮的等级为无危。它仍会受到渔具缠绕、有害藻华毒素和人为伤害影响。收走废弃钓线、远离上岸休息的海狮，可以减少可避免的伤害。',
     },
     {
       key: 'discovery-naming',
@@ -253,10 +256,10 @@ const profile = {
       "accessedAt": "2026-09-12"
     },
     {
-      "title": "ASM Mammal Diversity Database — 加州海狮全球 IUCN 等级",
-      "url": "https://www.mammaldiversity.org/taxon/1005908/",
+      "title": "IUCN — 加州海狮全球评估（2025 年完成、2026 年发布）",
+      "url": "https://www.iucnredlist.org/species/41666/294651011",
       "kind": "conservation",
-      "accessedAt": "2026-09-12"
+      "accessedAt": "2026-12-03"
     },
     {
       "title": "NOAA Ocean Service — 海狮与海豹的耳廓和运动区别",
@@ -273,7 +276,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-12",
-  "updatedAt": "2026-09-12"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

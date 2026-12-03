@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/crested-gecko/pointed-scales-above-the-eye.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e9ad7570724eaea8c0fb67159b76e0c23ee1084da740de673b9fbae5e3313907",
+    "bytes": 261824
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-1b3f2c7f-4243-4bb8-8ee7-20d318d038ea.png",
+    "sha256": "423ffd8f28103e81821859bf8f454a4c5c39e3faf7134abb773f267b4493eb87",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Correlophus ciliatus — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Correlophus/ciliatus"
+    },
+    {
+      "id": "REF2",
+      "title": "Rhacodactylus ciliatus — Animal Diversity Web",
+      "url": "https://animaldiversity.org/accounts/Rhacodactylus_ciliatus/"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "露出的眼睛上方可见连续的一排小尖鳞。",
+      "沿头部外侧向后仍能找到鳞列，口缘和眼周位置可分别辨认。"
+    ],
+    "limitations": [
+      "侧面近景以眼上尖鳞为重点，左右鳞数和头顶形状仅供示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 original museum natural history teaching plate for ages 6–12. Warm ivory lightly textured paper, fine realistic scientific ink contours and gentle transparent watercolors, restrained color, calm natural lighting, generous negative margins, no lettering or text, numerals, logo, captions, frames, border, arrows, inset, scale or photographic effects. Close head and shoulder side three-quarter portrait of one adult New Caledonian crested gecko Correlophus ciliatus perched on a small brown branch. Subdued tawny rust-gray natural color, large tan iris with dark vertical pupil and NO true movable eyelid crease. Show one clearly visible row of small pointed delicate eyelash-like modified SCALES that start above the near eye, trace the eye brow crest, then continue backward on the outer side of the head toward shoulder and upper back in an even gentle line. Draw individual triangular visible scaly growths as genuine flattened textured tissue, no hair, no true lashes, spikes not oversized or like horns. Keep the head broad and blunt with mouth closed, typical fine granular skin, leave nose and shoulder in frame and softly fade on right. Anthropomorphism and decorative patterns forbidden."
+}

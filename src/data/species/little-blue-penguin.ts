@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/little-blue-penguin.js';
 
 const profile = {
   "id": "species-eudyptula-minor",
@@ -43,7 +44,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN（等级见所列保护来源）"
+    "assessor": "BirdLife International（广义 Eudyptula minor；2021 年刊发修订）",
+    "assessedYear": 2020
   },
   "distribution": {
     "realms": [
@@ -111,6 +113,7 @@ const profile = {
   ],
   "summary": "小蓝企鹅背部蓝灰、腹部白色，生活在温带海岸。它用短而扁的翅膀在水中推进身体，再回到岸上休息。",
   "description": '小蓝企鹅是体型最小的企鹅，背部蓝灰色，腹部白色，脚呈粉白色。它在海岸地洞、岩缝或植被下筑巢，双亲分担孵卵和育雏。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'wings',
@@ -188,6 +191,7 @@ const profile = {
     }
   ],
   "sources": [
+    ...learningSources,
     {
       "title": "GBIF — 小蓝企鹅分类",
       "url": "https://www.gbif.org/species/2481646",
@@ -287,7 +291,7 @@ const profile = {
   },
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

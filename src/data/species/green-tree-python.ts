@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/green-tree-python.js';
 
 const profile = {
   "id": "green-tree-python",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料中的全球等级；未单独核实评估日期"
+    "assessedYear": 2017,
+    "assessor": 'IUCN 2017-06-12 完成全球评估，2018 年发布；早于现用分种资料。'
   },
   "distribution": {
     "realms": [
@@ -223,7 +225,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "Reptile Database：绿树蟒分类与物种界定",
       "url": "https://reptile-database.reptarium.cz/Morelia/viridis",
@@ -251,7 +255,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -4,7 +4,7 @@
   "method": "字段检查及中文关键词候选检索；不代表科学审核、链接可访问性验证或内容合格。无候选不等于没有相关内容。",
   "summary": {
     "total": 858,
-    "learningProfiles": 194,
+    "learningProfiles": 244,
     "lifeStatus": {
       "not-marked-extinct": 758,
       "extinct": 100
@@ -14,8 +14,8 @@
       "EN": 49,
       "NT": 28,
       "CR": 24,
-      "LC": 307,
-      "NE": 259,
+      "LC": 310,
+      "NE": 256,
       "DD": 8,
       "EX": 100,
       "UNVERIFIED": 33
@@ -24,30 +24,30 @@
     "pendingMedia": 2,
     "missingAssets": 0,
     "conservationIssues": {
-      "assessment-year-missing": 228,
-      "conservation-source-kind-missing": 228,
+      "assessment-year-missing": 210,
+      "conservation-source-kind-missing": 223,
       "assessment-unverified": 33
     },
     "topics": {
       "body": {
-        "candidate-found": 819,
-        "no-candidate": 39
+        "candidate-found": 821,
+        "no-candidate": 37
       },
       "foraging": {
-        "candidate-found": 756,
-        "no-candidate": 102
+        "candidate-found": 765,
+        "no-candidate": 93
       },
       "dailyLife": {
-        "candidate-found": 631,
-        "no-candidate": 227
+        "candidate-found": 643,
+        "no-candidate": 215
       },
       "growth": {
-        "candidate-found": 597,
-        "no-candidate": 261
+        "candidate-found": 617,
+        "no-candidate": 241
       },
       "ecology": {
-        "candidate-found": 225,
-        "no-candidate": 633
+        "candidate-found": 272,
+        "no-candidate": 586
       }
     }
   },
@@ -510,14 +510,15 @@
         "genus": "Lutra"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-08-19",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
-            "storySections.0"
+            "storySections.0",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -526,7 +527,8 @@
             "description",
             "storySections.1",
             "storySections.2",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -537,7 +539,8 @@
             "keyFacts.4",
             "storySections.0",
             "storySections.2",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -546,13 +549,29 @@
             "description",
             "storySections.2",
             "storySections.3",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -727,8 +746,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -7848,14 +7866,15 @@
         "genus": "Tubuca"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-08-21",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
-            "keyFacts.2"
+            "keyFacts.2",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -7863,13 +7882,15 @@
           "candidatePaths": [
             "activity",
             "storySections.1",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "activity"
+            "activity",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -7877,13 +7898,29 @@
           "candidatePaths": [
             "activity",
             "storySections.1",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -8092,8 +8129,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -14573,7 +14609,7 @@
         "genus": "Pavo"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-08-26",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -14581,7 +14617,8 @@
           "candidatePaths": [
             "storySections.0",
             "storySections.3",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -14591,7 +14628,8 @@
             "activity",
             "keyFacts.4",
             "keyFacts.5",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -14599,7 +14637,8 @@
           "candidatePaths": [
             "activity",
             "keyFacts.5",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -14607,13 +14646,29 @@
           "candidatePaths": [
             "activity",
             "keyFacts.6",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -14824,8 +14879,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -23206,7 +23260,7 @@
         "genus": "Acanthaster"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-08-29",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -23217,7 +23271,8 @@
             "keyFacts.16",
             "storySections.1",
             "storySections.2",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -23236,13 +23291,15 @@
             "keyFacts.25",
             "storySections.2",
             "storySections.4",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -23253,15 +23310,30 @@
             "keyFacts.23",
             "keyFacts.25",
             "storySections.4",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.5"
           ]
         },
         "ecology": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.6"
           ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -27087,7 +27159,7 @@
         "genus": "Neoceratodus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-08-31",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -27095,21 +27167,24 @@
           "candidatePaths": [
             "description",
             "storySections.1",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "diet.description",
-            "activity"
+            "activity",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
             "activity",
-            "storySections.0"
+            "storySections.0",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -27122,13 +27197,29 @@
             "storySections.0",
             "storySections.3",
             "storySections.4",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -27350,8 +27441,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -31847,7 +31937,7 @@
         "genus": "Panthera"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-01",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -31855,7 +31945,8 @@
           "candidatePaths": [
             "activity",
             "storySections.1",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -31866,14 +31957,16 @@
             "activity",
             "keyFacts.4",
             "storySections.1",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
             "activity",
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -31883,13 +31976,29 @@
             "activity",
             "keyFacts.4",
             "storySections.1",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -32111,8 +32220,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -33270,7 +33378,7 @@
         "genus": "Ophiothrix"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-01",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -33281,7 +33389,8 @@
             "keyFacts.10",
             "storySections.1",
             "storySections.2",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -33293,24 +33402,43 @@
             "keyFacts.9",
             "storySections.1",
             "storySections.2",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
           "status": "candidate-found",
           "candidatePaths": [
             "activity",
-            "keyFacts.9"
+            "keyFacts.9",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -33602,8 +33730,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -33630,7 +33757,7 @@
         "genus": "Antedon"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-02",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -33638,7 +33765,8 @@
           "candidatePaths": [
             "storySections.0",
             "storySections.4",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -33649,7 +33777,8 @@
             "keyFacts.14",
             "storySections.0",
             "storySections.1",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -33657,7 +33786,8 @@
           "candidatePaths": [
             "keyFacts.11",
             "storySections.3",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -33667,15 +33797,30 @@
             "keyFacts.13",
             "keyFacts.14",
             "storySections.5",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.5"
           ]
         },
         "ecology": {
           "status": "candidate-found",
           "candidatePaths": [
-            "keyFacts.14"
+            "keyFacts.14",
+            "learning.sections.6"
           ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -34705,7 +34850,7 @@
         "genus": "Heterocephalus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-02",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -34714,7 +34859,8 @@
             "keyFacts.9",
             "storySections.0",
             "storySections.1",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -34723,7 +34869,8 @@
             "description",
             "diet.description",
             "keyFacts.10",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -34733,7 +34880,8 @@
             "activity",
             "keyFacts.13",
             "storySections.0",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -34743,13 +34891,29 @@
             "activity",
             "keyFacts.13",
             "storySections.2",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -34940,8 +35104,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -35573,7 +35736,7 @@
         "genus": "Buceros"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-03",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -35582,7 +35745,8 @@
             "description",
             "keyFacts.16",
             "storySections.0",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -35592,7 +35756,8 @@
             "diet.description",
             "keyFacts.23",
             "storySections.1",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -35601,7 +35766,8 @@
             "activity",
             "keyFacts.20",
             "keyFacts.21",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -35615,16 +35781,31 @@
             "keyFacts.23",
             "storySections.1",
             "storySections.2",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.5"
           ]
         },
         "ecology": {
           "status": "candidate-found",
           "candidatePaths": [
             "activity",
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.6"
           ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -36448,7 +36629,7 @@
         "genus": "Moloch"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-04",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -36462,7 +36643,8 @@
             "keyFacts.11",
             "storySections.1",
             "storySections.2",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -36473,7 +36655,8 @@
             "activity",
             "keyFacts.21",
             "storySections.4",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -36481,7 +36664,8 @@
           "candidatePaths": [
             "description",
             "activity",
-            "keyFacts.19"
+            "keyFacts.19",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -36489,13 +36673,29 @@
           "candidatePaths": [
             "activity",
             "keyFacts.20",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -36692,8 +36892,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -48349,7 +48548,7 @@
         "genus": "Eudyptula"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-09",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -48358,30 +48557,50 @@
             "keyFacts.0",
             "storySections.0",
             "storySections.1",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
-            "activity"
+            "activity",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -48391,14 +48610,25 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "IUCN（等级见所列保护来源）",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessor": "BirdLife International（广义 Eudyptula minor；2021 年刊发修订）",
+        "assessedYear": 2020,
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "BirdLife DataZone：广义小蓝企鹅的分类、分布和生活史",
+          "url": "https://datazone.birdlife.org/species/factsheet/little-penguin-eudyptula-minor",
+          "kind": "general",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "IUCN：广义小蓝企鹅 2020 年 9 月 10 日全球评估（2021 年刊发修订）",
+          "url": "https://www.iucnredlist.org/species/22697805/202126091",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "GBIF — 小蓝企鹅分类",
           "url": "https://www.gbif.org/species/2481646",
@@ -48507,8 +48737,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -49896,18 +50125,21 @@
         "genus": "Vulpes"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-09",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.1"
+          ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.2",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -49915,17 +50147,35 @@
           "candidatePaths": [
             "storySections.2",
             "storySections.3",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -50044,8 +50294,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -50072,7 +50321,7 @@
         "genus": "Phoca"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-09",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -50082,12 +50331,15 @@
             "keyFacts.2",
             "storySections.2",
             "storySections.4",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.3"
+          ]
         },
         "dailyLife": {
           "status": "candidate-found",
@@ -50096,20 +50348,37 @@
             "storySections.3",
             "storySections.4",
             "storySections.5",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.4"
           ]
         },
         "growth": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.3",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -50119,14 +50388,25 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "IUCN；等级来源与适用范围见正文",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2016,
+        "assessor": "IUCN 于 2016 年完成并发布全球评估。各地种群另有评估与调查。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List：Phoca vitulina 全球评估",
+          "url": "https://doi.org/10.2305/IUCN.UK.2016-1.RLTS.T17013A45229114.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "Dehnhardt 等：港海豹胡须感知水流的实验",
+          "url": "https://www.nature.com/articles/28303",
+          "kind": "ecology",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "NOAA Fisheries — 港海豹形态、分布与生活",
           "url": "https://www.fisheries.noaa.gov/species/harbor-seal",
@@ -50229,8 +50509,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -51398,28 +51677,31 @@
         "genus": "Eriocheir"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-09",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
           "status": "candidate-found",
           "candidatePaths": [
             "storySections.0",
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "storySections.3",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.2",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -51428,13 +51710,29 @@
             "description",
             "keyFacts.4",
             "storySections.4",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -51552,8 +51850,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -53613,7 +53910,7 @@
         "genus": "Zalophus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-12",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -53622,14 +53919,16 @@
             "keyFacts.2",
             "storySections.1",
             "storySections.2",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "diet.description",
-            "keyFacts.3"
+            "keyFacts.3",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -53638,7 +53937,8 @@
             "description",
             "keyFacts.4",
             "storySections.4",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -53646,13 +53946,29 @@
           "candidatePaths": [
             "description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -53662,10 +53978,9 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "IUCN（由 ASM Mammal Diversity Database 转引）",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2025,
+        "assessor": "IUCN 全球评估于 2025-12-07 完成，2026 年发布。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
@@ -53683,10 +53998,10 @@
           "accessedAt": "2026-09-12"
         },
         {
-          "title": "ASM Mammal Diversity Database — 加州海狮全球 IUCN 等级",
-          "url": "https://www.mammaldiversity.org/taxon/1005908/",
+          "title": "IUCN — 加州海狮全球评估（2025 年完成、2026 年发布）",
+          "url": "https://www.iucnredlist.org/species/41666/294651011",
           "kind": "conservation",
-          "accessedAt": "2026-09-12"
+          "accessedAt": "2026-12-03"
         },
         {
           "title": "NOAA Ocean Service — 海狮与海豹的耳廓和运动区别",
@@ -53778,8 +54093,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -56592,7 +56906,7 @@
         "genus": "Ciconia"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-14",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -56604,14 +56918,16 @@
             "storySections.2",
             "storySections.3",
             "storySections.4",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.1",
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -56619,7 +56935,8 @@
           "candidatePaths": [
             "activity",
             "storySections.3",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -56627,13 +56944,29 @@
           "candidatePaths": [
             "description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -56643,14 +56976,25 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "IUCN；全球等级见来源，独立评估日期与全球趋势未核实",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessor": "BirdLife International",
+        "assessedYear": 2025,
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN：白鹳 2025 年 6 月 5 日全球评估",
+          "url": "https://www.iucnredlist.org/species/22697691/281839847",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "BirdLife DataZone：白鹳的分布、生态和保护",
+          "url": "https://datazone.birdlife.org/species/factsheet/white-stork-ciconia-ciconia",
+          "kind": "general",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "Animal Diversity Web：白鹳分类、分布与生活史",
           "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/",
@@ -56747,8 +57091,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -59650,26 +59993,29 @@
         "genus": "Hyla"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-14",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.1",
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
-            "diet.description"
+            "diet.description",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "description"
+            "description",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -59679,13 +60025,29 @@
             "keyFacts.4",
             "storySections.4",
             "storySections.5",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -59695,14 +60057,19 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "依据所列资料中的全球等级；未单独核实评估日期",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2004,
+        "assessor": "IUCN 2004-04-30 完成全球评估并于当年发布，条目标记需要更新。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List — Hyla chinensis",
+          "url": "https://doi.org/10.2305/IUCN.UK.2004.RLTS.T55445A11312541.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "中国两栖类：中国雨蛙",
           "url": "https://amphibiachina.org/species/306",
@@ -59713,12 +60080,6 @@
           "title": "AMNH：中国雨蛙分类",
           "url": "https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Hylidae/Hyla/Hyla-chinensis",
           "kind": "taxonomy",
-          "accessedAt": "2026-09-14"
-        },
-        {
-          "title": "中国两栖类：全球保护等级",
-          "url": "https://amphibiachina.org/species/306",
-          "kind": "conservation",
           "accessedAt": "2026-09-14"
         },
         {
@@ -59805,8 +60166,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -60230,7 +60590,7 @@
         "genus": "Morelia"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-14",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -60243,18 +60603,22 @@
             "storySections.0",
             "storySections.1",
             "storySections.3",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.1"
           ]
         },
         "foraging": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.3"
+          ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.0",
-            "storySections.0"
+            "storySections.0",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -60264,13 +60628,29 @@
             "diet.description",
             "keyFacts.2",
             "storySections.2",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -60280,14 +60660,19 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "依据所列资料中的全球等级；未单独核实评估日期",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2017,
+        "assessor": "IUCN 2017-06-12 完成全球评估，2018 年发布；早于现用分种资料。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List — Morelia viridis",
+          "url": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T177524A21649845.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "Reptile Database：绿树蟒分类与物种界定",
           "url": "https://reptile-database.reptarium.cz/Morelia/viridis",
@@ -60390,8 +60775,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -60418,7 +60802,7 @@
         "genus": "Vulpes"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-14",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -60426,13 +60810,15 @@
           "candidatePaths": [
             "description",
             "keyFacts.2",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
-            "diet.description"
+            "diet.description",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -60444,7 +60830,8 @@
             "keyFacts.4",
             "storySections.2",
             "storySections.3",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -60453,13 +60840,29 @@
             "description",
             "keyFacts.4",
             "storySections.4",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -60469,10 +60872,9 @@
           "en": "Least Concern"
         },
         "trend": "stable",
-        "assessor": "依据所列资料中的全球等级；未单独核实评估日期",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2014,
+        "assessor": "IUCN 全球评估于 2014-06-20 完成并发布，已标记需要更新。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
@@ -60490,16 +60892,16 @@
           "accessedAt": "2026-09-14"
         },
         {
-          "title": "Animal Diversity Web：北极狐全球等级",
-          "url": "https://animaldiversity.org/accounts/Vulpes_lagopus/",
-          "kind": "conservation",
-          "accessedAt": "2026-09-14"
-        },
-        {
           "title": "GBIF：Vulpes lagopus 的命名作者与年份",
           "url": "https://www.gbif.org/species/5219303",
           "kind": "taxonomy",
           "accessedAt": "2026-10-11"
+        },
+        {
+          "title": "IUCN Red List 2014: Vulpes lagopus (global assessment)",
+          "url": "https://www.iucnredlist.org/species/899/57549321",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
         }
       ],
       "media": {
@@ -60579,8 +60981,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -60969,7 +61370,7 @@
         "genus": "Panthera"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-15",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -60977,14 +61378,16 @@
           "candidatePaths": [
             "keyFacts.2",
             "storySections.2",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
-            "diet.description"
+            "diet.description",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -60994,7 +61397,8 @@
             "keyFacts.1",
             "keyFacts.3",
             "storySections.1",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -61002,13 +61406,29 @@
           "candidatePaths": [
             "description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -61018,30 +61438,17 @@
           "en": "Near Threatened"
         },
         "trend": "decreasing",
-        "assessor": "依据所列资料中的全球等级；未单独核实评估日期",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2016,
+        "assessor": "IUCN 全球评估于 2016-08-05 完成，2017 年发布，2018 年发布勘误版。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
         {
-          "title": "IUCN 猫科专家组：美洲豹分类",
+          "title": "IUCN 猫科专家组：美洲豹分类、形态与生态",
           "url": "https://www.catsg.org/living-species-jaguar",
           "kind": "taxonomy",
-          "accessedAt": "2026-09-15"
-        },
-        {
-          "title": "IUCN 猫科专家组：美洲豹生态",
-          "url": "https://www.catsg.org/living-species-jaguar",
-          "kind": "ecology",
-          "accessedAt": "2026-09-15"
-        },
-        {
-          "title": "IUCN 猫科专家组：美洲豹全球等级",
-          "url": "https://www.catsg.org/living-species-jaguar",
-          "kind": "conservation",
           "accessedAt": "2026-09-15"
         },
         {
@@ -61049,6 +61456,12 @@
           "url": "https://www.gbif.org/species/5219426",
           "kind": "taxonomy",
           "accessedAt": "2026-10-11"
+        },
+        {
+          "title": "IUCN Red List 2017: Panthera onca (2016 global assessment; 2018 errata)",
+          "url": "https://www.iucnredlist.org/species/15953/123791436",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
         }
       ],
       "media": {
@@ -61128,8 +61541,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -64704,7 +65116,7 @@
         "genus": "Psittacus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-16",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -64716,14 +65128,16 @@
             "storySections.0",
             "storySections.1",
             "storySections.4",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "diet.description",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -64732,19 +65146,36 @@
             "description",
             "keyFacts.3",
             "storySections.3",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.4"
           ]
         },
         "growth": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -64754,30 +65185,35 @@
           "en": "Endangered"
         },
         "trend": "unknown",
-        "assessor": "依据所列资料的全球等级；独立评估日期未核实",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessor": "BirdLife International（2020 年全球评估，2021 年出版）",
+        "assessedYear": 2020,
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
         {
+          "title": "BirdLife DataZone：灰鹦鹉的分布、栖地和保育",
+          "url": "https://datazone.birdlife.org/species/factsheet/grey-parrot-psittacus-erithacus",
+          "kind": "general",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "IUCN：灰鹦鹉 2020 年 4 月 2 日全球评估（2021 年出版）",
+          "url": "https://www.iucnredlist.org/species/22724813/154428817",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "World Parrot Trust：灰鹦鹉的成鸟羽色和生活史",
+          "url": "https://parrots.org/encyclopedia/grey-parrot/",
+          "kind": "general",
+          "accessedAt": "2026-12-03"
+        },
+        {
           "title": "World Land Trust：灰鹦鹉分类、生态与濒危等级",
           "url": "https://www.worldlandtrust.org/species/grey-parrot/",
           "kind": "conservation",
-          "accessedAt": "2026-09-16"
-        },
-        {
-          "title": "World Land Trust：灰鹦鹉食性与巢址",
-          "url": "https://www.worldlandtrust.org/species/grey-parrot/",
-          "kind": "ecology",
-          "accessedAt": "2026-09-16"
-        },
-        {
-          "title": "World Land Trust：灰鹦鹉分类",
-          "url": "https://www.worldlandtrust.org/species/grey-parrot/",
-          "kind": "taxonomy",
           "accessedAt": "2026-09-16"
         },
         {
@@ -64864,8 +65300,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -64892,7 +65327,7 @@
         "genus": "Ara"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-16",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -64903,7 +65338,8 @@
             "keyFacts.3",
             "storySections.1",
             "storySections.3",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -64911,7 +65347,8 @@
           "candidatePaths": [
             "diet.description",
             "storySections.5",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -64921,19 +65358,36 @@
             "keyFacts.2",
             "keyFacts.4",
             "storySections.2",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -64943,14 +65397,25 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "依据所列资料的全球等级；独立评估日期未核实",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessor": "BirdLife International",
+        "assessedYear": 2018,
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "BirdLife DataZone：蓝黄金刚鹦鹉的分布和生态",
+          "url": "https://datazone.birdlife.org/species/factsheet/blue-and-yellow-macaw-ara-ararauna",
+          "kind": "general",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "IUCN：蓝黄金刚鹦鹉 2018 年 8 月 9 日全球评估",
+          "url": "https://www.iucnredlist.org/species/22685539/131917270",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "World Parrot Trust：蓝黄金刚鹦鹉生态与全球等级",
           "url": "https://parrots.org/encyclopedia/blue-and-yellow-macaw/",
@@ -64961,12 +65426,6 @@
           "title": "ADW：蓝黄金刚鹦鹉形态与分类",
           "url": "https://animaldiversity.org/accounts/Ara_ararauna/",
           "kind": "ecology",
-          "accessedAt": "2026-09-16"
-        },
-        {
-          "title": "ADW：蓝黄金刚鹦鹉分类",
-          "url": "https://animaldiversity.org/accounts/Ara_ararauna/",
-          "kind": "taxonomy",
           "accessedAt": "2026-09-16"
         },
         {
@@ -65053,8 +65512,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -65268,36 +65726,57 @@
         "genus": "Dacelo"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-17",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.1"
+          ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "diet.description",
             "keyFacts.1",
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.3",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -65307,14 +65786,25 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "依据所列资料的全球等级；独立评估日期未核实",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessor": "BirdLife International",
+        "assessedYear": 2024,
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "BirdLife DataZone：笑翠鸟的生态和保育",
+          "url": "https://datazone.birdlife.org/species/factsheet/laughing-kookaburra-dacelo-novaeguineae",
+          "kind": "general",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "IUCN：笑翠鸟 2024 年 1 月 15 日全球评估",
+          "url": "https://www.iucnredlist.org/species/22683189/253968941",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "澳大利亚博物馆：笑翠鸟生态",
           "url": "https://australian.museum/learn/animals/birds/laughing-kookaburra/",
@@ -65417,8 +65907,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -66539,7 +67028,7 @@
         "genus": "Haliaeetus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-17",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -66548,19 +67037,23 @@
             "description",
             "keyFacts.0",
             "storySections.0",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
-            "diet.description"
+            "diet.description",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
           "status": "candidate-found",
@@ -66569,13 +67062,29 @@
             "keyFacts.3",
             "storySections.3",
             "storySections.5",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -66585,14 +67094,31 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "依据所列资料的全球等级；独立评估日期未核实",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessor": "BirdLife International",
+        "assessedYear": 2024,
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "美国鱼类及野生动物管理局：白头海雕的栖地和保护历史",
+          "url": "https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "BirdLife DataZone：白头海雕全球档案",
+          "url": "https://datazone.birdlife.org/species/factsheet/bald-eagle-haliaeetus-leucocephalus",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "IUCN：白头海雕 2024 年 6 月 12 日全球评估",
+          "url": "https://www.iucnredlist.org/species/22695144/264598530",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "Cornell eBird：白头海雕分类",
           "url": "https://ebird.org/species/baleag/RO-CL",
@@ -66701,8 +67227,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -68073,7 +68598,7 @@
         "genus": "Centrochelys"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-19",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -68083,28 +68608,49 @@
             "keyFacts.1",
             "keyFacts.3",
             "storySections.1",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "diet.description",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -68114,14 +68660,19 @@
           "en": "Endangered"
         },
         "trend": "unknown",
-        "assessor": "依据所列资料的全球等级；独立评估日期未核实",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2020,
+        "assessor": "IUCN 2020-08-29 完成全球评估，2021 年发布。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List — Centrochelys sulcata",
+          "url": "https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T163423A1006958.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "圣迭戈动物园：苏卡达陆龟",
           "url": "https://animals.sandiegozoo.org/animals/african-spurred-tortoise",
@@ -68218,8 +68769,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -68774,7 +69324,7 @@
         "genus": "Python"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-19",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -68785,14 +69335,16 @@
             "keyFacts.1",
             "storySections.0",
             "storySections.1",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "diet.description",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -68801,17 +69353,35 @@
             "keyFacts.3",
             "keyFacts.4",
             "storySections.3",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -68821,14 +69391,19 @@
           "en": "Near Threatened"
         },
         "trend": "unknown",
-        "assessor": "依据所列资料的全球等级；独立评估日期未核实",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2020,
+        "assessor": "IUCN 2020-04-20 完成全球评估，当前为 2022 年发布的修订版。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List — Python regius",
+          "url": "https://doi.org/10.2305/IUCN.UK.2022-2.RLTS.T177562A220378972.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "ADW：球蟒",
           "url": "https://animaldiversity.org/accounts/Python_regius/",
@@ -68925,8 +69500,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -70684,7 +71258,7 @@
         "genus": "Oncorhynchus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-20",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -70693,20 +71267,23 @@
             "keyFacts.0",
             "keyFacts.1",
             "storySections.0",
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
-            "diet.description"
+            "diet.description",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.3",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -70715,13 +71292,29 @@
             "description",
             "diet.description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -70731,13 +71324,19 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "FishBase 引用全球 IUCN 等级，评估日期为 2020-07-28；趋势未核实",
+        "assessor": "IUCN 于 2020 年完成全球评估，2024 年发布。各地洄游种群另有保护记录。",
         "assessedYear": 2020,
         "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List：Oncorhynchus mykiss 全球评估",
+          "url": "https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T166481A18229476.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "FWS：虹鳟及其洄游型",
           "url": "https://www.fws.gov/species/rainbow-trout-oncorhynchus-mykiss",
@@ -70846,8 +71445,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -75678,21 +76276,23 @@
         "genus": "Mandrillus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-21",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.2",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "storySections.5",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -75700,17 +76300,35 @@
           "candidatePaths": [
             "description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -75720,10 +76338,9 @@
           "en": "Vulnerable"
         },
         "trend": "unknown",
-        "assessor": "全球等级为 VU（易危）；独立评估日期与种群趋势尚未确认。",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2016,
+        "assessor": "IUCN 全球评估于 2016-11-22 完成，2019 年发布。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
@@ -75739,6 +76356,18 @@
           "url": "https://www.gbif.org/species/5219556",
           "kind": "taxonomy",
           "accessedAt": "2026-10-11"
+        },
+        {
+          "title": "IUCN Red List 2019: Mandrillus sphinx (2016 global assessment)",
+          "url": "https://www.iucnredlist.org/species/12754/17952325",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "Bauld et al. 2025: Rare Long-Term Data Reveal the Seasonal Dietary Plasticity of Mandrills",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40097860/",
+          "kind": "ecology",
+          "accessedAt": "2026-12-03"
         }
       ],
       "media": {
@@ -75818,8 +76447,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -81072,7 +81700,7 @@
         "genus": "Myrmecobius"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-22",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -81082,7 +81710,8 @@
             "keyFacts.1",
             "keyFacts.2",
             "storySections.1",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -81095,7 +81724,8 @@
             "storySections.3",
             "storySections.4",
             "storySections.5",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -81103,17 +81733,35 @@
           "candidatePaths": [
             "description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -81123,10 +81771,9 @@
           "en": "Endangered"
         },
         "trend": "unknown",
-        "assessor": "全球等级为 EN（濒危）；独立评估日期尚未确认。",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2015,
+        "assessor": "IUCN 全球评估于 2015-06-15 完成，2016 年发布，已标记需要更新。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
@@ -81154,6 +81801,12 @@
           "url": "https://www.gbif.org/species/5219465",
           "kind": "taxonomy",
           "accessedAt": "2026-10-11"
+        },
+        {
+          "title": "IUCN Red List 2016: Myrmecobius fasciatus (2015 global assessment)",
+          "url": "https://www.iucnredlist.org/species/14222/21949380",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
         }
       ],
       "media": {
@@ -81233,8 +81886,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -86288,7 +86940,7 @@
         "genus": "Antennarius"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-23",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -86298,25 +86950,47 @@
             "keyFacts.0",
             "keyFacts.4",
             "storySections.0",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.1"
           ]
         },
         "foraging": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.3"
+          ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -86326,14 +87000,19 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "所列来源支持该等级；独立评估日期和全球趋势未核实",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2021,
+        "assessor": "IUCN 于 2021 年完成全球评估，2022 年发布。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List：Antennarius commerson 全球评估",
+          "url": "https://doi.org/10.2305/IUCN.UK.2022-2.RLTS.T67968507A67970897.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "fishesofaustralia.net.au：Antennarius commerson",
           "url": "https://fishesofaustralia.net.au/home/species/2846",
@@ -86424,8 +87103,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -90876,7 +91554,7 @@
         "genus": "Correlophus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-24",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -90887,14 +91565,16 @@
             "keyFacts.4",
             "storySections.0",
             "storySections.1",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.3",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -90902,17 +91582,35 @@
           "candidatePaths": [
             "description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -90922,13 +91620,25 @@
           "en": "Vulnerable"
         },
         "trend": "decreasing",
-        "assessor": "Endemia 记录 2017-12-11 评估为 VU（易危），数量与栖息地持续减少。",
+        "assessor": "IUCN 2017-12-11 完成全球评估，2021 年发布，记录数量与栖息地持续减少。",
         "assessedYear": 2017,
         "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List — Correlophus ciliatus",
+          "url": "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T176173A123253756.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "Animal Diversity Web — Rhacodactylus ciliatus, natural history under the former name",
+          "url": "https://animaldiversity.org/accounts/Rhacodactylus_ciliatus/",
+          "kind": "general",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "Reptile Database：Correlophus ciliatus",
           "url": "https://reptile-database.reptarium.cz/Correlophus/ciliatus",
@@ -91025,8 +91735,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -91223,7 +91932,7 @@
         "genus": "Lactoria"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-24",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -91238,14 +91947,16 @@
             "storySections.1",
             "storySections.2",
             "storySections.4",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.3",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -91253,34 +91964,63 @@
           "candidatePaths": [
             "description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
-        "code": "NE",
+        "code": "LC",
         "label": {
-          "zh": "未评估",
-          "en": "Not Evaluated"
+          "zh": "无危",
+          "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "全球保护评估尚未确认；NE（未评估）不等于无危。",
-        "issues": [
-          "conservation-source-kind-missing"
-        ],
+        "assessedYear": 2023,
+        "assessor": "IUCN 于 2023 年完成全球评估，2024 年发布。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List：Lactoria cornuta 全球评估",
+          "url": "https://doi.org/10.2305/IUCN.UK.2024-1.RLTS.T193635A2250846.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "FishBase：角箱鲀食物、生境与幼鱼活动",
+          "url": "https://www.fishbase.se/summary/Lactoria-cornuta.html",
+          "kind": "ecology",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "Fishes of Australia：Lactoria cornuta",
           "url": "https://fishesofaustralia.net.au/home/species/837",
@@ -91377,8 +92117,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -98790,7 +99529,7 @@
         "genus": "Anolis"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-09-29",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -98798,7 +99537,8 @@
           "candidatePaths": [
             "description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -98806,23 +99546,42 @@
           "candidatePaths": [
             "keyFacts.3",
             "storySections.3",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "description"
+            "description",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -98832,14 +99591,19 @@
           "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "采用所列机构来源的 IUCN 全球等级；独立评估年份未核实，全球趋势未录入。",
-        "issues": [
-          "assessment-year-missing"
-        ],
+        "assessedYear": 2015,
+        "assessor": "IUCN 2015-07-21 完成全球评估，2020 年发布，条目标记需要更新。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List — Anolis carolinensis",
+          "url": "https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T64188A18972474.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "The Reptile Database：Anolis carolinensis 与 Anolidae 命名",
           "url": "https://reptile-database.reptarium.cz/Anolis/carolinensis",
@@ -98850,12 +99614,6 @@
           "title": "ADW：分布、喉扇、体色与食性",
           "url": "https://animaldiversity.org/accounts/Anolis_carolinensis/",
           "kind": "ecology",
-          "accessedAt": "2026-09-29"
-        },
-        {
-          "title": "ADW：IUCN 全球 LC",
-          "url": "https://animaldiversity.org/accounts/Anolis_carolinensis/",
-          "kind": "conservation",
           "accessedAt": "2026-09-29"
         }
       ],
@@ -98936,8 +99694,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -105467,7 +106224,7 @@
         "genus": "Oecophylla"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-10-07",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -105477,7 +106234,8 @@
             "keyFacts.0",
             "keyFacts.3",
             "storySections.0",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -105486,21 +106244,41 @@
             "description",
             "diet.description",
             "keyFacts.4",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -105541,6 +106319,12 @@
           "url": "https://ejournal.usm.my/tlsr/article/view/tlsr_vol30-no-2-2019_12",
           "kind": "ecology",
           "accessedAt": "2026-10-07"
+        },
+        {
+          "title": "Sociobiology — 澳洲织叶蚁的群落结构与发育阶段",
+          "url": "https://periodicos.uefs.br/index.php/sociobiology/article/view/662",
+          "kind": "ecology",
+          "accessedAt": "2026-12-03"
         },
         {
           "title": "GBIF：Oecophylla smaragdina 的描述作者与年份",
@@ -105626,8 +106410,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -105845,7 +106628,7 @@
         "genus": "Myrmeleon"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-10-08",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -105856,7 +106639,8 @@
             "keyFacts.4",
             "storySections.1",
             "storySections.4",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -105866,21 +106650,41 @@
             "diet.description",
             "keyFacts.1",
             "storySections.1",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -105921,6 +106725,12 @@
           "url": "https://gd.eppo.int/taxon/MYRMFO/photos",
           "kind": "general",
           "accessedAt": "2026-10-08"
+        },
+        {
+          "title": "Japanese Journal of Entomology — 蚁蛉的结茧和幼虫发育研究",
+          "url": "https://doi.org/10.20848/kontyu.6.1_19",
+          "kind": "ecology",
+          "accessedAt": "2026-12-03"
         },
         {
           "title": "GBIF：Myrmeleon formicarius 的描述作者与年份",
@@ -106006,8 +106816,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -106608,7 +107417,7 @@
         "genus": "Phidippus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-10-09",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -106616,7 +107425,8 @@
           "candidatePaths": [
             "storySections.2",
             "storySections.4",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -106625,7 +107435,8 @@
             "diet.description",
             "keyFacts.1",
             "storySections.1",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -106633,20 +107444,37 @@
           "candidatePaths": [
             "description",
             "storySections.3",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.4"
           ]
         },
         "growth": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -106754,8 +107582,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -115102,7 +115929,7 @@
         "genus": "Eleutherodactylus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-10-10",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -115110,19 +115937,23 @@
           "candidatePaths": [
             "description",
             "storySections.0",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
           "status": "candidate-found",
@@ -115130,30 +115961,51 @@
             "description",
             "keyFacts.1",
             "storySections.3",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
-        "code": "NE",
+        "code": "LC",
         "label": {
-          "zh": "未评估",
-          "en": "Not Evaluated"
+          "zh": "无危",
+          "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "全球保护等级及评估年份尚未确认；NE 表示资料不完整，不表示本种安全或实际未受评估。全球种群趋势尚未确认。",
-        "issues": [
-          "conservation-source-kind-missing"
-        ],
+        "assessedYear": 2020,
+        "assessor": "IUCN 2020-06-24 完成全球评估，2021 年发布，等级为无危。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List — Eleutherodactylus coqui",
+          "url": "https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T56522A3041672.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "USGS：科基蛙识别、原生与引入分布",
           "url": "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=60",
@@ -115256,8 +116108,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -115486,7 +116337,7 @@
         "genus": "Mitsukurina"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-10-10",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -115498,7 +116349,8 @@
             "storySections.0",
             "storySections.2",
             "storySections.3",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
@@ -115509,14 +116361,16 @@
             "keyFacts.0",
             "storySections.0",
             "storySections.2",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
             "keyFacts.0",
-            "storySections.0"
+            "storySections.0",
+            "learning.sections.4"
           ]
         },
         "growth": {
@@ -115524,30 +116378,51 @@
           "candidatePaths": [
             "description",
             "keyFacts.1",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
-        "code": "NE",
+        "code": "LC",
         "label": {
-          "zh": "未评估",
-          "en": "Not Evaluated"
+          "zh": "无危",
+          "en": "Least Concern"
         },
         "trend": "unknown",
-        "assessor": "全球保护等级及评估年份尚未确认；NE 表示资料不完整，不表示本种安全或实际未受评估。全球种群趋势尚未确认。",
-        "issues": [
-          "conservation-source-kind-missing"
-        ],
+        "assessedYear": 2017,
+        "assessor": "IUCN 于 2017 年完成全球评估，2018 年发布。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List：Mitsukurina owstoni 全球评估",
+          "url": "https://doi.org/10.2305/IUCN.UK.2018-2.RLTS.T44565A2994832.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "佛罗里达博物馆：分类、形态、分布及繁殖资料限制",
           "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/goblin-shark/",
@@ -115644,8 +116519,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -115854,7 +116728,7 @@
         "genus": "Lepidosiren"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-10-10",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -115863,16 +116737,21 @@
             "storySections.0",
             "storySections.1",
             "storySections.2",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.1"
           ]
         },
         "foraging": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.3"
+          ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
           "status": "candidate-found",
@@ -115882,13 +116761,29 @@
             "keyFacts.3",
             "storySections.0",
             "storySections.3",
-            "storySections.6"
+            "storySections.6",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -115899,14 +116794,18 @@
         },
         "trend": "unknown",
         "assessedYear": 2020,
-        "assessor": "FishBase 转引 IUCN 全球评估，评估日期 2020-10-21；全球种群趋势尚未确认。",
-        "issues": [
-          "conservation-source-kind-missing"
-        ],
+        "assessor": "IUCN 于 2020 年完成全球评估，2022 年发布。",
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List：Lepidosiren paradoxa 全球评估",
+          "url": "https://doi.org/10.2305/IUCN.UK.2022-2.RLTS.T49830702A159889457.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "FishBase：现代分类、繁殖资料限制及评估日期",
           "url": "https://www.fishbase.se/summary/Lepidosiren-paradoxa",
@@ -116009,8 +116908,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -116225,7 +117123,7 @@
         "genus": "Chaenocephalus"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-10-10",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -116233,31 +117131,51 @@
           "candidatePaths": [
             "keyFacts.1",
             "storySections.0",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
             "keyFacts.3",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.5"
           ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -116268,15 +117186,25 @@
         },
         "trend": "unknown",
         "assessedYear": 2023,
-        "assessor": "FishBase 转引 IUCN 全球评估，评估日期 2023-11-29；全球种群趋势尚未确认。",
+        "assessor": "IUCN 于 2023 年完成全球评估，2024 年发布。",
         "criteria": "A2bcde",
-        "issues": [
-          "conservation-source-kind-missing"
-        ],
+        "issues": [],
         "reviewStatus": "pending",
         "yearReview": "pending"
       },
       "sources": [
+        {
+          "title": "IUCN Red List：Chaenocephalus aceratus 全球评估",
+          "url": "https://doi.org/10.2305/IUCN.UK.2024-1.RLTS.T241133178A241133181.en",
+          "kind": "conservation",
+          "accessedAt": "2026-12-03"
+        },
+        {
+          "title": "British Antarctic Survey：黑鳍冰鱼野外护卵记录",
+          "url": "https://www.bas.ac.uk/data/our-data/publication/nesting-behavior-of-the-icefish-chaenocephalus-aceratus-at-bouvetoya-island-southern-ocean/",
+          "kind": "ecology",
+          "accessedAt": "2026-12-03"
+        },
         {
           "title": "FishBase：分类、分布、食物及 2023 年 VU 评估",
           "url": "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html",
@@ -116379,8 +117307,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -147109,7 +148036,7 @@
         "genus": "Neomonachus"
       },
       "lifeStatus": "extinct",
-      "contentUpdatedAt": "2026-10-19",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -147118,27 +148045,48 @@
             "diet.description",
             "keyFacts.2",
             "storySections.0",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.1"
           ]
         },
         "foraging": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.3"
+          ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "Historical and fossil evidence",
@@ -147250,8 +148198,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -147455,7 +148402,7 @@
         "genus": "Hippotragus"
       },
       "lifeStatus": "extinct",
-      "contentUpdatedAt": "2026-10-19",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -147465,27 +148412,48 @@
             "diet.description",
             "storySections.0",
             "storySections.2",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.1"
           ]
         },
         "foraging": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.3"
+          ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "Historical and fossil evidence",
@@ -147597,8 +148565,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -148547,7 +149514,7 @@
         "genus": "Aepyornis"
       },
       "lifeStatus": "extinct",
-      "contentUpdatedAt": "2026-10-20",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -148556,27 +149523,48 @@
             "description",
             "keyFacts.0",
             "storySections.0",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.1"
           ]
         },
         "foraging": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.3"
+          ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "Historical and fossil evidence",
@@ -148688,8 +149676,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -152677,7 +153664,7 @@
         "genus": "Velociraptor"
       },
       "lifeStatus": "extinct",
-      "contentUpdatedAt": "2026-10-20",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -152689,29 +153676,50 @@
             "keyFacts.1",
             "storySections.0",
             "storySections.2",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.1"
           ]
         },
         "foraging": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.3"
+          ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
             "storySections.0",
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "Historical and fossil evidence",
@@ -152835,8 +153843,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -158126,7 +159133,7 @@
         "genus": "Otodus"
       },
       "lifeStatus": "extinct",
-      "contentUpdatedAt": "2026-10-22",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -158140,27 +159147,48 @@
             "storySections.0",
             "storySections.2",
             "storySections.3",
-            "storySections.4"
+            "storySections.4",
+            "learning.sections.1"
           ]
         },
         "foraging": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.3"
+          ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "Historical and fossil evidence",
@@ -158284,8 +159312,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -161633,7 +162660,7 @@
         "genus": "Tiktaalik"
       },
       "lifeStatus": "extinct",
-      "contentUpdatedAt": "2026-10-22",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -161645,14 +162672,16 @@
             "keyFacts.1",
             "storySections.0",
             "storySections.2",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "diet.description",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
@@ -161661,17 +162690,35 @@
             "description",
             "keyFacts.0",
             "storySections.0",
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "Historical and fossil evidence",
@@ -161795,8 +162842,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -161822,7 +162868,7 @@
         "genus": "Anomalocaris"
       },
       "lifeStatus": "extinct",
-      "contentUpdatedAt": "2026-10-22",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -161835,30 +162881,50 @@
             "storySections.1",
             "storySections.2",
             "storySections.3",
-            "storySections.5"
+            "storySections.5",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "description",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "Historical and fossil evidence",
@@ -161970,8 +163036,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -164053,7 +165118,7 @@
         "genus": "Glyptodon"
       },
       "lifeStatus": "extinct",
-      "contentUpdatedAt": "2026-10-22",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -164062,30 +165127,50 @@
             "description",
             "diet.description",
             "storySections.0",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
             "diet.description",
-            "storySections.2"
+            "storySections.2",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
           "status": "candidate-found",
           "candidatePaths": [
-            "storySections.1"
+            "storySections.1",
+            "learning.sections.4"
           ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "Historical and fossil evidence",
@@ -164197,8 +165282,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -166922,7 +168006,7 @@
         "genus": "Kiwa"
       },
       "lifeStatus": "not-marked-extinct",
-      "contentUpdatedAt": "2026-10-23",
+      "contentUpdatedAt": "2026-12-03",
       "gaps": [],
       "coverage": {
         "body": {
@@ -166930,27 +168014,48 @@
           "candidatePaths": [
             "description",
             "keyFacts.3",
-            "storySections.3"
+            "storySections.3",
+            "learning.sections.1"
           ]
         },
         "foraging": {
           "status": "candidate-found",
           "candidatePaths": [
-            "diet.description"
+            "diet.description",
+            "learning.sections.3"
           ]
         },
         "dailyLife": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.4"
+          ]
         },
         "growth": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.5"
+          ]
         },
         "ecology": {
-          "status": "no-candidate",
-          "candidatePaths": []
+          "status": "candidate-found",
+          "candidatePaths": [
+            "learning.sections.6"
+          ]
         }
+      },
+      "learning": {
+        "version": 1,
+        "sections": [
+          "identity",
+          "body",
+          "habitat",
+          "foraging",
+          "dailyLife",
+          "growth",
+          "ecology",
+          "survival"
+        ]
       },
       "conservation": {
         "system": "IUCN Red List",
@@ -167082,8 +168187,7 @@
       "workflow": [
         "pending-editorial-review",
         "pending-source-review",
-        "pending-image-review",
-        "pending-research"
+        "pending-image-review"
       ],
       "owner": null,
       "reviewedAt": null,
@@ -173895,7 +174999,7 @@
     }
   ],
   "source": {
-    "commit": "d8ee2d1a5cb15e112c1670dd3af2a8b1b2a96d7a",
+    "commit": "847e7810b9623caa83ea89195cb3cfd3704f7eac",
     "catalogue": "src/data/species.ts",
     "dirty": true
   }

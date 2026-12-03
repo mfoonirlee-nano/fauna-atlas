@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/thorny-devil/spiny-neck-knob.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "16969d6323b11b2f17690560509c8ac15c71d5393a9f67a44225f4045d34e3c3",
+    "bytes": 266192
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-27ab9517-52bd-45b4-9b32-f06975133f7d.png",
+    "sha256": "6b908294d8248dce5d31a3b144135d6afe742d4d1c6c8751f1d7c0ee40509a22",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Thorny devil — Uluṟu–Kata Tjuṯa National Park",
+      "url": "https://uluru.gov.au/discover/nature/animals/reptiles/thorny-devil/"
+    },
+    {
+      "id": "REF2",
+      "title": "Thorny devil species profile — Australian National Environmental Science Program",
+      "url": "https://www.nespthreatenedspecies.edu.au/media/rleffeyx/azm_species-profile_thorny-devil_v1.pdf"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "眼、口和头顶的尖棘在真头的轮廓内。",
+      "带棘的圆隆起位于真头后上方，能与真头分开辨认。"
+    ],
+    "limitations": [
+      "头颈近景着重呈现隆起的位置，尖棘的高低、角度与颜色为示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 original museum natural history teaching plate for ages 6–12. Warm ivory lightly textured paper, fine realistic scientific ink contours and gentle transparent watercolors, restrained color, calm natural lighting, generous negative margins, no lettering or text, numerals, logo, captions, frames, border, arrows, inset, scale or photographic effects. One authentic Australian thorny devil Moloch horridus near-side head neck and forebody three-quarter profile facing left, showing small active eye and short head, slender body continuing to right with natural fine orange-brown and cream thorn-covered skin. The most important feature is the real rounded spiny false head (nuchal knob) sitting clearly behind and slightly above the true head on the back of the neck, a low central hump of soft tissue armored in sharp scales, integrated into the body. It must look like a spiny hump with NO eyes, mouth, face, neck or second complete head. True head has normal two prominent paired conical spines above its supraorbital regions as naturally visible, separated anatomically from neck hump. Short-toed front limb rests on a small sandy ground wash. Do not add exotic oversized horns, dinosaur sails, muscles, bright plastic colors, or any predation scene. Frame the head and neck generously."
+}

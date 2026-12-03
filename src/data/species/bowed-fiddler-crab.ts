@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/bowed-fiddler-crab.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const BOWED_FIDDLER_CRAB_SOURCE_DATE = '2026-08-21' as const;
@@ -192,6 +193,7 @@ const profile = {
     summary: '弧边招潮蟹生活在东亚河口泥滩。雄蟹上下挥动一只巨螯传递信号，雌雄都能在洞口筑起低矮的泥烟囱。',
     description:
       '弧边招潮蟹是分布于中国沿海及东亚河口泥滩的半陆栖潮间带蟹。退潮后，它用小螯筛选泥表层的微型生物和有机颗粒；成年雄蟹的另一只螯会长成可占身体重量近四成的信号与争斗结构，并作上下垂直挥舞。雌雄和幼蟹都能在洞口堆出低矮泥烟囱，实验支持它降低洞穴被闯入的风险。大量旧研究使用 Uca arcuata，而当前接受名是 Tubuca arcuata；全球尚无 IUCN 评估，日本部分种群则已进入区域受胁名录。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'name-revision',
@@ -344,7 +346,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: BOWED_FIDDLER_CRAB_CONTENT_DATE,
-    updatedAt: BOWED_FIDDLER_CRAB_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

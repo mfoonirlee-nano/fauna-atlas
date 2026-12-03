@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/great-hornbill/casque-above-the-bill.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4a75e4c8889bf144a763ca96ab41b1b711fc34d467d8384b29c91f2510ad570a",
+    "bytes": 96590
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-c13b9221-ad88-40af-94dc-14f0b27eebf2.png",
+    "sha256": "bd1997cd9566a6d12f2f4879bfcf4943a9dd571cc3265e7f2f84a3ffeca74aee",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "IUCN SSC Hornbill Specialist Group: Great Hornbill",
+      "url": "https://iucnhornbills.org/great-hornbill/"
+    },
+    {
+      "id": "R2",
+      "title": "Cornell Lab: Great Hornbill",
+      "url": "https://doi.org/10.2173/bow.grehor1.01"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身和头部放大均显示折弯的大喙，上面隆起宽而低的黄色盔突，斑纹与红色虹膜清楚。",
+      "全身翅膀为黑色并带白色部分，白尾有一条深色带。修订去掉了明显碗状表面。"
+    ],
+    "limitations": [
+      "用于看成鸟喙和盔突的位置关系，头部不按比例。斜侧视会重叠盔突前缘的着色，几何细节与性别鉴别以参照资料和实拍为准。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original visual science teaching art for ages 6–12, 1536×1024 horizontal 3:2. Natural-history museum watercolor on plain ivory paper, genuine bird anatomy and detailed fine ink, realistic proportions, muted paper and natural plumage, no scenery other than the minimum described wash. Generous whitespace separating subjects and at least 55 pixel outer margin before ANY feather, head, foot or beak. No written letters, numerals, marks, labels, arrows, border, logo, photographic effects or watermark. Adult male great hornbill Buceros bicornis, correctly shaped bill and casque. Illustrated full body perched in a natural side view at left, right distinct enlarged HEAD only, in near side view with a slight three-quarter view to show broad casque. Predominantly black body and wings with bright white tail crossed by black transverse band and a prominent white stripe in the folded black wing, slightly cream yellow neck, black face, real sunken small reddish iris, very large down-curved orange-yellow bill colored pale yellow at the tip and orange on the base. Casque is broad and hollow-looking, sits above bill, is black at rear and broadly yellow-orange with slight concave top at front, widening toward anterior end with two blunt ridge edges, not a tall upright tube or red knob. Entire big pale yellow bill points diagonally forward with a modest curve, not toucan straight pastel rainbow beak. Natural bird anatomy, feet grasp natural narrow branch. The lesson is the separate visible line of a casque above the bill. Keep exactly two separated views, every bill tip and tail feather well inside edges.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-a0fcdb70-2bd0-496d-b8cd-d03ccb52153b.png",
+      "sha256": "9764746aa7b0ddbb8f77bd3497d2b508a8ab983ec3c0e44c1db98da6d1a3c849",
+      "decision": "初稿盔突顶部有近似敞口杯的深凹。修订用较连续的表面和轻微凹曲，表现自然外轮廓，补充雄鸟前缘深色标记。",
+      "prompt": "Make a focused anatomy correction to BOTH views of this exact collaborative educational plate of adult male great hornbill Buceros bicornis. The casque must be a NATURAL SOLID external raised plate continuous ABOVE the beak. It is anatomically flat, with only a shallow elongated longitudinal dip in the upper outline and raised blunt front ridges. The existing bright deep cup or hollow bowl-like depression with a highlighted rim is wrong: remove that deep pit, rounded dish lip and obvious internal side plane, paint the upper surface of the casque in ordinary subdued warm yellow shading, so it looks only gently indented from the outside, with a subtly forked raised front at the upper bill base. Add the expected small dark black patches right near the foremost blunt raised rim of the male casque (small irregular black marks, not a big frontal black cap); preserve the real separate dark patch at the rear. The color reference is adult male Great Hornbill from IUCN SSC Hornbill Specialist Group. Retain the prominent red iris within the black face, the natural curved orange-yellow bill, buff pale neck, white crossed tail over branch, both placements, anatomy and warm ivory restrained watercolor. Keep exactly two views, no text, decorations, arrows, symbols or watermark. No bowl, open hole, cavities or ellipse in the casque."
+    }
+  ]
+}

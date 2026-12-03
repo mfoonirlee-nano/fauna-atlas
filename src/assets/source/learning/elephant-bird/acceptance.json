@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "growth",
+  "runtime": {
+    "image": "./images/learning/elephant-bird/stocky-bird-and-eggshell.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ad3972e2428642a8eebce1f70c764a9bdf6845fbf101797d4457d73417a37f09",
+    "bytes": 154924
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-5ac2c346-0994-4ca8-b77b-a5d6d68ff550.png",
+    "sha256": "075c27ce4f654cbae6bae249459b0b4d23b60d0c120f5890fba1d0df61ab765f",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "B1",
+      "title": "CSIRO · Eggshells tell story of extinct elephant birds",
+      "url": "https://www.csiro.au/en/news/all/articles/2023/march/elephant-birds"
+    },
+    {
+      "id": "B2",
+      "title": "Nature Communications · Madagascar elephant bird eggshell morphology, isotopes and DNA",
+      "url": "https://www.nature.com/articles/s41467-023-36405-3"
+    }
+  ],
+  "review": {
+    "method": "对照所列历史记录、标本、化石或研究，分别目视确认原 PNG 和 WebP 的教学观察点。",
+    "reviewer": "助手对照资料与图像检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "左侧大鸟头颈、厚重躯干和粗腿可辨，未添展开的飞翅。",
+      "右侧整蛋与碎壳是单独的结构示意，与左侧外形有间隙，不像实际鸟在巢中孵卵。"
+    ],
+    "limitations": [
+      "蛋和碎壳表示象鸟类蛋壳证据，未将某枚完整蛋鉴定为 Aepyornis maximus。鸟与蛋的比例、羽毛颜色、姿势皆为示意。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original historically and paleontologically grounded natural-history teaching plate, precise fine ink and quiet watercolor wash on warm pale ivory paper, landscape 3:2 (1536 × 1024), ample pale margins to see key features, no text, letters, numbers, arrows, frames, logo, watermark, exhibit photography or people. Use realistic restrained contrasting forms and subject-specific anatomy; no predatory action or cinematic exaggeration. Aepyornis maximus Madagascar elephant bird, explanatory comparison, just one complete giant ground bird on LEFT and separate eggshell inset on RIGHT. Bird recognizable in side view, facing left, robust extremely heavy round body, relatively small head on proportionate medium thick long neck, rather short strong sturdy legs with toes poised at rest, non-ostrich proportions, body covered in shaggy brown-gray feathers as cautious reconstruction, neck and head thinly feathered, no cassowary casque or brightly colored face, no clearly spread flight wings, no second bird. RIGHT inset on ivory separate from ground scene: one big rounded off-white ostrichlike elephant-bird egg drawn as an interpretive shell shape with a few pale cream separate curved thick BROKEN EGGSHELL FRAGMENTS beside it, clear separation between intact egg and loose shell fragments, not evidence of identified exact A. maximus specimen or a nesting pose. Inset isolated, not actual-scale comparison, no young, no ruler, no genetic diagrams or fossil source counterfeit. Educational focus bird's thick legs and readable shell surface, visually quiet.",
+  "revisions": []
+}

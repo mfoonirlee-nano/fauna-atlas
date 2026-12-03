@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/numbat/eye-stripe-and-banded-back.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "79ee7abe0e21b72436323317f572f3b37591c0fda2c39608a1f66092af35a40d",
+    "bytes": 178336
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-d4f4b514-83b2-4936-8ec2-27bf0eedf5ea.png",
+    "sha256": "c0a07d2e58eacdd42b2c6aadfc32bc5101b54548dd17f45e81a866bbdd57adf9",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Perth Zoo: Numbat",
+      "url": "https://perthzoo.wa.gov.au/animal/numbat"
+    },
+    {
+      "id": "P2",
+      "title": "Animal Diversity Web: Myrmecobius fasciatus",
+      "url": "https://animaldiversity.org/accounts/Myrmecobius_fasciatus/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "细长的鼻口和穿过眼睛的深色条纹未遮挡。",
+      "浅色横纹集中在背部偏后区域，前半身较均匀，长尾轮廓连续。"
+    ],
+    "limitations": [
+      "展示常见横纹的走向和相对位置。画面不用于统计整个物种的条纹数量。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate, stand-alone children's encyclopedia artwork. 1536×1024 landscape 3:2 with lots of soft pale warm ivory paper, fine precise pencil and natural-history ink plus restrained watercolor washes. Realistic species anatomy, an unobtrusive habitat suggestion only; entire teaching feature in frame with margin and able to see it at mobile sizes. No text, logotype, scales, label, pointer, arrows, border, decorative boxes or other animals unless prey explicitly specified. One adult Australian numbat Myrmecobius fasciatus, low eye-height side profile facing left, walking on pale patch of bark and sand with low scrub. Slender small marsupial, narrow pointed snout, dark horizontal line through eye from muzzle to ear, small naturally upright pointed ears, rufous medium brown front half transitioning to darker red-brown hindquarters with several broad contrasting CREAM WHITE transverse thin stripes crossing back, mainly concentrated on rear half not over entire whole torso. Long fuzzy low-curving bushy brown/gray tail not squirrel-curled, four very short legs, naturally hidden far side partly, no visible tongue, no termite insects depicted, open space around entire tail and face. Distinguish unstriped front shoulder from pale rear stripes. Not a banded mongoose, chipmunk or squirrel. Fine honest fur texture, no exact stripe count instruction.",
+  "revisions": []
+}

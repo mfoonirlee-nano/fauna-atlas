@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/laughing-kookaburra.js';
 
 const profile = {
   "id": "laughing-kookaburra",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessor": "BirdLife International",
+    "assessedYear": 2024
   },
   "distribution": {
     "realms": [
@@ -90,6 +92,7 @@ const profile = {
   ],
   "summary": "笑翠鸟常从枝头扑向地面捕食。它头大、嘴粗长，脸上有深色过眼纹，腹部浅色，翅背棕色。",
   "description": '笑翠鸟从枝头观察地面，发现猎物后向下扑捕。它利用天然树洞筑巢，其他家族成员也可能帮助育雏；听起来像笑声的鸣叫能宣示领地，不能据此判断情绪。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -125,7 +128,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '留住它的生活环境',
-      body: '笑翠鸟全球属无危，独立评估日期和全球种群趋势尚未确认。观察时不要干扰鸟巢。',
+      body: 'IUCN 2024 年全球评估为无危（LC），评估记录的种群趋势为下降。观察时不要干扰鸟巢。',
     },
     {
       key: 'discovery-naming',
@@ -233,6 +236,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "澳大利亚博物馆：笑翠鸟生态",
       "url": "https://australian.museum/learn/animals/birds/laughing-kookaburra/",
@@ -260,7 +264,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-17",
-  "updatedAt": "2026-09-17"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

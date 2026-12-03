@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/crested-gecko.js';
 
 const profile = {
   "id": "crested-gecko",
@@ -42,7 +43,7 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "decreasing",
-    "assessor": 'Endemia 记录 2017-12-11 评估为 VU（易危），数量与栖息地持续减少。',
+    "assessor": 'IUCN 2017-12-11 完成全球评估，2021 年发布，记录数量与栖息地持续减少。',
     "assessedYear": 2017
   },
   "distribution": {
@@ -116,7 +117,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '观察与保护',
-      body: 'Endemia 记录 2017-12-11 的评估等级为 VU（易危），数量与栖息地持续减少。野外观察时保留植被，不拉开趾端或提拉尾巴。',
+      body: 'IUCN 与 Endemia 记录的全球评估为易危，于 2017 年评估、2021 年发布，数量与栖息地持续减少。野外观察时保留植被，不拉开趾端或提拉尾巴。',
     },
     {
       key: 'discovery-naming',
@@ -152,7 +153,7 @@ const profile = {
       "key": "conservation",
       "label": "保护等级",
       "value": "易危",
-      "note": "接受名 Correlophus ciliatus，Rhacodactylus ciliatus 为旧组合。分类采用 Reptile Database 的梁指虎科；Endemia 列 2017-12-11 评估为易危，数量与栖息地持续减少。"
+      "note": "接受名 Correlophus ciliatus，Rhacodactylus ciliatus 为旧组合。分类采用 Reptile Database 的梁指虎科；IUCN 2017 年评估为易危，2021 年发布，数量与栖息地持续减少。"
     }
   ],
   "media": {
@@ -221,7 +222,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "Reptile Database：Correlophus ciliatus",
       "url": "https://reptile-database.reptarium.cz/Correlophus/ciliatus",
@@ -243,7 +246,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-24",
-  "updatedAt": "2026-09-24"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

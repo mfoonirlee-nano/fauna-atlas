@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/crown-of-thorns-starfish.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -117,6 +118,7 @@ const CROWN_OF_THORNS_STARFISH_SOURCES = [
 ] as const satisfies readonly SpeciesSource[];
 
 const profile = {
+    learning: learningProfile,
     id: 'species-acanthaster-planci',
     slug: 'crown-of-thorns-starfish',
     names: {
@@ -395,7 +397,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: CROWN_OF_THORNS_STARFISH_CONTENT_DATE,
-    updatedAt: CROWN_OF_THORNS_STARFISH_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

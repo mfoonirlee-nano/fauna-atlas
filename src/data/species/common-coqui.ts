@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/common-coqui.js';
 
 const profile = {
   "id": "common-coqui",
@@ -36,13 +37,14 @@ const profile = {
   },
   "conservation": {
     "system": "IUCN Red List",
-    "code": "NE",
+    "code": "LC",
     "label": {
-      "zh": "未评估",
-      "en": "Not Evaluated"
+      "zh": "无危",
+      "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": '全球保护等级及评估年份尚未确认；NE 表示资料不完整，不表示本种安全或实际未受评估。全球种群趋势尚未确认。'
+    "assessedYear": 2020,
+    "assessor": 'IUCN 2020-06-24 完成全球评估，2021 年发布，等级为无危。'
   },
   "distribution": {
     "realms": [
@@ -120,7 +122,7 @@ const profile = {
       key: 'conservation',
       label: '保护与共读',
       title: '先找图中可见的特点',
-      body: '保留原生林地的落叶层与陆地卵发育空间，避免把动物带到其他地区。雄性鸣声要用有声影像听，护卵与新孵幼蛙需要分阶段观察。',
+      body: 'IUCN 在 2020 年评估为全球无危，2021 年发布。保留原生林地的落叶层与陆地卵发育空间，避免把动物带到其他地区。雄性鸣声要用有声影像听，护卵与新孵幼蛙需要分阶段观察。',
     },
     {
       key: 'discovery-naming',
@@ -215,7 +217,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "USGS：科基蛙识别、原生与引入分布",
       "url": "https://nas.er.usgs.gov/queries/factsheet.aspx?SpeciesID=60",
@@ -243,7 +247,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

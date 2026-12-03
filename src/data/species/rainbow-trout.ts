@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/rainbow-trout.js';
+
 const profile = {
   "id": "rainbow-trout",
   "slug": "rainbow-trout",
+  learning: learningProfile,
   "names": {
     "zh": "虹鳟",
     "en": "Rainbow Trout"
@@ -42,7 +45,7 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "FishBase 引用全球 IUCN 等级，评估日期为 2020-07-28；趋势未核实",
+    "assessor": "IUCN 于 2020 年完成全球评估，2024 年发布。各地洄游种群另有保护记录。",
     "assessedYear": 2020
   },
   "distribution": {
@@ -241,6 +244,12 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Oncorhynchus mykiss 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2024-2.RLTS.T166481A18229476.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "FWS：虹鳟及其洄游型",
       "url": "https://www.fws.gov/species/rainbow-trout-oncorhynchus-mykiss",
       "kind": "ecology",
@@ -273,7 +282,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

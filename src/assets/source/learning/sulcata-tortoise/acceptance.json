@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/sulcata-tortoise/armored-forelegs.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3d9fc22058aff8ff08a1452b8205313e2f51061fd581df10d285fd486b677c44",
+    "bytes": 307616
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-9bf2081d-6217-4527-9b99-e9d1732d6744.png",
+    "sha256": "5621c3ab5d3863254c029f7dc1b67b32466219bcec16efaba2d94c69853548d4",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "African Spurred Tortoise — San Diego Zoo Wildlife Alliance",
+      "url": "https://animals.sandiegozoo.org/animals/african-spurred-tortoise"
+    },
+    {
+      "id": "REF2",
+      "title": "Centrochelys sulcata — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Centrochelys/sulcata"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两条粗前腿从背甲前方伸出，鳞片形成可辨认的叠覆。",
+      "前脚爪与地面相接，前腿和壳缘的轮廓清楚。"
+    ],
+    "limitations": [
+      "画面着重于前腿。后腿大部被遮挡，壳和脚爪的大小仅供形态示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 original museum natural history teaching plate for ages 6–12. Warm ivory lightly textured paper, fine realistic scientific ink contours and gentle transparent watercolors, restrained color, calm natural lighting, generous negative margins, no lettering or text, numerals, logo, captions, frames, border, arrows, inset, scale or photographic effects. One authentic mature African spurred tortoise Centrochelys sulcata from ground-level front three-quarter view, understated sand ground, full warm tan high but broad worn carapace visible, blunt head slightly out, massively armored broad forelegs with overlapping large polygonal tan scales and stout blunt sturdy claw tips touching dusty ground. Main feature thick armored front legs contrasted with shell. Front legs thick but not elephant legs, shape matches African spurred tortoise which digs, avoid cartoon horns or sharply pyramided captive shell, no prominent thigh spurs in this foreleg view. Far legs naturally hidden partly behind shell, no extra animals or foot counts, scrub patch minimal and fully faded."
+}

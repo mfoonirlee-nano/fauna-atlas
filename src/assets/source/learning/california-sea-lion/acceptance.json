@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/california-sea-lion/small-external-ear.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 116638,
+    "sha256": "ae11121618b34d099df74f51e901085fa2af31f7540387ca62c11cd8257ceba4"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f4137e75-98af-467c-9394-26112af64e3f.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d4ccb4dc990bdbac275a6e8f3a3f77ce39267e2910699f681afd7998e29f80c4",
+    "retention": "转换副本在验收后删除。生成原件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "title": "NOAA Fisheries — 加州海狮的外耳廓和鳍",
+      "url": "https://www.fisheries.noaa.gov/species/california-sea-lion"
+    },
+    {
+      "title": "NOAA Ocean Service — 海狮与海豹的耳廓和运动",
+      "url": "https://oceanservice.noaa.gov/facts/seal-sealion.html"
+    }
+  ],
+  "review": {
+    "method": "对照来源并分别目视检查原始 PNG 与解码后的 WebP。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头侧外耳廓位于眼睛后方，同眼和胡须分开。",
+      "前鳍从肩下伸出并撑在岩石上，作身体方位的参照。"
+    ],
+    "limitations": [
+      "本图用于观察外耳廓的位置和形状。岸上步态另见原图集与录像，体长和鳍长不能据图测定。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original teaching illustration for a Chinese children's zoology encyclopedia. Landscape 3:2 at 1536 by 1024, fine observational graphite/ink and muted watercolor on warm pale ivory paper, pale unobtrusive background, generous margins. No words, no numerals, labels, arrows, watermark, footnotes or border. Adult California sea lion Zalophus californianus, on a simple coastal rock, in clear side view front-facing left at a slight 3/4 angle. Whole face, neck and tops of rear flippers intact with margins. Educational focus is the tiny visible distinct pointed external ear pinna directly behind the dark eye on the near side, in proportion, brown same fur as head, clearly visible against background of darker neck. Thick doglike tapering muzzle with stiff whiskers, ochre to reddish-brown wet-looking fur, smooth group-typical sea lion head (no huge telegraph pole crest bulge), one long slate dark front flipper supporting upper body with physically plausible joint. Body and back fade subtly in watercolor. Hind flippers rest behind or slightly forward anatomically, do not prioritize toes or diagram a movement. One animal, no comparison animal, no detached flippers, no ornamental dark shadows near the pinna. The pinna is small but obvious to a child in the final image. Refer to NOAA Fisheries California sea lion profile for traits.",
+  "revisions": []
+}

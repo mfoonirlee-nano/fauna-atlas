@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/common-antlion/adult-clubbed-antennae-and-veined-wings.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 105020,
+    "sha256": "83e7750b1ce4568547b5aa9ee2f2bae881cbd6bb483f292a3d4b774521beb896"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-6b3575de-abb1-41ec-a42d-91f86c344db9.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2459348,
+    "sha256": "861946f0c0e776b3258315902da25fcf07aa89ffde480258c86de3365e05c0d3",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "EPPO Global Database — Myrmeleon formicarius",
+      "url": "https://gd.eppo.int/taxon/MYRMFO/photos",
+      "use": "参照 Dorina Pitorac 拍摄的成虫停栖照片，核对成年外形及停栖时翅和身体的位置。",
+      "visualInput": {
+        "file": "antlion.jpg",
+        "sha256": "4c556e741c029ec1b9cc2d711586a4b8b9e8422fc83220b70e4c81483911c217"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "ZooKeys 2025 — 蚁蛉科分类修订",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12699346/",
+      "use": "核对成虫身份、翅形和触角外形。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查生成 PNG 和转换后的 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头部两根触角能看到略膨大的末端，与细长的身体分开。",
+      "带细网状翅脉的透亮翅在背后相叠，身体自然停于草茎旁。"
+    ],
+    "limitations": [
+      "放大展示成虫一侧的触角及翅面。远侧附肢相叠，图不能作为翅脉标本或物种检索图。",
+      "幼虫的坑、捕食动作和发育过程没有画进成虫教学图。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one fresh ORIGINAL 1536×1024 landscape natural history instructional watercolor suitable for a museum's 6–12 year old readers, 3:2, warm ivory fine paper, thin careful ink with restrained realistic watercolor, subtle setting and generous empty margins. Use attached science image solely to check anatomy. Redraw in a new composition, free of any letters, numbers, labels, arrows, branding, watermark, diagram borders, or invented hidden anatomy. Adult Myrmeleon formicarius, ONE slender warm gray-brown European antlion at rest lightly grasping a narrow dry grass stem in natural oblique side-profile close-up. Exactly two conspicuous antennae with slightly clubbed dark distal tips attached just forward and above its medium round eyes. Antennae shorter than body but much more visible than dragonfly antennae, and not butterfly-long. Fine clear network reticulated veins in narrow translucent forewing overlapping hindwing, altogether two PAIRS of narrow wings resting roof-like alongside long thin segmented abdomen. Four wings should overlap plausibly along body, never dragonfly held horizontally spread, no massive dragonfly eyes or external tail needles. Six fine legs are thorax-attached, only visibility consistent with profile. Brown small head and curved grass. Aim accurate and uncluttered, focus visible antenna tips plus lace network. No antlion pit or larva, since those are other life stage."
+}

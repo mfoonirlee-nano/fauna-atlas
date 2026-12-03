@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/common-coqui/land-eggs-and-legged-froglet.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "44607da4bb0a14f0180dbd41ea2d414d12bed953ce26ec89ef92fa13f181e014",
+    "bytes": 190588
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8a19a0e8-82aa-40ff-97d1-7a1c2e9f1105.png",
+    "sha256": "c013a647bbd3680aa10da33a53893d0160539acf78cb229470d2490486a5dc89",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Eleutherodactylus coqui — Animal Diversity Web",
+      "url": "https://animaldiversity.org/accounts/Eleutherodactylus_coqui/"
+    },
+    {
+      "id": "REF2",
+      "title": "Eleutherodactylus coqui — IUCN Red List",
+      "url": "https://doi.org/10.2305/IUCN.UK.2021-1.RLTS.T56522A3041672.en"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "陆生卵、湿润叶片和具四肢的幼蛙各自可辨。",
+      "幼蛙显示成年蛙状身体轮廓，没有外露的长尾。"
+    ],
+    "limitations": [
+      "把卵与孵出后的阶段并排表现。卵的数量、场景尺寸和出壳时间均为示意。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 original museum natural history teaching plate for ages 6–12. Warm ivory lightly textured paper, fine realistic scientific ink contours and gentle transparent watercolors, restrained color, calm natural lighting, generous negative margins, no lettering or text, numerals, logo, captions, frames, border, arrows, inset, scale or photographic effects. One authentic common coquí frog Eleutherodactylus coqui freshly emerged young froglet beside a compact small clutch of a few intact translucent spherical pale cream eggs on a single shallowly cupped moist forest leaf. Golden-brown froglet has four already-formed legs, two dark eyes, short compact adultlike shape with no externally visible elongated tail. One very small froglet and a few eggs, strong positive separation, eggs not inside water and no adult or tadpole silhouettes. One restrained pale green leaf and light moist texture, no naming, magnifying glass, gore, detailed embryo eyes, cross-section, or implied direct handling. Main concept is land eggs beside four-legged young, not a specified number or simultaneous birth event."
+}

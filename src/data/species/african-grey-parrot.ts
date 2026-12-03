@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/african-grey-parrot.js';
 
 const profile = {
   "id": "african-grey-parrot",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Endangered"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessor": "BirdLife International（2020 年全球评估，2021 年出版）",
+    "assessedYear": 2020
   },
   "distribution": {
     "realms": [
@@ -83,6 +85,7 @@ const profile = {
   ],
   "summary": "非洲灰鹦鹉身体灰色，短尾鲜红，黑色喙向下弯曲。眼睛周围有一片浅色裸皮。",
   "description": '非洲灰鹦鹉用黑色弯喙处理果实和种子，利用大树已有的洞穴筑巢。野外个体会结群飞行、在树上聚集休息，头颈和胸羽的浅色边缘形成层层纹路。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -222,22 +225,11 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "World Land Trust：灰鹦鹉分类、生态与濒危等级",
       "url": "https://www.worldlandtrust.org/species/grey-parrot/",
       "kind": "conservation",
-      "accessedAt": "2026-09-16"
-    },
-    {
-      "title": "World Land Trust：灰鹦鹉食性与巢址",
-      "url": "https://www.worldlandtrust.org/species/grey-parrot/",
-      "kind": "ecology",
-      "accessedAt": "2026-09-16"
-    },
-    {
-      "title": "World Land Trust：灰鹦鹉分类",
-      "url": "https://www.worldlandtrust.org/species/grey-parrot/",
-      "kind": "taxonomy",
       "accessedAt": "2026-09-16"
     },
     {
@@ -249,7 +241,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

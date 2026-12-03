@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/jaguar/rosettes-with-central-spots.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d2622a9631e918ec54f029c4d95f4a8a52eebd3a6d8e149d8cd155a506ba82b8",
+    "bytes": 356256
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-7a58a879-5614-4644-b9cd-4a9cfc62c8d3.png",
+    "sha256": "cad51832d18d60abc15243424955d7a365bd98b187e96086cc98730bd1e0fa67",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "IUCN SSC Cat Specialist Group: Jaguar",
+      "url": "https://www.catsg.org/living-species-jaguar"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "宽头、短圆耳、厚实肩胸可辨认。",
+      "较大的体侧斑圈有的含一或两个中心斑点，有些中部颜色较均一。"
+    ],
+    "limitations": [
+      "近景显示斑圈结构，画中的花纹不对应真实个体。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate, stand-alone children's encyclopedia artwork. 1536×1024 landscape 3:2 with lots of soft pale warm ivory paper, fine precise pencil and natural-history ink plus restrained watercolor washes. Realistic species anatomy, an unobtrusive habitat suggestion only; entire teaching feature in frame with margin and able to see it at mobile sizes. No text, logotype, scales, label, pointer, arrows, border, decorative boxes or other animals unless prey explicitly specified. One adult American jaguar Panthera onca standing in natural 3/4 side profile, head left, from nose to rump (lower legs and tail can be partially cropped for a closer torso-focused view). Broad robust heavy head, muscular shoulders and golden coat with dark irregular rosettes, on the side at least a few LARGE jaguar rosettes have ONE OR TWO SMALL distinct dark central spots within the outlined rosette interior. Some rings have no interior dot, pattern organic and not copied into exact positions, no cheetah uniform dots or tiger stripes. Head, chest, and front shoulder wholly visible; use dark rounded ears with natural posture, look at dense forest understory (almost omitted, broad ivory backdrop). Teach the rosette structure and broad head, nothing about internal anatomy, pose realistic and closed mouth, no visible teeth or prey.",
+  "revisions": []
+}

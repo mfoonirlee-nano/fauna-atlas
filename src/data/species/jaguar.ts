@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/jaguar.js';
+
 const profile = {
   "id": "jaguar",
   "slug": "jaguar",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Near Threatened"
     },
     "trend": "decreasing",
-    "assessor": "依据所列资料中的全球等级；未单独核实评估日期"
+    "assessedYear": 2016,
+    "assessor": "IUCN 全球评估于 2016-08-05 完成，2017 年发布，2018 年发布勘误版。"
   },
   "distribution": {
     "realms": [
@@ -85,6 +88,7 @@ const profile = {
   ],
   "summary": "美洲豹身体粗壮、头宽大，身侧许多玫瑰花状斑纹里有小黑点。这些斑纹有助于把它与豹区分开。",
   "description": '美洲豹会涉水，也善于游泳，森林和湿地都能提供猎物。它捕食哺乳动物、爬行动物等，在河岸阴影处休息；幼崽跟随母亲成长。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -227,21 +231,9 @@ const profile = {
   },
   "sources": [
     {
-      "title": "IUCN 猫科专家组：美洲豹分类",
+      "title": "IUCN 猫科专家组：美洲豹分类、形态与生态",
       "url": "https://www.catsg.org/living-species-jaguar",
       "kind": "taxonomy",
-      "accessedAt": "2026-09-15"
-    },
-    {
-      "title": "IUCN 猫科专家组：美洲豹生态",
-      "url": "https://www.catsg.org/living-species-jaguar",
-      "kind": "ecology",
-      "accessedAt": "2026-09-15"
-    },
-    {
-      "title": "IUCN 猫科专家组：美洲豹全球等级",
-      "url": "https://www.catsg.org/living-species-jaguar",
-      "kind": "conservation",
       "accessedAt": "2026-09-15"
     },
     {
@@ -250,10 +242,16 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2017: Panthera onca (2016 global assessment; 2018 errata)',
+      url: 'https://www.iucnredlist.org/species/15953/123791436',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-09-15"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

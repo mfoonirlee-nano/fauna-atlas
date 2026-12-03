@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/white-stork/straight-neck-and-black-flight-feathers.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1e85a95a2c11fd759ce71a9ba08a06b4ffc26aa3c0fcaf5cb62e702a8ec955d7",
+    "bytes": 83140
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-6a8962c6-b284-47f8-bdcb-b6e8c8549346.png",
+    "sha256": "a24bea5550d333fdac5700b94d63185faefa07998c922addbbca6ef1f4902d0f",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "University of Michigan Museum of Zoology: Ciconia ciconia",
+      "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/"
+    },
+    {
+      "id": "R2",
+      "title": "British Trust for Ornithology: White Stork",
+      "url": "https://www.bto.org/learn/about-birds/birdfacts/white-stork"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "站立图的长腿和长喙为红色，黑飞羽收在白色羽毛旁。",
+      "飞行图颈向前伸，腿向后，翅后侧和外缘能看见黑色飞羽。两侧翼尖均完整。"
+    ],
+    "limitations": [
+      "用于比较站立和滑翔时的典型姿势，不能从图中测量身体尺寸、飞行角度或速度。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original visual science teaching art for ages 6–12, 1536×1024 horizontal 3:2. Natural-history museum watercolor on plain ivory paper, genuine bird anatomy and detailed fine ink, realistic proportions, muted paper and natural plumage, no scenery other than the minimum described wash. Generous whitespace separating subjects and at least 55 pixel outer margin before ANY feather, head, foot or beak. No written letters, numerals, marks, labels, arrows, border, logo, photographic effects or watermark. Ciconia ciconia, adult European white stork. Two whole-bird teaching views separated by generous whitespace. LEFT complete full bird standing in side profile with long vivid slender red legs, correct joints, one red small back toe and forward bird toes, slim long upright neck, long straight pointed red bill, body and head white, black folded primary feathers visible along flank and tail-side edge of wings. RIGHT whole adult with both wings fully spread in calm soaring flight OVERHEAD or flying towards upper right in underwing three-quarter view. White neck is stretched straight FORWARD in flight, not retracted like a heron, legs red and stretch backward behind white tail. Each white wing shows broad black primary and secondary flight feathers only along its distal and rear edges; no black belly or neck and no duplicated limbs. Quiet watercolor wash at left only, no trees rooftops or nests, entire wing and red bill/feet inside white margins."
+}

@@ -51,6 +51,19 @@ const illustrated = new Set([
   'rodrigues-solitaire', 'giant-deer', 'north-island-giant-moa', 'haasts-eagle', 'laughing-owl',
   'dilophosaurus-wetherilli', 'pteranodon-longiceps', 'dunkleosteus-terrelli', 'deinosuchus-riograndensis',
   'reticulated-giraffe', 'star-nosed-mole', 'common-bottlenose-dolphin', 'giant-golden-orb-weaver',
+  'eurasian-otter', 'lion', 'naked-mole-rat', 'fennec-fox',
+  'arctic-fox', 'jaguar', 'mandrill', 'numbat',
+  'thorny-devil', 'chinese-tree-frog', 'green-tree-python', 'sulcata-tortoise',
+  'ball-python', 'crested-gecko', 'green-anole', 'common-coqui',
+  'australian-lungfish', 'rainbow-trout', 'giant-frogfish', 'longhorn-cowfish',
+  'goblin-shark', 'south-american-lungfish', 'blackfin-icefish', 'harbor-seal',
+  'bowed-fiddler-crab', 'common-brittle-star', 'rosy-feather-star', 'chinese-mitten-crab',
+  'asian-weaver-ant', 'common-antlion', 'regal-jumping-spider', 'yeti-crab',
+  'green-peafowl', 'great-hornbill', 'little-blue-penguin', 'white-stork',
+  'african-grey-parrot', 'blue-and-yellow-macaw', 'laughing-kookaburra', 'bald-eagle',
+  'caribbean-monk-seal', 'bluebuck', 'elephant-bird', 'velociraptor-mongoliensis',
+  'otodus-megalodon', 'glyptodon-reticulatus', 'tiktaalik-roseae', 'anomalocaris-canadensis',
+  'california-sea-lion', 'crown-of-thorns-starfish',
 ]);
 const selected = [...illustrated, 'snow-leopard'];
 const keys = ['identity', 'body', 'habitat', 'foraging', 'dailyLife', 'growth', 'ecology', 'survival'];
@@ -110,6 +123,10 @@ test('selected animals have sourced learning chapters, inline images and hash-bo
 
 test('learning preserves assessment scope, extinction evidence, uncertainty and insect life stages', () => {
   const text = (slug, key) => JSON.stringify(get(slug).learning.sections.find((s) => s.key === key));
+  for (const slug of ['common-coqui', 'longhorn-cowfish', 'goblin-shark']) {
+    assert.equal(get(slug).conservation.code, 'LC', slug);
+    assert.match(text(slug, 'survival'), /无危/, slug);
+  }
   assert.match(text('monarch-butterfly', 'survival'), /2021.*无危.*2023.*易危/);
   assert.match(text('common-octopus', 'survival'), /2016.*2018.*物种范围/);
   assert.match(text('monarch-butterfly', 'growth'), /卵、幼虫、蛹、成虫/);

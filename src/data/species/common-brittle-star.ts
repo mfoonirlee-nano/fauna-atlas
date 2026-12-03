@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/common-brittle-star.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const COMMON_BRITTLESTAR_SOURCE_DATE = '2026-09-01' as const;
@@ -302,6 +303,7 @@ const profile = {
       '脆刺蛇尾生活在东北大西洋的岩石和粗颗粒海床上。它用分节长腕划拨前进，把部分腕抬入水流过滤食物，局地还会聚成密集的蛇尾床。',
     description:
       '脆刺蛇尾的五角中央盘与五条细长腕界线分明，腕内有骨片、肌肉和韧带，两侧排列细棘。腕主要负责划拨前进，管足则参与摄食、感觉与附着。潮流适中时，它抬起两三条腕，截取浮游植物和有机碎屑；损伤的腕也能从残端再生。传统广分布记录混有多个深分化谱系，欧洲东北大西洋、北海、亚速尔与地中海的核心记录较清楚，外围材料仍需复核。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'brittle-star-not-sea-star',
@@ -477,7 +479,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: COMMON_BRITTLESTAR_CONTENT_DATE,
-    updatedAt: COMMON_BRITTLESTAR_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

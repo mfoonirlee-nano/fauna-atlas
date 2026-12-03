@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/regal-jumping-spider.js';
+
 const profile = {
   "id": "regal-jumping-spider",
   "slug": "regal-jumping-spider",
@@ -82,6 +84,7 @@ const profile = {
   ],
   "summary": '这种跳蛛 Phidippus regius 用朝前的大眼睛寻找昆虫等猎物，再跳过去捕捉。它常在美国东南部和加勒比岛屿的灌木、棕榈及树干表面活动。',
   "description": 'Phidippus regius 属于跳蛛科，头胸部与腹部之间有细腰，八足连接在头胸部。朝前中央的一对大眼帮助观察猎物，眼下螯肢可呈绿色。成体雄蛛常有黑白斑纹，雌蛛可呈橙褐、灰或其他色型。它会留下安全丝，也用丝建造休息、蜕皮和产卵的巢。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -237,7 +240,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-09",
-  "updatedAt": "2026-10-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

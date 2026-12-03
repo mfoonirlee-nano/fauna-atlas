@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/crown-of-thorns-starfish/central-disc-arms-and-spines.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 303318,
+    "sha256": "1f185c38d9d495a92c5044125019a6366936c67d683cbbe4328077cf7d2910d9"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-e7b04f91-2823-4c00-be54-5f867cbadc7a.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "0e04c318facea04d039901782c60162879da83b7bb2ff77e714e46857d8b72d8",
+    "retention": "转换副本在验收后删除。生成原件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "title": "Uthicke 等 — 五种棘冠海星的分类、形态与生态",
+      "url": "https://doi.org/10.1007/s00227-023-04355-5"
+    },
+    {
+      "title": "Wörheide 等 — Acanthaster 棘冠海星复合群的形态比较",
+      "url": "https://doi.org/10.11646/zootaxa.5209.3.7"
+    }
+  ],
+  "review": {
+    "method": "对照来源并分别目视检查原始 PNG 与解码后的 WebP。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "多条完整的腕从同一个宽中央盘向外伸出。",
+      "中央盘与腕上的长棘可见，稀疏背景不与棘重叠。"
+    ],
+    "limitations": [
+      "只展示棘冠海星属若干成员共有的轮廓。腕数、颜色、棘长和腕尖细节不作物种鉴定或测量。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original teaching illustration for a Chinese children's zoology encyclopedia. Landscape 3:2 at 1536 by 1024, fine observational graphite/ink and muted watercolor on warm pale ivory paper, pale unobtrusive background, generous margins. No words, no numerals, labels, arrows, watermark, footnotes or border. A natural-history observation plate of a single adult crown-of-thorns starfish of the Indian Ocean Acanthaster group, based on Acanthaster planci group traits, dorsal (from above) slightly oblique view. The thick broad low circular central disc visibly connects to roughly 14 separate tapering arms spreading all around. Arms edge separation and ends visible within the canvas, some with gentle curves, not exact symmetric gear spokes. Distinct rigid tapering cuticular spines rise from the back and along each arm in natural rough rows, sharp fine ink and gray-ochre watercolor with subdued rusty purplish green around bases. Spines clearly reach upward from the body and form skin-covered cones with sharper tips; no tentacle-like soft hair or detached objects. Poster focuses on how the many arms connect to one body and many spines protrude on the BACK, not counting exact arms or identifying species solely by color. Sandy reef texture only as subtle shadow under body, no borders, no fake labels, no feeding scene or interaction, no scale bars.",
+  "revisions": []
+}

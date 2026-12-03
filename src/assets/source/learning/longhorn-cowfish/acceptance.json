@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/longhorn-cowfish/front-horns-and-box-body.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ad1f220c7a215e52ebcba137afce5fa3ba7b97126d0a4580bec84166cdd94d4c",
+    "bytes": 106802
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-90e24d52-0242-464c-8e66-9a5109e8984d.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "cf2e2ffe8a6ec6125bfa29c2865f77c41142c78e2c0b696b84062953fa0bb02e",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "fishes-of-australia",
+      "title": "Fishes of Australia：角箱鲀的盒形身体与棘",
+      "url": "https://fishesofaustralia.net.au/home/species/837"
+    },
+    {
+      "id": "australian-museum",
+      "title": "Australian Museum：角箱鲀识别指南",
+      "url": "https://lifg.australian.museum/Group.html?groupId=18EfNNlk"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "斜前方视角中可辨认盒状的躯干和较窄的尾柄。",
+      "眼睛前上方左右各有清晰的长棘。",
+      "解码后两根前棘和身体转折的轮廓保持清晰。"
+    ],
+    "limitations": [
+      "画面用于辨认头前一对长棘。后部的棘有遮挡。",
+      "颜色、斑点和外形比例随个体与成长阶段有变化。"
+    ]
+  },
+  "prompt": "One 1536 by 1024 landscape 3:2 children’s natural-history teaching plate, warm ivory paper, very fine naturalist ink with restrained transparent watercolor, coherent single figure, comfortable unpainted margins around important features. No text, numbers, labels, arrows, borders, logo, or photographic finish. One anatomically accurate longhorn cowfish Lactoria cornuta in front oblique slightly elevated view on ivory paper. Stocky cuboid, boxy armored triangular-bellied main fish body subtly yellow-olive with scattered little blue spots and tiny polygon plates, nose and small pursed mouth at front left, and small round eye on each visible side. A prominent matched pair of smooth slim pale yellow long forward-pointed horns emerge individually from upper left and right forehead corners directly just ABOVE the eyes, not fused at center, not antlers, sharp but naturally not meters long. Rear pair much shorter only partially visible at lower rear corners if natural, quiet short fins and real narrow tail with rounded caudal edge, no dangling counterpaired appendages. Three-quarter view so the two front horns and box-shaped trunk particularly obvious, blank margins. No diagram arrows, no coral scenery, no toxin depiction."
+}

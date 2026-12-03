@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/caribbean-monk-seal.js';
 
 const profile = {
   "id": "caribbean-monk-seal",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Caribbean monk seal"
   },
   "scientificName": "Neomonachus tropicalis",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -233,7 +235,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

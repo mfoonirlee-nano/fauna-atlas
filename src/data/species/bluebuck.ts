@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/bluebuck.js';
 
 const profile = {
   "id": "bluebuck",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Bluebuck"
   },
   "scientificName": "Hippotragus leucophaeus",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -232,7 +234,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

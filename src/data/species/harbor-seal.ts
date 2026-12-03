@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/harbor-seal.js';
+
 const profile = {
   "id": "species-phoca-vitulina",
   "slug": "harbor-seal",
+  learning: learningProfile,
   "names": {
     "zh": "港海豹",
     "en": "Harbor Seal"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN；等级来源与适用范围见正文"
+    "assessedYear": 2016,
+    "assessor": "IUCN 于 2016 年完成并发布全球评估。各地种群另有评估与调查。"
   },
   "distribution": {
     "realms": [
@@ -257,6 +261,18 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Phoca vitulina 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2016-1.RLTS.T17013A45229114.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Dehnhardt 等：港海豹胡须感知水流的实验',
+      url: 'https://www.nature.com/articles/28303',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "NOAA Fisheries — 港海豹形态、分布与生活",
       "url": "https://www.fisheries.noaa.gov/species/harbor-seal",
       "kind": "ecology",
@@ -283,7 +299,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

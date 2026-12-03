@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/south-american-lungfish/filament-shaped-fins.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "9175b73c56d5a35f992ebdbe4398a29b2a9ada6ff50ee260462d70c421253d31",
+    "bytes": 80420
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-626407ca-04ef-4967-ba03-eb9c4f782e23.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "5270740929d2706b4070d32f27b9b3ded7d26126c34a22211e783c130457e629",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "animal-diversity-web",
+      "title": "Animal Diversity Web：南美肺鱼外形",
+      "url": "https://animaldiversity.org/accounts/Lepidosiren_paradoxa/"
+    },
+    {
+      "id": "fishbase",
+      "title": "FishBase：南美肺鱼档案",
+      "url": "https://www.fishbase.se/summary/Lepidosiren-paradoxa"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "细长的身体两处伸出细丝形偶鳍。",
+      "近侧胸鳍从头后伸出，能与更靠后的近侧腹鳍相互区分。",
+      "解码后的轮廓上能辨认两处鳍的起点与细线。"
+    ],
+    "limitations": [
+      "侧视示意图只用于定位近侧的胸鳍和腹鳍。",
+      "鳍的弯曲形态可随活动变化。相对长度、内部结构与幼体外鳃需另看资料。"
+    ]
+  },
+  "prompt": "One 1536 by 1024 landscape 3:2 children’s natural-history teaching plate, warm ivory paper, very fine naturalist ink with restrained transparent watercolor, coherent single figure, comfortable unpainted margins around important features. No text, numbers, labels, arrows, borders, logo, or photographic finish. One correct South American lungfish Lepidosiren paradoxa intact strict side view, long gray-bronze eel-shaped body smoothly tapering to a point with long and low confluent dorsal/caudal/anal fin membrane barely distinguishable, small fine scales. Wide blunt-ish round head has a tiny eye, closed natural horizontal mouth, subtle pair of facial spots or none. Main teaching target: a near-side THIN FILAMENT-LIKE elongated pectoral fin behind the gill opening, falling gracefully off side toward lower right, and a slightly shorter near-side pelvic filament further back. Both are almost threadlike but fleshy olive-brown delicate pointed unjointed filaments with barely any fin web, never legs or separate hanging worms or paired spines. Show the other two fins only if naturally obscured by body, no additional fins. Show water habitat purely as an almost transparent watercolor wash, no air ducts or folded gills drawings or migration to land. Wide neutral paper margins around the whole specimen, especially fins."
+}

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/velociraptor-mongoliensis.js';
 
 const profile = {
   "id": "velociraptor-mongoliensis",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Velociraptor mongoliensis"
   },
   "scientificName": "Velociraptor mongoliensis",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -235,7 +237,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/common-antlion.js';
+
 const profile = {
   "id": "common-antlion",
   "slug": "common-antlion",
@@ -82,6 +84,7 @@ const profile = {
   ],
   "summary": '蚁蛉幼虫在松散沙地挖漏斗形陷阱，用弯颚捕捉落入的小虫，成虫则有细长身体和透明翅膀。',
   "description": '本种蚁蛉 Myrmeleon formicarius 分布于旧北区，欧洲和亚洲都有记录。幼虫常叫蚁狮，身体短壮、前端有一对弯颚，在松散沙地挖漏斗形坑，藏在坑底捕捉掉入的小型昆虫。挖坑和维持陷阱时，它会用头部抛出沙粒。成虫身体细长，透明翅膀带网状翅脉，触角末端较粗，可在沙地附近草茎上停歇。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -250,6 +253,12 @@ const profile = {
       "accessedAt": "2026-10-08"
     },
     {
+      "title": "Japanese Journal of Entomology — 蚁蛉的结茧和幼虫发育研究",
+      "url": "https://doi.org/10.20848/kontyu.6.1_19",
+      "kind": "ecology",
+      "accessedAt": "2026-12-03"
+    },
+    {
       title: 'GBIF：Myrmeleon formicarius 的描述作者与年份',
       url: 'https://www.gbif.org/species/2100670',
       kind: 'taxonomy',
@@ -258,7 +267,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-08",
-  "updatedAt": "2026-10-08"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

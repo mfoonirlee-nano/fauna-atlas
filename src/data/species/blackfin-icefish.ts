@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/blackfin-icefish.js';
+
 const profile = {
   "id": "blackfin-icefish",
   "slug": "blackfin-icefish",
+  learning: learningProfile,
   "names": {
     "zh": "黑鳍冰鱼",
     "en": "Blackfin Icefish"
@@ -43,7 +46,7 @@ const profile = {
     },
     "trend": "unknown",
     "assessedYear": 2023,
-    "assessor": 'FishBase 转引 IUCN 全球评估，评估日期 2023-11-29；全球种群趋势尚未确认。',
+    "assessor": "IUCN 于 2023 年完成全球评估，2024 年发布。",
     "criteria": "A2bcde"
   },
   "distribution": {
@@ -116,8 +119,8 @@ const profile = {
     {
       key: 'conservation',
       label: '保护与共读',
-      title: '全球无危，趋势尚未确认',
-      body: '全球 IUCN 等级为易危，FishBase 转引的评估日期为 2023-11-29。全球种群趋势尚未确认。',
+      title: '全球易危',
+      body: 'IUCN 于 2023 年完成全球评估，将黑鳍冰鱼列为易危。该评估于 2024 年发布。',
     },
     {
       key: 'discovery-naming',
@@ -216,6 +219,18 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Chaenocephalus aceratus 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2024-1.RLTS.T241133178A241133181.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'British Antarctic Survey：黑鳍冰鱼野外护卵记录',
+      url: 'https://www.bas.ac.uk/data/our-data/publication/nesting-behavior-of-the-icefish-chaenocephalus-aceratus-at-bouvetoya-island-southern-ocean/',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "FishBase：分类、分布、食物及 2023 年 VU 评估",
       "url": "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html",
       "kind": "general",
@@ -242,7 +257,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

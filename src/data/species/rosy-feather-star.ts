@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/rosy-feather-star.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const ROSY_FEATHER_STAR_SOURCE_DATE = '2026-09-02' as const;
@@ -233,6 +234,7 @@ const profile = {
       '海羊齿生活在东北大西洋等海域有水流的岩礁上。十只羽状腕展开接取悬浮食物，盘底短卷枝抓住岩石或海藻，受到扰动时还能拍腕短游。',
     description:
       '海羊齿属于海百合纲，成体没有永久长柄。五条初生辐射各分成两腕，形成通常可见的十只羽状腕；腕两侧的细小羽枝和管足截住颗粒，食物沟中的纤毛再把食团送向中央的口。爱尔兰研究发现，它会随水流调整腕的姿态。英吉利海峡种群还会把早期胚胎留在羽枝外侧。现用分类包含名义亚种和南方亚种，部分加勒比旧记录则涉及误鉴。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'five-rays-ten-arms',
@@ -411,7 +413,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: ROSY_FEATHER_STAR_CONTENT_DATE,
-    updatedAt: ROSY_FEATHER_STAR_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

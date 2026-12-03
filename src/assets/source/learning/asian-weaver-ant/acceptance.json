@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/asian-weaver-ant/workers-pull-living-leaf-edges.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 122648,
+    "sha256": "36581a870eda10b50913af9911fb854ea59c60e239b63f006e566c086305f9d0"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-8fbfda86-41f5-4ace-a36f-80df95d0a757.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2523081,
+    "sha256": "2ccff78a11dd8dfe02d5847a6cc5a437cb6fad951f09925767116d41ca737edc",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "加拿大自然博物馆 — Amazing Ants，织叶蚁",
+      "url": "https://nature.ca/en/amazing-ants/",
+      "use": "参考 Mark W. Moffett / Minden Pictures 照片及博物馆说明，核对多只工蚁用足站稳、用大颚牵拉活叶的姿势。另画较少个体的新构图。",
+      "visualInput": {
+        "file": "weaver.jpg",
+        "sha256": "4942a7d206e8dbed53aa49cc8604b30cc7f749be1db92dbae95461cc6f58dd5b"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "Sociobiology — Oecophylla smaragdina 殖群结构",
+      "url": "https://periodicos.uefs.br/index.php/sociobiology/article/view/662",
+      "use": "核对本种的工蚁与叶巢生物学。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查生成 PNG 和转换后的 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "靠前工蚁的细腰、弯折触角和胸部的足可区分，有工蚁的口部接触绿叶缝。",
+      "两片叶仍通过叶柄连接枝条，工蚁夹住叶缘并站在叶面。画面不添加成虫吐丝。"
+    ],
+    "limitations": [
+      "静止一幕说明工蚁拉叶时的身体位置，不表现整个筑巢经过。",
+      "幼虫和丝留给正文及原图集讲解，图中工蚁体色作单一群体示意。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one fresh ORIGINAL 1536×1024 landscape natural history instructional watercolor suitable for a museum's 6–12 year old readers, 3:2, warm ivory fine paper, thin careful ink with restrained realistic watercolor, subtle setting and generous empty margins. Use attached science image solely to check anatomy. Redraw in a new composition, free of any letters, numbers, labels, arrows, branding, watermark, diagram borders, or invented hidden anatomy. One natural small group of three Oecophylla smaragdina workers with slender rust-orange forebodies and unexaggerated honey olive abdomens closely joining edges of two still living green leaves. Leaf edges almost meet at clear V-shaped shallow bend, twigs or intact petioles prove connected living leaves. Show two near adult workers seen in detailed natural side view with narrow waists and exactly SIX delicate limbs attached only to their thorax (far limb overlap plausible), two elbowed antennae each, one using tiny mandibles at edge of one leaf and feet gripping the other leaf. Other one similarly supports edge. Third somewhat farther away or partially occluded. Study of workers pulling intact green leaf edges closer, no ant holding another insect, no silk strands from adult body, no graphic tools or human fingers, no chopped leaf pieces. No larva is necessary, teach the first action of drawing leaves together. Species appearance follows reference, quiet air and muted transparent natural tones."
+}

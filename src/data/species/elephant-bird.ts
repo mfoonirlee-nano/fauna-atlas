@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/elephant-bird.js';
 
 const profile = {
   "id": "elephant-bird",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Elephant Bird"
   },
   "scientificName": "Aepyornis maximus",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -228,7 +230,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

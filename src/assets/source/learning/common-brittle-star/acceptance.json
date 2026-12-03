@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/common-brittle-star/disc-and-five-spiny-arms.webp",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 119230,
+    "sha256": "7c8fc7a4d2b2992e2b197ac11de6955bce7d851751220f508034583fa9f59a9e"
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-1fbcd58d-4ea6-4b9c-8463-bfc8eb8d25dc.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2423551,
+    "sha256": "23b45d4307cbb354bfe1d6209ebb9fda0920688861ab48ddf98ec7646d0ed285",
+    "retention": "验收后删除临时转换副本。生成 PNG 原件留在工作区，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "MarLIN — Common brittlestar",
+      "url": "https://www.marlin.ac.uk/species/detail/1198",
+      "use": "参照 Dr Keith Hiscock 的蛇尾床照片及物种说明，提取盘、细长腕和腕侧棘的外部形态，重新绘制单只清晰个体。",
+      "visualInput": {
+        "file": "brittle.jpg",
+        "sha256": "df91b490b85be3c2af6441f58308e2652f4d2fc50b395e7df8665e3922b60eee"
+      }
+    },
+    {
+      "id": "R2",
+      "title": "WoRMS — Ophiothrix fragilis",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125131",
+      "use": "核对所绘物种及其分类身份。"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视检查生成 PNG 和转换后的 WebP，核对最终文件的解码尺寸及帧数。",
+    "reviewer": "助手资料对照与目视检查",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "恰有五条未分叉的细长腕，分别从中央盘向不同方向伸展。",
+      "短棘沿腕侧成列，中央盘和长腕的轮廓对比清晰，便于追踪腕的近端和末端。"
+    ],
+    "limitations": [
+      "分节和细棘经过简化，不可用来数节、量棘或鉴定形态相近的谱系。",
+      "颜色和姿势表现一个静态示意个体。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Create one fresh ORIGINAL 1536×1024 landscape natural history instructional watercolor suitable for a museum's 6–12 year old readers, 3:2, warm ivory fine paper, thin careful ink with restrained realistic watercolor, subtle setting and generous empty margins. Use attached science image solely to check anatomy. Redraw in a new composition, free of any letters, numbers, labels, arrows, branding, watermark, diagram borders, or invented hidden anatomy. Single adult Ophiothrix fragilis centered in wide quiet ivory composition with subtle rocky marine footing. Nearly dorsal three-quarter view, small round flattened textured central disc sharply distinct in shape from EXACTLY five slender long, angular flexible articulated arms, each independently arising from evenly arranged radial points around edge of the disc. Arms have clearly defined but realistic small lateral fine spines in paired rows, faint subtle crosswise bands muted silvery purplish brown with coral-brown faint highlights. One arm naturally curves inward, others all visibly traceable and unbranched, no overlap with each other if possible. Do not draw typical sea star arms intergrading into broad soft body: discrete thin angular wiry ‘brittle star’ appendages and a markedly separate central round disc. All five natural tapered tips fit in frame, no detached spines or prey. Use references for delicate angular spines and variation, not the busy tangled photo. Teach how to distinguish central disc and five spiny arms."
+}

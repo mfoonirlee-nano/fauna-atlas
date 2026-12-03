@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/bluebuck/swept-ringed-horns.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "05260305f6688af47e397681b50f5cea158c5c9f1b6aeab6ae36e1f5f7a725cc",
+    "bytes": 143478
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-f20ade6c-18d8-480c-bcb6-f7207d08183c.png",
+    "sha256": "860d1966a1f2021cd8adf5a6840322c844c3dddab83c96ff353cdda5f30044e8",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "A1",
+      "title": "Natural History Museum · Authenticated bluebuck horns",
+      "url": "https://www.nhm.ac.uk/discover/news/2023/september/horns-in-museum-collection-from-extinct-bluebuck-antelope.html"
+    },
+    {
+      "id": "A2",
+      "title": "2023 comparative research on bluebuck specimens and genetic authentication",
+      "url": "https://link.springer.com/article/10.1007/s42991-023-00373-4"
+    }
+  ],
+  "review": {
+    "method": "对照所列历史记录、标本、化石或研究，分别目视确认原 PNG 和 WebP 的教学观察点。",
+    "reviewer": "助手对照资料与图像检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "双角分别从头顶伸出，近角基有多道环纹，两只角沿后方同向弯曲。",
+      "双角末端完整；灰色调较克制，没有把蓝灰的历史描述画成鲜蓝。"
+    ],
+    "limitations": [
+      "馆藏角为外形依据。准确环纹数量、长短、毛色和面部斑纹不能从生成图确认。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original historically and paleontologically grounded natural-history teaching plate, precise fine ink and quiet watercolor wash on warm pale ivory paper, landscape 3:2 (1536 × 1024), ample pale margins to see key features, no text, letters, numbers, arrows, frames, logo, watermark, exhibit photography or people. Use realistic restrained contrasting forms and subject-specific anatomy; no predatory action or cinematic exaggeration. One adult extinct bluebuck Hippotragus leucophaeus from southern Cape, external head and shoulders at moderate three-quarter side angle, facing left, long narrow sturdy antelope face, small tapered muzzle, large pointed ears behind horn bases. Two filled-out but relatively slender BLACK ribbed horns rise separately above eye/ear line and smoothly sweep rearward in long backward curves, lateral perspective makes both visible, bases with many fine horizontal annular ridges and smoothly taper to slightly smooth simple point tips, no branching deer antlers, antelope spiral corkscrews or outward bovine horns. Historical skin color cautiously pale neutral gray-brown tinted smoky bluish grey, lighter throat and lower muzzle, a restrained pale area in front of eye only, no crisp roan black/white facial mask or sable dark chest and no vivid blue. Horn tips and head do not crop. No other animal, action or solid data claimed from exact hue. Form matches published Natural History Museum bluebuck horn and Cape antelope external morphology.",
+  "revisions": []
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/fennec-fox/large-ears-and-furred-feet.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "63ceff68c20af694cf5627058b130c6a54c786e8094f1d9045ab7b292749a1b5",
+    "bytes": 126498
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-3c1d3690-68ed-41d1-b0aa-01e0ae52ceba.png",
+    "sha256": "b9f6a7dc539709b4b005192737dcf4a1fb377fd547ea7bd7aef53d2ed9790b28",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Smithsonian’s National Zoo: Fennec Fox",
+      "url": "https://nationalzoo.si.edu/animals/fennec-fox"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两只耳廓均有完整轮廓，明显大于面部其他特征。",
+      "腿和浅毛脚缘可见，蓬松尾巴末端为深色。"
+    ],
+    "limitations": [
+      "脚部只画出站姿和脚缘，足底毛、耳部散热和听觉不能从画面直接测量。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate, stand-alone children's encyclopedia artwork. 1536×1024 landscape 3:2 with lots of soft pale warm ivory paper, fine precise pencil and natural-history ink plus restrained watercolor washes. Realistic species anatomy, an unobtrusive habitat suggestion only; entire teaching feature in frame with margin and able to see it at mobile sizes. No text, logotype, scales, label, pointer, arrows, border, decorative boxes or other animals unless prey explicitly specified. One adult fennec fox Vulpes zerda: tiny fox with two very large ears relative to petite head; sandy-beige fur, rounded thighs, pointed short muzzle, dark fine eyes with a faint dark edge at inner corner, pale lower face and inner ears, legs shorter and lighter than a red fox. Full body facing slightly left standing on a light North African sand patch with a few dry grass tufts, long fluffy pale tail with small dark tip extends toward right, not upright. Main observation exact BIG bilateral ears with realistic delicate peach-and-buff overlapping soft hair inside both, attached to crown in natural positions and wholly visible apart, no stretched ears of a bat, leaping or anthropomorphic grin. Fur covers top of paws normally, do not intentionally show paw pads or count digits. Keep empty pale warm ivory paper around both ear tips and full tail.",
+  "revisions": []
+}

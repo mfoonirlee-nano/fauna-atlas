@@ -25,3 +25,5 @@
 第六批增加三十张。灭绝动物的插图注明科学复原，并记录化石或历史标本能支持的细节。[第六批图片与验收记录](../../../../todo/learning-refactor/sixth-batch-thirty-animals-2026-12-03.md#正文解说图)
 
 第七批增加五十八张。图注说明每张的观察点，灭绝动物的图注明科学复原并记录不确定的细节。[第七批图片与验收记录](../../../../todo/learning-refactor/seventh-batch-fifty-eight-animals-2026-12-03.md#正文解说图)
+
+第八批增加五十张。科学复原图和现生动物解说图均附参考资料与观察范围。[第八批图片与验收记录](../../../../todo/learning-refactor/eighth-batch-fifty-animals-2026-12-03.md#正文解说图)

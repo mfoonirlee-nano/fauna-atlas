@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/harbor-seal/ear-opening-and-flippers.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "08dd8bd194d0d02baac2fdf2594adcf696445e980654e6a50769af204e63ec7c",
+    "bytes": 213396
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-bb954d40-6c7a-4c9f-aad3-1b714fa7655f.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "8d98671e3cc46c0ef436ceece6214f669cffcb606af4d4115428afd60d96f9ea",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "noaa-fisheries",
+      "title": "NOAA Fisheries：港海豹的耳孔和鳍肢",
+      "url": "https://www.fisheries.noaa.gov/species/harbor-seal"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "前鳍肢从肩部附近伸出，贴近岩面。",
+      "眼后可以辨认贴近平整头部轮廓的小耳孔，眼、耳和前鳍肢位置互相分开。",
+      "解码之后小耳孔和鳍肢边缘保持清晰。"
+    ],
+    "limitations": [
+      "只呈现岸上休息姿态的可见外形。",
+      "斑点、毛色和外轮廓因个体而异，图中的耳孔也只示意大致位置。"
+    ]
+  },
+  "prompt": "One 1536 by 1024 landscape 3:2 children’s natural-history teaching plate, warm ivory paper, very fine naturalist ink with restrained transparent watercolor, coherent single figure, comfortable unpainted margins around important features. No text, numbers, labels, arrows, borders, logo, or photographic finish. One adult harbor seal Phoca vitulina in shallow reclining graceful belly-down posture on small muted rock in three-quarter front side view. Round head with subtle snout, small visible dark opening just behind eye (near side) sits flush on skin, no protruding external ear flap or false large ears; no collar. Pattern small irregular speckles or rings of gray black on short wet brown-gray coat, little whiskers, true short foreflipper rests near lower front shoulder (body can be relaxed but NO sea lion use of upright front flipper “legs”). At rear the two small webbed hind flippers extend in relaxed backward direction; if partially overlapped keep natural and tail small not elongated. Natural robust body, no smile, no other animals, no dramatic sea waves. Main teaching visual head behind eye and short foreflipper. One understated natural rock shape, head and silhouette well inside canvas."
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/green-anole/pink-dewlap-below-the-chin.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "77f6f65a4eb650bb3f30fa8b593b132e1e047fc688be1c8c52d34baee8031dc9",
+    "bytes": 193980
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-28c30534-adbd-405c-9b80-1edf23f1b081.png",
+    "sha256": "c9e18baf63daf50dc749af9bf23ad9f4ca1e06b59b89588695fa67f50691be30",
+    "retention": "临时转换副本验收后删除。原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "REF1",
+      "title": "Anolis carolinensis — Animal Diversity Web",
+      "url": "https://animaldiversity.org/accounts/Anolis_carolinensis/"
+    },
+    {
+      "id": "REF2",
+      "title": "Anolis carolinensis — The Reptile Database",
+      "url": "https://reptile-database.reptarium.cz/Anolis/carolinensis"
+    }
+  ],
+  "review": {
+    "method": "参照列明资料，分别目视核对生成 PNG 与转换后 WebP。",
+    "reviewer": "本次助手资料对照与目视核对。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "粉色薄喉扇从下颌后部延伸到颈部，保持与皮肤相连。",
+      "喉扇在闭合口部的下方，与绿色头、颈和身体分开。"
+    ],
+    "limitations": [
+      "画面选取雄蜥展示喉扇的一种姿势，喉扇的展开大小和颜色会随个体而异。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Landscape 3:2 original museum natural history teaching plate for ages 6–12. Warm ivory lightly textured paper, fine realistic scientific ink contours and gentle transparent watercolors, restrained color, calm natural lighting, generous negative margins, no lettering or text, numerals, logo, captions, frames, border, arrows, inset, scale or photographic effects. One adult male North American green anole Anolis carolinensis in clear natural lateral view on an understated twig. Horizontally oriented head left, pale bright green lizard with a long slender head and throat outline, one obvious fleshy thin triangular pink-red dewlap partly extended below chin and anterior neck. Dewlap connects along jaw and neck and spans down like a naturally taut fan with faint pale small scales, not fur, beard, frill, red wound, blood, or second tongue. Mouth closed, one eye visible, one front leg grasping the twig, a bit of body and green tail base recede right. No second lizard or hands, scale or fancy arrows. Primary natural feature is the throat fan under male head."
+}

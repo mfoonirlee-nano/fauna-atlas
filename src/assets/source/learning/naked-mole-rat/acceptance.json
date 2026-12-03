@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/naked-mole-rat/incisors-in-front-of-lips.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "e3bd7af108adf2acacfe3aee45bdfb26b11db44eae4096a189d92181c4a34954",
+    "bytes": 227248
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-93aaf0c4-b13b-46a7-9f65-e7fb45eae4b6.png",
+    "sha256": "a15968e7baf3237958c8105e16c2aa0efcbc71eeffed565c15b39b6caaee014d",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Jarvis and Sherman 2002: Heterocephalus glaber",
+      "url": "https://doi.org/10.1644/0.706.1"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "浅色门齿突出在嘴唇前，牙尖呈较平的切缘。",
+      "口边的触毛、皱皮和局部前脚可辨认。"
+    ],
+    "limitations": [
+      "近景用于观察外露门齿，嘴唇后方内部结构和完整身体在画面中不可见。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate, stand-alone children's encyclopedia artwork. 1536×1024 landscape 3:2 with lots of soft pale warm ivory paper, fine precise pencil and natural-history ink plus restrained watercolor washes. Realistic species anatomy, an unobtrusive habitat suggestion only; entire teaching feature in frame with margin and able to see it at mobile sizes. No text, logotype, scales, label, pointer, arrows, border, decorative boxes or other animals unless prey explicitly specified. Only one adult naked mole rat Heterocephalus glaber anatomically realistic, seen very close in 3/4 profile from shoulder to head looking toward low exposed dirt wall of burrow on left. Pale pink-grey nearly hairless finely wrinkled skin, tiny dark functional eyes, no protruding ear pinnae, blunt compact face. Main focal point several large light ivory chisel-shaped incisors projecting clearly in front of the mouth; at this moderate 3/4 angle one can distinguish large upper pair and smaller lower pair only if perspective naturally allows, upper and lower tips separated, their cutting edges blunt and square rather than rat fangs. Lips close around and BEHIND the visible incisors, do not show wide open mouth, gums or elaborate internal anatomy. Short strong forefeet natural partly concealed by soil. Dirt grains naturally shallow, no other animals, no diet view, no diagram labels. The skin, the jaw line and externally protruding incisors are the observations.",
+  "revisions": []
+}

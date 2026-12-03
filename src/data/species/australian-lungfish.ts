@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/australian-lungfish.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const AUSTRALIAN_LUNGFISH_SOURCE_DATE = '2026-08-31' as const;
@@ -132,6 +133,7 @@ const AUSTRALIAN_LUNGFISH_SOURCES = [
 const profile = {
     id: 'species-neoceratodus-forsteri',
     slug: 'australian-lungfish',
+    learning: learningProfile,
     names: {
       zh: '澳洲肺鱼',
       en: 'Australian Lungfish',
@@ -418,7 +420,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: AUSTRALIAN_LUNGFISH_CONTENT_DATE,
-    updatedAt: AUSTRALIAN_LUNGFISH_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

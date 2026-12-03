@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/australian-lungfish/leaf-shaped-paired-fins.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fe53417c6037d17836c3773f770a996afd4e5a353083f7f9f046ceced9396ab1",
+    "bytes": 94276
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-fd564710-10c7-4fe8-b385-4a2cf63d81dc.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "688e6e6cc9d0f9a92b55258baf1db7096ae1202da7b75e8958a06ef368b0b3af",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "fishes-of-australia",
+      "title": "Fishes of Australia：澳洲肺鱼的形态与叶状偶鳍",
+      "url": "https://fishesofaustralia.net.au/home/species/1988"
+    },
+    {
+      "id": "australian-museum",
+      "title": "Australian Museum：澳洲肺鱼",
+      "url": "https://australian.museum/learn/animals/fishes/australian-lungfish-neoceratodus-forsteri-krefft-1870/"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "能辨认扁钝的头、较宽的鳞片和连到尾端的中鳍轮廓。",
+      "近侧的胸鳍与腹鳍分别位于头后和身体后段，两片鳍都呈叶状。",
+      "解码后鳍的轮廓和较厚的鳍中部保持清晰。"
+    ],
+    "limitations": [
+      "侧视图用于定位近侧两片偶鳍。",
+      "身体比例与鳞片排列经过简化。换气、游动方式和鳍内结构需另看资料。"
+    ]
+  },
+  "prompt": "One 1536 by 1024 landscape 3:2 children’s natural-history teaching plate, warm ivory paper, very fine naturalist ink with restrained transparent watercolor, coherent single figure, comfortable unpainted margins around important features. No text, numbers, labels, arrows, borders, logo, or photographic finish. One Australian lungfish Neoceratodus forsteri full LEFT-facing side view, natural distinctly broad rounded flattened head with small eye and short mouth (not a shovel), strongly elongated thick tapered body patterned subdued gray-olive/brown large overlapping scale shapes, tapering to an unbroken smoothly rounded fin margin around tail between long soft dorsal section and lower anal section. Central teaching feature: ONE clearly readable short moderately broad flattened leaf-shaped pectoral fin mounted LOW just behind the gill cover, with a fleshy olive central axis tapering into a delicate translucent fin fringe, and ONE matching smaller broad thigh-shaped pelvic fin farther back. Other side naturally obscured from view. Fins lean back, both visibly anatomically fish fins, no toes or limbs. Extremely small wash or none, plain museum vignette. Keep rounded tail and head inside blank margins. No diagrams of internal lungs and no image of land walking."
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/green-peafowl/narrow-crest-and-green-neck.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4db6bc8fcb6b65395892138c2f2246490a9b61a69094f2b9a140fc5115b1361e",
+    "bytes": 120522
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-2e070e73-1941-4b54-9178-5c67bf7db6ac.png",
+    "sha256": "49b792164f51b7b696a300f817493b2b928963e89a8db45a591b3826a0f954c5",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "上海自然博物馆：绿孔雀",
+      "url": "https://www.snhm.org.cn/cpjc/info.htm?eid=589"
+    },
+    {
+      "id": "R2",
+      "title": "BirdLife DataZone: Green Peafowl",
+      "url": "https://datazone.birdlife.org/species/factsheet/green-peafowl-pavo-muticus"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身与局部均有直立、集中、没有向两侧展开的窄冠，修订后冠羽较完整地呈细尖羽形。",
+      "全身和放大都显示眼周蓝皮、眼下淡黄色和颈上层层相叠的绿羽，雄鸟的合拢尾屏完整留在左下。"
+    ],
+    "limitations": [
+      "本图用于辨认冠羽和颈羽，合拢的尾屏只表示姿势。羽色受个体、亚种、角度和光线影响，头颈放大不按比例。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original visual science teaching art for ages 6–12, 1536×1024 horizontal 3:2. Natural-history museum watercolor on plain ivory paper, genuine bird anatomy and detailed fine ink, realistic proportions, muted paper and natural plumage, no scenery other than the minimum described wash. Generous whitespace separating subjects and at least 55 pixel outer margin before ANY feather, head, foot or beak. No written letters, numerals, marks, labels, arrows, border, logo, photographic effects or watermark. One adult male GREEN peafowl, Pavo muticus, show one full natural side view at left standing with the CLOSED train running downward and trailing rearward to left, short true tail largely hidden beneath much longer ornamental upper tail coverts. Use scaled bright green-bronze feathers on head, upper neck and chest, an upright tight crest of narrow feathers with predominantly uniformly shaped tips in a small vertical tuft, blue and yellow bare facial skin near the eye, blackish green lower body beyond vivid green breast, and a narrow folded bronze-green train showing some subtle eye spots. The crest is narrow upright like a tuft of vertical stems close together, never a fan/spatulate crown typical of Indian blue peafowl. Neck and chest clearly GREEN, not deep cobalt. At right an isolated enlarged head and upper neck view of the same adult showing green iridescent scale-like feathers, vertical narrow crest and cheek colors, with realistic eye and short modestly downturned slate bill. Both views well within frame, no other animals. Ground a soft beige wash under the two anatomically correct legs.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-fd5cce0e-a77d-4b71-bc98-82e4e0fdc777.png",
+      "sha256": "4fd5123ddf6f7520dfbc7eb3b88d609d8d9c255fa5fd7411a0426d21fb830b6c",
+      "decision": "初稿冠羽末端近似窄柄小扇，合拢尾屏贴近左边。修订使冠羽从中部起呈细尖羽形，并留出完整尾屏边距。",
+      "prompt": "Make limited margin and crest corrections to the attached teaching illustration of adult male green peafowl Pavo muticus. Keep the same design (one full green peafowl left, one isolated enlarged adult neck/head right) and scientific watercolor on warm ivory. In BOTH views, the slim upright tall crest is more feathered and less bare: replace the conspicuous long bare dark narrow stems topped by groups of spoon-shaped feathers with a tight vertical pointed bundle of long narrow full green feather vanes from midshaft to tips. Each vane is blade-like, not rounded or clubbed, held upright without fanning sideways. Do not make a blue peafowl crown. Keep natural scale-like iridescent green neck feathers, yellow skin below the eye with blue around the eye, all hues, legs and long eyespot train. Slightly shrink and shift the whole left side view to keep pale ivory margin of at least 65 pixels on the left BEFORE THE END of the folded train. Keep the entire train and feet within the frame. Keep the head enlargement on the right separate. Add no words, labels, symbols, title or border."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/blackfin-icefish/paired-dorsal-fins.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7d26243144c6ff803fef9f45cdaac339d29bfda181482edf8103da93de662e9e",
+    "bytes": 72342
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-41f2f029-6cfa-4e29-97cf-fc7e23752f63.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "1fa4928bc9e53621713670e93d4ee5e5460621795710854ed17c1ff72ea347a1",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "fishbase",
+      "title": "FishBase：黑鳍冰鱼档案",
+      "url": "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html"
+    },
+    {
+      "id": "bas-reid-et-al",
+      "title": "Reid 等：斯科舍海黑鳍冰鱼形态与生物学资料",
+      "url": "https://nora.nerc.ac.uk/775/1/Reid_et_al._Scotia_Sea_icefish_revised_textfigs.pdf"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "能认出扁长的吻和头后宽阔的胸鳍。",
+      "背上的前后两片背鳍之间有可辨认的分界，后方一片更长。",
+      "解码保持吻部、背鳍间隙和胸鳍轮廓清晰。"
+    ],
+    "limitations": [
+      "用于比较外形部位的位置。血液性状需要另外的观察与研究证据。",
+      "体色、背鳍颜色和鳍条排列经过简化。"
+    ]
+  },
+  "prompt": "One 1536 by 1024 landscape 3:2 children’s natural-history teaching plate, warm ivory paper, very fine naturalist ink with restrained transparent watercolor, coherent single figure, comfortable unpainted margins around important features. No text, numbers, labels, arrows, borders, logo, or photographic finish. One complete adult blackfin icefish Chaenocephalus aceratus in strictly lateral left-facing view. A very elongated low flattened duck-billed head, underlying jaws form a broad slightly undercut closed long mouth with little sharp tip, small eyes near top rear of snout. Pale silvery cool beige translucent-looking skin with understated gray mottle, slender tremulous taper toward tail, ordinary not skeletal and not truly transparent. Foreground pectoral broad, and low first dorsal considerably dark charcoal compared with the longer pale second dorsal. Behind it second distinctly different much longer soft dorsal fin along rear back, a small soft caudal roughly fan-shaped and mildly shallow-notched. Slender low pelvic fins if visible; proportions checked against a blackfin icefish, not bright red blood, not a walking bottom fish, no anatomy cutaway. Teaching only the dark front dorsal against pale body and long flat snout; no count of rays or teeth, quiet near-white water stain around specimen only if restrained, space around ends."
+}

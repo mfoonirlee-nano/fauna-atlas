@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/lion/mane-and-tail-tuft.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "18a73c1e6667fb421860034846be14e604c81e76b8343755af4f78babb55217a",
+    "bytes": 178154
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-ad06e705-0fac-4a5f-a909-f03683fbb6db.png",
+    "sha256": "5cb422b9817b83587442eba38d9f37e6d9e7c941d98617987bea82b5c1311728",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "IUCN SSC Cat Specialist Group: Lion",
+      "url": "https://www.catsg.org/living-species-lions"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "颈周和前肩的长鬃毛与身侧短毛区分明确。",
+      "单一长尾低垂，末端为深色毛簇。"
+    ],
+    "limitations": [
+      "展示带明显鬃毛的成年雄性外形，鬃毛的长度和颜色因个体而异。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate, stand-alone children's encyclopedia artwork. 1536×1024 landscape 3:2 with lots of soft pale warm ivory paper, fine precise pencil and natural-history ink plus restrained watercolor washes. Realistic species anatomy, an unobtrusive habitat suggestion only; entire teaching feature in frame with margin and able to see it at mobile sizes. No text, logotype, scales, label, pointer, arrows, border, decorative boxes or other animals unless prey explicitly specified. One full-bodied mature male African lion Panthera leo peacefully standing relaxed, side view toward left with head turned slightly toward us on a faded tawny short-grass patch. Show the tawny short body fur, distinctly longer thick real dark golden-brown mane surrounding neck, cheeks and spreading over upper shoulders, near side round ear partly visible above reddish mane, slight chin fur. Natural full silhouette of a large robust cat with four well-connected legs accurately planted, paws relaxed with claws not exposed. Long single tail ends in a clearly darker brushy tuft, held low visible all the way behind. The head, mane and tail tuft are the teaching details. No foot count and mane takes natural color transition, no humanized face, wildlife not majestic logo. Leave margin for body and long tail.",
+  "revisions": []
+}

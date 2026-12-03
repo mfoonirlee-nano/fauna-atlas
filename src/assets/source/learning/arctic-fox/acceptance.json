@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/arctic-fox/rounded-ears-and-dense-winter-coat.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "2e3e1753f5ada4f0be09164dc3a76b420ff44bc127f1d6f09b63215e6ed229dc",
+    "bytes": 105772
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-0cd097c1-3a4e-4f6d-a811-8fe66e7db214.png",
+    "sha256": "b0e3f41a0d50418c903be601fee2e6489720e0f28f525dadd602f8eb1039e108",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本验收后删除。工具原件保留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "P1",
+      "title": "Norwegian Polar Institute: Arctic fox",
+      "url": "https://npolar.no/en/species/arctic-fox/"
+    },
+    {
+      "id": "P2",
+      "title": "Animal Diversity Web: Vulpes lagopus",
+      "url": "https://animaldiversity.org/accounts/Vulpes_lagopus/"
+    }
+  ],
+  "review": {
+    "method": "对照所列资料，目视比较生成 PNG 和解码后的 WebP，检查画面中的教学结构。",
+    "reviewer": "助手对照资料及目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "小圆耳朵、短鼻口与厚实白色冬毛清楚可辨。",
+      "蓬松尾巴弯在坐姿身体旁。"
+    ],
+    "limitations": [
+      "展示白色型的冬毛，族群中也会有外观不同的色型。",
+      "独立专业复核和亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original natural-history teaching plate, stand-alone children's encyclopedia artwork. 1536×1024 landscape 3:2 with lots of soft pale warm ivory paper, fine precise pencil and natural-history ink plus restrained watercolor washes. Realistic species anatomy, an unobtrusive habitat suggestion only; entire teaching feature in frame with margin and able to see it at mobile sizes. No text, logotype, scales, label, pointer, arrows, border, decorative boxes or other animals unless prey explicitly specified. One adult arctic fox Vulpes lagopus, winter white morph, full body angled three-quarter side-forward and face looking toward left, naturally sitting on thin pale snow. White dense coat with natural soft gray shadows separable from ivory backdrop, very small rounded furred ears with white margins, short muzzle and compact legs, tail thick white and curved quietly beside body, base and tip easy to follow, no black tip in this winter white morph. Main point compact body outline, very small ears and thick winter fur against subtly darker cold-blue snowy texture around the paws, leave a safe inner margin around ear tips. No bright blue eyes, no long red fox face, no giant fennec ears, no inset or stage-change scene.",
+  "revisions": []
+}

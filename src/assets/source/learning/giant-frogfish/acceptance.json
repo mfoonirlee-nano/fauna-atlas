@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/giant-frogfish/tufted-fishing-lure.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "9a57d9dbf687510e2ef0c5cc37e7d9e806658f14fb82de68af5e8bbc2c916e3b",
+    "bytes": 166804
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-b2a8473a-c352-4552-a3b1-cf67f0ebc03a.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "09141c014db4e6fb81db865afb3bbea4bcd40763f443f0462ffd3d465b8973f0",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "fishes-of-australia",
+      "title": "Fishes of Australia：康氏躄鱼的短诱杆与小丝束",
+      "url": "https://fishesofaustralia.net.au/home/species/2846"
+    },
+    {
+      "id": "antennarius-guide",
+      "title": "Fishes of Australia：躄鱼属的诱饵形态与捕食",
+      "url": "https://fishesofaustralia.net.au/home/genus/85"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "短诱杆从嘴上方的前额伸出，末端可辨认小小的丝束。",
+      "画面同时显示较圆而有小突起的身体和贴近底部的胸鳍。",
+      "解码后背景干净，细杆及末端丝束仍然可辨。"
+    ],
+    "limitations": [
+      "姿态只示意头前诱饵与胸鳍的位置。诱饵的精确长度、外形比例和皮肤颜色以实际个体为准。",
+      "诱饵的摆动与捕食过程需要另看影像。"
+    ]
+  },
+  "revisions": [
+    {
+      "generatorFilename": "exec-fe37b192-c620-43e5-ba36-06731b74c9ca.png",
+      "sha256": "dd5f236c0a0d3fab943a23dfc493bdcf7c53f2ce4336fad91b5672703608b53d",
+      "decision": "replaced",
+      "reason": "首张画面把头前的诱杆画得过长，与 Fishes of Australia 给出的短杆特征不符。局部重绘以保留较短的诱杆、前额的附着点和细小的丝束。",
+      "prompt": "One 1536 by 1024 landscape 3:2 children’s natural-history teaching plate, warm ivory paper, very fine naturalist ink with restrained transparent watercolor, coherent single figure, comfortable unpainted margins around important features. No text, numbers, labels, arrows, borders, logo, or photographic finish. One giant frogfish Antennarius commerson in a patient crouch on small muted rock or sponge, unmistakable angular bulging lumpy brownish tawny true frogfish in natural slight front-side pose, left-facing. Very clear teaching feature a single thin specialized illicium fishing rod prolongation attached above the lips on the midline of the snout; at its tip a TINY pale bushy tuftlike esca, like a small irregular tuft, consisting of several soft threads, not a large bobble, not a literal lure with string. The short dorsal spines behind it are low and rounded, distinct from it. Beside the head is the near side bulky jointed looking but fin-textured pectoral fin curving naturally to rest on the same rock. Gently upturned CLOSED mouth, small eyes, the body ends in its small actual soft ray fish tail behind it. No bones, feet, toes, waders, humanoid features or live prey, no action. Keep the lure separated fully against blank warm paper and preserve blank margins. Color just one natural documented color morph."
+    }
+  ],
+  "prompt": "Make a small local correction to the supplied anatomically grounded Antennarius commerson (giant frogfish) warm-ivory watercolor. Keep the same single individual, closed mouth, eyes, resting front pectoral on rock, bumpy tan body, tail, all framing and style. The one fishing lure at the middle of the forehead is currently too elongated. Shorten the narrow curved skinny stalk to around HALF its current length, coming from the same front top-of-snout attachment. The corrected stalk should make a little outward-forward curve and extend only a moderate short distance above the eye level. Position the very small tuft of soft pale filaments at the new tip; keep it separate from the head outline and against blank cream paper. Leave the small rounded dorsal spines behind the stalk distinct. Remove the old detached parts and leave blank clean paper above the shortened stalk. Do not add more lures or prey, do not alter the head and rock, keep fine natural watercolor and ink on warm ivory with no text, labels or border. 3:2 landscape."
+}

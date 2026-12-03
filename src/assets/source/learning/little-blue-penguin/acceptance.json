@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/little-blue-penguin/slate-blue-back-white-belly.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "bad305e5c3a5a31b3f43871594cdef29af4e8fc424b2bcc9362ae8541079ba6c",
+    "bytes": 122552
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-0c4fa4c6-0d2f-43de-8f5a-43f1f38d138b.png",
+    "sha256": "dbe29cf8f93f95d004598f0d8173f69eeca447ded18955a7c71d8de71d6f531a",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "New Zealand Birds Online: Little Penguin",
+      "url": "https://www.nzbirdsonline.org.nz/species/little-penguin"
+    },
+    {
+      "id": "R2",
+      "title": "新西兰环境保护部：Kororā",
+      "url": "https://www.doc.govt.nz/korora"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "两只小蓝企鹅为相近的成鸟体态。略偏正面的个体能见白色胸腹，侧后角能看见更多蓝灰色上体。",
+      "鳍状翅内收，两只露出的脚呈偏浅的粉灰色，轮廓齐全。"
+    ],
+    "limitations": [
+      "图示新西兰沿岸常见外观的颜色分布，体型和羽色不可用于判定小蓝企鹅不同分类处理下的物种或种群。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original visual science teaching art for ages 6–12, 1536×1024 horizontal 3:2. Natural-history museum watercolor on plain ivory paper, genuine bird anatomy and detailed fine ink, realistic proportions, muted paper and natural plumage, no scenery other than the minimum described wash. Generous whitespace separating subjects and at least 55 pixel outer margin before ANY feather, head, foot or beak. No written letters, numerals, marks, labels, arrows, border, logo, photographic effects or watermark. Adult little blue penguin Eudyptula minor specifically. Two complete adult views in same scale, left from three-quarter FRONT and right in three-quarter SIDE/BACK, as a teaching plate to compare white underparts and slate blue upperparts (same species, no baby). Shortest, stocky egg-shaped penguin with slim head and eyes, very small dark slate straight beak with only a slightly hooked tip, pale pink-gray feet with genuine webbing on sandy pale ground wash, very short stiff pointed dark tail, flank low and body silhouette realistic. Rich dark slate blue crown, back and closed outer short flippers, dusky blue face above paler cheek, pale off-white throat and belly. No crest, no yellow or orange feathers, no giant penguin body, no sharp pupil exaggerated white eye ring. Accurate natural size ratio, smoothly textured dense short feathers, keep both penguins fully visible and each within ample margin."
+}

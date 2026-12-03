@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/great-hornbill.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -216,6 +217,7 @@ const profile = {
       '双角犀鸟生活在南亚和东南亚湿润森林，吃果实及小型动物。繁殖时雌鸟封窄天然树洞入口，雄鸟从留下的缝隙递送食物。',
     description:
       '双角犀鸟有巨大的黄色弯喙和低平盔突，黑色身体上带白色翼带，白尾横着一条黑带。成年雌雄的虹膜、眼周和盔突外观有差异，浅色羽毛还常被尾脂染黄。它随结果树变化在森林间移动，繁殖依赖带大型天然洞穴的成熟树。雌鸟占巢约 102 至 144 天，平均约 120 天，多数巢最终育成一只幼鸟。森林丧失、老树减少和捕猎使全球种群下降。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'casque-and-sex',
@@ -408,7 +410,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: GREAT_HORNBILL_CONTENT_DATE,
-    updatedAt: GREAT_HORNBILL_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,8 +1,11 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/giant-frogfish.js';
+
 const profile = {
   "id": "giant-frogfish",
   "slug": "giant-frogfish",
+  learning: learningProfile,
   "names": {
     "zh": "康氏躄鱼",
     "en": "Giant Frogfish"
@@ -42,7 +45,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "所列来源支持该等级；独立评估日期和全球趋势未核实"
+    "assessedYear": 2021,
+    "assessor": "IUCN 于 2021 年完成全球评估，2022 年发布。"
   },
   "distribution": {
     "realms": [
@@ -221,6 +225,12 @@ const profile = {
   },
   "sources": [
     {
+      title: 'IUCN Red List：Antennarius commerson 全球评估',
+      url: 'https://doi.org/10.2305/IUCN.UK.2022-2.RLTS.T67968507A67970897.en',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
       "title": "fishesofaustralia.net.au：Antennarius commerson",
       "url": "https://fishesofaustralia.net.au/home/species/2846",
       "kind": "conservation",
@@ -235,7 +245,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-23",
-  "updatedAt": "2026-09-23"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

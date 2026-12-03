@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/green-anole.js';
 
 const profile = {
   "id": "green-anole",
@@ -45,7 +46,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "采用所列机构来源的 IUCN 全球等级；独立评估年份未核实，全球趋势未录入。"
+    "assessedYear": 2015,
+    "assessor": 'IUCN 2015-07-21 完成全球评估，2020 年发布，条目标记需要更新。'
   },
   "distribution": {
     "realms": [
@@ -157,7 +159,7 @@ const profile = {
       "key": "conservation",
       "label": "保护等级",
       "value": "无危",
-      "note": "采用所列机构来源的 IUCN 全球等级；独立评估年份未核实，全球趋势未录入。"
+      "note": "IUCN 2015 年完成全球评估，2020 年发布，条目标记需要更新。"
     }
   ],
   "media": {
@@ -226,7 +228,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "The Reptile Database：Anolis carolinensis 与 Anolidae 命名",
       "url": "https://reptile-database.reptarium.cz/Anolis/carolinensis",
@@ -238,17 +242,11 @@ const profile = {
       "url": "https://animaldiversity.org/accounts/Anolis_carolinensis/",
       "kind": "ecology",
       "accessedAt": "2026-09-29"
-    },
-    {
-      "title": "ADW：IUCN 全球 LC",
-      "url": "https://animaldiversity.org/accounts/Anolis_carolinensis/",
-      "kind": "conservation",
-      "accessedAt": "2026-09-29"
     }
   ],
   "featured": true,
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-09-29"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

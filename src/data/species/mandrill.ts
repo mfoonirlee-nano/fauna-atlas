@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/mandrill.js';
+
 const profile = {
   "id": "mandrill",
   "slug": "mandrill",
@@ -42,7 +44,8 @@ const profile = {
       "en": "Vulnerable"
     },
     "trend": "unknown",
-    "assessor": '全球等级为 VU（易危）；独立评估日期与种群趋势尚未确认。'
+    "assessedYear": 2016,
+    "assessor": "IUCN 全球评估于 2016-11-22 完成，2019 年发布。"
   },
   "distribution": {
     "realms": [
@@ -88,6 +91,7 @@ const profile = {
   ],
   "summary": '山魈白天在雨林地面活动，夜间上树休息。成年雄性有鲜艳红蓝面孔，食物可暂存于颊囊。',
   "description": '山魈生活在非洲中西部热带雨林，白天与同伴在林地活动，夜间爬到树上休息。成年雄性的蓝色鼻侧隆起、红色鼻部和黄色胡须很鲜明，雌性更小，脸色较淡。它吃果实、种子，也吃小动物，还能把食物暂存颊囊中。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -238,10 +242,22 @@ const profile = {
       kind: 'taxonomy',
       accessedAt: '2026-10-11',
     },
+    {
+      title: 'IUCN Red List 2019: Mandrillus sphinx (2016 global assessment)',
+      url: 'https://www.iucnredlist.org/species/12754/17952325',
+      kind: 'conservation',
+      accessedAt: '2026-12-03',
+    },
+    {
+      title: 'Bauld et al. 2025: Rare Long-Term Data Reveal the Seasonal Dietary Plasticity of Mandrills',
+      url: 'https://pubmed.ncbi.nlm.nih.gov/40097860/',
+      kind: 'ecology',
+      accessedAt: '2026-12-03',
+    },
   ],
   "featured": true,
   "publishedAt": "2026-09-21",
-  "updatedAt": "2026-09-21"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/asian-weaver-ant.js';
+
 const profile = {
   "id": "asian-weaver-ant",
   "slug": "asian-weaver-ant",
@@ -83,6 +85,7 @@ const profile = {
   ],
   "summary": '澳洲织叶蚁分布于亚洲热带至澳大利亚北部，工蚁拉拢活叶，再搬来幼虫用丝把叶缘粘成巢。',
   "description": '澳洲织叶蚁分布跨越亚洲热带地区和澳大利亚北部。工蚁身体细长、腰细，触角弯折，在枝叶间捕食小型节肢动物，也收集含糖液体。它们用仍连在树上的活叶建巢：工蚁先用大颚拉拢叶缘，再衔着幼虫，让幼虫吐出的丝连接叶片。同一蚁群可使用多个叶巢。澳大利亚个体常有绿色腹部，这种配色不代表整个分布区。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -251,6 +254,12 @@ const profile = {
       "accessedAt": "2026-10-07"
     },
     {
+      "title": "Sociobiology — 澳洲织叶蚁的群落结构与发育阶段",
+      "url": "https://periodicos.uefs.br/index.php/sociobiology/article/view/662",
+      "kind": "ecology",
+      "accessedAt": "2026-12-03"
+    },
+    {
       title: 'GBIF：Oecophylla smaragdina 的描述作者与年份',
       url: 'https://www.gbif.org/species/1317388',
       kind: 'taxonomy',
@@ -259,7 +268,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-10-07"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

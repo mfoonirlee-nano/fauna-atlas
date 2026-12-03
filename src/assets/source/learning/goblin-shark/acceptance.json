@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/goblin-shark/long-rostrum-retracted-jaw.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ded034f4deab155476066ec875823cd2f060967f83a45c38316f433b9a88262a",
+    "bytes": 31316
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-fd4abcab-89a6-4088-ad34-5e2d0fcd7010.png",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "dba4f65bad0eda322f2b12a8309e400ae16f68db08a47ec80452c9c361c5b3ce",
+    "retention": "临时转换副本验收后删除，工具生成的原文件留在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "florida-museum",
+      "title": "Florida Museum：欧氏尖吻鲨的外形",
+      "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/goblin-shark/"
+    },
+    {
+      "id": "nakaya-et-al-2016",
+      "title": "Nakaya 等：影像中的颌伸出及收回过程",
+      "url": "https://www.nature.com/articles/srep27786"
+    }
+  ],
+  "review": {
+    "method": "对照来源并目视核对源 PNG 与转换后的 WebP。记录解码尺寸、字节和 SHA-256。",
+    "reviewer": "由助手核对资料和画面，独立专业复核及亲子试读待开展。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "小眼睛前方有明显伸长的扁吻，嘴在长吻下方。",
+      "侧面呈现颌收回姿态，吻与嘴在浅背景上有清楚的边界。",
+      "解码后眼、吻与嘴的位置仍然清楚。"
+    ],
+    "limitations": [
+      "绘制的是颌收回的静止姿态。颌前伸的过程可参考研究视频。",
+      "吻长、体色、鳍和牙齿细节经过简化。"
+    ]
+  },
+  "prompt": "One 1536 by 1024 landscape 3:2 children’s natural-history teaching plate, warm ivory paper, very fine naturalist ink with restrained transparent watercolor, coherent single figure, comfortable unpainted margins around important features. No text, numbers, labels, arrows, borders, logo, or photographic finish. One mature goblin shark Mitsukurina owstoni of shallow cool pale dusky pink, narrow dark gray striped shadows, intact left-facing side-profile whole figure. The teaching target is its broad long flattened tapelike blade nose rostrum projecting clearly well ahead of little eye and mouth; rostrum very tapered from base with soft subtly blunt tip, upper surface close to horizontal, thin. The ordinary jaws are RETRACTED and natural closed softly UNDER the snout and far behind the snout tip, NO protruding spectacular hooked jaw, no exposed teeth, no protrusion sequence. Small round eye and recognizable gill slits behind. Soft long body taper, low round small dorsal fins, small pectoral fin, stout pelvic region and long sweep of the caudal upper lobe with very little lower lobe. Plain ivory negative space, both tips inside margin, no predator action or prey. Fine warm natural-history pencil line and muted watercolor."
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/anomalocaris-canadensis/paired-appendages-and-swimming-flaps.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "81250ddb6cb01c25b274ff9bf69d6e77df5c0ace1d8450126ef7eee7b15fec14",
+    "bytes": 117074
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-52e909c8-18e1-4eed-8782-7e88dcce5af2.png",
+    "sha256": "1157566480f3da6a1458100003c056c96296e5c28250dea0da52717972495b16",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "C1",
+      "title": "Royal Ontario Museum · Anomalocaris canadensis fossil anatomy",
+      "url": "https://burgess-shale.rom.on.ca/fossils/anomalocaris-canadensis/"
+    },
+    {
+      "id": "C2",
+      "title": "Bicknell et al. · Anomalocaris grasping appendages and swimming tradeoffs",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10320336/"
+    }
+  ],
+  "review": {
+    "method": "对照所列历史记录、标本、化石或研究，分别目视确认原 PNG 和 WebP 的教学观察点。",
+    "reviewer": "助手对照资料与图像检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "头前两条分节、带小刺的弯曲附肢和两只带柄眼睛可以区分。",
+      "身体侧面排开柔软叶片，末端有扇状结构。没有画硬外壳、虾螯或成排步足。"
+    ],
+    "limitations": [
+      "眼柄姿态、色彩、尾扇外缘和游姿来自复原选择。图只供比较结构的位置和形状。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original historically and paleontologically grounded natural-history teaching plate, precise fine ink and quiet watercolor wash on warm pale ivory paper, landscape 3:2 (1536 × 1024), ample pale margins to see key features, no text, letters, numbers, arrows, frames, logo, watermark, exhibit photography or people. Use realistic restrained contrasting forms and subject-specific anatomy; no predatory action or cinematic exaggeration. One clearly accurate Anomalocaris canadensis early Cambrian Burgess Shale radiodont, entire animal with upper oblique view, horizontal across page head left, broad flattened tapering elongated segmented pink-gray body, a row of large paired overlapping lobate soft swimming flaps down both lateral sides like wings, each flap naturally merging with body not hanging shrimp legs. At very front exactly ONE symmetrical pair of distinct thick jointed flexible arcs reaching forward then gently curling down/in, each made of articulated tapering segments and several restrained paired triangular inward-facing smaller ventral spines, these are grasping appendages, not two antennae each or shrimp pincers. Two dark round compound eyes on short separate stalks diverge laterally from head behind frontal appendage bases. Fan of three pairs of tapered flat tail blades at posterior tip, softly read silhouettes. Oral radial mouth is naturally mostly ventral and HIDDEN by this viewpoint, no invented mouth on forehead. No lobster claws, long antennae, walking legs, shell, other organisms, prey or seabed hunt, no hard mineral shell. Nearby cool pale teal wash, quiet underwater orientation. Distinct flaps, paired eyes and forward appendages biologically legible.",
+  "revisions": []
+}

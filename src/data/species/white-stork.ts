@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/white-stork.js';
 
 const profile = {
   "id": "white-stork",
@@ -45,7 +46,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "IUCN；全球等级见来源，独立评估日期与全球趋势未核实"
+    "assessor": "BirdLife International",
+    "assessedYear": 2025
   },
   "distribution": {
     "realms": [
@@ -106,6 +108,7 @@ const profile = {
   ],
   "summary": "成年白鹳有红色长嘴和长腿，在浅水或草地上迈步觅食。飞行时，它把脖子伸向前、双腿伸向后。",
   "description": '白鹳的身体以白色为主，飞羽呈黑色；幼鸟有浅色绒羽，早期嘴色较暗。它们在高处搭枝条巢，双亲共同照顾幼鸟。成年白鹳的红嘴也能与黑嘴的东方白鹳区分。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'legs',
@@ -251,6 +254,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "Animal Diversity Web：白鹳分类、分布与生活史",
       "url": "https://animaldiversity.org/accounts/Ciconia_ciconia/",
@@ -272,7 +276,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

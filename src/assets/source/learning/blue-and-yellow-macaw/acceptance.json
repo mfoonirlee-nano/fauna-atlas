@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "runtime": {
+    "image": "./images/learning/blue-and-yellow-macaw/golden-belly-and-feather-lined-cheek.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "eda8318ec7eb717b9cb32eaf73f5b6962a3e48d44adf645c67e43a79b9e5f67b",
+    "bytes": 83750
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-dae17032-9f7f-453e-9d6b-53541379b6e8.png",
+    "sha256": "f56526aeb279028e27d382ac43a34e1aa7c92d3e7808f3d52b4d469e74242c80",
+    "retention": "临时转换副本验收后删除。工具生成的原件留在工作区 generated_images，不提交 Git。"
+  },
+  "sourceReferences": [
+    {
+      "id": "R1",
+      "title": "World Parrot Trust: Blue-and-yellow Macaw",
+      "url": "https://parrots.org/encyclopedia/blue-and-yellow-macaw/"
+    },
+    {
+      "id": "R2",
+      "title": "University of Michigan Museum of Zoology: Ara ararauna",
+      "url": "https://animaldiversity.org/accounts/Ara_ararauna/"
+    }
+  ],
+  "review": {
+    "method": "对照资料，目视检查源 PNG 与运行 WebP，并核对运行文件尺寸与 SHA-256。",
+    "reviewer": "本次助手资料比对和目视检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "全身停栖图见蓝翅、金黄胸腹和垂在枝下的完整长尾，修订后各尾尖离页边有留白。",
+      "头部放大可识别绿额、深色弯喙、白色裸皮和成列的黑色细羽。"
+    ],
+    "limitations": [
+      "示意成鸟外部形态。面部黑细纹的数量和密度可因个体而异，头部不按比例。",
+      "尚待独立专业复核和亲子试读。"
+    ]
+  },
+  "prompt": "Create original visual science teaching art for ages 6–12, 1536×1024 horizontal 3:2. Natural-history museum watercolor on plain ivory paper, genuine bird anatomy and detailed fine ink, realistic proportions, muted paper and natural plumage, no scenery other than the minimum described wash. Generous whitespace separating subjects and at least 55 pixel outer margin before ANY feather, head, foot or beak. No written letters, numerals, marks, labels, arrows, border, logo, photographic effects or watermark. Ara ararauna adult blue-and-yellow macaw. Left complete true-to-life adult in side or slight three-quarter view on a thin branch. Rich cobalt turquoise blue back and folded top of wings, golden yellow to deep soft orange chest and belly, subtle olive green forehead transitioning into blue crown, charcoal black long strongly curved upper and lower bill, white nearly bare cheek with several THIN organized dark feather lines starting near the eye leading gently backwards, black patch under bill, dark blue long tapered tail, some small amber undertail details, not oversized relative to main body, fully visible at safe bottom margin. Right isolated enlarged adult head showing green forehead, blue crown, white bare face with thin curved black feather lines and massive dark beak. Keep the short markings subtle, not thick zebra striping or fabricated white neck. Accurate parrot feet with branch position. No scarlet or red feathers on this species. Keep clear margins and room to see the long tail.",
+  "revisions": [
+    {
+      "generatorFilename": "exec-d37d213b-956e-461f-abd4-f38d2ed586c0.png",
+      "sha256": "3cfb31a23d12d4273e60d820a08acd2bd866378dda8a47e4f4eebec11cc8e85f",
+      "decision": "初稿的长尾末端几乎碰到图底。将停栖图整体缩小并加留白，保留尾羽尖、翅羽与脸部特征。",
+      "prompt": "Micro edit the left complete blue-and-yellow macaw to provide a more generous frame and natural long tail length while preserving this precise anatomy. Keep the existing enlarged head detail on the right, its green forehead, white bare facial skin and thin structured black feather rows as drawn. Left whole perched Ara ararauna should be about 90% the existing scale in a single composition including its short branch, with tail smaller only at the tip to an anatomically natural length and ample blank warm ivory below it. Ensure that the lowest dark blue tail feathers end at least 65 pixels ABOVE the bottom edge and the crestless head stays at least 40 below the top edge, no accidental cropping. Keep its navy-blue outer wings & back and golden yellow belly, green forehead black beak and pale cheek. Maintain the attached educational watercolor on warm ivory with no graphics, letters or extra marks."
+    }
+  ]
+}

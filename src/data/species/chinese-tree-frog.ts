@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/chinese-tree-frog.js';
 
 const profile = {
   "id": "chinese-tree-frog",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料中的全球等级；未单独核实评估日期"
+    "assessedYear": 2004,
+    "assessor": 'IUCN 2004-04-30 完成全球评估并于当年发布，条目标记需要更新。'
   },
   "distribution": {
     "realms": [
@@ -221,7 +223,9 @@ const profile = {
       }
     ]
   },
+  learning: learningProfile,
   "sources": [
+    ...learningSources,
     {
       "title": "中国两栖类：中国雨蛙",
       "url": "https://amphibiachina.org/species/306",
@@ -235,12 +239,6 @@ const profile = {
       "accessedAt": "2026-09-14"
     },
     {
-      "title": "中国两栖类：全球保护等级",
-      "url": "https://amphibiachina.org/species/306",
-      "kind": "conservation",
-      "accessedAt": "2026-09-14"
-    },
-    {
       title: 'GBIF：Hyla chinensis 的命名作者与年份',
       url: 'https://www.gbif.org/species/2427571',
       kind: 'taxonomy',
@@ -249,7 +247,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

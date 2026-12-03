@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile, learningSources } from '../learning/bald-eagle.js';
 
 const profile = {
   "id": "bald-eagle",
@@ -42,7 +43,8 @@ const profile = {
       "en": "Least Concern"
     },
     "trend": "unknown",
-    "assessor": "依据所列资料的全球等级；独立评估日期未核实"
+    "assessor": "BirdLife International",
+    "assessedYear": 2024
   },
   "distribution": {
     "realms": [
@@ -83,6 +85,7 @@ const profile = {
   ],
   "summary": "成年白头海雕头尾白色、身体深褐，嘴和脚黄色。幼鸟主要呈褐色，要经过数年换羽才长出成年羽色。",
   "description": '白头海雕用宽翅滑翔，捕食鱼类，也吃鸟和腐肉。它们常在水域附近的大树搭建大型枝条巢；幼鸟的头与身体多为褐色，要经过数年换羽才有成年羽色。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'observation-1',
@@ -221,6 +224,7 @@ const profile = {
     ]
   },
   "sources": [
+    ...learningSources,
     {
       "title": "Cornell eBird：白头海雕分类",
       "url": "https://ebird.org/species/baleag/RO-CL",
@@ -254,7 +258,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-17",
-  "updatedAt": "2026-09-17"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

@@ -1,4 +1,5 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/green-peafowl.js';
 
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
@@ -216,6 +217,7 @@ const profile = {
       '高窄冠羽、鳞状绿颈和焦糖色初级飞羽把绿孔雀与常见蓝孔雀区分开。它在近水的季节性河谷与干燥落叶林中地面觅食、高树夜栖，中国现存野生种群仅见于云南。',
     description:
       '绿孔雀与蓝孔雀是两个独立物种。IOC v15.2 承认 3 个亚种，中国野生种群通常按地理分类归入 P. m. imperator，不同亚种仍属于绿孔雀这一物种。成年雄鸟的长尾屏由延长的尾上覆羽形成，真正尾羽在下方支撑；雌鸟没有长尾屏，却仍保留绿色鳞状颈羽和直立冠羽。现存范围从中国云南延伸到大陆东南亚和爪哇，但高度破碎。IUCN/BirdLife 2018 全球评估为 EN、趋势下降，成熟个体粗略估算为 10,000 至 19,999；中国 2020 区域红色名录按 A2cd+3cd+4cd 列为 CR，国家重点保护等级为一级。国家林草局 2026 年转载的最新监测报道称云南野外种群超过 1,000 只，该数值未分年龄，也没有公开足够方法供严格计算增长率，不能与全球成熟个体估算直接比较。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'identity',
@@ -381,7 +383,7 @@ const profile = {
     ],
     featured: true,
     publishedAt: GREEN_PEAFOWL_CONTENT_DATE,
-    updatedAt: GREEN_PEAFOWL_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "kind": "ai-generated-teaching-illustration",
+  "generator": "image_gen.imagegen",
+  "chapter": "body",
+  "runtime": {
+    "image": "./images/learning/tiktaalik-roseae/flat-head-and-ray-bearing-fin.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "54f73597d73fa06d3d9ffd4d0bb9a51bd805fa80a08adcd0a7e622e4aaa7c2f5",
+    "bytes": 221558
+  },
+  "temporaryInput": {
+    "generatorFilename": "exec-313bfca5-43c7-4bdb-b0dc-74254fb04113.png",
+    "sha256": "177b6d6c6c7d801f4ca4d94a0f26d54642ab0fe7f43985740cf5725df1476e31",
+    "width": 1536,
+    "height": 1024,
+    "retention": "临时转换副本在验收后删除。工具原件保存在工作区 generated_images。"
+  },
+  "sourceReferences": [
+    {
+      "id": "I1",
+      "title": "University of Chicago · Tiktaalik cranial, rib, pelvis and fin evidence",
+      "url": "https://biologicalsciences.uchicago.edu/news/how-change-hips-led-evolution-walking"
+    },
+    {
+      "id": "I2",
+      "title": "Daeschler et al. · Tiktaalik roseae description",
+      "url": "https://doi.org/10.1038/nature04637"
+    }
+  ],
+  "review": {
+    "method": "对照所列历史记录、标本、化石或研究，分别目视确认原 PNG 和 WebP 的教学观察点。",
+    "reviewer": "助手对照资料与图像检查。",
+    "decision": "accepted-for-described-teaching-scope",
+    "checks": [
+      "扁头上方能辨认眼部，近侧胸鳍有肥厚基部和连续的带鳍条扇边。",
+      "远侧胸鳍在躯干后方部分可见，没有把鳍画成有手指的脚。"
+    ],
+    "limitations": [
+      "局部示意只呈现外部胸鳍和扁头。不能据此判断实际站姿、鳍内骨骼排列或整身比例。",
+      "独立专业复核与亲子试读待开展。"
+    ]
+  },
+  "prompt": "Original historically and paleontologically grounded natural-history teaching plate, precise fine ink and quiet watercolor wash on warm pale ivory paper, landscape 3:2 (1536 × 1024), ample pale margins to see key features, no text, letters, numbers, arrows, frames, logo, watermark, exhibit photography or people. Use realistic restrained contrasting forms and subject-specific anatomy; no predatory action or cinematic exaggeration. Tiktaalik roseae, explanatory oblique side-top close view of one extinct lobe-finned shallow-water fish, head and forebody at a shallow smooth sandy bottom, rear body fades out. Broad flat rectangular primitive fish head with flattened longer snout and very clearly paired dorsally placed small eyes accessible from above, neck slightly narrowed between head and pectoral girdle, broad shoulders, small muted bronze green rhombic fish scales. Show one prominent sturdy fleshy broad chest pectoral fin attached low beside neck, with distinct fanlike FIN RAYS (thin nearly parallel branching ridges) at outer part continuing into a single flexible unbroken fin web. The outer fin is not split into fingers or toes, no claw, five-lobed hand, amphibian hindleg or long reptile arm, no terrestrial stance. The other pectoral fin may be partly seen behind. Not a crocodile specifically no nostril horns or jagged teeth. Keep full head, eyes and displayed chest fin inside the picture. Pale blue-gray underwater wash softly fades into ivory, no skeleton cutaway, scientific observation of rays only.",
+  "revisions": []
+}

@@ -1,4 +1,5 @@
 import type { Species } from '../../types/species.ts';
+import { learningProfile } from '../learning/otodus-megalodon.js';
 
 const profile = {
   "id": "otodus-megalodon",
@@ -8,6 +9,7 @@ const profile = {
     "en": "Megalodon"
   },
   "scientificName": "Otodus megalodon",
+  "learning": learningProfile,
   "taxonomy": {
     "kingdom": {
       "scientificName": "Animalia",
@@ -245,7 +247,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;

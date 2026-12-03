@@ -1,5 +1,6 @@
 import type { SpeciesSource, Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/lion.js';
 import { animalTaxonomy, conservation, taxon } from './shared.js';
 
 const LION_SOURCE_DATE = '2026-09-01' as const;
@@ -242,6 +243,7 @@ const profile = {
       '狮生活在非洲部分地区和印度古吉拉特邦，以大型有蹄动物为主要食物。雌狮构成狮群的核心，群体成员共同守护领地、捕猎和照顾幼崽。',
     description:
       '狮可生活在草原、灌丛、疏林和部分干旱或森林边缘地区，分布取决于猎物、隐蔽条件和人类干扰。相互有亲缘关系的雌狮常长期留在群中，雄狮则会组成联盟并争夺繁殖机会。合作捕猎和共同育幼能帮助狮群维持领地，但各群的规模与合作程度随环境改变。现存分布约为历史范围的 6%，栖息地减少与人兽冲突仍是主要保护问题。',
+    learning: learningProfile,
     storySections: [
       {
         key: 'lineages',
@@ -403,7 +405,7 @@ const profile = {
     sources: LION_SOURCES,
     featured: true,
     publishedAt: LION_CONTENT_DATE,
-    updatedAt: LION_CONTENT_DATE,
+    updatedAt: '2026-12-03',
   } as const satisfies Species;
 
 export default profile;

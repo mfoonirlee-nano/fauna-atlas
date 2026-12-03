@@ -1,5 +1,7 @@
 import type { Species } from '../../types/species.ts';
 
+import { learningProfile } from '../learning/chinese-mitten-crab.js';
+
 const profile = {
   "id": "species-eriocheir-sinensis",
   "slug": "chinese-mitten-crab",
@@ -92,6 +94,7 @@ const profile = {
   ],
   "summary": "中华绒螯蟹的成蟹两螯长着浓密刚毛，看起来像戴着毛手套。它有一对螯足和四对步足。",
   "description": '中华绒螯蟹有一对螯足和四对步足，合计五对附肢。幼蟹进入上游淡水生长，成熟后又向下游较咸的河口迁移繁殖。',
+  "learning": learningProfile,
   "storySections": [
     {
       key: 'claws',
@@ -262,7 +265,7 @@ const profile = {
   ],
   "featured": true,
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09"
+  "updatedAt": "2026-12-03"
 } as const satisfies Species;
 
 export default profile;
